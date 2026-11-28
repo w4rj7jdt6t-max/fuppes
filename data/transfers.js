@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-11-28T19:07:32.425Z",
+ "updated": "2026-11-28T20:59:34.216Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,20 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Transfer-Hammer? Ex-Juve-Stürmer bei Bayern gehandelt",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZmJQYm1Qa3BrOXlYRml6UmZPUDE2djAzUHQtWk8xQkdBTFU3UGJCajlsdlJ5dzFTWHo4dkczUEhWSGZnUE9GYjN2U1RncGFBV1FBSnNTLXJJMjB2bXFCMXIwWjVoOTlmRkNFSXFkZm51YkREeDJWYWNCd1Q1SWxGVndqcl8tMnRMM05IS09BYW9tTmRibUtSMV9DNTBRNm9mNzJJUmVhNFJ2dVpkSUs1YUJ0Z2tmbUtZUm9abHJmX2pBVDA0YkxrMGR2MEw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQZmJQYm1Qa3BrOXlYRml6UmZPUDE2djAzUHQtWk8xQkdBTFU3UGJCajlsdlJ5dzFTWHo4dkczUEhWSGZnUE9GYjN2U1RncGFBV1FBSnNTLXJJMjB2bXFCMXIwWjVoOTlmRkNFSXFkZm51YkREeDJWYWNCd1Q1SWxGVndqcl8tMnRMM05IS09BYW9tTmRibUtSMV9DNTBRNm9mNzJJUmVhNFJ2dV",
+   "source": "sport.de",
+   "date": "2026-11-28T19:47:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "BVB: Mehrheit für Ebnoutalib-Transfer",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFpITXRpR2U1bkZRRHo0LWtoRDZHV21RTHFVLVdWU2JCMTNFT3lUT241T1NHekZSeTluWWQ5ak1Hb1JqcVVJWHczdm9Qb3FMTXFHV0c1ak1iSGl1UGE4NzBiLTRtYnVjQVJCVGdTd3JodTVaTUhJa1pVLWZCNnhvLTk3UElzWDg2Q2RxbGdaMHA2TWU4NGxB?oc=5",
@@ -279,20 +293,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Italien-Legende Cannavaro traut Van Dijk einen Wechsel zum AC Mailand zu",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRUFsS3o3WEZKWlg5UdIBtgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRUFsS3o3WEZKWlg5UQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRU",
-   "source": "Tribuna.com",
-   "date": "2026-11-27T06:53:17.000Z",
-   "fee": null,
-   "clubs": [
-    "AC Mailand"
    ],
    "tags": [
     "Transfer"
