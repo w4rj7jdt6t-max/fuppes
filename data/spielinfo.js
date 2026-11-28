@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-11-28T20:59:34.968Z",
+ "updated": "2026-11-28T22:56:38.228Z",
  "fc": [
   {
    "start": "2025-11-29T14:30:00.000Z",
@@ -1840,6 +1840,17 @@ window.FUPPES_DATA["spielinfo"] = {
   }
  ],
  "press": [
+  {
+   "who": "fc",
+   "id": "8iIB_ULtq8g",
+   "title": "„Im richtigen Moment Tore geschossen“ - Pressekonferenz nach Elversberg | Köln - SV Elversberg 5:0",
+   "date": "2026-11-28T21:03:15+00:00",
+   "url": "https://www.youtube.com/watch?v=8iIB_ULtq8g",
+   "summary": "Nach dem 5:0 Sieg sprechen die beiden Cheftrainer Vincent Wagner und René Wagner mit der Presse. #KOEELV #effzeh",
+   "quotes": [
+    "Im richtigen Moment Tore geschossen"
+   ]
+  },
   {
    "who": "fc",
    "id": "6KvmBNCVrPA",
