@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-11-28T17:00:30.973Z",
+ "updated": "2026-11-28T19:07:33.213Z",
  "fc": [
   {
    "start": "2025-11-29T14:30:00.000Z",
@@ -1888,15 +1888,6 @@ window.FUPPES_DATA["spielinfo"] = {
    "quotes": [
     "Das muss uns Mut geben"
    ]
-  },
-  {
-   "who": "fc",
-   "id": "cRrkIXhAhWE",
-   "title": "Pressekonferenz vor Leverkusen | 1. FC Köln",
-   "date": "2026-11-06T13:15:50+00:00",
-   "url": "https://www.youtube.com/watch?v=cRrkIXhAhWE",
-   "summary": "Der 1. FC Köln trifft am 9. Spieltag der Bundesliga-Saison 2026/27 auf Bayer 04 Leverkusen. Das Spiel findet am Sonntag, 08. November 2026, um 15.30 Uhr im RheinEnergieSTADION statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Freitag, 06. November 2026, um 13.30 Uhr die Fragen d",
-   "quotes": []
   }
  ],
  "referees": [
