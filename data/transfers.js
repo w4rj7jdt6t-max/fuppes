@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-11-29T14:58:37.413Z",
+ "updated": "2026-11-29T17:01:34.096Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,20 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Abwehr-Säule auf Anhieb! Neuzugang Gadou begeistert den BVB",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1lnWndXbUx3OENQYVB1SGtvU205dktnMEl5b3lNblhzRWJWZ19NTWh2UHI0Q0N4cDktSE1XazdvTXhsQ3BmTzNhVWZpQVBMR21LQU9aWmhtdzc5Y1NZb0Etb2x0bkRQd3FiU0FLeHhfeVNtOTJzS250YTlnbVdaWVdoU0tSY0VSbUJPRjlvWkFaSmR5Q1VPa1BNS1FoMXVKZy1jdU9YaGg5WjJZNF9aY1B3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1lnWndXbUx3OENQYVB1SGtvU205dktnMEl5b3lNblhzRWJWZ19NTWh2UHI0Q0N4cDktSE1XazdvTXhsQ3BmTzNhVWZpQVBMR21LQU9aWmhtdzc5Y1NZb0Etb2x0bkRQd3FiU0FLeHhfeVNtOTJzS250YTlnbVdaWVdoU0tSY0VSbUJPRjlvWkFaSmR5Q1VPa1BNS1FoMXVKZy1jdU9YaGg5Wj",
+   "source": "Sky.de",
+   "date": "2026-11-29T10:58:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
   {
    "title": "Atlético: Ademola Lookman vor 40-Millionen-Wechsel?",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNV9lTjU0WTVjOTd5N0JUZ3hkRU1VRkRLaVpFQ0ZtM2dVZVpnQlNQZG1rX2tUVHZ1aGxLWkJYTExEb2k2NjRmZTdfemMwT1lwR3dBeE0wXzF4T0NRYktOU3VOel9WY3NYRkUteUFycktnTFNQRUd4VDd4T3FYaW9Oa01ONUM3c3NRT1JzblhUUQ?oc=5",
@@ -97,6 +111,18 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "BVB"
    ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "90 Millionen: Williams vermeidet Transfer-Dementi",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVRIUzhoUmQ0RmYya2JkbFVHOUhLaUlrQ2FtLXZCWkhlLUZuTFdORGdoZV8wSnUxaWtRV18xU2liUkJNRkpKMnJxNUdWRVlZZXdnUFpxeEFBVDZiOWwwdnVBSkNHdkVNa0tLMjhHSjRub2FnTWlzdWNyRFlaZ0tIckpxT3dyckd5N1pJeWxZbGw4Z2JHOThtRm1xZm9NakE2QUhmdzd3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxORVRIUzhoUmQ0RmYya2JkbFVHOUhLaUlrQ2FtLXZCWkhlLUZuTFdORGdoZV8wSnUxaWtRV18xU2liUkJNRkpKMnJxNUdWRVlZZXdnUFpxeEFBVDZiOWwwdnVBSkNHdkVNa0tLMjhHSjRub2FnTWlzdWNyRFlaZ0tIckpxT3dyckd5N1pJeWxZbGw4Z2JHOThtRm1xZm9NakE2QUhmdzd3?oc=5\"",
+   "source": "Fussball Transfers",
+   "date": "2026-11-28T20:33:06.000Z",
+   "fee": 90,
+   "clubs": [],
    "tags": [
     "Transfer"
    ]
@@ -201,19 +227,18 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Verlässt Nwaneri den BVB im Winter? Neue Details zur Arsenal-Klausel",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEh3ZkRGeDRwcjR1aXBqbEpsOWVtU09TSENPenZXMVJvT1lUNVJlbHk3US02a2dudERLTjhMTEpVck8yNUFuaVJUWDdPZlRzQldTd1FuLS1PS3RTTlRrSk9LeXpzcjVvTDVVNjdaQ0RmVnNWTWYyLUNHLUtqQWY5R05xRnk5N0hNQWRpS013Y3FNcXha?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEh3ZkRGeDRwcjR1aXBqbEpsOWVtU09TSENPenZXMVJvT1lUNVJlbHk3US02a2dudERLTjhMTEpVck8yNUFuaVJUWDdPZlRzQldTd1FuLS1PS3RTTlRrSk9LeXpzcjVvTDVVNjdaQ0RmVnNWTWYyLUNHLUtqQWY5R05xRnk5N0hNQWRpS013Y3FNcXha?oc=5\" target=\"_blank\">Verläss",
-   "source": "fussballdaten.de",
-   "date": "2026-11-27T17:35:00.000Z",
+   "title": "FC Bayern, News und Gerüchte: Brisante Details zur neuen Verletzung von Jamal Musiala enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWWdLdTNWUWlGaUN3QUhXNjJUWUZHeVFxMkRKTFRVMndPM0l4OVlfNEVwQUx1MFRNMDNBc3AtS0w0ZV9QeDNVUmZhelo5cFp6cUdKdlJJdkhqM2FIWFZEY1BiRXVpby1rNm56Nkh2T3BXc3Rad2lLMlZleGRuZlRkOEZCQkdaVzNaMy1kTkJmVFVOanhDUlV5aG05LXBndUpQRmhqN0lraHUxM0Q5MzFHTVkzMzg4bDZtSmFqQU9UNXpEblIwMm81M2hYV2I5ZFA0WjRxVmc3NGlQZ1Z3STM1eDYxWQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWWdLdTNWUWlGaUN3QUhXNjJUWUZHeVFxMkRKTFRVMndPM0l4OVlfNEVwQUx1MFRNMDNBc3AtS0w0ZV9QeDNVUmZhelo5cFp6cUdKdlJJdkhqM2FIWFZEY1BiRXVpby1rNm56Nkh2T3BXc3Rad2lLMlZleGRuZlRkOEZCQkdaVzNaMy1kTkJmVFVOanhDUlV5aG05LXBndUpQRmhqN0lraHUxM0",
+   "source": "SPOX.com",
+   "date": "2026-11-28T06:38:14.000Z",
    "fee": null,
    "clubs": [
-    "BVB",
-    "Arsenal"
+    "Bayern"
    ],
    "tags": [
     "Gerücht",
-    "Vertrag"
+    "Personal"
    ]
   },
   {
@@ -228,20 +253,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "El Mala lässt wegen geplatztem BVB-Transfer aufhorchen",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FPUDFoOUNOeG1tX3ktSTBZZ01ZSkJycjFnT2ctN2FSWEJDeFJiZzk2N3BwcUs1eUlKaWFaMk9MSW5EU0RlN3Vsd05IZEpNYUFpNzFYbExtOVBsaFVzRGVIOWl6WTVqQ0h5MnN4Nm5UNlFjRFRnQjdxeE81MF8tcENsN0FQMlJWN3U5amo1RG9xc3dROEU4UlB2YzFnSnc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FPUDFoOUNOeG1tX3ktSTBZZ01ZSkJycjFnT2ctN2FSWEJDeFJiZzk2N3BwcUs1eUlKaWFaMk9MSW5EU0RlN3Vsd05IZEpNYUFpNzFYbExtOVBsaFVzRGVIOWl6WTVqQ0h5MnN4Nm5UNlFjRFRnQjdxeE81MF8tcENsN0FQMlJWN3U5amo1RG9xc3dROEU4UlB2YzFnSnc?oc=5\" target=\"",
-   "source": "Fussball Europa",
-   "date": "2026-11-27T16:51:01.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -283,35 +294,6 @@ window.FUPPES_DATA["transfers"] = {
     "Real Madrid"
    ],
    "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Transfergerücht: Havertz als Kane-Ersatz beim FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2FNQ0pyc2VUS3RmVEVVem5EZGZvVW96TzMwSWM5clZ6Mi1lMUdZbC1XNld3eTFqZmRVaXNtdGpWMnR2c3J3R1RhMG1KZmJ6d0tGZTR1ZTFteFZIXzU0cGdpd0VWa1JQcjduS2FiWFZmLUE2akQ3cG1WNlcxT3lxUVhXbVVYRTl5?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2FNQ0pyc2VUS3RmVEVVem5EZGZvVW96TzMwSWM5clZ6Mi1lMUdZbC1XNld3eTFqZmRVaXNtdGpWMnR2c3J3R1RhMG1KZmJ6d0tGZTR1ZTFteFZIXzU0cGdpd0VWa1JQcjduS2FiWFZmLUE2akQ3cG1WNlcxT3lxUVhXbVVYRTl5?oc=5\" target=\"_blank\">Transfergerücht: Havert",
-   "source": "fussballdaten.de",
-   "date": "2026-11-27T13:43:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Offiziell: Real Madrid verkündet nächsten Vertragscoup – folgt jetzt Bellingham?",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON2doamxOX1VwbFhkVVVaNjBGVTRTbW9fa3c1RGYxbmFlRWwzQVd1bTJjeXFFQ0hlNEhfSGdTNWRRSS14SVNkUndLcmZpeDhsS3U3T2RIaE4xZDhGZ2VESDJLeHl0QWlCLXk0NFNXc19KazJET1pLMWJLTFNRVVVFVF9RZmlsOU00cksybnJvYXBxU0c2UjNhbmgxRURwZVF1Wjd4YQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxON2doamxOX1VwbFhkVVVaNjBGVTRTbW9fa3c1RGYxbmFlRWwzQVd1bTJjeXFFQ0hlNEhfSGdTNWRRSS14SVNkUndLcmZpeDhsS3U3T2RIaE4xZDhGZ2VESDJLeHl0QWlCLXk0NFNXc19KazJET1pLMWJLTFNRVVVFVF9RZmlsOU00cksybnJvYXBxU0c2UjNhbmgxRURwZVF1Wjd4YQ?oc=5\" t",
-   "source": "fussballdaten.de",
-   "date": "2026-11-27T13:21:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Gerücht",
     "Vertrag"
    ]
   },
@@ -372,17 +354,31 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Italien-Legende Cannavaro traut Van Dijk einen Wechsel zum AC Mailand zu",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRUFsS3o3WEZKWlg5UdIBtgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRUFsS3o3WEZKWlg5UQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRU",
-   "source": "Tribuna.com",
-   "date": "2026-11-27T06:53:17.000Z",
-   "fee": null,
+   "title": "DFB-Star auf BVB-Liste! 100 Mio. für Nusa? | Transfer Update Fan Club",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUmpFb1BJMHhrOHZzVG9FOFBlbkJkdjRlLThsc1E5ZEx4QnNRVkVZTjVkbUFCSl9yRXl6ZmhWZHkxWFBBZ0d1aHdYQkdfeHpXS29mNnJzb1pqWThFSzVRMjF4N3hncnJrNXF2TXBJOExSYVUycmhUenozOWl3UkM3ZWFLXzZ3d0x1M0liOUhjNklJZlltblp5MGk1S1ZmRE9OZjl5RDBDcktzU3BEOHVOeVBpZjR2YzBsaGc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNUmpFb1BJMHhrOHZzVG9FOFBlbkJkdjRlLThsc1E5ZEx4QnNRVkVZTjVkbUFCSl9yRXl6ZmhWZHkxWFBBZ0d1aHdYQkdfeHpXS29mNnJzb1pqWThFSzVRMjF4N3hncnJrNXF2TXBJOExSYVUycmhUenozOWl3UkM3ZWFLXzZ3d0x1M0liOUhjNklJZlltblp5MGk1S1ZmRE9OZjl5RDBDcktzU3",
+   "source": "Sky.de",
+   "date": "2026-11-26T19:34:00.000Z",
+   "fee": 100,
    "clubs": [
-    "AC Mailand"
+    "BVB"
    ],
    "tags": [
-    "Transfer"
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Gadou hat keine Ausstiegsklausel – der BVB kann die Ablöse frei verhandeln",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOR21FblNBYW1KQlVjSTljN1I1SXZqVWE1TGdNZzJUR2tQZWtSaGZFN3ZrNGZXWDdPMm1icExxZ1pvRkJnVUM0X0FlVnZjeDVYN0VEZEVhLVkzQU5xMWM4ZVNCYndoTkZoX3VGYW9hemxIbzQwUFJuWC1ER1dXWlBaVDBiY3NxcW5paEpxQzZvRllHT0FNZ0lSN3RITWlYdWs3cDZFekZ3THFXYTJlaF9PRVl1OGVmTEZMczQ5LXRBdVRlX1VReFhrY0pKT1JsR0I2ejB1YnY2V0FzQjdncDhzNzRXRmU1MGVWVHVsQVA3ZVNMdlhtVnFRUWkwNG1QZFBXTWt4UldnNFBnSi1BQ1ZVOFIyWV9rNnFkdWtUUFRxT0kxdGNVTU12X0NYX19NQTA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwJBVV95cUxOR21FblNBYW1KQlVjSTljN1I1SXZqVWE1TGdNZzJUR2tQZWtSaGZFN3ZrNGZXWDdPMm1icExxZ1pvRkJnVUM0X0FlVnZjeDVYN0VEZEVhLVkzQU5xMWM4ZVNCYndoTkZoX3VGYW9hemxIbzQwUFJuWC1ER1dXWlBaVDBiY3NxcW5paEpxQzZvRllHT0FNZ0lSN3RITWlYdWs3cDZFekZ3THFXYT",
+   "source": "n-tv.de",
+   "date": "2026-11-26T17:30:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Vertrag"
    ]
   }
  ]

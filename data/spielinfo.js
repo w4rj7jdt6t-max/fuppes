@@ -1,52 +1,7 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-11-29T14:58:38.270Z",
+ "updated": "2026-11-29T17:01:34.777Z",
  "fc": [
-  {
-   "start": "2025-11-29T14:30:00.000Z",
-   "title": "Werder Bremen 1:1 (1:0) KOE",
-   "result": "Werder Bremen 1:1 (1:0) 1. FC Köln",
-   "stadium": "Weserstadion",
-   "city": "Bremen",
-   "lineups": [
-    {
-     "team": "Werder Bremen",
-     "players": [
-      "Friedl",
-      "Schmid",
-      "Pieper (46. Stark)",
-      "Stage",
-      "Sugawara",
-      "Backhaus",
-      "Topp (70. Boniface)",
-      "Coulibaly",
-      "Lynen",
-      "Puertas (81. Mbangula)",
-      "Grüll"
-     ]
-    },
-    {
-     "team": "1. FC Köln",
-     "players": [
-      "Heintz (12. van den Berg)",
-      "Schwäbe",
-      "Thielmann",
-      "Bülter",
-      "Castro-Montes (46. Krauß)",
-      "Martel (82. Kainz)",
-      "Kamiński",
-      "Jóhannesson (46. Lund)",
-      "Özkaçar (74. Waldschmidt)",
-      "Sebulonsen",
-      "El Mala"
-     ]
-    }
-   ],
-   "goals": [
-    "1:0 Friedl (22.)",
-    "1:1 El Mala (90.)"
-   ]
-  },
   {
    "start": "2025-12-06T14:30:00.000Z",
    "title": "KOE 1:1 (0:0) FC St. Pauli",
