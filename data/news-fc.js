@@ -1,27 +1,7 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-11-29T21:01:27.403Z",
+ "updated": "2026-11-29T22:59:23.106Z",
  "items": [
-  {
-   "title": "„Hätte sich eh durchgesetzt“: Heimlicher Gewinner lässt Skhiri vergessen",
-   "link": "https://geissblog.koeln/2026/11/haette-sich-eh-durchgesetzt-heimlicher-gewinner-laesst-skhiri-vergessen/",
-   "summary": "Paul Okon-Engstler wird für den 1. FC Köln immer wichtiger. Der Neuzugang überzeugt nach seiner starken Leistung beim FC Bayern auch gegen die SV Elversberg.... Der Beitrag „Hätte sich eh durchgesetzt“: Heimlicher Gewinner lässt Skhiri vergessen erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-11-29T17:00:00.000Z",
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Endlich das Comeback: So kann Ache dem FC sofort weiterhelfen",
-   "link": "https://geissblog.koeln/2026/11/endlich-das-comeback-so-kann-ache-dem-fc-sofort-weiterhelfen/",
-   "summary": "Ragnar Ache hat nach über zwei Monaten sein Comeback für den 1. FC Köln gefeiert. Pünktlich zur Englischen Woche ist der Mittelstürmer zurück und kann... Der Beitrag Endlich das Comeback: So kann Ache dem FC sofort weiterhelfen erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-11-29T15:30:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
   {
    "title": "Keine Kaufoption. Aber dieses Super-Schnäppchen will der 1. FC Köln behalten",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM3BTSy1QRXN5TkRDQzlaV3pNOFZ5dThQdWVlS1dESERxd2t0QXlPeC1QblMwX3kzUnk3bVJlVlFRbVVhM0tLVWlZQzFPWWhDVGktVGUwc2x2NlFOY2hiWS05M29vWEUyNXB4OU1LMmFxRFFjX0gxMW40RUJYa2o1aDZUOUdjT19BMjNBeU9GckJqTDRsS0I1RDdpOUNUbExoNlUtaEZ0TUUwdExMNk84S2k3VUxIMDBUTHRVdEVxZ2t3VXFnTDBOZFlBM0FacVBZS3c?oc=5",
@@ -203,6 +183,27 @@ window.FUPPES_DATA["news-fc"] = {
    "tags": [
     "Gerücht",
     "Verein"
+   ]
+  },
+  {
+   "title": "FC-Lazarett: Stürmer vor Comeback – Verteidiger nie mehr für Köln?",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeGY4Q0Vnc0QxTnBjXzlKSWhEWkZvYjJYUmltdHM0Wmh6TGc3WkI2NTlPRC1TRWJrVTRfNXpmLWJNOW92ejJCbW5NWl9tS0dlS19vN1RfMVIxR2p6S3hvYTl1VFRfWWptVHIycksweUk3QW1iYnVKZko3cmtnZHpIWUxzVjkxaVdUSTFoRnZCbDBtQlZ1M1l1cm10OFBvQ0ZESW9TNnkwbEhqanY2R1dGamxoVjJDbi1EWTNkZVprMEM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeGY4Q0Vnc0QxTnBjXzlKSWhEWkZvYjJYUmltdHM0Wmh6TGc3WkI2NTlPRC1TRWJrVTRfNXpmLWJNOW92ejJCbW5NWl9tS0dlS19vN1RfMVIxR2p6S3hvYTl1VFRfWWptVHIycksweUk3QW1iYnVKZko3cmtnZHpIWUxzVjkxaVdUSTFoRnZCbDBtQlZ1M1l1cm10OFBvQ0ZESW9TNnkwbEhqan",
+   "source": "Express",
+   "date": "2026-11-25T08:39:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Personal"
+   ]
+  },
+  {
+   "title": "Von der Jokerrolle in den Verletztenstatus: Castro-Montes fehlt Köln erneut",
+   "link": "https://www.kicker.de/von-der-jokerrolle-in-den-verletztenstatus-castro-montes-fehlt-koeln-erneut-1274501/artikel#omrss",
+   "summary": "Erst Ende September musste Alessio Castro-Montes eine Zwangspause einlegen, nun steht der Abwehrspieler dem 1. FC Köln verletzungsbedingt erneut nicht zur Verfügung.",
+   "source": "kicker",
+   "date": "2026-11-24T08:46:29.000Z",
+   "tags": [
+    "Personal"
    ]
   }
  ]
