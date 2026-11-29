@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-11-29T03:02:31.763Z",
+ "updated": "2026-11-29T05:19:28.872Z",
  "fc": [
   {
    "start": "2025-11-29T14:30:00.000Z",
@@ -1929,5 +1929,27 @@ window.FUPPES_DATA["spielinfo"] = {
    "quotes": []
   }
  ],
- "referees": []
+ "referees": [
+  {
+   "title": "Die Schiedsrichter-Ansetzungen am 10. Spieltag",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCODc4YkpXaFFjclEwMkFZLTAtdk1XUndGX3YyV01rdm40TTVZVm8zNUR3TUdoSTQ3WXhOUkFHb2cyYmNCQXFya0FsRnZCNXR1MDJzVGM4RFZmcjJpUUJ3TXYwTDBDQTItYzdNUURTWmlELUh3TVltMjdPYw?oc=5",
+   "source": "Bundesliga | official website",
+   "date": "2026-11-19T08:00:00.000Z",
+   "matchday": 10
+  },
+  {
+   "title": "Die Schiedsrichter-Ansetzungen am 11. Spieltag",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG1KVnAzSFJwVTdJTHFCbEFsUWZrQmtkZXh3UUJNWm1nNW81dXF1NGFrNWN0bkdMLVkxSHJaaHZDeFRPcG11M2xveGNzS2F3T3Z2UXI5cnBhWjBvU3RNcXlReHNrYjJYWkZXek1FVDVJb2pxRG1hQ2FzVTVMQTFGTktGUXFOdS1CbVRFZ3NoSzVObnNpcVhXRGVCNA?oc=5",
+   "source": "Bundesliga | official website",
+   "date": "2026-11-26T08:00:00.000Z",
+   "matchday": 11
+  },
+  {
+   "title": "Die Schiedsrichter-Ansetzungen am 13. Spieltag",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGh2RkFDSUF6YnNNQkRIOWRLLVVtQzZuTDVoa1VELWNIbVV2V2tZdS1iTUVfcW1tckdwbU1hY18xM01mc3g3TzFRTWFDVkdrXzR1MzgwTm95cGJPWEgzUGRPOXdKeFdwMy1TZHhMV3k4NXd6MkZnZ2duQ2hCSmlWM09vaEpaNzdYTldfcUVlR0hCSmRFOTNuT0huZUtFX0It?oc=5",
+   "source": "Bundesliga | official website",
+   "date": "2026-11-26T08:00:00.000Z",
+   "matchday": 13
+  }
+ ]
 };
