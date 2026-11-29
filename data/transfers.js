@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-11-29T09:03:37.359Z",
+ "updated": "2026-11-29T11:02:07.846Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,36 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Atlético: Ademola Lookman vor 40-Millionen-Wechsel?",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNV9lTjU0WTVjOTd5N0JUZ3hkRU1VRkRLaVpFQ0ZtM2dVZVpnQlNQZG1rX2tUVHZ1aGxLWkJYTExEb2k2NjRmZTdfemMwT1lwR3dBeE0wXzF4T0NRYktOU3VOel9WY3NYRkUteUFycktnTFNQRUd4VDd4T3FYaW9Oa01ONUM3c3NRT1JzblhUUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQNV9lTjU0WTVjOTd5N0JUZ3hkRU1VRkRLaVpFQ0ZtM2dVZVpnQlNQZG1rX2tUVHZ1aGxLWkJYTExEb2k2NjRmZTdfemMwT1lwR3dBeE0wXzF4T0NRYktOU3VOel9WY3NYRkUteUFycktnTFNQRUd4VDd4T3FYaW9Oa01ONUM3c3NRT1JzblhUUQ?oc=5\" target=\"_blank\">Atlético: Ade",
+   "source": "Fussball Transfers",
+   "date": "2026-11-29T10:55:10.000Z",
+   "fee": null,
+   "clubs": [
+    "Atlético"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: Olise-Tür für Real nun geöffnet? Zieht Barça per Klausel einen BVB-Star an Land?",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWduZi1veC1lalhKZFJLazNiMUxPS0xjenptY0VYckJndVJzR1BDdjBPLW00bmJITndzWW0yLTJTQ05SN1NVSWlTcV9MeFBQS3NRYlY0R2Q5VGhwQVEteXBPTkVJTGFGMHoxRnU3NG9tRXBycFFqQ3c1dlhNejd6QVFxS2U2aWJXTzJrcENlSWgwRHA5SVlJV0R2aW5Nb3dMRE8zYTVQaVIzbDdxMUVWMmZ3QTBPQWotZXlfSEdFMS02bUlOR0RYckFzcWNBQm5jVUZmdW1vX2dPMHg2?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWduZi1veC1lalhKZFJLazNiMUxPS0xjenptY0VYckJndVJzR1BDdjBPLW00bmJITndzWW0yLTJTQ05SN1NVSWlTcV9MeFBQS3NRYlY0R2Q5VGhwQVEteXBPTkVJTGFGMHoxRnU3NG9tRXBycFFqQ3c1dlhNejd6QVFxS2U2aWJXTzJrcENlSWgwRHA5SVlJV0R2aW5Nb3dMRE8zYTVQaVIzbD",
+   "source": "90min.de",
+   "date": "2026-11-29T10:21:21.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Barça"
+   ],
+   "tags": [
+    "Gerücht",
+    "Vertrag"
+   ]
+  },
   {
    "title": "Abgang von BVB-Neuzugang „so gut wie sicher“",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEJ4N0l2OThEZjMxUWctc19pNDRZNl9wVFNOSUxaeFY5Rm8xNkhMbjZycndoRVI3MDdYRTVLTzQxVnhwQk1kLTBkVTdZdUgwQmxZMW9EOER0ekg0NGlLT2JFc00tUGt2em1hWThBQnpKeFljdnE1NE9wZUtWS1l3ODRuUQ?oc=5",
@@ -94,6 +124,20 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Über 150 Millionen Euro: Arsenal vor neuem Mega-Deal",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWM2YWFjczhTQUp0Z2MxMVFQM2pNaTduUU1LclNlYkVjMGRoTTVqakU3S0ZGVkpVX2ZpTnN5WDlxelM1eFU3RTJvSzBJRDZHbFlLOXI1UkNlVExGTl9yQk0zR3NNNWY2VDk1REFUOHdEMm9ZZG9WR3A1amJramFLTEo4MzZlTFZRaTIw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWM2YWFjczhTQUp0Z2MxMVFQM2pNaTduUU1LclNlYkVjMGRoTTVqakU3S0ZGVkpVX2ZpTnN5WDlxelM1eFU3RTJvSzBJRDZHbFlLOXI1UkNlVExGTl9yQk0zR3NNNWY2VDk1REFUOHdEMm9ZZG9WR3A1amJramFLTEo4MzZlTFZRaTIw?oc=5\" target=\"_blank\">Über 150 Millionen ",
+   "source": "fussballdaten.de",
+   "date": "2026-11-28T13:54:00.000Z",
+   "fee": 150,
+   "clubs": [
+    "Arsenal"
    ],
    "tags": [
     "Transfer"
@@ -339,50 +383,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Ticker: Haaland-Dämpfer für den FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3FSU0xGblJoaHVKaGJ6SEpmU3pTYTNUSzgzZkp5TWdoOUQyc1Zhb05NV1pKU2RCTHBNckE3WlEzeHhuVzUtMU1ZT0Y5T0V1V2lvT09Ud192b2o4ZENucW56TGtMYVk3R2ZyYlFXa2ZnX01RNS1vMncyc1dCYUJsUlhFbi1tdHdIMVFtT0pqejhtSTA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3FSU0xGblJoaHVKaGJ6SEpmU3pTYTNUSzgzZkp5TWdoOUQyc1Zhb05NV1pKU2RCTHBNckE3WlEzeHhuVzUtMU1ZT0Y5T0V1V2lvT09Ud192b2o4ZENucW56TGtMYVk3R2ZyYlFXa2ZnX01RNS1vMncyc1dCYUJsUlhFbi1tdHdIMVFtT0pqejhtSTA?oc=5\" target=\"_blank\">Transfer",
-   "source": "sport.de",
-   "date": "2026-11-27T07:56:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Italien-Legende Cannavaro traut Van Dijk einen Wechsel zum AC Mailand zu",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRUFsS3o3WEZKWlg5UdIBtgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRUFsS3o3WEZKWlg5UQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRU",
-   "source": "Tribuna.com",
-   "date": "2026-11-27T06:53:17.000Z",
-   "fee": null,
-   "clubs": [
-    "AC Mailand"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "BVB buhlt um Younes Ebnoutalib: Eintracht Frankfurt setzt wohl klares Winter-Wechselverbot durch",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUpjRFh6UEtfb0xmb1RuNWJ6QVVFWVJnY1cxRjFCTF9qR3k0VTM3Q0xKeVVUZUpsTlFqemcxUklZUHgxNEJsXzNwLU4xbC1xSnluTEYxUHZRQk5DcHFmRHhDaENjY191MkVrcUdhanVWYWNPdm5OWHpkSDBHblNoV25fbnhZZXRxa3hHS2xnV2NzUHZrQU90Q2EwdmwtcTVLZnExamlVZmZ2RkZlNDI4SA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUpjRFh6UEtfb0xmb1RuNWJ6QVVFWVJnY1cxRjFCTF9qR3k0VTM3Q0xKeVVUZUpsTlFqemcxUklZUHgxNEJsXzNwLU4xbC1xSnluTEYxUHZRQk5DcHFmRHhDaENjY191MkVrcUdhanVWYWNPdm5OWHpkSDBHblNoV25fbnhZZXRxa3hHS2xnV2NzUHZrQU90Q2EwdmwtcTVLZnExamlVZmZ2Rk",
-   "source": "Frankfurter Rundschau",
-   "date": "2026-11-26T21:44:48.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Eintracht Frankfurt",
-    "Frankfurt"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
