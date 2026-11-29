@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-11-29T11:02:06.607Z",
+ "updated": "2026-11-29T13:16:14.951Z",
  "items": [
+  {
+   "title": "Gala des 1. FC Köln: Borna Sosa: „Wir sind stolz auf das Trainerteam“",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5\" target=\"_blank\">Gala des 1. FC Köln:",
+   "source": "General-Anzeiger Bonn",
+   "date": "2026-11-29T13:06:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Nach später Niederlage: Köln-Konkurrent schmeißt Trainer raus – Ex-FC-Boss geht im Sommer",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTFxUHlIWnZxbDUxSGliaVlidGhTS0MtekV1V1pOU013ZTVRZEQwWXNCNTl2bmRkcC1jYWZMZm9RaVFmSktnV1FhRXJSQW91UEo2azFYQnVYS3YtTi1LWG5FSFQyWWFCRkduSUlXd2w5cXQ5WUhBMzFTU1c2cFJPSkI3aXR2TXQyLXlyMnlrRjZhZmdTMFpadi1VcHlITWdROUpacUc1ZlpyWndUa1pRVEVGNVhEck0?oc=5",
@@ -21,48 +31,6 @@ window.FUPPES_DATA["news-fc"] = {
    "tags": [
     "Vertrag",
     "Verein"
-   ]
-  },
-  {
-   "title": "Nach Transfergerücht um FC: England-Stürmer erhält neuen Vertrag",
-   "link": "https://geissblog.koeln/2026/11/nach-transfergeruecht-um-fc-england-stuermer-erhaelt-neuen-vertrag/",
-   "summary": "Der 1. FC Köln sucht einen neuen Stürmer. Zuletzt war der Name Lukas Nmecha im Umfeld des Geißbockheims gefallen. Ein Transfer könnte sich nun erledigt... Der Beitrag Nach Transfergerücht um FC: England-Stürmer erhält neuen Vertrag erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-11-28T11:30:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "El Mala ohne Tempo-Vorteil: Das wird Kölns Problem mit Elversberg",
-   "link": "https://geissblog.koeln/2026/11/el-mala-ohne-tempo-vorteil-das-wird-koelns-problem-mit-elversberg/",
-   "summary": "Der 1. FC Köln muss aufpassen: Die SV Elversberg stellt den schnellsten Kader der Liga. Kein Team hat mehr Hochgeschwindigkeits-Sprinter im Aufgebot – und weiß... Der Beitrag El Mala ohne Tempo-Vorteil: Das wird Kölns Problem mit Elversberg erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-11-28T09:00:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Wird die Extremismus-Klausel auf dem Transfermarkt zum Hindernis?",
-   "link": "https://geissblog.koeln/2026/11/wird-die-extremismus-klausel-auf-dem-transfermarkt-zum-hindernis/",
-   "summary": "Der 1. FC Köln hat in seiner neuen Satzung eine Extremismus-Klausel verankert. Diese gilt für Mitglieder. Doch könnte dieses gesellschaftlich wichtige Zeichen zur Hürde auf... Der Beitrag Wird die Extremismus-Klausel auf dem Transfermarkt zum Hindernis? erschien zuerst auf GEISSB",
-   "source": "GEISSBLOG",
-   "date": "2026-11-27T23:01:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Schwäbe-Fragezeichen vor Heimspiel: Torwart-Neuzugang braucht noch Zeit",
-   "link": "https://geissblog.koeln/2026/11/schwaebe-fragezeichen-vor-heimspiel-torwart-neuzugang-braucht-noch-zeit/",
-   "summary": "Marvin Schwäbe will den 1. FC Köln am Samstag gegen die SV Elversberg auf den Rasen führen. Ein Einsatz ist aber noch nicht zu 100... Der Beitrag Schwäbe-Fragezeichen vor Heimspiel: Torwart-Neuzugang braucht noch Zeit erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-11-27T17:30:00.000Z",
-   "tags": [
-    "Fix"
    ]
   },
   {
@@ -179,20 +147,20 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Vincent Kompany: FC-Bayern-München-Trainer auf Bank gegen 1. FC Köln",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGJ6UGVPck9TNHlkc056bWtNaTJUcEdteTdCYnZCclNjNmVTQlJraDQ3NWNsTG5hb0pobG5VaU5PbElCX0hibkE0WDk2OWFNNHFlRFFubElxbDVhWTRjWDF6dE5OVFhic291R1NrRU5aMG4zX29DTExUeEcwOTBpYTNkemdMalo5cDBnY0ZLMlhuc1o0ZmNvcjNVcVpKZ2hCdnJ4TVBjbGo5WlVkXzVtdUlOSEhNNG1jTk03Y3ZDb21DTUpJSjl6eXRKbS1HLUwwQlVsRzA4cVVwZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGJ6UGVPck9TNHlkc056bWtNaTJUcEdteTdCYnZCclNjNmVTQlJraDQ3NWNsTG5hb0pobG5VaU5PbElCX0hibkE0WDk2OWFNNHFlRFFubElxbDVhWTRjWDF6dE5OVFhic291R1NrRU5aMG4zX29DTExUeEcwOTBpYTNkemdMalo5cDBnY0ZLMlhuc1o0ZmNvcjNVcVpKZ2hCdnJ4TVBjbGo5Wl",
-   "source": "FAZ",
+   "title": "1. FC Köln beim FC Bayern: Trainer Wagner spürt keinen Druck vom FC",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3E3STlteHU5WGNnbGtCcmxKMmFzY09wYk5ERDBuVUZSZ0U5SmJJbTgzWXM4cXdmbE5ORjBCT05WOFNPOEYzQUs5TE1nclRuWUJ1MzJEQ1NVMzNXR19BNkhpWTBHX3c0eVEtVjRpZHA1MVdyZGpCT09hMjN3MnZoT25rSVFzR2gzekV0dXF0OC1MRHFSMjB6Ng?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3E3STlteHU5WGNnbGtCcmxKMmFzY09wYk5ERDBuVUZSZ0U5SmJJbTgzWXM4cXdmbE5ORjBCT05WOFNPOEYzQUs5TE1nclRuWUJ1MzJEQ1NVMzNXR19BNkhpWTBHX3c0eVEtVjRpZHA1MVdyZGpCT09hMjN3MnZoT25rSVFzR2gzekV0dXF0OC1MRHFSMjB6Ng?oc=5\" target=\"_blank\">1",
+   "source": "sportschau.de",
    "date": "2026-11-19T08:00:00.000Z",
    "tags": [
     "Verein"
    ]
   },
   {
-   "title": "1. FC Köln beim FC Bayern: Trainer Wagner spürt keinen Druck vom FC",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3E3STlteHU5WGNnbGtCcmxKMmFzY09wYk5ERDBuVUZSZ0U5SmJJbTgzWXM4cXdmbE5ORjBCT05WOFNPOEYzQUs5TE1nclRuWUJ1MzJEQ1NVMzNXR19BNkhpWTBHX3c0eVEtVjRpZHA1MVdyZGpCT09hMjN3MnZoT25rSVFzR2gzekV0dXF0OC1MRHFSMjB6Ng?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3E3STlteHU5WGNnbGtCcmxKMmFzY09wYk5ERDBuVUZSZ0U5SmJJbTgzWXM4cXdmbE5ORjBCT05WOFNPOEYzQUs5TE1nclRuWUJ1MzJEQ1NVMzNXR19BNkhpWTBHX3c0eVEtVjRpZHA1MVdyZGpCT09hMjN3MnZoT25rSVFzR2gzekV0dXF0OC1MRHFSMjB6Ng?oc=5\" target=\"_blank\">1",
-   "source": "sportschau.de",
+   "title": "Vincent Kompany: FC-Bayern-München-Trainer auf Bank gegen 1. FC Köln",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGJ6UGVPck9TNHlkc056bWtNaTJUcEdteTdCYnZCclNjNmVTQlJraDQ3NWNsTG5hb0pobG5VaU5PbElCX0hibkE0WDk2OWFNNHFlRFFubElxbDVhWTRjWDF6dE5OVFhic291R1NrRU5aMG4zX29DTExUeEcwOTBpYTNkemdMalo5cDBnY0ZLMlhuc1o0ZmNvcjNVcVpKZ2hCdnJ4TVBjbGo5WlVkXzVtdUlOSEhNNG1jTk03Y3ZDb21DTUpJSjl6eXRKbS1HLUwwQlVsRzA4cVVwZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGJ6UGVPck9TNHlkc056bWtNaTJUcEdteTdCYnZCclNjNmVTQlJraDQ3NWNsTG5hb0pobG5VaU5PbElCX0hibkE0WDk2OWFNNHFlRFFubElxbDVhWTRjWDF6dE5OVFhic291R1NrRU5aMG4zX29DTExUeEcwOTBpYTNkemdMalo5cDBnY0ZLMlhuc1o0ZmNvcjNVcVpKZ2hCdnJ4TVBjbGo5Wl",
+   "source": "FAZ",
    "date": "2026-11-19T08:00:00.000Z",
    "tags": [
     "Verein"
@@ -204,6 +172,38 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOREFsYWY2TVc4Z3FrWDdpWlRYWFlQd1NnOUktb2R1eVloOERLSTBXQVZPQ1FOTEhIamltc0JRZEtzVnloaERPYmtTLUw1Q0ZTMXVTZlZGRWN1T0JMODdhZmRvaWJvNHM3dHo4d1h4TTRhZXpQNHZDcmIxOUtEamZuTFg3a2dPMDBCNHZQUElEUGlveGEwOWRj?oc=5\" target=\"_blank\">1. ",
    "source": "Fussball Transfers",
    "date": "2026-11-18T15:51:41.000Z",
+   "tags": [
+    "Gerücht",
+    "Verein"
+   ]
+  },
+  {
+   "title": "1. FC Köln: Dino Toppmöller im Nacken: René Wagner reagiert auf Trainer-Diskussion",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkVTbUJVZ09qdkc4a1kzR2diWHlIU1VVNjNDbVNIa0N2WnhuclpEZjlMWTJmaVk2ZmJBekpfNE92eTZ6ODZpWG5vTUt4N3l4d3pVd2UzSVZDWWdxa2ZSMHhlM3kyOUh3SVpNQUY1WnhPWmZqVWdzTzQtemFZSGRyUXB4UXEwV0UwNnZoNjZNN0xJZ1YyY3NrNFB4MXRwM2w0elVYREVpWEt4RDR4akRPbnRJSnlxNUc2MDFwdWVsN0VTXzc4V0dVQnFWS0F1NGxac093NzgzdmU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkVTbUJVZ09qdkc4a1kzR2diWHlIU1VVNjNDbVNIa0N2WnhuclpEZjlMWTJmaVk2ZmJBekpfNE92eTZ6ODZpWG5vTUt4N3l4d3pVd2UzSVZDWWdxa2ZSMHhlM3kyOUh3SVpNQUY1WnhPWmZqVWdzTzQtemFZSGRyUXB4UXEwV0UwNnZoNjZNN0xJZ1YyY3NrNFB4MXRwM2w0elVYREVpWEt4RD",
+   "source": "BILD",
+   "date": "2026-11-18T13:39:28.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Dreesen bestätigt: Bayern-Trainer Kompany kehrt zurück – Comeback gegen Köln",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2JEMmZiUDRFSUMwU0QwSVpOZk5qMUVMQVZFSXpyTkhDRC12U1BDbmZJMUhveFk1Y0dyNzNMNFV6d2RPUXRxZnVDVHladWx4OGxWSE8tWHhDMlItSlVscFI5c014QVFaOHZ6LS1mMk40aURLMXhxLTE5SzJWeHZGejA0Z3N4aXNyRmR0RHNEWEhHQkVNQ0JLWkJZQm95RkxjV1VVTF9uU3dMNHV3aFlpV3o4QVlZZ3l4enVj?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2JEMmZiUDRFSUMwU0QwSVpOZk5qMUVMQVZFSXpyTkhDRC12U1BDbmZJMUhveFk1Y0dyNzNMNFV6d2RPUXRxZnVDVHladWx4OGxWSE8tWHhDMlItSlVscFI5c014QVFaOHZ6LS1mMk40aURLMXhxLTE5SzJWeHZGejA0Z3N4aXNyRmR0RHNEWEhHQkVNQ0JLWkJZQm95RkxjV1VVTF9uU3dMNH",
+   "source": "Transfermarkt",
+   "date": "2026-11-18T08:00:00.000Z",
+   "tags": [
+    "Personal",
+    "Verein"
+   ]
+  },
+  {
+   "title": "Trainer-Hammer? Ex-Frankfurter in Köln gehandelt",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdnVUSUV3OVhOX3NWX3lOcjd3bHlfejJ2d1l2cy1QOVdlUUFNUUVPYm05bS0yRFJ3TzdHQTByRlY5QjEzV2lpTkp1NnUyRnM0VThzMzVTbHptck5JeUl0ZlYtZWRHX1BnQV95Xy15VWExMGswRmx1b2IzUjFSd1RGdFFaYW9UdXB0UkJsV283RTJzeGhhVUNYdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOdnVUSUV3OVhOX3NWX3lOcjd3bHlfejJ2d1l2cy1QOVdlUUFNUUVPYm05bS0yRFJ3TzdHQTByRlY5QjEzV2lpTkp1NnUyRnM0VThzMzVTbHptck5JeUl0ZlYtZWRHX1BnQV95Xy15VWExMGswRmx1b2IzUjFSd1RGdFFaYW9UdXB0UkJsV283RTJzeGhhVUNYdw?oc=5\" target=\"_blank\">T",
+   "source": "sport.de",
+   "date": "2026-11-18T08:00:00.000Z",
    "tags": [
     "Gerücht",
     "Verein"
