@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-11-28T22:56:38.228Z",
+ "updated": "2026-11-29T01:28:03.037Z",
  "fc": [
   {
    "start": "2025-11-29T14:30:00.000Z",
@@ -1615,12 +1615,51 @@ window.FUPPES_DATA["spielinfo"] = {
   },
   {
    "start": "2026-11-28T14:30:00.000Z",
-   "title": "1. FC Köln 5:0 SV 07 Elversberg",
-   "result": null,
+   "title": "KOE 5:0 (3:0) SV 07 Elversberg",
+   "result": "1. FC Köln 5:0 (3:0) SV 07 Elversberg",
    "stadium": "RheinEnergieStadion",
    "city": "Köln",
-   "lineups": [],
-   "goals": []
+   "lineups": [
+    {
+     "team": "1. FC Köln",
+     "players": [
+      "Schwäbe",
+      "Sosa",
+      "Maina",
+      "Schmied",
+      "Bülter (73. Ache)",
+      "Krauß (78. Lochoshvili)",
+      "Moore (65. Jóhannesson)",
+      "Sebulonsen (73. Thielmann)",
+      "Simpson-Pusey",
+      "El Mala (78. Heskey)",
+      "Okon-Engstler"
+     ]
+    },
+    {
+     "team": "SV 07 Elversberg",
+     "players": [
+      "Gyamerah (60. Condé)",
+      "Kristof",
+      "Rohr",
+      "Günther (89. Adam)",
+      "Keidel (69. Sirch)",
+      "Petkov",
+      "Pinckert",
+      "Krattenmacher (60. Campbell)",
+      "Poręba",
+      "Onyeka (69. Schmahl)",
+      "Mokwa"
+     ]
+    }
+   ],
+   "goals": [
+    "1:0 Bülter (8.)",
+    "2:0 El Mala (16.)",
+    "3:0 Bülter (39.)",
+    "4:0 Bülter (63.)",
+    "5:0 El Mala (68.)"
+   ]
   },
   {
    "start": "2026-12-01T17:00:00.000Z",
