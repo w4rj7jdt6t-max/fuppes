@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-11-29T05:19:28.149Z",
+ "updated": "2026-11-29T07:29:04.164Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -69,21 +69,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern holt nur Punkt nach Kimmich-Rot - Vuskovic gibt HSV-Comeback",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzAxRG9SSGhtaDFEQlV1NnFRcVltNktkN3NwN1lrOUwxelc1d05kXzNoM2VHZXhjaFNURkZIX1ZaRHhEVHl4Y05YVnhQcWNKdHROVUV0V3k5SFZDbEJEUE9weWRWSEtqcS0wSWtSelhRSkg5QmlYSU1aNFBPOG1EelRIVjNHUHNvZG1Nek1FdHZjVjA2ckQ4?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzAxRG9SSGhtaDFEQlV1NnFRcVltNktkN3NwN1lrOUwxelc1d05kXzNoM2VHZXhjaFNURkZIX1ZaRHhEVHl4Y05YVnhQcWNKdHROVUV0V3k5SFZDbEJEUE9weWRWSEtqcS0wSWtSelhRSkg5QmlYSU1aNFBPOG1EelRIVjNHUHNvZG1Nek1FdHZjVjA2ckQ4?oc=5\" target=\"_blank\">FC ",
-   "source": "fussballdaten.de",
-   "date": "2026-11-28T16:39:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Fix",
-    "Personal"
    ]
   },
   {
@@ -323,6 +308,20 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Italien-Legende Cannavaro traut Van Dijk einen Wechsel zum AC Mailand zu",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRUFsS3o3WEZKWlg5UdIBtgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRUFsS3o3WEZKWlg5UQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRU",
+   "source": "Tribuna.com",
+   "date": "2026-11-27T06:53:17.000Z",
+   "fee": null,
+   "clubs": [
+    "AC Mailand"
    ],
    "tags": [
     "Transfer"

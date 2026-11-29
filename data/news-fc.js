@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-11-29T05:19:26.853Z",
+ "updated": "2026-11-29T07:29:02.618Z",
  "items": [
   {
    "title": "Das sind die Bundesliga-Trainer der Saison 2026/27",
