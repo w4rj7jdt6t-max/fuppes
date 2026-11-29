@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-11-29T07:29:04.924Z",
+ "updated": "2026-11-29T09:03:38.015Z",
  "fc": [
   {
    "start": "2025-11-29T14:30:00.000Z",
