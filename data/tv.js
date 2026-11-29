@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-11-29T17:01:35.236Z",
+ "updated": "2026-11-29T19:09:22.485Z",
  "matches": [
   {
    "matchID": 83252,
@@ -74,15 +74,6 @@ window.FUPPES_DATA["tv"] = {
    "kicker": null
   },
   {
-   "matchID": 87750,
-   "kick": "2026-11-26T17:45:00Z",
-   "team1": "Dinamo Zagreb",
-   "team2": "Bayer 04 Leverkusen",
-   "channels": [],
-   "evidence": [],
-   "kicker": "https://www.kicker.de/wer-uebertraegt-dinamo-zagreb-gegen-bayer-04-leverkusen-heute-live-im-tv-stream-1274236/artikel"
-  },
-  {
    "matchID": 87754,
    "kick": "2026-11-26T20:00:00Z",
    "team1": "TSG Hoffenheim",
@@ -122,6 +113,11 @@ window.FUPPES_DATA["tv"] = {
      "title": "Freiburg Enschede heute live: Conference League kostenlos live bei RTL",
      "source": "dslweb",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHRuc2ZVZU9GZmhUQm04MlBESXZNOTRxRWlESVBsTGRiSHNjWDFwSXJaam9oRUZQSWNpWUM0WnhNTk82ZFlzaUd4VHRnbC1rQ19CdFlIdmsyUVMwZVA2MnlXbjJQeU9HX0FFcDcyazZ2cmFFdU9taWJjeGliaFBGbkpvcmx4NHE1eF9fZFR4c0E3NmlZTlo2NGxLZkkzQjRKTzJ2M2p3?oc=5"
+    },
+    {
+     "title": "RTL Einschaltquoten gestern: Wie viele sahen Freiburg gegen Twente? Saisonbestwert im Europacup",
+     "source": "News zur deutschen Nationalmannschaft",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMktTRVAteXdCUUtqWkZ6dFJEZl9TT0VzNE9lNV9za0U3Yk96ME5QRllWbldHTFZnazBqaUh2OVR5ZVRvTW5COElRMEp4UFBjLUwzYjYyU1kwX2t6ckVhN01va1dCbVg0Nk5NRGdXS2RFQ21mbEE4U2VUYnYtMmFGUnFoN1BqRFBjWDNGT0ZoWURVdDA2R3Vqc2l0RG9YYklmXzlpWU51YjRZMDVuU0Q0Y3hwUGRIQnVhQ3Vr?oc=5"
     }
    ],
    "kicker": null
