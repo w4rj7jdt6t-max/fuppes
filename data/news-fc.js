@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-11-29T19:09:19.845Z",
+ "updated": "2026-11-29T21:01:27.403Z",
  "items": [
   {
    "title": "„Hätte sich eh durchgesetzt“: Heimlicher Gewinner lässt Skhiri vergessen",
