@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:59:23.953Z",
+ "updated": "2026-11-30T01:35:46.027Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -339,20 +339,6 @@
    ]
   },
   {
-   "title": "Italien-Legende Cannavaro traut Van Dijk einen Wechsel zum AC Mailand zu",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRUFsS3o3WEZKWlg5UdIBtgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRUFsS3o3WEZKWlg5UQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXRsMVZUTWgwdTRqdTlCQkthRGlMZWlDLVRaNTBZNVBtYzZBS2o3ZnVfRDlmZ3Q4TnptOVJjbExnbGdIWnZ6b0xHOFZpZWdQajJ5Umx5a0Zsd0tNQmxubXpaaS1CblJaM2h5SmhHS1lCZmNNUlc4WUlYSFd3X29GQUdFRXNNTTB1TDdRbWRzaFFabzRnbXhwaFF1SFRIMVY4RGFhRktSelIwRU",
-   "source": "Tribuna.com",
-   "date": "2026-11-27T06:53:17.000Z",
-   "fee": null,
-   "clubs": [
-    "AC Mailand"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "DFB-Star auf BVB-Liste! 100 Mio. für Nusa? | Transfer Update Fan Club",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUmpFb1BJMHhrOHZzVG9FOFBlbkJkdjRlLThsc1E5ZEx4QnNRVkVZTjVkbUFCSl9yRXl6ZmhWZHkxWFBBZ0d1aHdYQkdfeHpXS29mNnJzb1pqWThFSzVRMjF4N3hncnJrNXF2TXBJOExSYVUycmhUenozOWl3UkM3ZWFLXzZ3d0x1M0liOUhjNklJZlltblp5MGk1S1ZmRE9OZjl5RDBDcktzU3BEOHVOeVBpZjR2YzBsaGc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNUmpFb1BJMHhrOHZzVG9FOFBlbkJkdjRlLThsc1E5ZEx4QnNRVkVZTjVkbUFCSl9yRXl6ZmhWZHkxWFBBZ0d1aHdYQkdfeHpXS29mNnJzb1pqWThFSzVRMjF4N3hncnJrNXF2TXBJOExSYVUycmhUenozOWl3UkM3ZWFLXzZ3d0x1M0liOUhjNklJZlltblp5MGk1S1ZmRE9OZjl5RDBDcktzU3",
@@ -378,6 +364,20 @@
    ],
    "tags": [
     "Vertrag"
+   ]
+  },
+  {
+   "title": "FC Bayern: Note 6 für zwei Winter-Transfers",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLTNKSnc1bkpJcDAxSDcyWHdEQjFkV3RUczczb2RaV2pic0FpSXQ3c0RhcjAzSXBQZERwR2hSeGtma0I5MlZ5TzNoOFUxQUU1OWJZQjF5bWtSZnN5dHRqMGx1U19ySmFXQkRDa1R5bVVVTGJXcmFfcDYwaklkT2hveE9sb1FYa21wNE9ubUxuRk01U2NhUFhwRjNBZ2k2QnM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPLTNKSnc1bkpJcDAxSDcyWHdEQjFkV3RUczczb2RaV2pic0FpSXQ3c0RhcjAzSXBQZERwR2hSeGtma0I5MlZ5TzNoOFUxQUU1OWJZQjF5bWtSZnN5dHRqMGx1U19ySmFXQkRDa1R5bVVVTGJXcmFfcDYwaklkT2hveE9sb1FYa21wNE9ubUxuRk01U2NhUFhwRjNBZ2k2QnM?oc=5\" target=\"",
+   "source": "Fussball Transfers",
+   "date": "2026-11-26T15:57:42.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
    ]
   }
  ]
