@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-11-30T19:21:12.202Z",
+ "updated": "2026-11-30T21:00:24.765Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,20 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "BVB an Monza-Knipser dran! Füllkrug-Wechsel | Transfer Update XXL",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMjlpSVhqazR5OU1wZEdveUNDVTRZT3I2MzFyUVlUN1BJWXlmY3o1VWhsRmVadTM0dkVzUHJXNGdXdlhyTVpSRjlhUDAwZVRzamZFWUhUbFBBcGV1NmVuRHZCbVpyRVhLLUIySTNPa2dJa2h5VUpTR3llR0kyd0R0T0lWdjZvbmdiUl9BcGR1LUhwb19FbkREYUJ1OUVTMXJxZWFJbHFpOEdXamNlTHFHVThnaDlNa28?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPMjlpSVhqazR5OU1wZEdveUNDVTRZT3I2MzFyUVlUN1BJWXlmY3o1VWhsRmVadTM0dkVzUHJXNGdXdlhyTVpSRjlhUDAwZVRzamZFWUhUbFBBcGV1NmVuRHZCbVpyRVhLLUIySTNPa2dJa2h5VUpTR3llR0kyd0R0T0lWdjZvbmdiUl9BcGR1LUhwb19FbkREYUJ1OUVTMXJxZWFJbHFpOEdXam",
+   "source": "Sky.de",
+   "date": "2026-11-30T20:10:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Kehrtwende? So plant der FC Bayern den Transfer-Winter",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUlGTEpuOHROaUJHYXR6Q3dkdzR0MzRiUm83WlVsMzQ1ZHdJcnIzanhQNkNJRno5NUl2dkVZNUYxSDRZTnlKaFJyeVY2STFnbWVublpENVZQeUYwbXFBZWhXQmtLMzYwc1FKVTg0S3d2RGVuNms5MHVnNGxoRDk0b19kYjdiODkxNDRsdHgtU09HeVJQVDhJb05XYmwyaDVSUGNDVWJKQUl3amhxaTBnLW1ZVmNGQS1laEtXc0ZnOERBWWxX?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUlGTEpuOHROaUJHYXR6Q3dkdzR0MzRiUm83WlVsMzQ1ZHdJcnIzanhQNkNJRno5NUl2dkVZNUYxSDRZTnlKaFJyeVY2STFnbWVublpENVZQeUYwbXFBZWhXQmtLMzYwc1FKVTg0S3d2RGVuNms5MHVnNGxoRDk0b19kYjdiODkxNDRsdHgtU09HeVJQVDhJb05XYmwyaDVSUGNDVWJKQUl3am",
@@ -84,20 +98,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Gouiri als Kane-Ersatz? Das ist dran am Bayern-Gerücht",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRm50TURhZUZObFcxWTl2Tk9Vc0ZoYlp6OVdGZzUyLWxibUp3Wk9pck0zZW9oQ2hrVmpDZGlpWU1SRnhsQlZKekcyYWNQM3piNjJDNURRR3g2RzNrSWVLOTdRMnd6NXBrRHZUZ21SX3djaE04X1c5VmcxNzFuNkRTUlhZNW5oRDVMTGpxQlZ5cWYza1J6eDRYSWxqb1k1VGhBZDRVMnJyR3ZGUWF5OERLcGRJdUZtRU1obERFRDVrY1cxZ1dGSUZnRlh0MjNIZENHLUJJeEVkNV9XMll4ekJRRU9yemFjS3NUMlV2d0g1blQwem8?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRm50TURhZUZObFcxWTl2Tk9Vc0ZoYlp6OVdGZzUyLWxibUp3Wk9pck0zZW9oQ2hrVmpDZGlpWU1SRnhsQlZKekcyYWNQM3piNjJDNURRR3g2RzNrSWVLOTdRMnd6NXBrRHZUZ21SX3djaE04X1c5VmcxNzFuNkRTUlhZNW5oRDVMTGpxQlZ5cWYza1J6eDRYSWxqb1k1VGhBZDRVMnJyR3ZGUW",
-   "source": "n-tv.de",
-   "date": "2026-11-30T17:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -258,21 +258,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "RB Leipzig: Benjamin Henrichs kämpft und will mehr spielen",
-   "link": "https://www.transfermarkt.de/wechsel-im-winter-henrichs-winkt-vorerst-ab-naturlich-will-ich-mehr-spielen-quot-/view/news/491479",
-   "summary": "Benjamin Henrichs hofft bei RB Leipzig weiter auf mehr Einsatzzeit und denkt nach eigener Aussage noch nicht &uuml;ber einen m&ouml;glichen Wechsel im Winter nach. &bdquo;Ich habe mich mit so etwas...",
-   "source": "Transfermarkt",
-   "date": "2026-11-30T11:05:52.000Z",
-   "fee": null,
-   "clubs": [
-    "RB Leipzig",
-    "Leipzig"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Liverpool trifft erste Entscheidung zum Musiala-Transfer",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTG4tVldfOC1QYU1yTkhmWTUzWl90LUNDU3FqM3cxXy14aTItbEFfZlo5ek1ISmY1QzJhNHFJMkE5SEFRY3EzZzBQdjU1aGJSTGtvTkRlWE5VVnZGbXE3b3lrTmN4T3JIcmJYczExXzJDek1TWVhDS2d4SEVkb19pMXJzdlJ4ekJVUEdMQ0haZUc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOTG4tVldfOC1QYU1yTkhmWTUzWl90LUNDU3FqM3cxXy14aTItbEFfZlo5ek1ISmY1QzJhNHFJMkE5SEFRY3EzZzBQdjU1aGJSTGtvTkRlWE5VVnZGbXE3b3lrTmN4T3JIcmJYczExXzJDek1TWVhDS2d4SEVkb19pMXJzdlJ4ekJVUEdMQ0haZUc?oc=5\" target=\"_blank\">Liverpool tr",
@@ -385,6 +370,20 @@ window.FUPPES_DATA["transfers"] = {
    "tags": [
     "Gerücht",
     "Vertrag"
+   ]
+  },
+  {
+   "title": "Abgang von BVB-Neuzugang „so gut wie sicher“",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEJ4N0l2OThEZjMxUWctc19pNDRZNl9wVFNOSUxaeFY5Rm8xNkhMbjZycndoRVI3MDdYRTVLTzQxVnhwQk1kLTBkVTdZdUgwQmxZMW9EOER0ekg0NGlLT2JFc00tUGt2em1hWThBQnpKeFljdnE1NE9wZUtWS1l3ODRuUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEJ4N0l2OThEZjMxUWctc19pNDRZNl9wVFNOSUxaeFY5Rm8xNkhMbjZycndoRVI3MDdYRTVLTzQxVnhwQk1kLTBkVTdZdUgwQmxZMW9EOER0ekg0NGlLT2JFc00tUGt2em1hWThBQnpKeFljdnE1NE9wZUtWS1l3ODRuUQ?oc=5\" target=\"_blank\">Abgang von BVB-Neuzugang „so ",
+   "source": "fussballdaten.de",
+   "date": "2026-11-29T08:54:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Fix"
    ]
   }
  ]
