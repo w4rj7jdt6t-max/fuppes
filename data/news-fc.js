@@ -1,27 +1,7 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-11-30T01:35:44.265Z",
+ "updated": "2026-11-30T03:17:59.681Z",
  "items": [
-  {
-   "title": "„Hätte sich eh durchgesetzt“: Heimlicher Gewinner lässt Skhiri vergessen",
-   "link": "https://geissblog.koeln/2026/11/haette-sich-eh-durchgesetzt-heimlicher-gewinner-laesst-skhiri-vergessen/",
-   "summary": "Paul Okon-Engstler wird für den 1. FC Köln immer wichtiger. Der Neuzugang überzeugt nach seiner starken Leistung beim FC Bayern auch gegen die SV Elversberg.... Der Beitrag „Hätte sich eh durchgesetzt“: Heimlicher Gewinner lässt Skhiri vergessen erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-11-29T17:00:00.000Z",
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Endlich das Comeback: So kann Ache dem FC sofort weiterhelfen",
-   "link": "https://geissblog.koeln/2026/11/endlich-das-comeback-so-kann-ache-dem-fc-sofort-weiterhelfen/",
-   "summary": "Ragnar Ache hat nach über zwei Monaten sein Comeback für den 1. FC Köln gefeiert. Pünktlich zur Englischen Woche ist der Mittelstürmer zurück und kann... Der Beitrag Endlich das Comeback: So kann Ache dem FC sofort weiterhelfen erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-11-29T15:30:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
   {
    "title": "Gala des 1. FC Köln: Borna Sosa: „Wir sind stolz auf das Trainerteam“",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5",
@@ -205,6 +185,27 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-11-17T08:00:00.000Z",
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "1. FC Köln startet Transfer-Offensive für Kamiński",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1BHZ3NwRzJIUVQxS2JHV2FuN0JlMkVjeDZuX1RHNU9iWkxfT0JoYkNxZlpvOExteFZ6WW9zZ2xIRkJlRDJzazFoNzlLbDVWNWhkOUNwcWNCUVdPU2JPM01ydFl5RHZBbVpSX3F1NFJSQ05oV2stLWl4bk9idnVpdW04SDZKV1JP?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1BHZ3NwRzJIUVQxS2JHV2FuN0JlMkVjeDZuX1RHNU9iWkxfT0JoYkNxZlpvOExteFZ6WW9zZ2xIRkJlRDJzazFoNzlLbDVWNWhkOUNwcWNCUVdPU2JPM01ydFl5RHZBbVpSX3F1NFJSQ05oV2stLWl4bk9idnVpdW04SDZKV1JP?oc=5\" target=\"_blank\">1. FC Köln startet Tran",
+   "source": "fussballdaten.de",
+   "date": "2026-11-17T08:00:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Vor Spiel gegen den 1. FC Köln: Kompany vor Rückkehr auf die Trainerbank",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0hXdl83WUF6azFFcWFhUlFYcEtiSS1WYndFRVl0dlFtT19MajRJaFY3MVdHazhqNVZfSUlaazFvWEs3Z3hHVDR2R2F2MGd3Tnd3bHJTQ3A4V2NPMnd4WTdHNEI4YmxNdHdXank0MllzT0dCOXE0SEw4ZUNIeW85UDgtU1lGc203UGVhNFRGNHctbFQzd2tkcW9NR1A2UGhKZkxJTWtaN2xDUlNjbUFWc2pXM0dNV1kyTkhxNl9JRV9sUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0hXdl83WUF6azFFcWFhUlFYcEtiSS1WYndFRVl0dlFtT19MajRJaFY3MVdHazhqNVZfSUlaazFvWEs3Z3hHVDR2R2F2MGd3Tnd3bHJTQ3A4V2NPMnd4WTdHNEI4YmxNdHdXank0MllzT0dCOXE0SEw4ZUNIeW85UDgtU1lGc203UGVhNFRGNHctbFQzd2tkcW9NR1A2UGhKZkxJTWtaN2xDUl",
+   "source": "Express",
+   "date": "2026-11-17T08:00:00.000Z",
+   "tags": [
+    "Personal",
+    "Verein"
    ]
   }
  ]
