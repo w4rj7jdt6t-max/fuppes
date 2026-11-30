@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-11-30T07:51:11.422Z",
+ "updated": "2026-11-30T09:40:33.519Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,14 +44,57 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Transfer-Ticker: Interesse an BVB-Star immer größer",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjBPYktvNVVhR1hsT2R2ODFaeFg1SDdHLUQ4RkJTbHNqd2ZFLUFhU3Vlb3l6dGdPVE9JVlVqbmlTazlFcHo0WmNYZ1lkRTNObDRlSHV1ZjZLZE9uTy1BdERSVVZqc2s4YVZEMDhSRVdRTVl1S3U5SEIxOF9XZVdrWUJlWXo4WmkyNGd4akM2emZCeFho?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjBPYktvNVVhR1hsT2R2ODFaeFg1SDdHLUQ4RkJTbHNqd2ZFLUFhU3Vlb3l6dGdPVE9JVlVqbmlTazlFcHo0WmNYZ1lkRTNObDRlSHV1ZjZLZE9uTy1BdERSVVZqc2s4YVZEMDhSRVdRTVl1S3U5SEIxOF9XZVdrWUJlWXo4WmkyNGd4akM2emZCeFho?oc=5\" target=\"_blank\">Transfe",
-   "source": "sport.de",
-   "date": "2026-11-30T06:20:00.000Z",
+   "title": "\"Wir waren damals nicht bereit\": Bundesliga-Konkurrent hätte Bellingham-Transfer des BVB platzen lassen können",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY21Cc0VLVGtPUzFZSGkyUHh6MWpCY2dEZDc4YXZfTzI1NllsTlY0UmtseDhacFc4MzZkaWlSZFE5TXhsRk5MaFFyVjNiNVA2aUZiMDdlU1h3d2RNV05sb0g5YW9zQ1IyQUdyQ0pXUGctU0FwbkVxMGY0bmZSRUxVQ1ViLXNzSmhOYnZDRC04Wm1FcmotSnBMSFBLRWQwTjlMMWZnbW9yNXBjU3N0Ui1DaVR2aEd1QXZCTXl2T2J1ejZpSVprZUNzTXNyQ3BreUFWbXRPdzExVHllU01QdmdiV3FOOUpNam1OVHROb3pCQ0k3T2ZRQ3c?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY21Cc0VLVGtPUzFZSGkyUHh6MWpCY2dEZDc4YXZfTzI1NllsTlY0UmtseDhacFc4MzZkaWlSZFE5TXhsRk5MaFFyVjNiNVA2aUZiMDdlU1h3d2RNV05sb0g5YW9zQ1IyQUdyQ0pXUGctU0FwbkVxMGY0bmZSRUxVQ1ViLXNzSmhOYnZDRC04Wm1FcmotSnBMSFBLRWQwTjlMMWZnbW9yNXBjU3",
+   "source": "Goal.com",
+   "date": "2026-11-30T09:31:53.000Z",
    "fee": null,
    "clubs": [
     "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer-Ticker: BVB-Poker nimmt mächtig Fahrt auf",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORTNUMTJMQnp1a3BtWmZtUmJjZV9xV2J0YWlaVzIyeXNaZVp5akw1S2s3cEJLMlBKa1c0NjJpUUJUcnNzNE9TbnRCSlBnUUtXck12YndLZ1RMamVQcGtJaklZRkNscm83cy1ET21TYUFmR0hJRU1oZlc0Sy1fRElwZHNFSmZEYWZFd01hZlQzb20xdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxORTNUMTJMQnp1a3BtWmZtUmJjZV9xV2J0YWlaVzIyeXNaZVp5akw1S2s3cEJLMlBKa1c0NjJpUUJUcnNzNE9TbnRCSlBnUUtXck12YndLZ1RMamVQcGtJaklZRkNscm83cy1ET21TYUFmR0hJRU1oZlc0Sy1fRElwZHNFSmZEYWZFd01hZlQzb20xdw?oc=5\" target=\"_blank\">Transfer-",
+   "source": "sport.de",
+   "date": "2026-11-30T08:48:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Mit BVB-Duo: So entwickelten sich die Spieler aus dem Talente-Kalender 2025",
+   "link": "https://www.transfermarkt.de/yoshida-bis-de-cat-so-entwickelten-sich-die-spieler-aus-dem-talente-kalender-2025/view/news/490926",
+   "summary": "Im vergangenen Jahr hat Transfermarkt zum neunten Mal einen Talente-Kalender zur Vorweihnachtszeit ver&ouml;ffentlicht. An 24 Tagen wurden 24 junge Spieler von Datenscouts, Usern, Paten und...",
+   "source": "Transfermarkt",
+   "date": "2026-11-30T08:00:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: Barça-Deals mit Musiala & Adeyemi? Interesse BVB-Shootingstar wächst",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRFdmVC10X09VVWRNQmx5U09OVXRaRlZyRU1WVXYzUnl2dml5MVNMd2tsNllUajVDbU9ZR0JieVlpZGpodmpOS3hwYWo0WmgwSFFjZVBiVkZoaWhBdXdQeThJUllYNUhYak1USUJtNks?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRFdmVC10X09VVWRNQmx5U09OVXRaRlZyRU1WVXYzUnl2dml5MVNMd2tsNllUajVDbU9ZR0JieVlpZGpodmpOS3hwYWo0WmgwSFFjZVBiVkZoaWhBdXdQeThJUllYNUhYak1USUJtNks?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Barça-Deals mit Musiala ",
+   "source": "90min.de",
+   "date": "2026-11-30T07:59:52.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Barça"
    ],
    "tags": [
     "Gerücht"
@@ -302,6 +345,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Transfer-Diskussionen beim FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU1ZUjNHdl93Y28zaDRPWmxFRjBBejRmdThjR3Q5X0VCd3NmZkdtOVZrNmRieUdFWXhhdFQyVmFQV2VXR004clBGSmVGUi1URjRsaWRPaGIzX3loUGR6ajMyYVJza0JuZnplM2dmZjZRZXZXUjRtN3A1cVJfVTYyWm5LX01YNC1uUml0SmE1dVZ1b01saVg1cWRrQU1TcFUydHc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU1ZUjNHdl93Y28zaDRPWmxFRjBBejRmdThjR3Q5X0VCd3NmZkdtOVZrNmRieUdFWXhhdFQyVmFQV2VXR004clBGSmVGUi1URjRsaWRPaGIzX3loUGR6ajMyYVJza0JuZnplM2dmZjZRZXZXUjRtN3A1cVJfVTYyWm5LX01YNC1uUml0SmE1dVZ1b01saVg1cWRrQU1TcFUydHc?oc=5\" targ",
+   "source": "sport.de",
+   "date": "2026-11-27T16:23:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "BVB-Transfer: El Mala gibt überraschende Antwort",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUZ6c0V2QXd3aUJsTmZEQU0xYkFUTk0tN3lEcF9VNExCSDlmcjluQjd1TFMtMXpsc0NZZ2dPNXYtYUJvRWNfeEt5c1RjRjM4RkxOVVBUWXRCdGtFY1ZzODR0X0tCV0VtRmJjUWhXalhDYk1QU2dzMTc5UGExSFZRVThKQU5aTzJkazBPb2xmU1diTWYyLUpCdjVuZkt2UU4yZzRNVU53?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUZ6c0V2QXd3aUJsTmZEQU0xYkFUTk0tN3lEcF9VNExCSDlmcjluQjd1TFMtMXpsc0NZZ2dPNXYtYUJvRWNfeEt5c1RjRjM4RkxOVVBUWXRCdGtFY1ZzODR0X0tCV0VtRmJjUWhXalhDYk1QU2dzMTc5UGExSFZRVThKQU5aTzJkazBPb2xmU1diTWYyLUpCdjVuZkt2UU4yZzRNVU53?oc=5\"",
@@ -327,63 +384,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Transfergerücht: Havertz als Kane-Ersatz beim FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2FNQ0pyc2VUS3RmVEVVem5EZGZvVW96TzMwSWM5clZ6Mi1lMUdZbC1XNld3eTFqZmRVaXNtdGpWMnR2c3J3R1RhMG1KZmJ6d0tGZTR1ZTFteFZIXzU0cGdpd0VWa1JQcjduS2FiWFZmLUE2akQ3cG1WNlcxT3lxUVhXbVVYRTl5?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2FNQ0pyc2VUS3RmVEVVem5EZGZvVW96TzMwSWM5clZ6Mi1lMUdZbC1XNld3eTFqZmRVaXNtdGpWMnR2c3J3R1RhMG1KZmJ6d0tGZTR1ZTFteFZIXzU0cGdpd0VWa1JQcjduS2FiWFZmLUE2akQ3cG1WNlcxT3lxUVhXbVVYRTl5?oc=5\" target=\"_blank\">Transfergerücht: Havert",
-   "source": "fussballdaten.de",
-   "date": "2026-11-27T13:43:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Offiziell: Real Madrid verkündet nächsten Vertragscoup – folgt jetzt Bellingham?",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON2doamxOX1VwbFhkVVVaNjBGVTRTbW9fa3c1RGYxbmFlRWwzQVd1bTJjeXFFQ0hlNEhfSGdTNWRRSS14SVNkUndLcmZpeDhsS3U3T2RIaE4xZDhGZ2VESDJLeHl0QWlCLXk0NFNXc19KazJET1pLMWJLTFNRVVVFVF9RZmlsOU00cksybnJvYXBxU0c2UjNhbmgxRURwZVF1Wjd4YQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxON2doamxOX1VwbFhkVVVaNjBGVTRTbW9fa3c1RGYxbmFlRWwzQVd1bTJjeXFFQ0hlNEhfSGdTNWRRSS14SVNkUndLcmZpeDhsS3U3T2RIaE4xZDhGZ2VESDJLeHl0QWlCLXk0NFNXc19KazJET1pLMWJLTFNRVVVFVF9RZmlsOU00cksybnJvYXBxU0c2UjNhbmgxRURwZVF1Wjd4YQ?oc=5\" t",
-   "source": "fussballdaten.de",
-   "date": "2026-11-27T13:21:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Gerücht",
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Book verrät Winter-Transferplan des BVB",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0Nuem1pYzFBdWF3ZjJWS3RlS1d6ai1YNDZkYmJqejJQQkVpbWVzVW9aOERQSGl3bGpVeGtHY2ppOWc4NmtjSmtYT3Q4QkxPWmd3dkxfOXlXbFNUTElUaUttM2FiOUhQbFpTd3J0MTkza0gyTE5ZU0hNN2RCek84S0g3QlFCeGk4QW1mSmJ0SnJFNHRUcjBDeDlJS3lNaWswTTFwZzBLTjN4Q3ZtNG1qWklnWENWOXp1dmV5TQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0Nuem1pYzFBdWF3ZjJWS3RlS1d6ai1YNDZkYmJqejJQQkVpbWVzVW9aOERQSGl3bGpVeGtHY2ppOWc4NmtjSmtYT3Q4QkxPWmd3dkxfOXlXbFNUTElUaUttM2FiOUhQbFpTd3J0MTkza0gyTE5ZU0hNN2RCek84S0g3QlFCeGk4QW1mSmJ0SnJFNHRUcjBDeDlJS3lNaWswTTFwZzBLTjN4Q3",
-   "source": "sport.de",
-   "date": "2026-11-27T12:56:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer im Winter? Matthäus rät Bayern von Kane-Ersatz ab",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmlTbHJvVU1uZkE5NEhhZ2VnbVdDQlFqcFh6WmZwZmJNZFhzZGcyeXhnNjlnT04yemxVczE4SWF2ZnM0WEFZdnFKcTllNVh1anA1clRCQ05BbWFwTVFVeENZa0g3U0FRamFYMWdwUk1EY3dLN3M3UnlLRVpBbFFic1pfWlpRcW5RUGxSbGZGeXNjV1B1MVBHSmdtSWFKamVUbFVKdlNySG93VURnZkhqb1lFRWo?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxORmlTbHJvVU1uZkE5NEhhZ2VnbVdDQlFqcFh6WmZwZmJNZFhzZGcyeXhnNjlnT04yemxVczE4SWF2ZnM0WEFZdnFKcTllNVh1anA1clRCQ05BbWFwTVFVeENZa0g3U0FRamFYMWdwUk1EY3dLN3M3UnlLRVpBbFFic1pfWlpRcW5RUGxSbGZGeXNjV1B1MVBHSmdtSWFKamVUbFVKdlNySG93VU",
-   "source": "SPORT1",
-   "date": "2026-11-27T10:38:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
