@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-11-30T17:17:40.935Z",
+ "updated": "2026-11-30T19:21:12.202Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,14 +44,84 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Manchester United: Erhöhtes Transferbudget im Winter?",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPalJTaTZtV1hYcUFFOGE3eXdHLWlVWjd6NVozSE1ZUmdJUmY2N3pwYlcwXzZjdTJRQ3M1VG1JY05oLTJnQWkybHBlZkd1WXhlUGtWaXNXQTc1RU9MTlRIckJYOEdXZWU2cXRXaG1ZMUhzZEJSLUJPZlBPcUJRQkhVOGxDUkphdXdqSVJxUA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPalJTaTZtV1hYcUFFOGE3eXdHLWlVWjd6NVozSE1ZUmdJUmY2N3pwYlcwXzZjdTJRQ3M1VG1JY05oLTJnQWkybHBlZkd1WXhlUGtWaXNXQTc1RU9MTlRIckJYOEdXZWU2cXRXaG1ZMUhzZEJSLUJPZlBPcUJRQkhVOGxDUkphdXdqSVJxUA?oc=5\" target=\"_blank\">Manchester United",
-   "source": "fussballdaten.de",
-   "date": "2026-11-30T17:10:00.000Z",
+   "title": "Kehrtwende? So plant der FC Bayern den Transfer-Winter",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUlGTEpuOHROaUJHYXR6Q3dkdzR0MzRiUm83WlVsMzQ1ZHdJcnIzanhQNkNJRno5NUl2dkVZNUYxSDRZTnlKaFJyeVY2STFnbWVublpENVZQeUYwbXFBZWhXQmtLMzYwc1FKVTg0S3d2RGVuNms5MHVnNGxoRDk0b19kYjdiODkxNDRsdHgtU09HeVJQVDhJb05XYmwyaDVSUGNDVWJKQUl3amhxaTBnLW1ZVmNGQS1laEtXc0ZnOERBWWxX?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUlGTEpuOHROaUJHYXR6Q3dkdzR0MzRiUm83WlVsMzQ1ZHdJcnIzanhQNkNJRno5NUl2dkVZNUYxSDRZTnlKaFJyeVY2STFnbWVublpENVZQeUYwbXFBZWhXQmtLMzYwc1FKVTg0S3d2RGVuNms5MHVnNGxoRDk0b19kYjdiODkxNDRsdHgtU09HeVJQVDhJb05XYmwyaDVSUGNDVWJKQUl3am",
+   "source": "sport.de",
+   "date": "2026-11-30T18:13:00.000Z",
    "fee": null,
    "clubs": [
-    "Manchester United"
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Beim BVB nur Joker – holt Arsenal Nwaneri im Winter zurück?",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNVZPZ3R2QWtwTFE1YnNSUE1EMVVyQXE5LWNHOERQSC1QLXIzXzRHUmlLdnJlUHJiREZNVUVfN0NNWUdNMnJ4ZUVIbk5KSzRDRE9DNmNreEx6NncyOFNYZXNpOFRoNlAyMHllNjJ0X253ZTc3cVBDRkF6NWhPUjNhZDNtVFZpMkwtZXVLbko0TnVocGUtakVhTnh4TUZtdXc1QlhzQ281UGcyR2hQZFNoaXBzdk9SaWhmMURCaXJFVmJVVG8xcVBjNllFT196YzZXNHNqMmJVYTlvRUEtU2dKT0VYSFc3SnhMelhLeVp5cTlOa0c4LVE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNVZPZ3R2QWtwTFE1YnNSUE1EMVVyQXE5LWNHOERQSC1QLXIzXzRHUmlLdnJlUHJiREZNVUVfN0NNWUdNMnJ4ZUVIbk5KSzRDRE9DNmNreEx6NncyOFNYZXNpOFRoNlAyMHllNjJ0X253ZTc3cVBDRkF6NWhPUjNhZDNtVFZpMkwtZXVLbko0TnVocGUtakVhTnh4TUZtdXc1QlhzQ281UGcyR2",
+   "source": "n-tv.de",
+   "date": "2026-11-30T17:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Arsenal"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Choupo-Moting wurde Bayern angeboten – er würde bis Sommer unterschreiben",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNlhPN2tJU3d6SHU4Ui0wQmw3WkZpWmwxNGhYVHBpNkpqdVZWckhOM2FrVTlhTEZGd0w0LWw1Z2pPMkQ3ZVNPYm5tMUw5NmxpUHUyNktHbWl2bkp1YWhXR1daNnhmZWRubFY0R1FCaUg2UmpfVWxLQ0Q2bzNmNHlUY3g4Y1k2M3dzWXhQdUVFazZJNWJKd0lUMndvNDVXalVYTjQ5ZHlqRzEzQ19tTnpqdTVLTDhpRkk4WFo4RXlFd2luMUNWUlY2Y0s4Y1NmSDVhMjVGZk1VWW9HX3RWRnI1NlVPd251dw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNlhPN2tJU3d6SHU4Ui0wQmw3WkZpWmwxNGhYVHBpNkpqdVZWckhOM2FrVTlhTEZGd0w0LWw1Z2pPMkQ3ZVNPYm5tMUw5NmxpUHUyNktHbWl2bkp1YWhXR1daNnhmZWRubFY0R1FCaUg2UmpfVWxLQ0Q2bzNmNHlUY3g4Y1k2M3dzWXhQdUVFazZJNWJKd0lUMndvNDVXalVYTjQ5ZHlqRzEzQ1",
+   "source": "n-tv.de",
+   "date": "2026-11-30T17:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Gouiri als Kane-Ersatz? Das ist dran am Bayern-Gerücht",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRm50TURhZUZObFcxWTl2Tk9Vc0ZoYlp6OVdGZzUyLWxibUp3Wk9pck0zZW9oQ2hrVmpDZGlpWU1SRnhsQlZKekcyYWNQM3piNjJDNURRR3g2RzNrSWVLOTdRMnd6NXBrRHZUZ21SX3djaE04X1c5VmcxNzFuNkRTUlhZNW5oRDVMTGpxQlZ5cWYza1J6eDRYSWxqb1k1VGhBZDRVMnJyR3ZGUWF5OERLcGRJdUZtRU1obERFRDVrY1cxZ1dGSUZnRlh0MjNIZENHLUJJeEVkNV9XMll4ekJRRU9yemFjS3NUMlV2d0g1blQwem8?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRm50TURhZUZObFcxWTl2Tk9Vc0ZoYlp6OVdGZzUyLWxibUp3Wk9pck0zZW9oQ2hrVmpDZGlpWU1SRnhsQlZKekcyYWNQM3piNjJDNURRR3g2RzNrSWVLOTdRMnd6NXBrRHZUZ21SX3djaE04X1c5VmcxNzFuNkRTUlhZNW5oRDVMTGpxQlZ5cWYza1J6eDRYSWxqb1k1VGhBZDRVMnJyR3ZGUW",
+   "source": "n-tv.de",
+   "date": "2026-11-30T17:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "50 Millionen? Freiburg-Star Matanovic weckt großes Interesse",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2p1SFNwQ0RIYmI4bGtYdDVLRk9NdjUzNFUxRUN6YWJ6QVRvcVhobDZuTGxwQURULUxNa2ZNbFVKSnplcmpHc0NTZl9Yc0k1YjloN1g3Q2V1YVZQejZEd1l4OFgwaU9LS09LbDdJRGJuaDNTYktHcEY5cEdHNzJ4c0V3OUdVcVJwTGlmbHZNdmZYT1pRVmpXY083SjBodGFQYlAzeFE2VmUzZmlwY0RuVC0zTQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2p1SFNwQ0RIYmI4bGtYdDVLRk9NdjUzNFUxRUN6YWJ6QVRvcVhobDZuTGxwQURULUxNa2ZNbFVKSnplcmpHc0NTZl9Yc0k1YjloN1g3Q2V1YVZQejZEd1l4OFgwaU9LS09LbDdJRGJuaDNTYktHcEY5cEdHNzJ4c0V3OUdVcVJwTGlmbHZNdmZYT1pRVmpXY083SjBodGFQYlAzeFE2VmUzZm",
+   "source": "Sky.de",
+   "date": "2026-11-30T17:40:00.000Z",
+   "fee": 50,
+   "clubs": [],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB-Abgang im Winter? Dortmund winkt Millionen-Ersparnis",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMERoSXFyeEpuLXY4aDE3YktOM0Jia0VhU3RRY0dmcUhZaVgyTW8yeHRUZ1U3WTV6ek92ajlSSHc1WDZVRTB0aUJGSGpVLWtMYWpndGFtZkFxdzN2UFZGMTJZV29zc0psS0ZRRUE5Wm8tcGkyYWVWS3YydHV2U2Z3dk5PazMtVjNjRmZZOVYzS0o?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQMERoSXFyeEpuLXY4aDE3YktOM0Jia0VhU3RRY0dmcUhZaVgyTW8yeHRUZ1U3WTV6ek92ajlSSHc1WDZVRTB0aUJGSGpVLWtMYWpndGFtZkFxdzN2UFZGMTJZV29zc0psS0ZRRUE5Wm8tcGkyYWVWS3YydHV2U2Z3dk5PazMtVjNjRmZZOVYzS0o?oc=5\" target=\"_blank\">BVB-Abgang i",
+   "source": "fussballdaten.de",
+   "date": "2026-11-30T17:15:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Dortmund",
+    "BVB"
    ],
    "tags": [
     "Gerücht"
@@ -86,6 +156,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Barca-Wechsel? Bayern-Star schließt Transfer-Hammer nicht aus",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVm4zYmxmOFVodkQ3ZHJfczRQdGVwRXhiX3BZY0dLa0ZoT2prT1hIT2E0Rm5BTVhTUHVkXzFzS0U0TjFBUllCQjZPQVFwMlZxazhaQTBHOVZuS2tLODVZbXB3amJwSmY1M3liWmVOOFM2alV6b3ZxTDJqUXRJX2tMazRkcF9VNzVLMnJwQklPWjBnWFc1MzNXN3k3Yk0tdTVlWmJ3cExoVHJqOEU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVm4zYmxmOFVodkQ3ZHJfczRQdGVwRXhiX3BZY0dLa0ZoT2prT1hIT2E0Rm5BTVhTUHVkXzFzS0U0TjFBUllCQjZPQVFwMlZxazhaQTBHOVZuS2tLODVZbXB3amJwSmY1M3liWmVOOFM2alV6b3ZxTDJqUXRJX2tMazRkcF9VNzVLMnJwQklPWjBnWFc1MzNXN3k3Yk0tdTVlWmJ3cExoVHJqOE",
+   "source": "sport.de",
+   "date": "2026-11-30T16:23:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031",
    "link": "https://www.kicker.de/erwartungen-mehr-als-erfuellt-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel#omrss",
    "summary": "Ibrahim Maza verlängert seinen Vertrag bei Bayer 04 Leverkusen vorzeitig um ein weiteres Jahr. Der neue Kontrakt läuft bis 2031.",
@@ -95,6 +179,20 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "Leverkusen",
     "Bayer 04"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Vier Millionen Gehalt: Leverkusen einigt sich mit Maza auf neuen Vertrag",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObzFzbnJzbjdGbldZdmtBWHAzVVc1VEZFdldjMEQ0ZGdmeG16UHF0Um1XazNiVi11dmVxc2RIYVlyVHJTdERRbUdxQU5Hd21PeVNIWlVqRFZYYV9ZT2ptOE5DT3RFN0Vodk5iQWgza0JKN085T0FVZFo2NENSc0lDYkpZcUhnbjFKYWNsLXk1T2paWndManZUY0lOcHE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxObzFzbnJzbjdGbldZdmtBWHAzVVc1VEZFdldjMEQ0ZGdmeG16UHF0Um1XazNiVi11dmVxc2RIYVlyVHJTdERRbUdxQU5Hd21PeVNIWlVqRFZYYV9ZT2ptOE5DT3RFN0Vodk5iQWgza0JKN085T0FVZFo2NENSc0lDYkpZcUhnbjFKYWNsLXk1T2paWndManZUY0lOcHE?oc=5\" target=\"_bla",
+   "source": "Fussball Europa",
+   "date": "2026-11-30T14:40:43.000Z",
+   "fee": null,
+   "clubs": [
+    "Leverkusen"
    ],
    "tags": [
     "Vertrag"
@@ -217,20 +315,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "„Wichtigstes Transferziel“: Barça trifft brisante Wahl",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTW5OZE83RkR4amZwR0R3NkNidlNUT0VjY2taYjhtbGVBOVA4enN0cmNleUZlcjlqS01RQlkzU2trZTg3TzhiWE1NS2xtZDV5eFdMSXlHT1ducThSX21NUWFsX0d0NVhnU1JMTmV1LWpOdFBfU1liU0xmX3Z6VWp6T3JqaHoxV0VJV3JKbVNHU0tRMFBsX2h4OEFOa2l4UVBpdEdHLS1FaGp2QQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTW5OZE83RkR4amZwR0R3NkNidlNUT0VjY2taYjhtbGVBOVA4enN0cmNleUZlcjlqS01RQlkzU2trZTg3TzhiWE1NS2xtZDV5eFdMSXlHT1ducThSX21NUWFsX0d0NVhnU1JMTmV1LWpOdFBfU1liU0xmX3Z6VWp6T3JqaHoxV0VJV3JKbVNHU0tRMFBsX2h4OEFOa2l4UVBpdEdHLS1FaGp2QQ",
-   "source": "Fussball Transfers",
-   "date": "2026-11-30T08:02:23.000Z",
-   "fee": null,
-   "clubs": [
-    "Barça"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Fußball-Transfergerüchte heute: Barça-Deals mit Musiala & Adeyemi? Interesse BVB-Shootingstar wächst",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRFdmVC10X09VVWRNQmx5U09OVXRaRlZyRU1WVXYzUnl2dml5MVNMd2tsNllUajVDbU9ZR0JieVlpZGpodmpOS3hwYWo0WmgwSFFjZVBiVkZoaWhBdXdQeThJUllYNUhYak1USUJtNks?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRFdmVC10X09VVWRNQmx5U09OVXRaRlZyRU1WVXYzUnl2dml5MVNMd2tsNllUajVDbU9ZR0JieVlpZGpodmpOS3hwYWo0WmgwSFFjZVBiVkZoaWhBdXdQeThJUllYNUhYak1USUJtNks?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Barça-Deals mit Musiala ",
@@ -240,20 +324,6 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "BVB",
     "Barça"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "BVB, News und Gerüchte: Nächster Topklub schaltet sich offenbar im Rennen um Joane Gadou ein",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXZWYkV1Yms0VFl5eWwyR3lZMm9sV0E5WmRUallNcGRzOFdaRlJtSVVHWjdqZURNeUlqNUJMb2doTThMSUFIMU9XNTIxZkpPamU3QVQ3NnV2MXdVUHMzbFE3VTdGTFotZFpTaXBOOUlySHVsNGg2bDMteHZFTjlPWC1HZ3NZdVZQcXo1UmtuZ21SUjFrSmZNMDRNTW5wTnhPUS01ZE9CbjNWMnZGRE5hVmU2RGJJOUhsSkhsLTF6V0hOaTJENEJjQ0RpaFlTSnA5Qi1kMTJieW5JbXp4RVozNQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXZWYkV1Yms0VFl5eWwyR3lZMm9sV0E5WmRUallNcGRzOFdaRlJtSVVHWjdqZURNeUlqNUJMb2doTThMSUFIMU9XNTIxZkpPamU3QVQ3NnV2MXdVUHMzbFE3VTdGTFotZFpTaXBOOUlySHVsNGg2bDMteHZFTjlPWC1HZ3NZdVZQcXo1UmtuZ21SUjFrSmZNMDRNTW5wTnhPUS01ZE9CbjNWMn",
-   "source": "SPOX.com",
-   "date": "2026-11-30T05:21:09.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
    ],
    "tags": [
     "Gerücht"
@@ -315,76 +385,6 @@ window.FUPPES_DATA["transfers"] = {
    "tags": [
     "Gerücht",
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Abgang von BVB-Neuzugang „so gut wie sicher“",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEJ4N0l2OThEZjMxUWctc19pNDRZNl9wVFNOSUxaeFY5Rm8xNkhMbjZycndoRVI3MDdYRTVLTzQxVnhwQk1kLTBkVTdZdUgwQmxZMW9EOER0ekg0NGlLT2JFc00tUGt2em1hWThBQnpKeFljdnE1NE9wZUtWS1l3ODRuUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEJ4N0l2OThEZjMxUWctc19pNDRZNl9wVFNOSUxaeFY5Rm8xNkhMbjZycndoRVI3MDdYRTVLTzQxVnhwQk1kLTBkVTdZdUgwQmxZMW9EOER0ekg0NGlLT2JFc00tUGt2em1hWThBQnpKeFljdnE1NE9wZUtWS1l3ODRuUQ?oc=5\" target=\"_blank\">Abgang von BVB-Neuzugang „so ",
-   "source": "fussballdaten.de",
-   "date": "2026-11-29T08:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Transfer-Ticker: BVB macht Jagd auf Shootingstar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1pBVnFXdFNLek9RellfU0RfNXd5dzlLZ1dvNllkTmdjSjRHN1FLc3FaeWpkd1JGX0tNTndGRE0tZHhjQTB1VW9Kc0FhTGhGRm93TDBEUjFHa3h4N1h0MGNZRndiZHhnZGEyRmhPckdjX3YwSldKbFhTV3VaaFREbGtnR3NiTzc0R2FqQ01B?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1pBVnFXdFNLek9RellfU0RfNXd5dzlLZ1dvNllkTmdjSjRHN1FLc3FaeWpkd1JGX0tNTndGRE0tZHhjQTB1VW9Kc0FhTGhGRm93TDBEUjFHa3h4N1h0MGNZRndiZHhnZGEyRmhPckdjX3YwSldKbFhTV3VaaFREbGtnR3NiTzc0R2FqQ01B?oc=5\" target=\"_blank\">Transfer-Ticker",
-   "source": "sport.de",
-   "date": "2026-11-29T07:38:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "BVB: Mehrheit für Ebnoutalib-Transfer",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFpITXRpR2U1bkZRRHo0LWtoRDZHV21RTHFVLVdWU2JCMTNFT3lUT241T1NHekZSeTluWWQ5ak1Hb1JqcVVJWHczdm9Qb3FMTXFHV0c1ak1iSGl1UGE4NzBiLTRtYnVjQVJCVGdTd3JodTVaTUhJa1pVLWZCNnhvLTk3UElzWDg2Q2RxbGdaMHA2TWU4NGxB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFpITXRpR2U1bkZRRHo0LWtoRDZHV21RTHFVLVdWU2JCMTNFT3lUT241T1NHekZSeTluWWQ5ak1Hb1JqcVVJWHczdm9Qb3FMTXFHV0c1ak1iSGl1UGE4NzBiLTRtYnVjQVJCVGdTd3JodTVaTUhJa1pVLWZCNnhvLTk3UElzWDg2Q2RxbGdaMHA2TWU4NGxB?oc=5\" target=\"_blank\">BVB",
-   "source": "Fussball Transfers",
-   "date": "2026-11-28T17:11:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Mikel Arteta liebäugelt wohl mit Winter-Transfer: FC Arsenal intensiviert offenbar Bemühungen um Bundesliga-Shootingstar",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNa01MdGJWelROWlNQZzZzSThneHRGMy1rZHM0cUNncG9uYUh1UzFjZFB4S1BPOFpNUUF0VTVvNlJiSFpnWUJBV24yRlJvU1IxTlBydXMwdVFNWU1nRjdNTEpKU2lVV1VoWlJGYnRCaS1tcGRXR0dKWlVLT0J4cDNhMUdvWVZwWDJtQ0VVTUZCQ0c3Y2tESFlZbElLVWJJVExJbC1yaGRjMTV3TFo1U1dNaS1JXzZuVTRQUXViblNwc3dHWWlwbDczdWtSU1ozV1V2Y1lpc0wwMjBnZWI5OU5CaDVaMlhHRzVCQ1B1dS1uS0RUQURRblZVTFd5SEJmVzBfb2tEcGk1aw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxNa01MdGJWelROWlNQZzZzSThneHRGMy1rZHM0cUNncG9uYUh1UzFjZFB4S1BPOFpNUUF0VTVvNlJiSFpnWUJBV24yRlJvU1IxTlBydXMwdVFNWU1nRjdNTEpKU2lVV1VoWlJGYnRCaS1tcGRXR0dKWlVLT0J4cDNhMUdvWVZwWDJtQ0VVTUZCQ0c3Y2tESFlZbElLVWJJVExJbC1yaGRjMTV3TF",
-   "source": "SPOX.com",
-   "date": "2026-11-28T12:15:10.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Winter-Flops: Die größten Transfer-Irrtümer des FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkF3R0doSU5OM0ZYNHRHSVp3eTkyclVJZVhUeWdaaFlOVEluU3lUdDNta2I4NWdkVWtpSS1SNFUwRzJGWTlUa1U1UHhtaTJ0OF9yck11eURNalUwblE2NlZhM2xfR3BTQ3ZNaWY1dWVfVG50eFRfazhTOTBiUVkzSXJscHpjbVRzTmIwd3BQOWNIY191WGZJSGZ5TkQwcVdDME82UDlBWXhFdFUz?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkF3R0doSU5OM0ZYNHRHSVp3eTkyclVJZVhUeWdaaFlOVEluU3lUdDNta2I4NWdkVWtpSS1SNFUwRzJGWTlUa1U1UHhtaTJ0OF9yck11eURNalUwblE2NlZhM2xfR3BTQ3ZNaWY1dWVfVG50eFRfazhTOTBiUVkzSXJscHpjbVRzTmIwd3BQOWNIY191WGZJSGZ5TkQwcVdDME82UDlBWXhFdF",
-   "source": "SPORT1",
-   "date": "2026-11-28T11:11:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]
