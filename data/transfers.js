@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-11-30T03:18:00.910Z",
+ "updated": "2026-11-30T05:27:51.881Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -226,21 +226,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "BVB, News und Gerüchte: Said El Mala wollte gar nicht zu Borussia Dortmund wechseln",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDFuYXM1bmJwOUFUamlXUTBIZEdRVDdDRnFRYjU1T2EwejNOT0x1VjBkSkpOWjRRQndYaWJ6WDM3WDk4d0JXS2YtT2Y4YkJOV3drQ0t2TzdSWFBUNF9mSk1NYm5CNUxnNXZRT1d2QWRFSWdhOERuMzg3bHFzbVpIUnMwMTJKbjZ2MEhsZk5CYTlYN0V1NmdxelpVUVAwTWJxM3FlTFdZVXo4bkNsZHktTWU4elF2LXZ0U1NJUmFsMWVvNGpHdDM0R0dOeUk2RmRjWHZj?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDFuYXM1bmJwOUFUamlXUTBIZEdRVDdDRnFRYjU1T2EwejNOT0x1VjBkSkpOWjRRQndYaWJ6WDM3WDk4d0JXS2YtT2Y4YkJOV3drQ0t2TzdSWFBUNF9mSk1NYm5CNUxnNXZRT1d2QWRFSWdhOERuMzg3bHFzbVpIUnMwMTJKbjZ2MEhsZk5CYTlYN0V1NmdxelpVUVAwTWJxM3FlTFdZVXo4bk",
-   "source": "SPOX.com",
-   "date": "2026-11-28T06:38:58.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "FC Bayern, News und Gerüchte: Brisante Details zur neuen Verletzung von Jamal Musiala enthüllt",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWWdLdTNWUWlGaUN3QUhXNjJUWUZHeVFxMkRKTFRVMndPM0l4OVlfNEVwQUx1MFRNMDNBc3AtS0w0ZV9QeDNVUmZhelo5cFp6cUdKdlJJdkhqM2FIWFZEY1BiRXVpby1rNm56Nkh2T3BXc3Rad2lLMlZleGRuZlRkOEZCQkdaVzNaMy1kTkJmVFVOanhDUlV5aG05LXBndUpQRmhqN0lraHUxM0Q5MzFHTVkzMzg4bDZtSmFqQU9UNXpEblIwMm81M2hYV2I5ZFA0WjRxVmc3NGlQZ1Z3STM1eDYxWQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWWdLdTNWUWlGaUN3QUhXNjJUWUZHeVFxMkRKTFRVMndPM0l4OVlfNEVwQUx1MFRNMDNBc3AtS0w0ZV9QeDNVUmZhelo5cFp6cUdKdlJJdkhqM2FIWFZEY1BiRXVpby1rNm56Nkh2T3BXc3Rad2lLMlZleGRuZlRkOEZCQkdaVzNaMy1kTkJmVFVOanhDUlV5aG05LXBndUpQRmhqN0lraHUxM0",
@@ -295,20 +280,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Book verrät Winter-Transferplan des BVB",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0Nuem1pYzFBdWF3ZjJWS3RlS1d6ai1YNDZkYmJqejJQQkVpbWVzVW9aOERQSGl3bGpVeGtHY2ppOWc4NmtjSmtYT3Q4QkxPWmd3dkxfOXlXbFNUTElUaUttM2FiOUhQbFpTd3J0MTkza0gyTE5ZU0hNN2RCek84S0g3QlFCeGk4QW1mSmJ0SnJFNHRUcjBDeDlJS3lNaWswTTFwZzBLTjN4Q3ZtNG1qWklnWENWOXp1dmV5TQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0Nuem1pYzFBdWF3ZjJWS3RlS1d6ai1YNDZkYmJqejJQQkVpbWVzVW9aOERQSGl3bGpVeGtHY2ppOWc4NmtjSmtYT3Q4QkxPWmd3dkxfOXlXbFNUTElUaUttM2FiOUhQbFpTd3J0MTkza0gyTE5ZU0hNN2RCek84S0g3QlFCeGk4QW1mSmJ0SnJFNHRUcjBDeDlJS3lNaWswTTFwZzBLTjN4Q3",
-   "source": "sport.de",
-   "date": "2026-11-27T12:56:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -379,6 +350,35 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "BVB-Transfer geplatzt? Trainer von Marcel Regula gibt Wechsel-Hinweis",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2hWaTExbzVzSTJMWmpJNzRrcFRhRDJZNEpncFNldmdESXVubmpkU1hrVkNnQ3JpMkRlYlJnb0NjOWpybUNrdWlfY1ZJODNpbmlIYU42czlSemJkRHhfUkZjeVZDZlpnRk1RZWlNcGRpN3ZnUlJkMURYbDhlTVh3YllvZlFlVWpxanZ2d1pGQ05zc1JoeEhxOUc2VENsQzI2?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2hWaTExbzVzSTJMWmpJNzRrcFRhRDJZNEpncFNldmdESXVubmpkU1hrVkNnQ3JpMkRlYlJnb0NjOWpybUNrdWlfY1ZJODNpbmlIYU42czlSemJkRHhfUkZjeVZDZlpnRk1RZWlNcGRpN3ZnUlJkMURYbDhlTVh3YllvZlFlVWpxanZ2d1pGQ05zc1JoeEhxOUc2VENsQzI2?oc=5\" target=",
+   "source": "fussballdaten.de",
+   "date": "2026-11-26T12:54:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht",
+    "Verein"
+   ]
+  },
+  {
+   "title": "BVB: Vier spannende Transfer-Gerüchte im Umlauf",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2JIQkR2M3E1MzV3NkxybUhpZlp3MjU0RURBQ0hrVm9lVFl3S1d4OUVBZGZiajBPMXhldWgxQ1hBYXQtX1oxQ1ZqSXJDQTN3U1JqU3E3TnJnakVsWDIya3lnVkFCTVVfUEdQR2xGbTk0NGJabHpxSFlvTEE3S3J4UC1RRTZtbXRQWThfRDFGakxaRkNyTzRtMHozbnlhR0VCTkpZZQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2JIQkR2M3E1MzV3NkxybUhpZlp3MjU0RURBQ0hrVm9lVFl3S1d4OUVBZGZiajBPMXhldWgxQ1hBYXQtX1oxQ1ZqSXJDQTN3U1JqU3E3TnJnakVsWDIya3lnVkFCTVVfUEdQR2xGbTk0NGJabHpxSFlvTEE3S3J4UC1RRTZtbXRQWThfRDFGakxaRkNyTzRtMHozbnlhR0VCTkpZZQ?oc=5\" t",
+   "source": "Fussball Transfers",
+   "date": "2026-11-26T12:44:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   }
  ]
