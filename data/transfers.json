@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:21:59.466Z",
+ "updated": "2026-11-30T13:36:52.401Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -42,6 +42,34 @@
   ]
  },
  "items": [
+  {
+   "title": "Deal noch am Montag: Maza verlängert bei Bayer bis 2031",
+   "link": "https://www.kicker.de/deal-noch-am-montag-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel#omrss",
+   "summary": "Ibrahim Maza verlängert seinen Vertrag bei Bayer 04. Der neue Kontrakt läuft bis 2031. Der Deal wird noch am Montag über die Bühne gehen.",
+   "source": "kicker",
+   "date": "2026-11-30T12:44:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayer 04"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Nach geplatztem Transfer 2024: Bayern-Star liebäugelt öffentlich mit Barca-Wechsel",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkZHUzQzS09ZZ0VSMi1ZWl9YQjhxU0pYeXRZcC1pemVhUUNidVRIT1pabEkwZVIzZ3NvaDJud0w0TzJfOE0ydGFfUkxnUHduazhHM2FFd01mZkJyc2hOaWxPVlZ5Q0RyblR3R2F2U2xYdzFjd3E3WW51OV9GOC1vbE40b1pJbC1PR29BSnY0OFlzYV9RdjY5azV1aDlSSXFsOUphQlZRUlFlaEVyTEkwRlNLUGRxM0pwSkUw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkZHUzQzS09ZZ0VSMi1ZWl9YQjhxU0pYeXRZcC1pemVhUUNidVRIT1pabEkwZVIzZ3NvaDJud0w0TzJfOE0ydGFfUkxnUHduazhHM2FFd01mZkJyc2hOaWxPVlZ5Q0RyblR3R2F2U2xYdzFjd3E3WW51OV9GOC1vbE40b1pJbC1PR29BSnY0OFlzYV9RdjY5azV1aDlSSXFsOUphQlZRUlFlaE",
+   "source": "Merkur",
+   "date": "2026-11-30T11:48:46.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "RB Leipzig: Benjamin Henrichs kämpft und will mehr spielen",
    "link": "https://www.transfermarkt.de/wechsel-im-winter-henrichs-winkt-vorerst-ab-naturlich-will-ich-mehr-spielen-quot-/view/news/491479",
@@ -100,6 +128,20 @@
    ]
   },
   {
+   "title": "„Wichtigstes Transferziel“: Barça trifft brisante Wahl",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTW5OZE83RkR4amZwR0R3NkNidlNUT0VjY2taYjhtbGVBOVA4enN0cmNleUZlcjlqS01RQlkzU2trZTg3TzhiWE1NS2xtZDV5eFdMSXlHT1ducThSX21NUWFsX0d0NVhnU1JMTmV1LWpOdFBfU1liU0xmX3Z6VWp6T3JqaHoxV0VJV3JKbVNHU0tRMFBsX2h4OEFOa2l4UVBpdEdHLS1FaGp2QQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTW5OZE83RkR4amZwR0R3NkNidlNUT0VjY2taYjhtbGVBOVA4enN0cmNleUZlcjlqS01RQlkzU2trZTg3TzhiWE1NS2xtZDV5eFdMSXlHT1ducThSX21NUWFsX0d0NVhnU1JMTmV1LWpOdFBfU1liU0xmX3Z6VWp6T3JqaHoxV0VJV3JKbVNHU0tRMFBsX2h4OEFOa2l4UVBpdEdHLS1FaGp2QQ",
+   "source": "Fussball Transfers",
+   "date": "2026-11-30T08:02:23.000Z",
+   "fee": null,
+   "clubs": [
+    "Barça"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Mit BVB-Duo: So entwickelten sich die Spieler aus dem Talente-Kalender 2025",
    "link": "https://www.transfermarkt.de/yoshida-bis-de-cat-so-entwickelten-sich-die-spieler-aus-dem-talente-kalender-2025/view/news/490926",
    "summary": "Im vergangenen Jahr hat Transfermarkt zum neunten Mal einen Talente-Kalender zur Vorweihnachtszeit ver&ouml;ffentlicht. An 24 Tagen wurden 24 junge Spieler von Datenscouts, Usern, Paten und...",
@@ -129,18 +171,17 @@
    ]
   },
   {
-   "title": "Havertz trifft: Arsenal kommt zweimal zurück – Manchester City legt Beschwerde ein",
-   "link": "https://www.transfermarkt.de/havertz-trifft-arsenal-kommt-gegen-man-city-zweimal-zuruck-beschwerde-gegen-referee/view/news/491447",
-   "summary": "Dieser Artikel erschien auf Transfermarkt in seiner ersten Fassung am 29.11. um 19:39 Uhr und wurde mit Reaktionen aktualisiert. Spitzenreiter FC Arsenal hat im Top-Spiel der Premier League gegen...",
-   "source": "Transfermarkt",
-   "date": "2026-11-30T05:44:18.000Z",
+   "title": "BVB, News und Gerüchte: Nächster Topklub schaltet sich offenbar im Rennen um Joane Gadou ein",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXZWYkV1Yms0VFl5eWwyR3lZMm9sV0E5WmRUallNcGRzOFdaRlJtSVVHWjdqZURNeUlqNUJMb2doTThMSUFIMU9XNTIxZkpPamU3QVQ3NnV2MXdVUHMzbFE3VTdGTFotZFpTaXBOOUlySHVsNGg2bDMteHZFTjlPWC1HZ3NZdVZQcXo1UmtuZ21SUjFrSmZNMDRNTW5wTnhPUS01ZE9CbjNWMnZGRE5hVmU2RGJJOUhsSkhsLTF6V0hOaTJENEJjQ0RpaFlTSnA5Qi1kMTJieW5JbXp4RVozNQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXZWYkV1Yms0VFl5eWwyR3lZMm9sV0E5WmRUallNcGRzOFdaRlJtSVVHWjdqZURNeUlqNUJMb2doTThMSUFIMU9XNTIxZkpPamU3QVQ3NnV2MXdVUHMzbFE3VTdGTFotZFpTaXBOOUlySHVsNGg2bDMteHZFTjlPWC1HZ3NZdVZQcXo1UmtuZ21SUjFrSmZNMDRNTW5wTnhPUS01ZE9CbjNWMn",
+   "source": "SPOX.com",
+   "date": "2026-11-30T05:21:09.000Z",
    "fee": null,
    "clubs": [
-    "Manchester City",
-    "Arsenal"
+    "BVB"
    ],
    "tags": [
-    "Transfer"
+    "Gerücht"
    ]
   },
   {
@@ -230,20 +271,6 @@
    ]
   },
   {
-   "title": "Transfer-Hammer? Ex-Juve-Stürmer bei Bayern gehandelt",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZmJQYm1Qa3BrOXlYRml6UmZPUDE2djAzUHQtWk8xQkdBTFU3UGJCajlsdlJ5dzFTWHo4dkczUEhWSGZnUE9GYjN2U1RncGFBV1FBSnNTLXJJMjB2bXFCMXIwWjVoOTlmRkNFSXFkZm51YkREeDJWYWNCd1Q1SWxGVndqcl8tMnRMM05IS09BYW9tTmRibUtSMV9DNTBRNm9mNzJJUmVhNFJ2dVpkSUs1YUJ0Z2tmbUtZUm9abHJmX2pBVDA0YkxrMGR2MEw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQZmJQYm1Qa3BrOXlYRml6UmZPUDE2djAzUHQtWk8xQkdBTFU3UGJCajlsdlJ5dzFTWHo4dkczUEhWSGZnUE9GYjN2U1RncGFBV1FBSnNTLXJJMjB2bXFCMXIwWjVoOTlmRkNFSXFkZm51YkREeDJWYWNCd1Q1SWxGVndqcl8tMnRMM05IS09BYW9tTmRibUtSMV9DNTBRNm9mNzJJUmVhNFJ2dV",
-   "source": "sport.de",
-   "date": "2026-11-28T19:47:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "BVB: Mehrheit für Ebnoutalib-Transfer",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFpITXRpR2U1bkZRRHo0LWtoRDZHV21RTHFVLVdWU2JCMTNFT3lUT241T1NHekZSeTluWWQ5ak1Hb1JqcVVJWHczdm9Qb3FMTXFHV0c1ak1iSGl1UGE4NzBiLTRtYnVjQVJCVGdTd3JodTVaTUhJa1pVLWZCNnhvLTk3UElzWDg2Q2RxbGdaMHA2TWU4NGxB?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFpITXRpR2U1bkZRRHo0LWtoRDZHV21RTHFVLVdWU2JCMTNFT3lUT241T1NHekZSeTluWWQ5ak1Hb1JqcVVJWHczdm9Qb3FMTXFHV0c1ak1iSGl1UGE4NzBiLTRtYnVjQVJCVGdTd3JodTVaTUhJa1pVLWZCNnhvLTk3UElzWDg2Q2RxbGdaMHA2TWU4NGxB?oc=5\" target=\"_blank\">BVB",
@@ -269,20 +296,6 @@
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Klare Tendenz: Wirtz sollte zum FC Bayern wechseln",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSmtuY2thWGw2bG5SalphOTRlSUlYVVNld0FlOGh0T1NFWDMtSEFaWFdvS0JjOGIyeG1WQ2VTNnpqbVdFYndpbzRoc2RIQzQ1U0Z6cHdCNjFaUld2TnkweHk3ekZIVjhESWVseVM0ZzFtUVN4dTlFOE5GV041aWFxVnppTXlBVGh5bWp3Yw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNSmtuY2thWGw2bG5SalphOTRlSUlYVVNld0FlOGh0T1NFWDMtSEFaWFdvS0JjOGIyeG1WQ2VTNnpqbVdFYndpbzRoc2RIQzQ1U0Z6cHdCNjFaUld2TnkweHk3ekZIVjhESWVseVM0ZzFtUVN4dTlFOE5GV041aWFxVnppTXlBVGh5bWp3Yw?oc=5\" target=\"_blank\">Klare Tendenz: Wi",
-   "source": "fussballdaten.de",
-   "date": "2026-11-28T11:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -314,37 +327,6 @@
    ]
   },
   {
-   "title": "BVB, News und Gerüchte: Said El Mala wollte gar nicht zu Borussia Dortmund wechseln",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDFuYXM1bmJwOUFUamlXUTBIZEdRVDdDRnFRYjU1T2EwejNOT0x1VjBkSkpOWjRRQndYaWJ6WDM3WDk4d0JXS2YtT2Y4YkJOV3drQ0t2TzdSWFBUNF9mSk1NYm5CNUxnNXZRT1d2QWRFSWdhOERuMzg3bHFzbVpIUnMwMTJKbjZ2MEhsZk5CYTlYN0V1NmdxelpVUVAwTWJxM3FlTFdZVXo4bkNsZHktTWU4elF2LXZ0U1NJUmFsMWVvNGpHdDM0R0dOeUk2RmRjWHZj?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDFuYXM1bmJwOUFUamlXUTBIZEdRVDdDRnFRYjU1T2EwejNOT0x1VjBkSkpOWjRRQndYaWJ6WDM3WDk4d0JXS2YtT2Y4YkJOV3drQ0t2TzdSWFBUNF9mSk1NYm5CNUxnNXZRT1d2QWRFSWdhOERuMzg3bHFzbVpIUnMwMTJKbjZ2MEhsZk5CYTlYN0V1NmdxelpVUVAwTWJxM3FlTFdZVXo4bk",
-   "source": "SPOX.com",
-   "date": "2026-11-28T06:38:58.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Verlässt Nwaneri den BVB im Winter? Neue Details zur Arsenal-Klausel",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEh3ZkRGeDRwcjR1aXBqbEpsOWVtU09TSENPenZXMVJvT1lUNVJlbHk3US02a2dudERLTjhMTEpVck8yNUFuaVJUWDdPZlRzQldTd1FuLS1PS3RTTlRrSk9LeXpzcjVvTDVVNjdaQ0RmVnNWTWYyLUNHLUtqQWY5R05xRnk5N0hNQWRpS013Y3FNcXha?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEh3ZkRGeDRwcjR1aXBqbEpsOWVtU09TSENPenZXMVJvT1lUNVJlbHk3US02a2dudERLTjhMTEpVck8yNUFuaVJUWDdPZlRzQldTd1FuLS1PS3RTTlRrSk9LeXpzcjVvTDVVNjdaQ0RmVnNWTWYyLUNHLUtqQWY5R05xRnk5N0hNQWRpS013Y3FNcXha?oc=5\" target=\"_blank\">Verläss",
-   "source": "fussballdaten.de",
-   "date": "2026-11-27T17:35:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Arsenal"
-   ],
-   "tags": [
-    "Gerücht",
-    "Vertrag"
-   ]
-  },
-  {
    "title": "Younes Ebnoutalib: SGE reagiert auf BVB-Interesse",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTVQV1dZVmxiV3JPbnp3MXVRa09mQmU0ZWpNOHhxaWduZHowS29tOUlZcTBGUmt4eTA3Y3djQWpocmRKV2x0bVc0WlZKSHJTb1pDUDBHQVoxMFRWUWU4OE5LZUY5OFdhX2FCOVk3NWYwZzcyTnEyVUZ4WDJMT2EwVUpVbEZscUR1ZXBNeWZvYTR4WS1pbDVHMlZsei1paWIwWUxlSQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTVQV1dZVmxiV3JPbnp3MXVRa09mQmU0ZWpNOHhxaWduZHowS29tOUlZcTBGUmt4eTA3Y3djQWpocmRKV2x0bVc0WlZKSHJTb1pDUDBHQVoxMFRWUWU4OE5LZUY5OFdhX2FCOVk3NWYwZzcyTnEyVUZ4WDJMT2EwVUpVbEZscUR1ZXBNeWZvYTR4WS1pbDVHMlZsei1paWIwWUxlSQ?oc=5\" t",
@@ -359,11 +341,25 @@
    ]
   },
   {
-   "title": "El Mala lässt wegen geplatztem BVB-Transfer aufhorchen",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FPUDFoOUNOeG1tX3ktSTBZZ01ZSkJycjFnT2ctN2FSWEJDeFJiZzk2N3BwcUs1eUlKaWFaMk9MSW5EU0RlN3Vsd05IZEpNYUFpNzFYbExtOVBsaFVzRGVIOWl6WTVqQ0h5MnN4Nm5UNlFjRFRnQjdxeE81MF8tcENsN0FQMlJWN3U5amo1RG9xc3dROEU4UlB2YzFnSnc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FPUDFoOUNOeG1tX3ktSTBZZ01ZSkJycjFnT2ctN2FSWEJDeFJiZzk2N3BwcUs1eUlKaWFaMk9MSW5EU0RlN3Vsd05IZEpNYUFpNzFYbExtOVBsaFVzRGVIOWl6WTVqQ0h5MnN4Nm5UNlFjRFRnQjdxeE81MF8tcENsN0FQMlJWN3U5amo1RG9xc3dROEU4UlB2YzFnSnc?oc=5\" target=\"",
-   "source": "Fussball Europa",
-   "date": "2026-11-27T16:51:01.000Z",
+   "title": "Transfer-Diskussionen beim FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU1ZUjNHdl93Y28zaDRPWmxFRjBBejRmdThjR3Q5X0VCd3NmZkdtOVZrNmRieUdFWXhhdFQyVmFQV2VXR004clBGSmVGUi1URjRsaWRPaGIzX3loUGR6ajMyYVJza0JuZnplM2dmZjZRZXZXUjRtN3A1cVJfVTYyWm5LX01YNC1uUml0SmE1dVZ1b01saVg1cWRrQU1TcFUydHc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU1ZUjNHdl93Y28zaDRPWmxFRjBBejRmdThjR3Q5X0VCd3NmZkdtOVZrNmRieUdFWXhhdFQyVmFQV2VXR004clBGSmVGUi1URjRsaWRPaGIzX3loUGR6ajMyYVJza0JuZnplM2dmZjZRZXZXUjRtN3A1cVJfVTYyWm5LX01YNC1uUml0SmE1dVZ1b01saVg1cWRrQU1TcFUydHc?oc=5\" targ",
+   "source": "sport.de",
+   "date": "2026-11-27T16:23:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "BVB-Transfer: El Mala gibt überraschende Antwort",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUZ6c0V2QXd3aUJsTmZEQU0xYkFUTk0tN3lEcF9VNExCSDlmcjluQjd1TFMtMXpsc0NZZ2dPNXYtYUJvRWNfeEt5c1RjRjM4RkxOVVBUWXRCdGtFY1ZzODR0X0tCV0VtRmJjUWhXalhDYk1QU2dzMTc5UGExSFZRVThKQU5aTzJkazBPb2xmU1diTWYyLUpCdjVuZkt2UU4yZzRNVU53?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUZ6c0V2QXd3aUJsTmZEQU0xYkFUTk0tN3lEcF9VNExCSDlmcjluQjd1TFMtMXpsc0NZZ2dPNXYtYUJvRWNfeEt5c1RjRjM4RkxOVVBUWXRCdGtFY1ZzODR0X0tCV0VtRmJjUWhXalhDYk1QU2dzMTc5UGExSFZRVThKQU5aTzJkazBPb2xmU1diTWYyLUpCdjVuZkt2UU4yZzRNVU53?oc=5\"",
+   "source": "Fussball Transfers",
+   "date": "2026-11-27T15:35:06.000Z",
    "fee": null,
    "clubs": [
     "BVB"
@@ -373,11 +369,11 @@
    ]
   },
   {
-   "title": "Transfer-Diskussionen beim FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU1ZUjNHdl93Y28zaDRPWmxFRjBBejRmdThjR3Q5X0VCd3NmZkdtOVZrNmRieUdFWXhhdFQyVmFQV2VXR004clBGSmVGUi1URjRsaWRPaGIzX3loUGR6ajMyYVJza0JuZnplM2dmZjZRZXZXUjRtN3A1cVJfVTYyWm5LX01YNC1uUml0SmE1dVZ1b01saVg1cWRrQU1TcFUydHc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU1ZUjNHdl93Y28zaDRPWmxFRjBBejRmdThjR3Q5X0VCd3NmZkdtOVZrNmRieUdFWXhhdFQyVmFQV2VXR004clBGSmVGUi1URjRsaWRPaGIzX3loUGR6ajMyYVJza0JuZnplM2dmZjZRZXZXUjRtN3A1cVJfVTYyWm5LX01YNC1uUml0SmE1dVZ1b01saVg1cWRrQU1TcFUydHc?oc=5\" targ",
+   "title": "Transfer-Ticker: Haaland-Dämpfer für den FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3FSU0xGblJoaHVKaGJ6SEpmU3pTYTNUSzgzZkp5TWdoOUQyc1Zhb05NV1pKU2RCTHBNckE3WlEzeHhuVzUtMU1ZT0Y5T0V1V2lvT09Ud192b2o4ZENucW56TGtMYVk3R2ZyYlFXa2ZnX01RNS1vMncyc1dCYUJsUlhFbi1tdHdIMVFtT0pqejhtSTA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3FSU0xGblJoaHVKaGJ6SEpmU3pTYTNUSzgzZkp5TWdoOUQyc1Zhb05NV1pKU2RCTHBNckE3WlEzeHhuVzUtMU1ZT0Y5T0V1V2lvT09Ud192b2o4ZENucW56TGtMYVk3R2ZyYlFXa2ZnX01RNS1vMncyc1dCYUJsUlhFbi1tdHdIMVFtT0pqejhtSTA?oc=5\" target=\"_blank\">Transfer",
    "source": "sport.de",
-   "date": "2026-11-27T16:23:00.000Z",
+   "date": "2026-11-27T07:56:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
