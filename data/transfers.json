@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:40:33.519Z",
+ "updated": "2026-11-30T11:21:59.466Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -42,6 +42,35 @@
   ]
  },
  "items": [
+  {
+   "title": "RB Leipzig: Benjamin Henrichs kämpft und will mehr spielen",
+   "link": "https://www.transfermarkt.de/wechsel-im-winter-henrichs-winkt-vorerst-ab-naturlich-will-ich-mehr-spielen-quot-/view/news/491479",
+   "summary": "Benjamin Henrichs hofft bei RB Leipzig weiter auf mehr Einsatzzeit und denkt nach eigener Aussage noch nicht &uuml;ber einen m&ouml;glichen Wechsel im Winter nach. &bdquo;Ich habe mich mit so etwas...",
+   "source": "Transfermarkt",
+   "date": "2026-11-30T11:05:52.000Z",
+   "fee": null,
+   "clubs": [
+    "RB Leipzig",
+    "Leipzig"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Liverpool trifft erste Entscheidung zum Musiala-Transfer",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTG4tVldfOC1QYU1yTkhmWTUzWl90LUNDU3FqM3cxXy14aTItbEFfZlo5ek1ISmY1QzJhNHFJMkE5SEFRY3EzZzBQdjU1aGJSTGtvTkRlWE5VVnZGbXE3b3lrTmN4T3JIcmJYczExXzJDek1TWVhDS2d4SEVkb19pMXJzdlJ4ekJVUEdMQ0haZUc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOTG4tVldfOC1QYU1yTkhmWTUzWl90LUNDU3FqM3cxXy14aTItbEFfZlo5ek1ISmY1QzJhNHFJMkE5SEFRY3EzZzBQdjU1aGJSTGtvTkRlWE5VVnZGbXE3b3lrTmN4T3JIcmJYczExXzJDek1TWVhDS2d4SEVkb19pMXJzdlJ4ekJVUEdMQ0haZUc?oc=5\" target=\"_blank\">Liverpool tr",
+   "source": "fussballdaten.de",
+   "date": "2026-11-30T10:52:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "\"Wir waren damals nicht bereit\": Bundesliga-Konkurrent hätte Bellingham-Transfer des BVB platzen lassen können",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY21Cc0VLVGtPUzFZSGkyUHh6MWpCY2dEZDc4YXZfTzI1NllsTlY0UmtseDhacFc4MzZkaWlSZFE5TXhsRk5MaFFyVjNiNVA2aUZiMDdlU1h3d2RNV05sb0g5YW9zQ1IyQUdyQ0pXUGctU0FwbkVxMGY0bmZSRUxVQ1ViLXNzSmhOYnZDRC04Wm1FcmotSnBMSFBLRWQwTjlMMWZnbW9yNXBjU3N0Ui1DaVR2aEd1QXZCTXl2T2J1ejZpSVprZUNzTXNyQ3BreUFWbXRPdzExVHllU01QdmdiV3FOOUpNam1OVHROb3pCQ0k3T2ZRQ3c?oc=5",
@@ -355,34 +384,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "BVB-Transfer: El Mala gibt überraschende Antwort",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUZ6c0V2QXd3aUJsTmZEQU0xYkFUTk0tN3lEcF9VNExCSDlmcjluQjd1TFMtMXpsc0NZZ2dPNXYtYUJvRWNfeEt5c1RjRjM4RkxOVVBUWXRCdGtFY1ZzODR0X0tCV0VtRmJjUWhXalhDYk1QU2dzMTc5UGExSFZRVThKQU5aTzJkazBPb2xmU1diTWYyLUpCdjVuZkt2UU4yZzRNVU53?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUZ6c0V2QXd3aUJsTmZEQU0xYkFUTk0tN3lEcF9VNExCSDlmcjluQjd1TFMtMXpsc0NZZ2dPNXYtYUJvRWNfeEt5c1RjRjM4RkxOVVBUWXRCdGtFY1ZzODR0X0tCV0VtRmJjUWhXalhDYk1QU2dzMTc5UGExSFZRVThKQU5aTzJkazBPb2xmU1diTWYyLUpCdjVuZkt2UU4yZzRNVU53?oc=5\"",
-   "source": "Fussball Transfers",
-   "date": "2026-11-27T15:35:06.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Real Madrid verlängert mit Brahim Díaz bis 2031",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVF9aalVXbXRWMG9INUgxcEE3SVlfNjJfVjg0X1BHcFNNRG8ta1AwNFhnRUVSX3BmLThLUUNGcHQ4TVBsZi1jM2hRY1doc2xkcmkwOExKeFd0U2gwWURidkxUZXZWVTB1NWJtTlpRSkw5RWNvekdLaDlWU0JYRjdGRUFBa3U2MnVCTVI5Mnc5cG5uZ1FNRVd2R0RIRWV3YmtFTnpR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQVF9aalVXbXRWMG9INUgxcEE3SVlfNjJfVjg0X1BHcFNNRG8ta1AwNFhnRUVSX3BmLThLUUNGcHQ4TVBsZi1jM2hRY1doc2xkcmkwOExKeFd0U2gwWURidkxUZXZWVTB1NWJtTlpRSkw5RWNvekdLaDlWU0JYRjdGRUFBa3U2MnVCTVI5Mnc5cG5uZ1FNRVd2R0RIRWV3YmtFTnpR?oc=5\" tar",
-   "source": "Sky.de",
-   "date": "2026-11-27T14:29:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   }
  ]

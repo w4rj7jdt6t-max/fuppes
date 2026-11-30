@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-11-30T09:40:32.301Z",
+ "updated": "2026-11-30T11:21:58.068Z",
  "items": [
+  {
+   "title": "\"Noch nicht sicher\": FC-Kapitän Schwäbe wackelt auch vor dem Pokal",
+   "link": "https://www.kicker.de/noch-nicht-sicher-fc-kapitaen-schwaebe-wackelt-auch-vor-dem-pokal-1276470/artikel#omrss",
+   "summary": "Beim 5:0 gegen Elversberg hielt Kölns Keeper Marvin Schwäbe 90 Minuten lang durch. Doch die Rückenprobleme machen dem FC-Kapitän vor dem Pokalspiel bei Holstein Kiel weiter zu schaffen.",
+   "source": "kicker",
+   "date": "2026-11-30T09:35:03.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
   {
    "title": "Schwäbe wackelt erneut! „Nicht sicher, dass er spielen kann“",
    "link": "https://geissblog.koeln/2026/11/schwaebe-wackelt-erneut-nicht-sicher-dass-er-spielen-kann/",
@@ -69,16 +79,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTFxUHlIWnZxbDUxSGliaVlidGhTS0MtekV1V1pOU013ZTVRZEQwWXNCNTl2bmRkcC1jYWZMZm9RaVFmSktnV1FhRXJSQW91UEo2azFYQnVYS3YtTi1LWG5FSFQyWWFCRkduSUlXd2w5cXQ5WUhBMzFTU1c2cFJPSkI3aXR2TXQyLXlyMnlrRjZhZmdTMFpadi1VcHlITWdROUpacUc1ZlpyWn",
    "source": "Express",
    "date": "2026-11-28T22:29:47.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "El Mala offen: Was er über FC-Trainer Wagner und seinen Köln-Verbleib denkt",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3gxTER5eHRBdllXa2UzZWZxUE9GOWU4SkJqdURtVTZpb3hNTjVfaEVSbTItaFpuY19XTHdRTVB0X1gxNVY4dVZXc2VkeXZjdTRyVE1OeC1rTWF0RzN6dnlmSkZVOUp5eUs3U0RfQS1WZzRHMEpMSjRORXZzeXZ0NmZGNW1yMld3WDRsUFZBZUVyQWlaUHFkVklQMA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3gxTER5eHRBdllXa2UzZWZxUE9GOWU4SkJqdURtVTZpb3hNTjVfaEVSbTItaFpuY19XTHdRTVB0X1gxNVY4dVZXc2VkeXZjdTRyVE1OeC1rTWF0RzN6dnlmSkZVOUp5eUs3U0RfQS1WZzRHMEpMSjRORXZzeXZ0NmZGNW1yMld3WDRsUFZBZUVyQWlaUHFkVklQMA?oc=5\" target=\"_blan",
-   "source": "90min.de",
-   "date": "2026-11-27T14:58:28.000Z",
    "tags": [
     "Verein"
    ]
