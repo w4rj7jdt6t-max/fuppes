@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:22:17.595Z",
+ "updated": "2026-11-30T17:17:40.935Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -42,6 +42,48 @@
   ]
  },
  "items": [
+  {
+   "title": "Manchester United: Erhöhtes Transferbudget im Winter?",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPalJTaTZtV1hYcUFFOGE3eXdHLWlVWjd6NVozSE1ZUmdJUmY2N3pwYlcwXzZjdTJRQ3M1VG1JY05oLTJnQWkybHBlZkd1WXhlUGtWaXNXQTc1RU9MTlRIckJYOEdXZWU2cXRXaG1ZMUhzZEJSLUJPZlBPcUJRQkhVOGxDUkphdXdqSVJxUA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPalJTaTZtV1hYcUFFOGE3eXdHLWlVWjd6NVozSE1ZUmdJUmY2N3pwYlcwXzZjdTJRQ3M1VG1JY05oLTJnQWkybHBlZkd1WXhlUGtWaXNXQTc1RU9MTlRIckJYOEdXZWU2cXRXaG1ZMUhzZEJSLUJPZlBPcUJRQkhVOGxDUkphdXdqSVJxUA?oc=5\" target=\"_blank\">Manchester United",
+   "source": "fussballdaten.de",
+   "date": "2026-11-30T17:10:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Manchester United"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Verletzungswelle beim FC Bayern: Winter-Transfers wieder ein Thema",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0Q2d0NSaDRIampUdkRzTGxfeEZOTFotZE1yaXJCbE5sWTFjcFdHM1dRUkFDUkltQ3ZyY1FRTXIxbTVjVHdEWWxXT25TSFhLVG1CUUxYWU1Dc0U5WHlPb1VyOWlpRjBkZTluVHBieVlEY3gzcHpMVnFYdFBtQWdvb0UwTy1WenZpZXVzUXBZdnRycDZjQlhxVlI4a3NiVmgzNDhMQXBBaWllaVd1RVNSdk50ajNKWnB6WEE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0Q2d0NSaDRIampUdkRzTGxfeEZOTFotZE1yaXJCbE5sWTFjcFdHM1dRUkFDUkltQ3ZyY1FRTXIxbTVjVHdEWWxXT25TSFhLVG1CUUxYWU1Dc0U5WHlPb1VyOWlpRjBkZTluVHBieVlEY3gzcHpMVnFYdFBtQWdvb0UwTy1WenZpZXVzUXBZdnRycDZjQlhxVlI4a3NiVmgzNDhMQXBBaWllaV",
+   "source": "Sky.de",
+   "date": "2026-11-30T17:06:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Neue Spekulationen um Transfer-Knall beim BVB",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0hyT1d6WHNZb3JVZjNYR1NNZGs2OWtLWkVpQWRQQWJKcTVSX3BwRFZ1cGlEVWwta3NqeGQwX2FoYnlSYThiSjFZTGN6d19mM3R2djZhdjMxenpKQ0VHcmJGQVE5VkUxSkVacjB4c2VWY3ZrYUNOdlVzT3NIb19SQVktcEtMZ1J5LUR3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0hyT1d6WHNZb3JVZjNYR1NNZGs2OWtLWkVpQWRQQWJKcTVSX3BwRFZ1cGlEVWwta3NqeGQwX2FoYnlSYThiSjFZTGN6d19mM3R2djZhdjMxenpKQ0VHcmJGQVE5VkUxSkVacjB4c2VWY3ZrYUNOdlVzT3NIb19SQVktcEtMZ1J5LUR3?oc=5\" target=\"_blank\">Neue Spekulationen ",
+   "source": "sport.de",
+   "date": "2026-11-30T16:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031",
    "link": "https://www.kicker.de/erwartungen-mehr-als-erfuellt-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel#omrss",
@@ -100,20 +142,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Holt der FC Bayern einen alten Bekannten zurück?",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXZ1R2RtNlROVWk1QkQwb3RqM0kxajFmZlVHLU1CWl82OE9VY3VjZm5vSUZUcEdFbnN0eEx2ZFQwVHkyRVZxQk1zczVidFN5U2pHYlRsVkduTnBVWWNOWmJFeENNQXZiSFhXLUYxak1wLUtJdTkzSmxUWHpnRXNyMzlPaERMaHJzcmRqMHZzVGh2SlhTZmZWVTFfTXdQbTZQclNkVkVHdm1FR0xX?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXZ1R2RtNlROVWk1QkQwb3RqM0kxajFmZlVHLU1CWl82OE9VY3VjZm5vSUZUcEdFbnN0eEx2ZFQwVHkyRVZxQk1zczVidFN5U2pHYlRsVkduTnBVWWNOWmJFeENNQXZiSFhXLUYxak1wLUtJdTkzSmxUWHpnRXNyMzlPaERMaHJzcmRqMHZzVGh2SlhTZmZWVTFfTXdQbTZQclNkVkVHdm1FR0",
-   "source": "WEB.DE",
-   "date": "2026-11-30T13:21:08.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -235,7 +263,7 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MbWI4ZlJDWHBTRS1WZnJ4bFM1bkY3TDc5UzdRWkctSFlHZVVZX1BlUFZJN25XRzBidklvR09oUGRXdnRoOFo5UUV0NktMb0JqNFRaYXBZdDdJUEdyNjJTTUNnMEZfeVd2QzhZOWxyTUhmRzA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9MbWI4ZlJDWHBTRS1WZnJ4bFM1bkY3TDc5UzdRWkctSFlHZVVZX1BlUFZJN25XRzBidklvR09oUGRXdnRoOFo5UUV0NktMb0JqNFRaYXBZdDdJUEdyNjJTTUNnMEZfeVd2QzhZOWxyTUhmRzA?oc=5\" target=\"_blank\">Neue Transfer-Spur beim BVB</a>&nbsp;&nbsp;<font col",
    "source": "sport.de",
-   "date": "2026-11-29T19:57:58.000Z",
+   "date": "2026-11-29T19:53:00.000Z",
    "fee": null,
    "clubs": [
     "BVB"
@@ -356,34 +384,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Ticker: Ex-Bayern-Star offen für Rückkehr",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUjlLUFhUMFlSLXBSM1RRSjlNc1ZFY1hyZ1gyRDVHR19UMFN1ejZtbm4zcVF1dVhoendKcDNBbC11Q2lVdGdoZVVMTVh4UENaTmExTV9Rc1NwcTJIcXVoaVhua25HYWNuT3BCZmU0TzJIVms0Zjl4UFBkYWliTWZ4ckhVQ3loUEdHZEV3aXRqMGVSa3M?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOUjlLUFhUMFlSLXBSM1RRSjlNc1ZFY1hyZ1gyRDVHR19UMFN1ejZtbm4zcVF1dVhoendKcDNBbC11Q2lVdGdoZVVMTVh4UENaTmExTV9Rc1NwcTJIcXVoaVhua25HYWNuT3BCZmU0TzJIVms0Zjl4UFBkYWliTWZ4ckhVQ3loUEdHZEV3aXRqMGVSa3M?oc=5\" target=\"_blank\">Transfer",
-   "source": "sport.de",
-   "date": "2026-11-28T06:50:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Younes Ebnoutalib: SGE reagiert auf BVB-Interesse",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTVQV1dZVmxiV3JPbnp3MXVRa09mQmU0ZWpNOHhxaWduZHowS29tOUlZcTBGUmt4eTA3Y3djQWpocmRKV2x0bVc0WlZKSHJTb1pDUDBHQVoxMFRWUWU4OE5LZUY5OFdhX2FCOVk3NWYwZzcyTnEyVUZ4WDJMT2EwVUpVbEZscUR1ZXBNeWZvYTR4WS1pbDVHMlZsei1paWIwWUxlSQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTVQV1dZVmxiV3JPbnp3MXVRa09mQmU0ZWpNOHhxaWduZHowS29tOUlZcTBGUmt4eTA3Y3djQWpocmRKV2x0bVc0WlZKSHJTb1pDUDBHQVoxMFRWUWU4OE5LZUY5OFdhX2FCOVk3NWYwZzcyTnEyVUZ4WDJMT2EwVUpVbEZscUR1ZXBNeWZvYTR4WS1pbDVHMlZsei1paWIwWUxlSQ?oc=5\" t",
-   "source": "Fussball Transfers",
-   "date": "2026-11-27T17:04:28.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]

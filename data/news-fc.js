@@ -1,7 +1,28 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-11-30T15:22:15.989Z",
+ "updated": "2026-11-30T17:17:39.557Z",
  "items": [
+  {
+   "title": "Geheime Marius Bülter-Klausel beim 1. FC Köln",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWZGb015ZHBDWU1nbFdvWEcyRTdwcVNKbDB6MVpkeEpCVGVtV1p4MmlnbVNPYjhTLV92NWM2dGY3eTlYZl9NcEtlbWxOZFJjTWNSNDNWdmo2M1ZrOTlTQlpaRTYxMlNnZVYydTRhaVJmdUtva2dtZGpwWVVONU12NlpKRS15SGlRdTZEdzFB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWZGb015ZHBDWU1nbFdvWEcyRTdwcVNKbDB6MVpkeEpCVGVtV1p4MmlnbVNPYjhTLV92NWM2dGY3eTlYZl9NcEtlbWxOZFJjTWNSNDNWdmo2M1ZrOTlTQlpaRTYxMlNnZVYydTRhaVJmdUtva2dtZGpwWVVONU12NlpKRS15SGlRdTZEdzFB?oc=5\" target=\"_blank\">Geheime Marius ",
+   "source": "Fussball Transfers",
+   "date": "2026-11-30T16:15:29.000Z",
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Rothenhagen oder Weiner gegen 1. FC Köln? Holstein-Trainer Kniat lässt Torwart-Frage offen",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMGJqVkVYaFgxRXZDTHNaLTFXSU5FU2hPUXpteWYtcWx4U0tNbXFXczB0ZVZKMEZsbm1kc21SeWNyU0VSWFZRVEFRYXV5LXp4eEE0N3NQa3Nxd3NIRzEtYlZvalZoVDFvNGhHdjJWVnlUOVZFTzd1ZnhNbGN1RjRxZ3JDdGNSOWdSbGhXY215bmJoS19PVjIyUFpYNXFoSkRpQ084eWZmdnNnbUVqUmM5MVNEaHAzanZ0OE43V3VVY0dpOGkzR1E4T01RYUF5WmE2bXRPU3YyZHEydTZTNm9mT3FGcXFWdUxvQXlOVG1WeTVpcm510gGQAkFVX3lxTE1GTVUyUE1BZ0d0QXZaWlZZeTBGYlZjSTlXcmxDaVdTUGZPRlNoNGdaaUF4WVZ0WEwySGZoaTFlRF9FUFFPTklHd0hQcThGdExDSjhmQzI4el8xcHZ3by1Tdlc2VFducmpJeTRxUHdpcTVUZjZOVnAwS1B5UG1oYVhyRmpYWl9CQVV4Ti1kX3BBTXBoNEtpLUx5Zml4N2ZSdlM5MFFTemdrWFlTS1E5ZlJTaFhIOC1KWkxfZEhCVm9HWGJhbHVEd0s2RVg2VllWSXdwaGxQS2JYZWxvbDVKeVd5c2NHbEE4VnRDa1c4WmFycW10U1BheGF2UHdsRXlzUzFidUVGUEtsZ3A4VGI1Tlgz?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMGJqVkVYaFgxRXZDTHNaLTFXSU5FU2hPUXpteWYtcWx4U0tNbXFXczB0ZVZKMEZsbm1kc21SeWNyU0VSWFZRVEFRYXV5LXp4eEE0N3NQa3Nxd3NIRzEtYlZvalZoVDFvNGhHdjJWVnlUOVZFTzd1ZnhNbGN1RjRxZ3JDdGNSOWdSbGhXY215bmJoS19PVjIyUFpYNXFoSkRpQ084eWZmdnNnbU",
+   "source": "Kieler Nachrichten",
+   "date": "2026-11-30T15:58:36.000Z",
+   "tags": [
+    "Gerücht",
+    "Verein"
+   ]
+  },
   {
    "title": "1. FC Köln im Pokal in Kiel: FC-Trainer Wagner träumt schon vom Finale in Berlin",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVFCaDFXU2RkWDV4dmpvSGtpNXNpU3QtQURoQlRLWTk2QVpDTk9uN2FLeTRaZTQ3d0V6d0JkTk12YV9wN1FvcDZHbEY4c20teld2TVlyVExvNlhRMFE0VWdXc2NSd3Mtb2h3c0VFdVV6VGE2VmxFeHhYYnYzSHotZ1RJNG1nbHlXT3Ryb2lmWGNVLUFwaG9JTHh3?oc=5",
@@ -183,26 +204,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3E3STlteHU5WGNnbGtCcmxKMmFzY09wYk5ERDBuVUZSZ0U5SmJJbTgzWXM4cXdmbE5ORjBCT05WOFNPOEYzQUs5TE1nclRuWUJ1MzJEQ1NVMzNXR19BNkhpWTBHX3c0eVEtVjRpZHA1MVdyZGpCT09hMjN3MnZoT25rSVFzR2gzekV0dXF0OC1MRHFSMjB6Ng?oc=5\" target=\"_blank\">1",
    "source": "sportschau.de",
    "date": "2026-11-19T08:00:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Trainer Vincent Kompany gegen Köln wieder auf der Bayern-Bank",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1dBTjdMOS12UkNJWjhxeHpxWUJDVlduamZobHZUWS0zcVp2eUV3bndyNHhvU0c2cWV1dVQ2ZzZYTWFDVENUR3k4NXloS3RBYXNGbU9YODZ2aEMxVVJzQzNET0lBajlmSmxZZVQydmRGd0xYWFNjdDRrbzNZZ0FwamRoVEk1ajZ2cDhNWXRRc004TnhwMHZBbThKODVSVmFwTklra0pPRzR5WWsxRy16STk3cjltTDlBbGVXSVotdi1yOE5oR1Ew?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1dBTjdMOS12UkNJWjhxeHpxWUJDVlduamZobHZUWS0zcVp2eUV3bndyNHhvU0c2cWV1dVQ2ZzZYTWFDVENUR3k4NXloS3RBYXNGbU9YODZ2aEMxVVJzQzNET0lBajlmSmxZZVQydmRGd0xYWFNjdDRrbzNZZ0FwamRoVEk1ajZ2cDhNWXRRc004TnhwMHZBbThKODVSVmFwTklra0pPRzR5WW",
-   "source": "RND.de",
-   "date": "2026-11-18T19:06:47.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Dino Toppmöller im Nacken: René Wagner reagiert auf Trainer-Diskussion",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkVTbUJVZ09qdkc4a1kzR2diWHlIU1VVNjNDbVNIa0N2WnhuclpEZjlMWTJmaVk2ZmJBekpfNE92eTZ6ODZpWG5vTUt4N3l4d3pVd2UzSVZDWWdxa2ZSMHhlM3kyOUh3SVpNQUY1WnhPWmZqVWdzTzQtemFZSGRyUXB4UXEwV0UwNnZoNjZNN0xJZ1YyY3NrNFB4MXRwM2w0elVYREVpWEt4RDR4akRPbnRJSnlxNUc2MDFwdWVsN0VTXzc4V0dVQnFWS0F1NGxac093NzgzdmU?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkVTbUJVZ09qdkc4a1kzR2diWHlIU1VVNjNDbVNIa0N2WnhuclpEZjlMWTJmaVk2ZmJBekpfNE92eTZ6ODZpWG5vTUt4N3l4d3pVd2UzSVZDWWdxa2ZSMHhlM3kyOUh3SVpNQUY1WnhPWmZqVWdzTzQtemFZSGRyUXB4UXEwV0UwNnZoNjZNN0xJZ1YyY3NrNFB4MXRwM2w0elVYREVpWEt4RD",
-   "source": "BILD",
-   "date": "2026-11-18T13:39:28.000Z",
    "tags": [
     "Verein"
    ]
