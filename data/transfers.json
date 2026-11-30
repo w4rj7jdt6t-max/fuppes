@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:36:52.401Z",
+ "updated": "2026-11-30T15:22:17.595Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,17 +43,77 @@
  },
  "items": [
   {
-   "title": "Deal noch am Montag: Maza verlängert bei Bayer bis 2031",
-   "link": "https://www.kicker.de/deal-noch-am-montag-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel#omrss",
-   "summary": "Ibrahim Maza verlängert seinen Vertrag bei Bayer 04. Der neue Kontrakt läuft bis 2031. Der Deal wird noch am Montag über die Bühne gehen.",
+   "title": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031",
+   "link": "https://www.kicker.de/erwartungen-mehr-als-erfuellt-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel#omrss",
+   "summary": "Ibrahim Maza verlängert seinen Vertrag bei Bayer 04 Leverkusen vorzeitig um ein weiteres Jahr. Der neue Kontrakt läuft bis 2031.",
    "source": "kicker",
-   "date": "2026-11-30T12:44:00.000Z",
+   "date": "2026-11-30T14:44:30.000Z",
    "fee": null,
    "clubs": [
+    "Leverkusen",
     "Bayer 04"
    ],
    "tags": [
     "Vertrag"
+   ]
+  },
+  {
+   "title": "Bayer Leverkusen: Maza verlängert ohne Ausstiegsklausel",
+   "link": "https://www.transfermarkt.de/maza-verlangert-ohne-ausstiegsklausel-bei-bayer-will-in-den-kommenden-jahren-titel-gewinnen-quot-/view/news/491506",
+   "summary": "Bayer 04 Leverkusen hat den Vertrag mit Ibrahim Maza vorzeitig verl&auml;ngert. Der 21-J&auml;hrige unterzeichnete am Montag ein neues Arbeitspapier bis 2031. Trotz gro&szlig;en Interesses aus dem...",
+   "source": "Transfermarkt",
+   "date": "2026-11-30T14:33:59.000Z",
+   "fee": null,
+   "clubs": [
+    "Leverkusen",
+    "Bayer 04"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "BVB-Leihe vor dem Aus? Arsenal prüft Nwaneri-Zukunft im Winter",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXQwSVI4ajdQcHF0Z2FJak5PbmpWSldUZkI0Tm1ieTRZbjZTRTJISzBRWUtWNnlpRUg5ams0ZFIzZ3ZreWhISmhtTEFtLUFlSFp5QWxxQmdINlJReTlYY1pWQTFqZWlPaFBMNTR0VWhZLTFyVjlxUVAyalgwbm1aQlNvdTM4aG1ZYzR1UG55N3FkM1FIbVJpWmFEMWNoTG84X29SVEhNUzQxeFRQcGZkMWJUajRsUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXQwSVI4ajdQcHF0Z2FJak5PbmpWSldUZkI0Tm1ieTRZbjZTRTJISzBRWUtWNnlpRUg5ams0ZFIzZ3ZreWhISmhtTEFtLUFlSFp5QWxxQmdINlJReTlYY1pWQTFqZWlPaFBMNTR0VWhZLTFyVjlxUVAyalgwbm1aQlNvdTM4aG1ZYzR1UG55N3FkM1FIbVJpWmFEMWNoTG84X29SVEhNUzQxeF",
+   "source": "Sky.de",
+   "date": "2026-11-30T14:25:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Arsenal"
+   ],
+   "tags": [
+    "Gerücht",
+    "Leihe"
+   ]
+  },
+  {
+   "title": "Transfer-Hammer beim BVB bahnt sich an",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSW1YOWZRTjlDRFI2U1psOTQ3cGdsQ0VpX0R3UDM4LVJxYW5Fdzh4OFV5NGRHZE9IUWh0V1JOWVRsSHVaQV9hS2RSRHl6b3hFUjh6WURMQjhXaTFjM2dzSHFxSFhFUlZ6cVJrOHFLeHc0ejZ6N1QxRkE4X1hScW1DMXRB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQSW1YOWZRTjlDRFI2U1psOTQ3cGdsQ0VpX0R3UDM4LVJxYW5Fdzh4OFV5NGRHZE9IUWh0V1JOWVRsSHVaQV9hS2RSRHl6b3hFUjh6WURMQjhXaTFjM2dzSHFxSFhFUlZ6cVJrOHFLeHc0ejZ6N1QxRkE4X1hScW1DMXRB?oc=5\" target=\"_blank\">Transfer-Hammer beim BVB bahnt ",
+   "source": "sport.de",
+   "date": "2026-11-30T13:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Holt der FC Bayern einen alten Bekannten zurück?",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXZ1R2RtNlROVWk1QkQwb3RqM0kxajFmZlVHLU1CWl82OE9VY3VjZm5vSUZUcEdFbnN0eEx2ZFQwVHkyRVZxQk1zczVidFN5U2pHYlRsVkduTnBVWWNOWmJFeENNQXZiSFhXLUYxak1wLUtJdTkzSmxUWHpnRXNyMzlPaERMaHJzcmRqMHZzVGh2SlhTZmZWVTFfTXdQbTZQclNkVkVHdm1FR0xX?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXZ1R2RtNlROVWk1QkQwb3RqM0kxajFmZlVHLU1CWl82OE9VY3VjZm5vSUZUcEdFbnN0eEx2ZFQwVHkyRVZxQk1zczVidFN5U2pHYlRsVkduTnBVWWNOWmJFeENNQXZiSFhXLUYxak1wLUtJdTkzSmxUWHpnRXNyMzlPaERMaHJzcmRqMHZzVGh2SlhTZmZWVTFfTXdQbTZQclNkVkVHdm1FR0",
+   "source": "WEB.DE",
+   "date": "2026-11-30T13:21:08.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -142,20 +202,6 @@
    ]
   },
   {
-   "title": "Mit BVB-Duo: So entwickelten sich die Spieler aus dem Talente-Kalender 2025",
-   "link": "https://www.transfermarkt.de/yoshida-bis-de-cat-so-entwickelten-sich-die-spieler-aus-dem-talente-kalender-2025/view/news/490926",
-   "summary": "Im vergangenen Jahr hat Transfermarkt zum neunten Mal einen Talente-Kalender zur Vorweihnachtszeit ver&ouml;ffentlicht. An 24 Tagen wurden 24 junge Spieler von Datenscouts, Usern, Paten und...",
-   "source": "Transfermarkt",
-   "date": "2026-11-30T08:00:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Fußball-Transfergerüchte heute: Barça-Deals mit Musiala & Adeyemi? Interesse BVB-Shootingstar wächst",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRFdmVC10X09VVWRNQmx5U09OVXRaRlZyRU1WVXYzUnl2dml5MVNMd2tsNllUajVDbU9ZR0JieVlpZGpodmpOS3hwYWo0WmgwSFFjZVBiVkZoaWhBdXdQeThJUllYNUhYak1USUJtNks?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRFdmVC10X09VVWRNQmx5U09OVXRaRlZyRU1WVXYzUnl2dml5MVNMd2tsNllUajVDbU9ZR0JieVlpZGpodmpOS3hwYWo0WmgwSFFjZVBiVkZoaWhBdXdQeThJUllYNUhYak1USUJtNks?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Barça-Deals mit Musiala ",
@@ -189,7 +235,7 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MbWI4ZlJDWHBTRS1WZnJ4bFM1bkY3TDc5UzdRWkctSFlHZVVZX1BlUFZJN25XRzBidklvR09oUGRXdnRoOFo5UUV0NktMb0JqNFRaYXBZdDdJUEdyNjJTTUNnMEZfeVd2QzhZOWxyTUhmRzA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9MbWI4ZlJDWHBTRS1WZnJ4bFM1bkY3TDc5UzdRWkctSFlHZVVZX1BlUFZJN25XRzBidklvR09oUGRXdnRoOFo5UUV0NktMb0JqNFRaYXBZdDdJUEdyNjJTTUNnMEZfeVd2QzhZOWxyTUhmRzA?oc=5\" target=\"_blank\">Neue Transfer-Spur beim BVB</a>&nbsp;&nbsp;<font col",
    "source": "sport.de",
-   "date": "2026-11-29T19:53:00.000Z",
+   "date": "2026-11-29T19:57:58.000Z",
    "fee": null,
    "clubs": [
     "BVB"
@@ -338,48 +384,6 @@
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Transfer-Diskussionen beim FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU1ZUjNHdl93Y28zaDRPWmxFRjBBejRmdThjR3Q5X0VCd3NmZkdtOVZrNmRieUdFWXhhdFQyVmFQV2VXR004clBGSmVGUi1URjRsaWRPaGIzX3loUGR6ajMyYVJza0JuZnplM2dmZjZRZXZXUjRtN3A1cVJfVTYyWm5LX01YNC1uUml0SmE1dVZ1b01saVg1cWRrQU1TcFUydHc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU1ZUjNHdl93Y28zaDRPWmxFRjBBejRmdThjR3Q5X0VCd3NmZkdtOVZrNmRieUdFWXhhdFQyVmFQV2VXR004clBGSmVGUi1URjRsaWRPaGIzX3loUGR6ajMyYVJza0JuZnplM2dmZjZRZXZXUjRtN3A1cVJfVTYyWm5LX01YNC1uUml0SmE1dVZ1b01saVg1cWRrQU1TcFUydHc?oc=5\" targ",
-   "source": "sport.de",
-   "date": "2026-11-27T16:23:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "BVB-Transfer: El Mala gibt überraschende Antwort",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUZ6c0V2QXd3aUJsTmZEQU0xYkFUTk0tN3lEcF9VNExCSDlmcjluQjd1TFMtMXpsc0NZZ2dPNXYtYUJvRWNfeEt5c1RjRjM4RkxOVVBUWXRCdGtFY1ZzODR0X0tCV0VtRmJjUWhXalhDYk1QU2dzMTc5UGExSFZRVThKQU5aTzJkazBPb2xmU1diTWYyLUpCdjVuZkt2UU4yZzRNVU53?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUZ6c0V2QXd3aUJsTmZEQU0xYkFUTk0tN3lEcF9VNExCSDlmcjluQjd1TFMtMXpsc0NZZ2dPNXYtYUJvRWNfeEt5c1RjRjM4RkxOVVBUWXRCdGtFY1ZzODR0X0tCV0VtRmJjUWhXalhDYk1QU2dzMTc5UGExSFZRVThKQU5aTzJkazBPb2xmU1diTWYyLUpCdjVuZkt2UU4yZzRNVU53?oc=5\"",
-   "source": "Fussball Transfers",
-   "date": "2026-11-27T15:35:06.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Ticker: Haaland-Dämpfer für den FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3FSU0xGblJoaHVKaGJ6SEpmU3pTYTNUSzgzZkp5TWdoOUQyc1Zhb05NV1pKU2RCTHBNckE3WlEzeHhuVzUtMU1ZT0Y5T0V1V2lvT09Ud192b2o4ZENucW56TGtMYVk3R2ZyYlFXa2ZnX01RNS1vMncyc1dCYUJsUlhFbi1tdHdIMVFtT0pqejhtSTA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3FSU0xGblJoaHVKaGJ6SEpmU3pTYTNUSzgzZkp5TWdoOUQyc1Zhb05NV1pKU2RCTHBNckE3WlEzeHhuVzUtMU1ZT0Y5T0V1V2lvT09Ud192b2o4ZENucW56TGtMYVk3R2ZyYlFXa2ZnX01RNS1vMncyc1dCYUJsUlhFbi1tdHdIMVFtT0pqejhtSTA?oc=5\" target=\"_blank\">Transfer",
-   "source": "sport.de",
-   "date": "2026-11-27T07:56:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]

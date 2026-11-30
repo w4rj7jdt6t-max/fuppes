@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-11-30T13:36:53.330Z",
+ "updated": "2026-11-30T15:22:18.528Z",
  "matches": [
   {
    "matchID": 83252,
@@ -24,6 +24,15 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-05T14:30:00Z",
    "team1": "FC Augsburg",
    "team2": "1. FC Köln",
+   "channels": [],
+   "evidence": [],
+   "kicker": null
+  },
+  {
+   "matchID": 83270,
+   "kick": "2026-12-12T14:30:00Z",
+   "team1": "1. FC Köln",
+   "team2": "RB Leipzig",
    "channels": [],
    "evidence": [],
    "kicker": null

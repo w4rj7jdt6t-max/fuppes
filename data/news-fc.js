@@ -1,7 +1,38 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-11-30T13:36:51.013Z",
+ "updated": "2026-11-30T15:22:15.989Z",
  "items": [
+  {
+   "title": "1. FC Köln im Pokal in Kiel: FC-Trainer Wagner träumt schon vom Finale in Berlin",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVFCaDFXU2RkWDV4dmpvSGtpNXNpU3QtQURoQlRLWTk2QVpDTk9uN2FLeTRaZTQ3d0V6d0JkTk12YV9wN1FvcDZHbEY4c20teld2TVlyVExvNlhRMFE0VWdXc2NSd3Mtb2h3c0VFdVV6VGE2VmxFeHhYYnYzSHotZ1RJNG1nbHlXT3Ryb2lmWGNVLUFwaG9JTHh3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVFCaDFXU2RkWDV4dmpvSGtpNXNpU3QtQURoQlRLWTk2QVpDTk9uN2FLeTRaZTQ3d0V6d0JkTk12YV9wN1FvcDZHbEY4c20teld2TVlyVExvNlhRMFE0VWdXc2NSd3Mtb2h3c0VFdVV6VGE2VmxFeHhYYnYzSHotZ1RJNG1nbHlXT3Ryb2lmWGNVLUFwaG9JTHh3?oc=5\" target=\"_blank\"",
+   "source": "General-Anzeiger Bonn",
+   "date": "2026-11-30T15:15:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Schwäbe-Ausfall perfekt: Dieser Kader reist zum Pokal-Duell nach Kiel",
+   "link": "https://geissblog.koeln/2026/11/schwaebe-ausfall-perfekt-dieser-kader-reist-zum-pokal-duell-nach-kiel/",
+   "summary": "Der 1. FC Köln ist am Montagnachmittag zum DFB-Pokal-Achtelfinale bei Holstein Kiel aufgebrochen. Die Geißböcke müssen auf Marvin Schwäbe verzichten. René Wagner änderte den Kader... Der Beitrag Schwäbe-Ausfall perfekt: Dieser Kader reist zum Pokal-Duell nach Kiel erschien zuerst",
+   "source": "GEISSBLOG",
+   "date": "2026-11-30T14:05:19.000Z",
+   "tags": [
+    "Fix",
+    "Personal"
+   ]
+  },
+  {
+   "title": "Wagner zu Bülter: \"Kommt darauf an, wie schnell er den Hattrick macht\"",
+   "link": "https://www.kicker.de/wagner-zu-buelter-kommt-darauf-an-wie-schnell-er-den-hattrick-macht-1276586/video#omrss",
+   "summary": "Köln-Trainer René Wagner spricht auf der Pressekonferenz vor dem Pokalspiel gegen Holstein Kiel über Marius Bülter und seinen Hattrick gegen Elversberg. Ob Bülter in der Startelf ist, will Wagner noch nicht verraten.",
+   "source": "kicker",
+   "date": "2026-11-30T13:42:07.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Weitere Zukunft beim Effzeh? Überraschende Vertragsklausel bei Köln-Star enthüllt",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGV3OXNTbThHZHpTblFNdlpSWloyRnRrRWVKdmM1QzlHb1pwRUZwM0xva3lrbzdLTDBqVU5ZeE01UUFKQ2dOSFNiRHlQM0NsV2xfd19JOVQ0VHlseThlYWVjYkc5S1Y4b3QtdWtHU0p1bEFTWjY5LVpLaDNJNEVwaG1KVUE3aU1BTjFTSVNQQk5TUWtNX3BHX29iNG1USUdzd2xN?oc=5",
@@ -75,61 +106,11 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Keine Kaufoption. Aber dieses Super-Schnäppchen will der 1. FC Köln behalten",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM3BTSy1QRXN5TkRDQzlaV3pNOFZ5dThQdWVlS1dESERxd2t0QXlPeC1QblMwX3kzUnk3bVJlVlFRbVVhM0tLVWlZQzFPWWhDVGktVGUwc2x2NlFOY2hiWS05M29vWEUyNXB4OU1LMmFxRFFjX0gxMW40RUJYa2o1aDZUOUdjT19BMjNBeU9GckJqTDRsS0I1RDdpOUNUbExoNlUtaEZ0TUUwdExMNk84S2k3VUxIMDBUTHRVdEVxZ2t3VXFnTDBOZFlBM0FacVBZS3c?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM3BTSy1QRXN5TkRDQzlaV3pNOFZ5dThQdWVlS1dESERxd2t0QXlPeC1QblMwX3kzUnk3bVJlVlFRbVVhM0tLVWlZQzFPWWhDVGktVGUwc2x2NlFOY2hiWS05M29vWEUyNXB4OU1LMmFxRFFjX0gxMW40RUJYa2o1aDZUOUdjT19BMjNBeU9GckJqTDRsS0I1RDdpOUNUbExoNlUtaEZ0TUUwdE",
-   "source": "BILD",
-   "date": "2026-11-29T14:22:16.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Gala des 1. FC Köln: Borna Sosa: „Wir sind stolz auf das Trainerteam“",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5\" target=\"_blank\">Gala des 1. FC Köln:",
    "source": "General-Anzeiger Bonn",
    "date": "2026-11-29T13:06:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Nach später Niederlage: Köln-Konkurrent schmeißt Trainer raus – Ex-FC-Boss geht im Sommer",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTFxUHlIWnZxbDUxSGliaVlidGhTS0MtekV1V1pOU013ZTVRZEQwWXNCNTl2bmRkcC1jYWZMZm9RaVFmSktnV1FhRXJSQW91UEo2azFYQnVYS3YtTi1LWG5FSFQyWWFCRkduSUlXd2w5cXQ5WUhBMzFTU1c2cFJPSkI3aXR2TXQyLXlyMnlrRjZhZmdTMFpadi1VcHlITWdROUpacUc1ZlpyWndUa1pRVEVGNVhEck0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTFxUHlIWnZxbDUxSGliaVlidGhTS0MtekV1V1pOU013ZTVRZEQwWXNCNTl2bmRkcC1jYWZMZm9RaVFmSktnV1FhRXJSQW91UEo2azFYQnVYS3YtTi1LWG5FSFQyWWFCRkduSUlXd2w5cXQ5WUhBMzFTU1c2cFJPSkI3aXR2TXQyLXlyMnlrRjZhZmdTMFpadi1VcHlITWdROUpacUc1ZlpyWn",
-   "source": "Express",
-   "date": "2026-11-28T22:29:47.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Transfergerüchte: Gladbach und Köln im Duell, zwei Abgänge bei den Fohlen?",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1lSSUdnMzdUSHFtYm1XWTlMbjdYVkRPRnFrcVZ6VW5KcDNVZTVadG1VdDdMbVJSYXRiNmhZYUc4RW9SRWc4ME1YcHEtQWdiX2lfSkZ4WS13bnNfMnRpRUttaTlJeGE4Q2RuemlQdzVGYU1GVmhyVXVOOE9xUDBIaXJR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1lSSUdnMzdUSHFtYm1XWTlMbjdYVkRPRnFrcVZ6VW5KcDNVZTVadG1VdDdMbVJSYXRiNmhZYUc4RW9SRWc4ME1YcHEtQWdiX2lfSkZ4WS13bnNfMnRpRUttaTlJeGE4Q2RuemlQdzVGYU1GVmhyVXVOOE9xUDBIaXJR?oc=5\" target=\"_blank\">Transfergerüchte: Gladbach und ",
-   "source": "ComunioMagazin",
-   "date": "2026-11-27T15:52:54.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "El Mala offen: Was er über FC-Trainer Wagner und seinen Köln-Verbleib denkt",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3gxTER5eHRBdllXa2UzZWZxUE9GOWU4SkJqdURtVTZpb3hNTjVfaEVSbTItaFpuY19XTHdRTVB0X1gxNVY4dVZXc2VkeXZjdTRyVE1OeC1rTWF0RzN6dnlmSkZVOUp5eUs3U0RfQS1WZzRHMEpMSjRORXZzeXZ0NmZGNW1yMld3WDRsUFZBZUVyQWlaUHFkVklQMA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3gxTER5eHRBdllXa2UzZWZxUE9GOWU4SkJqdURtVTZpb3hNTjVfaEVSbTItaFpuY19XTHdRTVB0X1gxNVY4dVZXc2VkeXZjdTRyVE1OeC1rTWF0RzN6dnlmSkZVOUp5eUs3U0RfQS1WZzRHMEpMSjRORXZzeXZ0NmZGNW1yMld3WDRsUFZBZUVyQWlaUHFkVklQMA?oc=5\" target=\"_blan",
-   "source": "90min.de",
-   "date": "2026-11-27T14:58:28.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln-Profi El Mala stützt Trainer René Wagner: \"Sehe keine Gründe für Kritik\"",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQkVoUWFOd2s2Q1p6Y09sQW16cWpiVkZrQXZLRy0tU3V2LXVxd204WDFqa1hXN29lcVQ2anM4dXZSZE5zcU5BQXFzeTBrYVhOZUhJdXFQWWV3bUJNdkpMUk5EdzhyUmExdExwQVFDY1R0Q19kb1BlVjRZRDNZOXB2RGh1MW1wcVhHM05TV1JsNjJFc3FZdzVMZ0hoM043Z181a1VTVXRVZ0VnZnpwZ2UxZnQ4RFZqSGtNOEZB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQkVoUWFOd2s2Q1p6Y09sQW16cWpiVkZrQXZLRy0tU3V2LXVxd204WDFqa1hXN29lcVQ2anM4dXZSZE5zcU5BQXFzeTBrYVhOZUhJdXFQWWV3bUJNdkpMUk5EdzhyUmExdExwQVFDY1R0Q19kb1BlVjRZRDNZOXB2RGh1MW1wcVhHM05TV1JsNjJFc3FZdzVMZ0hoM043Z181a1VTVXRVZ0VnZn",
-   "source": "Ligaportal",
-   "date": "2026-11-27T13:39:06.000Z",
    "tags": [
     "Verein"
    ]
@@ -145,26 +126,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Vierte Verletzung in 2026: FC-Profi wirft Fragen auf: „Jedes Steinchen umdrehen“",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUpaS1Y1VjhNakhkWHFJU2ZoVFNHUjNVZ08xSXlYT1NBVXR3a1NfdHpTSV9uNlJwZFJFbzVQYTcyaTVmRjMyaWVtbE9RcmstOV8wV2ZSdm5yX3lkT0VPeDJsR3M3T3A2MHZHbnZiUGx1eGxFa3hRUjc4UVFYZzM3cDdmNFdNWVlDMjlFSmFxV0NIUnpDMHowXzBnUEd0a0xXUkVxRU0tX3UzaVdlZTdFUzVJUkVZWjJVM1E?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUpaS1Y1VjhNakhkWHFJU2ZoVFNHUjNVZ08xSXlYT1NBVXR3a1NfdHpTSV9uNlJwZFJFbzVQYTcyaTVmRjMyaWVtbE9RcmstOV8wV2ZSdm5yX3lkT0VPeDJsR3M3T3A2MHZHbnZiUGx1eGxFa3hRUjc4UVFYZzM3cDdmNFdNWVlDMjlFSmFxV0NIUnpDMHowXzBnUEd0a0xXUkVxRU0tX3UzaV",
-   "source": "Express",
-   "date": "2026-11-27T11:30:25.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Die kuriose Klausel bei Hoffnungsträger Mikey Moore",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWmdoWnRnNzNPM09BVkZWYndVLThoZUR0LUJNbjlqNmxrZG9wOE9tdkVVUVJiRzdOR3E4MHhKZ1RPdVNHekVxYWtrN2Y5S2hTRGl2YUUtNzBtQmlyRHFuTEZ1OUJxUjJxem5JRngyRVU4aXlMcUFYQTRlblNPU2pzWW5tLXZYX2VnT1RJQkFuS05KdFR3SjZJOU5aR01ycExFbEZ1TGd3Q3FNdGtSdmRlLTVKVndzdU9XTEdwMGhhQmhVSkJqOWRLMGRSV3VqeTgxVnY0eGR1bkYwME5iWkItRi1lc1JGNk03QlRIeHVn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWmdoWnRnNzNPM09BVkZWYndVLThoZUR0LUJNbjlqNmxrZG9wOE9tdkVVUVJiRzdOR3E4MHhKZ1RPdVNHekVxYWtrN2Y5S2hTRGl2YUUtNzBtQmlyRHFuTEZ1OUJxUjJxem5JRngyRVU4aXlMcUFYQTRlblNPU2pzWW5tLXZYX2VnT1RJQkFuS05KdFR3SjZJOU5aR01ycExFbEZ1TGd3Q3FNdG",
-   "source": "WELT",
-   "date": "2026-11-27T06:17:35.000Z",
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
    "title": "Ist die Trainerdiskussion um René Wagner beim 1. FC Köln beendet?",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPamUyV294el9IZlotbV8yYXg4UWNmQ0Vrc3IySGdJb0VLUmVFak5lTDAtbWJ6MDFwRGNjZjBmZXlHclFNM25aVnkydlNoVXppSHgtb2MzVWxzU0hFRFFlempnTGx4Z090YlhtejBsX3JYMmZRcFhwWkR2cUc2eTFadkxOb1ZzX0hMODVfMEhHbnpqUnhsWlVaX0VoTHEya0RFdExEeVA0YnRmaDBZWnlzaFFZaXFxTWJROHFYQ29nTlBuUzlKSWZ5WGh6NkVBRDIxWWdn?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPamUyV294el9IZlotbV8yYXg4UWNmQ0Vrc3IySGdJb0VLUmVFak5lTDAtbWJ6MDFwRGNjZjBmZXlHclFNM25aVnkydlNoVXppSHgtb2MzVWxzU0hFRFFlempnTGx4Z090YlhtejBsX3JYMmZRcFhwWkR2cUc2eTFadkxOb1ZzX0hMODVfMEhHbnpqUnhsWlVaX0VoTHEya0RFdExEeVA0YnRmaD",
@@ -176,33 +137,74 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "„Tut mir leid“: FC-Profi verrät Aktion nach Kane-Verletzung",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjhUeHgzNk9iOWptZ2tqZG1HZExIOUtLQ0FGSkE1SnlzNUVtdUFLdnlJQ3gybDYzckZjQlc1NkdyWUdxeGhBVGJPSnM2M3JZODZDeVJ6MDlYQ195VXVnSkRUbFJPS2hHQ2JYYVlpM1YtS3hMNy1JUVhpN0RMSXhNcHpITjZydkFsbnlCVjZfejBianZzd3lTX3dMQjd6RkNXU2FLbWNZM2gxTmFndXZ2d2l5T3k?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjhUeHgzNk9iOWptZ2tqZG1HZExIOUtLQ0FGSkE1SnlzNUVtdUFLdnlJQ3gybDYzckZjQlc1NkdyWUdxeGhBVGJPSnM2M3JZODZDeVJ6MDlYQ195VXVnSkRUbFJPS2hHQ2JYYVlpM1YtS3hMNy1JUVhpN0RMSXhNcHpITjZydkFsbnlCVjZfejBianZzd3lTX3dMQjd6RkNXU2FLbWNZM2gxTm",
-   "source": "Express",
-   "date": "2026-11-26T17:50:08.000Z",
+   "title": "Rückenprobleme: Köln bangt um Torhüter und Kapitän Schwäbe",
+   "link": "https://www.kicker.de/rueckenprobleme-koeln-bangt-um-torhueter-und-kapitaen-schwaebe-1275308/artikel#omrss",
+   "summary": "Schlussmann Marvin Schwäbe ist beim 1. FC Köln eine verlässliche Konstante. Nun droht der 31-Jährige beim Heimspiel gegen die SV Elversberg auszufallen.",
+   "source": "kicker",
+   "date": "2026-11-26T12:52:46.000Z",
    "tags": [
     "Personal"
    ]
   },
   {
-   "title": "\"Tut mir enorm leid\": Nach Horror-Verletzung: Köln-Verteidiger wendet sich an Harry Kane",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZm9HdjlTT0FQQkl4Z1llWnZSUHdaQ0g2U3NPUmlLcHJrYXp1aTVlMUFLOG9OVUF2RXhiTW1Fc3FCVUFoR0l4Z3VucjF0QTdmOEdzVjVvWUxyems4YVh1WElIdWRyYlVvTmVfR2dCWlp1Q2FwNnlWRnU3ZGdOWnFiSE1Md09WcUdCSWRFazI3RDd3dlZZbHQ1Y19JRzQxelMxVGpFOG1DWndVRFVHcUY4cndqTzdpYnU0OENud0dybmZ1T1Q2TGsyQVRTVQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNZm9HdjlTT0FQQkl4Z1llWnZSUHdaQ0g2U3NPUmlLcHJrYXp1aTVlMUFLOG9OVUF2RXhiTW1Fc3FCVUFoR0l4Z3VucjF0QTdmOEdzVjVvWUxyems4YVh1WElIdWRyYlVvTmVfR2dCWlp1Q2FwNnlWRnU3ZGdOWnFiSE1Md09WcUdCSWRFazI3RDd3dlZZbHQ1Y19JRzQxelMxVGpFOG1DWndVRF",
-   "source": "n-tv.de",
-   "date": "2026-11-26T17:32:55.000Z",
+   "title": "Wucht und Risiko? Fleiß und Stabilität? Kölns Stürmer-Frage vor dem Elversberg-Spiel",
+   "link": "https://www.kicker.de/wucht-und-risiko-fleiss-und-stabilitaet-koelns-stuermer-frage-vor-dem-elversberg-spiel-1274807/artikel#omrss",
+   "summary": "In der Liga ist der 1. FC Köln seit fünf Spielen sieglos und erzielte nur drei Tore. Mit Ragnar Ache steht Trainer René Wagner eine verlässliche Alternative im Angriff zur Verfügung - doch die Rangordnung im Sturm ist längst nicht in Stein gemeißelt.",
+   "source": "kicker",
+   "date": "2026-11-25T13:05:47.000Z",
    "tags": [
-    "Personal"
+    "Gerücht",
+    "Verein"
    ]
   },
   {
-   "title": "Nach Kane-Verletzung: Kölns Schmied meldet sich zu Wort und entschuldigt sich",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaWN6QmI3aFlCRi1hdXlOMGQzT3ZST0tDSi1NQTlpRHh2V1NRRmtJWk92dDg1RGNSSE1IQWpBTUdWeEdCUWNZSGp2TDFnV2wxTVVzOVNmLXlyWDhFTVEyODlRNnZibFowbDljNG02dUxEOFp0RmNpV0JneEtUMEpZaHhXaXVjNmR3d0htYjZGM2lJOFpLZnBlaXdpUElOZkhvLXp2NVJYV0NPN1AwOTBxV3NmazlmTmUyTUM5N0s1RzJzb0x2LWw3RVdB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPaWN6QmI3aFlCRi1hdXlOMGQzT3ZST0tDSi1NQTlpRHh2V1NRRmtJWk92dDg1RGNSSE1IQWpBTUdWeEdCUWNZSGp2TDFnV2wxTVVzOVNmLXlyWDhFTVEyODlRNnZibFowbDljNG02dUxEOFp0RmNpV0JneEtUMEpZaHhXaXVjNmR3d0htYjZGM2lJOFpLZnBlaXdpUElOZkhvLXp2NVJYV0NPN1",
-   "source": "Sky.de",
-   "date": "2026-11-26T16:08:00.000Z",
+   "title": "1. FC Köln: Trainer Wagner trauert Sieg nach – „Froh über den Punkt, aber...“",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalpJUnBycVE5MGRfY19sMXluRlBwSlFKTWlLUW16ZG9SSXpRZFBEYUVwaDRPZy13NWVGRmlEeG83OXdFTjhwLTFmRkIwNWdXSmxjd2FBeEU4LWtIZmdBM1c5TDlaNTZNQzB1NGRWNDg3UXFWZ0NBNXpPdFc3RHZKMmppTVl2d25ycFd4QWFPbGs1Y09IN1dqWnZKMVhRZXBJTGw1aTdtWkpNckpOMkNCZk5rbl91eXh1b3BxM2ZuUFhfWHl2ZHZGbGR3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQalpJUnBycVE5MGRfY19sMXluRlBwSlFKTWlLUW16ZG9SSXpRZFBEYUVwaDRPZy13NWVGRmlEeG83OXdFTjhwLTFmRkIwNWdXSmxjd2FBeEU4LWtIZmdBM1c5TDlaNTZNQzB1NGRWNDg3UXFWZ0NBNXpPdFc3RHZKMmppTVl2d25ycFd4QWFPbGs1Y09IN1dqWnZKMVhRZXBJTGw1aTdtWkpNck",
+   "source": "Joyn",
+   "date": "2026-11-21T17:08:09.000Z",
    "tags": [
-    "Personal"
+    "Verein"
+   ]
+  },
+  {
+   "title": "Vincent Kompany: FC-Bayern-München-Trainer auf Bank gegen 1. FC Köln",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGJ6UGVPck9TNHlkc056bWtNaTJUcEdteTdCYnZCclNjNmVTQlJraDQ3NWNsTG5hb0pobG5VaU5PbElCX0hibkE0WDk2OWFNNHFlRFFubElxbDVhWTRjWDF6dE5OVFhic291R1NrRU5aMG4zX29DTExUeEcwOTBpYTNkemdMalo5cDBnY0ZLMlhuc1o0ZmNvcjNVcVpKZ2hCdnJ4TVBjbGo5WlVkXzVtdUlOSEhNNG1jTk03Y3ZDb21DTUpJSjl6eXRKbS1HLUwwQlVsRzA4cVVwZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGJ6UGVPck9TNHlkc056bWtNaTJUcEdteTdCYnZCclNjNmVTQlJraDQ3NWNsTG5hb0pobG5VaU5PbElCX0hibkE0WDk2OWFNNHFlRFFubElxbDVhWTRjWDF6dE5OVFhic291R1NrRU5aMG4zX29DTExUeEcwOTBpYTNkemdMalo5cDBnY0ZLMlhuc1o0ZmNvcjNVcVpKZ2hCdnJ4TVBjbGo5Wl",
+   "source": "FAZ",
+   "date": "2026-11-19T08:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "1. FC Köln beim FC Bayern: Trainer Wagner spürt keinen Druck vom FC",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3E3STlteHU5WGNnbGtCcmxKMmFzY09wYk5ERDBuVUZSZ0U5SmJJbTgzWXM4cXdmbE5ORjBCT05WOFNPOEYzQUs5TE1nclRuWUJ1MzJEQ1NVMzNXR19BNkhpWTBHX3c0eVEtVjRpZHA1MVdyZGpCT09hMjN3MnZoT25rSVFzR2gzekV0dXF0OC1MRHFSMjB6Ng?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3E3STlteHU5WGNnbGtCcmxKMmFzY09wYk5ERDBuVUZSZ0U5SmJJbTgzWXM4cXdmbE5ORjBCT05WOFNPOEYzQUs5TE1nclRuWUJ1MzJEQ1NVMzNXR19BNkhpWTBHX3c0eVEtVjRpZHA1MVdyZGpCT09hMjN3MnZoT25rSVFzR2gzekV0dXF0OC1MRHFSMjB6Ng?oc=5\" target=\"_blank\">1",
+   "source": "sportschau.de",
+   "date": "2026-11-19T08:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Trainer Vincent Kompany gegen Köln wieder auf der Bayern-Bank",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1dBTjdMOS12UkNJWjhxeHpxWUJDVlduamZobHZUWS0zcVp2eUV3bndyNHhvU0c2cWV1dVQ2ZzZYTWFDVENUR3k4NXloS3RBYXNGbU9YODZ2aEMxVVJzQzNET0lBajlmSmxZZVQydmRGd0xYWFNjdDRrbzNZZ0FwamRoVEk1ajZ2cDhNWXRRc004TnhwMHZBbThKODVSVmFwTklra0pPRzR5WWsxRy16STk3cjltTDlBbGVXSVotdi1yOE5oR1Ew?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1dBTjdMOS12UkNJWjhxeHpxWUJDVlduamZobHZUWS0zcVp2eUV3bndyNHhvU0c2cWV1dVQ2ZzZYTWFDVENUR3k4NXloS3RBYXNGbU9YODZ2aEMxVVJzQzNET0lBajlmSmxZZVQydmRGd0xYWFNjdDRrbzNZZ0FwamRoVEk1ajZ2cDhNWXRRc004TnhwMHZBbThKODVSVmFwTklra0pPRzR5WW",
+   "source": "RND.de",
+   "date": "2026-11-18T19:06:47.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "1. FC Köln: Dino Toppmöller im Nacken: René Wagner reagiert auf Trainer-Diskussion",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkVTbUJVZ09qdkc4a1kzR2diWHlIU1VVNjNDbVNIa0N2WnhuclpEZjlMWTJmaVk2ZmJBekpfNE92eTZ6ODZpWG5vTUt4N3l4d3pVd2UzSVZDWWdxa2ZSMHhlM3kyOUh3SVpNQUY1WnhPWmZqVWdzTzQtemFZSGRyUXB4UXEwV0UwNnZoNjZNN0xJZ1YyY3NrNFB4MXRwM2w0elVYREVpWEt4RDR4akRPbnRJSnlxNUc2MDFwdWVsN0VTXzc4V0dVQnFWS0F1NGxac093NzgzdmU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkVTbUJVZ09qdkc4a1kzR2diWHlIU1VVNjNDbVNIa0N2WnhuclpEZjlMWTJmaVk2ZmJBekpfNE92eTZ6ODZpWG5vTUt4N3l4d3pVd2UzSVZDWWdxa2ZSMHhlM3kyOUh3SVpNQUY1WnhPWmZqVWdzTzQtemFZSGRyUXB4UXEwV0UwNnZoNjZNN0xJZ1YyY3NrNFB4MXRwM2w0elVYREVpWEt4RD",
+   "source": "BILD",
+   "date": "2026-11-18T13:39:28.000Z",
+   "tags": [
+    "Verein"
    ]
   }
  ]
