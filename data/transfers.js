@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-01T02:05:16.843Z",
+ "updated": "2026-12-01T04:17:39.942Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,18 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Freiburg erwägt Matanović-Transfer über 50 Millionen Euro",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekg3SDkzR2kzUGhlRXdZWlZ5dkFUUjV3WnF2NUhGZFI5Q0h2aHE0WjJSbjJzX05EcWhSTC0tbklOV1kwSGstLXBYXzFBdVE3dTUtTUV4dTBQdi1jek1BZWdCMlRCZ2pvaUpYcTNkWjZQSERyRVcwcExmY2kzRzFCdzRwMmREdzNhRnhDNHk0ZzFfWG52TjBBejJOamxXVUNMQ1pkN0YzWDdpMWI5cEY5SjVSNW5qN0U?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOekg3SDkzR2kzUGhlRXdZWlZ5dkFUUjV3WnF2NUhGZFI5Q0h2aHE0WjJSbjJzX05EcWhSTC0tbklOV1kwSGstLXBYXzFBdVE3dTUtTUV4dTBQdi1jek1BZWdCMlRCZ2pvaUpYcTNkWjZQSERyRVcwcExmY2kzRzFCdzRwMmREdzNhRnhDNHk0ZzFfWG52TjBBejJOamxXVUNMQ1pkN0YzWDdpMW",
+   "source": "KarloBag.eu",
+   "date": "2026-12-01T01:13:47.000Z",
+   "fee": 50,
+   "clubs": [],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "BVB an Monza-Knipser dran! Füllkrug-Wechsel | Transfer Update XXL",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQW53SFhKSlNDLS1Ua2IxRlMza05tMmtVbnlkNXppLW1ReDJVNGpvdEVnM1Vic3laTVlvcGZaSU44RE5MemxZU2xJVEFBa0lFRUdhWGxrcE1LWkVlWWM1blpUUGlGQzdMM2lfd2NOUm9ESC1rZXEyLVV1NzI3XzdIZnh5R3FNazRKbmc4dHBTTm4wRjh2cmpYTENxOVdVV28xOEpRbkJQcmdMblVMejNCeFdQN0g4cG8?oc=5",
@@ -165,20 +177,6 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "Leverkusen",
     "Bayer 04"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Vier Millionen Gehalt: Leverkusen einigt sich mit Maza auf neuen Vertrag",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObzFzbnJzbjdGbldZdmtBWHAzVVc1VEZFdldjMEQ0ZGdmeG16UHF0Um1XazNiVi11dmVxc2RIYVlyVHJTdERRbUdxQU5Hd21PeVNIWlVqRFZYYV9ZT2ptOE5DT3RFN0Vodk5iQWgza0JKN085T0FVZFo2NENSc0lDYkpZcUhnbjFKYWNsLXk1T2paWndManZUY0lOcHE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxObzFzbnJzbjdGbldZdmtBWHAzVVc1VEZFdldjMEQ0ZGdmeG16UHF0Um1XazNiVi11dmVxc2RIYVlyVHJTdERRbUdxQU5Hd21PeVNIWlVqRFZYYV9ZT2ptOE5DT3RFN0Vodk5iQWgza0JKN085T0FVZFo2NENSc0lDYkpZcUhnbjFKYWNsLXk1T2paWndManZUY0lOcHE?oc=5\" target=\"_bla",
-   "source": "Fussball Europa",
-   "date": "2026-11-30T14:40:43.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen"
    ],
    "tags": [
     "Vertrag"
@@ -329,20 +327,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Atlético: Ademola Lookman vor 40-Millionen-Wechsel?",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNV9lTjU0WTVjOTd5N0JUZ3hkRU1VRkRLaVpFQ0ZtM2dVZVpnQlNQZG1rX2tUVHZ1aGxLWkJYTExEb2k2NjRmZTdfemMwT1lwR3dBeE0wXzF4T0NRYktOU3VOel9WY3NYRkUteUFycktnTFNQRUd4VDd4T3FYaW9Oa01ONUM3c3NRT1JzblhUUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQNV9lTjU0WTVjOTd5N0JUZ3hkRU1VRkRLaVpFQ0ZtM2dVZVpnQlNQZG1rX2tUVHZ1aGxLWkJYTExEb2k2NjRmZTdfemMwT1lwR3dBeE0wXzF4T0NRYktOU3VOel9WY3NYRkUteUFycktnTFNQRUd4VDd4T3FYaW9Oa01ONUM3c3NRT1JzblhUUQ?oc=5\" target=\"_blank\">Atlético: Ade",
-   "source": "Fussball Transfers",
-   "date": "2026-11-29T10:55:10.000Z",
-   "fee": null,
-   "clubs": [
-    "Atlético"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Fußball-Transfergerüchte heute: Olise-Tür für Real nun geöffnet? Zieht Barça per Klausel einen BVB-Star an Land?",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RcW5ab1lWZDQ5WXVYSkpxSURjekRoS3lTdUU4bDl1WTR0c3lUQktiYzhtQkQ4bmpsUnAwT0lHTGFPZWt2bHZjVFJvSWxLQWtxdUg4aVdDeXZ6ZVJvSEVORFZMWDg1RFBvY21fQ3YzTVY?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1RcW5ab1lWZDQ5WXVYSkpxSURjekRoS3lTdUU4bDl1WTR0c3lUQktiYzhtQkQ4bmpsUnAwT0lHTGFPZWt2bHZjVFJvSWxLQWtxdUg4aVdDeXZ6ZVJvSEVORFZMWDg1RFBvY21fQ3YzTVY?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Olise-Tür für Real nun g",
@@ -382,6 +366,18 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "BVB"
    ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "90 Millionen: Williams vermeidet Transfer-Dementi",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVRIUzhoUmQ0RmYya2JkbFVHOUhLaUlrQ2FtLXZCWkhlLUZuTFdORGdoZV8wSnUxaWtRV18xU2liUkJNRkpKMnJxNUdWRVlZZXdnUFpxeEFBVDZiOWwwdnVBSkNHdkVNa0tLMjhHSjRub2FnTWlzdWNyRFlaZ0tIckpxT3dyckd5N1pJeWxZbGw4Z2JHOThtRm1xZm9NakE2QUhmdzd3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxORVRIUzhoUmQ0RmYya2JkbFVHOUhLaUlrQ2FtLXZCWkhlLUZuTFdORGdoZV8wSnUxaWtRV18xU2liUkJNRkpKMnJxNUdWRVlZZXdnUFpxeEFBVDZiOWwwdnVBSkNHdkVNa0tLMjhHSjRub2FnTWlzdWNyRFlaZ0tIckpxT3dyckd5N1pJeWxZbGw4Z2JHOThtRm1xZm9NakE2QUhmdzd3?oc=5\"",
+   "source": "Fussball Transfers",
+   "date": "2026-11-28T20:33:06.000Z",
+   "fee": 90,
+   "clubs": [],
    "tags": [
     "Transfer"
    ]
