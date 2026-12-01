@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-01T12:29:20.603Z",
+ "updated": "2026-12-01T16:16:01.329Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,50 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "FC Bayern | Gehalt und Laufzeit: Überraschende Details zum gescheiterten Transfer-Deal enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYWZZZnJfSU9XMWVxdTBrbTBjUzh5d05JdWE2VENkbFBPMzFFejF3UmZSWlF0ZlAzdEZJSTN6MEZmNjZ5Z0lfcWplRGFWV1c0WWVGWGh3RUw3Zno4YXVtdEMxMlc0LWc5SnY1SU1ZYWwwSGMxUFJkLXNOLXVwcWd6Xzh6VWZjS1ltVU81V0o3WklQa0VsQVlJc1JBTTBTZ3hSTkFoOEF5MmQ3YTZ5RjJBM2pkcHpnb0lFUDE1VFBGX2FUeERfZlpTbjF1WEZVUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNYWZZZnJfSU9XMWVxdTBrbTBjUzh5d05JdWE2VENkbFBPMzFFejF3UmZSWlF0ZlAzdEZJSTN6MEZmNjZ5Z0lfcWplRGFWV1c0WWVGWGh3RUw3Zno4YXVtdEMxMlc0LWc5SnY1SU1ZYWwwSGMxUFJkLXNOLXVwcWd6Xzh6VWZjS1ltVU81V0o3WklQa0VsQVlJc1JBTTBTZ3hSTkFoOEF5MmQ3YT",
+   "source": "sport.de",
+   "date": "2026-12-01T15:46:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Bayern-Angebot für Liverpool-Juwel Rio Ngumoha enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFFPZU5DS3lfOGlzZmo0dkY2b3pWNXdsOVJpLWVXMTVmMTRuTXBkWkhCMDE1X1N3OTBXS1RyanQ1T3gzb1NiZXVZM0ZvSEZwUDRUTzF6S1gwVTlIc2dyWnFOZlk1dUh0Rld0VWFNOXdCNFJ5QTRTdUpFN3ZtbV9nUG9yN1VLRkZYNmtPODNkUkNTcmc2UzVPSmhqNjNTWkdMOC1yU0VFMm0yY3MxVGRn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFFPZU5DS3lfOGlzZmo0dkY2b3pWNXdsOVJpLWVXMTVmMTRuTXBkWkhCMDE1X1N3OTBXS1RyanQ1T3gzb1NiZXVZM0ZvSEZwUDRUTzF6S1gwVTlIc2dyWnFOZlk1dUh0Rld0VWFNOXdCNFJ5QTRTdUpFN3ZtbV9nUG9yN1VLRkZYNmtPODNkUkNTcmc2UzVPSmhqNjNTWkdMOC1yU0VFMm0yY3",
+   "source": "Sky.de",
+   "date": "2026-12-01T14:14:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "BVB, News: Barcelona kontaktierte wohl Berater von Nico Schlotterbeck wegen Transfer",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVRKQ1M1MWJDUXN2SmlGNnRVXzNoT3R2TjBJNHRLRXpJSWpEN1k1NjFLTHNqRTQ0SEF1dTB4LWEzWlJJU2c3Z0x2d2VVZllSd0xRY085N3VFX0xRbHQwejlGdk1UU1JzQkJwMW4yV1pxQlNrM3cxam90Mzdvbk1vWi1jSXduS2NyZkpwRXk5aGhMMXZpX0k5Ylpib2VMeXVQVFZ2Q2Y0a2ZQRWNZOGdCbmF5UGxOSGxNdUFYT0pUVUE2b2FOSU9jd2NEWDBHdTFxQjQ3ZVhHUVVTNEF1OTJN?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVRKQ1M1MWJDUXN2SmlGNnRVXzNoT3R2TjBJNHRLRXpJSWpEN1k1NjFLTHNqRTQ0SEF1dTB4LWEzWlJJU2c3Z0x2d2VVZllSd0xRY085N3VFX0xRbHQwejlGdk1UU1JzQkJwMW4yV1pxQlNrM3cxam90Mzdvbk1vWi1jSXduS2NyZkpwRXk5aGhMMXZpX0k5Ylpib2VMeXVQVFZ2Q2Y0a2ZQRW",
+   "source": "SPOX.com",
+   "date": "2026-12-01T13:02:05.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "FC Bayern plant nach Ausfällen neu – wie sieht der Transferwinter aus?",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUZveUw3VWhFQkhoZTdOd29DYzU2b1JiQTNzX0huSktKcUV0MjhPWFdpbVBqNE9vT29rWmRWNFZqckx2SFhjOVZCWklWRUxobXJwLUw4bG85eDJMaml1WlU1R0toMVlmQTdKSE5UQWZmRGlXdlI2WWkwWnB4dWNSemdHU211Xy1qaEI4ZGJ1VHpwV3BBU1p2bGVWVVNSaFU3bHR2UHpwMk1OVTlvSjFGeXBob3UwXzZJWTJHRmdaZDd1T3BKZUV2cG8zN2gxN0ZBaDFWSXdXZ3BQSDRTSkUwc0tQbE5YYk1GVDdhMA?oc=5",
@@ -114,24 +158,10 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Reggiani-Transfer innerhalb der Bundesliga? | Klare Bayern-Tendenz bei Zaragoza",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZnZFNjJOUVdZMkJWaW81RDRBVHBlYzc2T2RabjkzRThrQmdXQjdLbTV2ZzhucEJyNEJVaXVVWTQxNDZoSlMzTi1QNEphcGtONmFjaWNFZWotcy1ibEpRLXRyNm0waFJzeE12ZWVIZ242SW9sRFhEN1YzWm9WQk9KWjZKYXVKUVBTTGo4bklIdktod2x4SHdadFdLdndGQ1o2RGhibXRqWnhnczlfbzZXVGpZOXVoY3ZSSG9PYllqNjhyRnd2a094TDJTQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPZnZFNjJOUVdZMkJWaW81RDRBVHBlYzc2T2RabjkzRThrQmdXQjdLbTV2ZzhucEJyNEJVaXVVWTQxNDZoSlMzTi1QNEphcGtONmFjaWNFZWotcy1ibEpRLXRyNm0waFJzeE12ZWVIZ242SW9sRFhEN1YzWm9WQk9KWjZKYXVKUVBTTGo4bklIdktod2x4SHdadFdLdndGQ1o2RGhibXRqWnhncz",
-   "source": "Fussball Transfers",
-   "date": "2026-12-01T09:28:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Fußball - Krösche-Abgang in Frankfurt perfekt - Neustart in Mailand - Sport - SZ.de",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbUdiVlZzd1Y0QVlzOFlwbzdETFV6eGRNLXRpZ2p2N3J1RXB4ZjRZNWNCNV8tbUJOSUVWbW4tME9zbldXbV9ORmF1VnN4UkFpNGJMdExtRzZuRDZlMjZOQzZkMElBM0tfdDU2TEZTZm16WnFGTkoxYXpRRzhhdGJ4YUh2ZFRQNk9IWEhyOEx0MTFPa2h1VlNOUU8wcV9HN0FKR2YtVW82bmlwWU4xdGdPOHliVmFKTHJGdUxzd0lMMHljN1VLSW51OG95WUVWT2gwSy1pd2lnNjVZNnJaZ1g0RkV3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbUdiVlZzd1Y0QVlzOFlwbzdETFV6eGRNLXRpZ2p2N3J1RXB4ZjRZNWNCNV8tbUJOSUVWbW4tME9zbldXbV9ORmF1VnN4UkFpNGJMdExtRzZuRDZlMjZOQzZkMElBM0tfdDU2TEZTZm16WnFGTkoxYXpRRzhhdGJ4YUh2ZFRQNk9IWEhyOEx0MTFPa2h1VlNOUU8wcV9HN0FKR2YtVW82bmlwWU",
-   "source": "SZ.de",
+   "title": "Fußball: Krösche-Abgang in Frankfurt perfekt - Neustart in Mailand",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkFwNHJTN0xyVFFIVVhzWkdkYXFydHhuSGdJLW1tc1ZIZGRhb0w2OXItZTNKemlQWTFhSEM2MlFXLUZrS1MtbmdxdnlZaEc0ZUtTeVExNFEzQjZFcFkzazFVYWtVTkltUTlRVWpTdDNPNDMwR19aOE5HOWhKZXBHWmtnNWxteXZnUUJ4bFhuamtDY0FlalNZMWNxRVlNbzVrcklTM0tBXzVMTjZxNlgxNzkwWGFmRTVXM0c2VTRaX0dhdTRGVHRST2ExcS0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkFwNHJTN0xyVFFIVVhzWkdkYXFydHhuSGdJLW1tc1ZIZGRhb0w2OXItZTNKemlQWTFhSEM2MlFXLUZrS1MtbmdxdnlZaEc0ZUtTeVExNFEzQjZFcFkzazFVYWtVTkltUTlRVWpTdDNPNDMwR19aOE5HOWhKZXBHWmtnNWxteXZnUUJ4bFhuamtDY0FlalNZMWNxRVlNbzVrcklTM0tBXzVMTj",
+   "source": "STERN.de",
    "date": "2026-12-01T09:10:20.000Z",
    "fee": null,
    "clubs": [
@@ -142,15 +172,29 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Markus Krösche wechselt zur AC Mailand: Eintracht Frankfurt bestätigt Abschied",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ0RRMmdrSk54M2I4RXp1NVFpN0dpTUJxeVptcER5Q2U3MUp5NmxRdmlDZjlNWmQ4dUpuc1pPSWtqUnBGckJLbGE3LTFsLVhFYkJfVXBNS0VHYW1za3ZZZkhhVXo0TlVfUXFudVVKbzlSYk9Bb1BvZnJOSHFIb1ZCMm5WaXBzTGtPSnplc3pLV2xuS09hVUhaQUZLSy16SHA3Mmt2djhuQjRWMThWcTA2NzJINXBNbUw3MklfQm1nbldPYlpzXzdtVlJ3a0o?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ0RRMmdrSk54M2I4RXp1NVFpN0dpTUJxeVptcER5Q2U3MUp5NmxRdmlDZjlNWmQ4dUpuc1pPSWtqUnBGckJLbGE3LTFsLVhFYkJfVXBNS0VHYW1za3ZZZkhhVXo0TlVfUXFudVVKbzlSYk9Bb1BvZnJOSHFIb1ZCMm5WaXBzTGtPSnplc3pLV2xuS09hVUhaQUZLSy16SHA3Mmt2djhuQjRWMT",
-   "source": "Sky.de",
-   "date": "2026-12-01T08:30:00.000Z",
+   "title": "Eintracht Frankfurt: Perfekt! Krösche neuer Milan-Boss",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjN0bU44ZmhvdDd4YkV4V1N4TWR0dXFzUTNLaTRZNVByeU5rR1VIaUd2WlZJbXd3akFndG45VTRWNWZDLW5HRXlJSDNubmFOWC1JcEpsMndBTE9HRXFGalk3YWNnMlJHbVM0eEJYVnU4a08yenlla1R4M1V2cTVmaUJzV0pIdE43RjBtSEd3WTc4bGxhMEotVnFYZDBoT01pOEUtVXk2cmlhbklGeG1jUThuRQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjN0bU44ZmhvdDd4YkV4V1N4TWR0dXFzUTNLaTRZNVByeU5rR1VIaUd2WlZJbXd3akFndG45VTRWNWZDLW5HRXlJSDNubmFOWC1JcEpsMndBTE9HRXFGalk3YWNnMlJHbVM0eEJYVnU4a08yenlla1R4M1V2cTVmaUJzV0pIdE43RjBtSEd3WTc4bGxhMEotVnFYZDBoT01pOEUtVXk2cmlhbk",
+   "source": "BILD",
+   "date": "2026-12-01T08:37:38.000Z",
    "fee": null,
    "clubs": [
     "Eintracht Frankfurt",
     "Frankfurt",
+    "Milan"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Ex-Eintracht Boss Krösche wechselt zum AC Mailand – ein Detail bleibt offen",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2E1LUZQRnF0TmlhU2ZhYVRYc3N5R1lDdW9tSGEzQmFMWWRkNVJJTHE5S01TdDF1Mm9SMVp3WE82ZnJlem9Oay1SS0N3aHpNcGhxQ213bk1LNENSV2dNNWxYc3JUQnNGR1lCUVp2V0tZcDA3UDNRaUxxOXlxNEhYdGpkZEtuaEg3RlVBTUxNVEFjWEY4akFiSWJRT1JhbjBQZHhRY2FCcWtYVm9ZNWhiUDg4SE43VGpwXzZ3VUpR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2E1LUZQRnF0TmlhU2ZhYVRYc3N5R1lDdW9tSGEzQmFMWWRkNVJJTHE5S01TdDF1Mm9SMVp3WE82ZnJlem9Oay1SS0N3aHpNcGhxQ213bk1LNENSV2dNNWxYc3JUQnNGR1lCUVp2V0tZcDA3UDNRaUxxOXlxNEhYdGpkZEtuaEg3RlVBTUxNVEFjWEY4akFiSWJRT1JhbjBQZHhRY2FCcWtYVm",
+   "source": "Soester Anzeiger",
+   "date": "2026-12-01T08:32:00.000Z",
+   "fee": null,
+   "clubs": [
     "AC Mailand"
    ],
    "tags": [
@@ -187,36 +231,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Offiziell: Milan holt Krösche – die Eintracht kassiert Millionen",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSkR5NDJFWktfU1YzbmZ3N3BUckhEb3F1ejA0dHZENVlTSUxTYTY5bHVpWTZWd3YyUVkyWkVzUF82WHBHLUljaGJSemp2RjZ3Y3pVeVIwSkllc2k0di03WWZNN2tVMGJOWTRpdWRoZWNNODdEOTBLMEtMY3MyUmpYdk5ieFJRV0lRYml6SnRNQWJZb3I1eTh0RUVRaENFNE1fTkRPM25DaE9TQnliVEZBVUFFbWNlVnY3Zllhb0xsc0l2MzlYcnFFVg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSkR5NDJFWktfU1YzbmZ3N3BUckhEb3F1ejA0dHZENVlTSUxTYTY5bHVpWTZWd3YyUVkyWkVzUF82WHBHLUljaGJSemp2RjZ3Y3pVeVIwSkllc2k0di03WWZNN2tVMGJOWTRpdWRoZWNNODdEOTBLMEtMY3MyUmpYdk5ieFJRV0lRYml6SnRNQWJZb3I1eTh0RUVRaENFNE1fTkRPM25DaE9TQn",
-   "source": "n-tv.de",
-   "date": "2026-12-01T08:14:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Milan"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Krösche zur AC Mailand: Eintracht Frankfurt löst Vertrag auf für Millionen-Ablöse",
-   "link": "https://www.transfermarkt.de/krosche-wechsel-zu-milan-bestatigt-vertrag-in-frankfurt-aufgelost-ablose-in-millionenhohe/view/news/491532",
-   "summary": "Der Wechsel von Markus Kr&ouml;sche zur AC Mailand ist endg&uuml;ltig besiegelt. Dies teilten Eintracht Frankfurt und die Rossoneri am Dienstag mit. &bdquo;Eintracht Frankfurt und der italienische...",
-   "source": "Transfermarkt",
-   "date": "2026-12-01T08:08:21.000Z",
-   "fee": null,
-   "clubs": [
-    "Eintracht Frankfurt",
-    "Frankfurt",
-    "AC Mailand"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
    "title": "Transfer-Knall? Superstar des FC Bayern winkt Rekord-Gehalt",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE1EbmFiYlVpR0dYOGZxT2FOMkFoNVp6S0Z5bFVBSHJhdFVKaEVZMG1XRWMxb2J3eGxFOHF2cHlad3JkR1NuUmwxaTFZOUw5VllOZUtIX1JtSlJtU0hOcFdkSmtkQkxKNFRWT1NGOGlBXzhyYjNxTTBTRFhGYlFuRXN2R3RzamNnQUJQc3l3UDFJRktXaVkyVTNMY1k?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE1EbmFiYlVpR0dYOGZxT2FOMkFoNVp6S0Z5bFVBSHJhdFVKaEVZMG1XRWMxb2J3eGxFOHF2cHlad3JkR1NuUmwxaTFZOUw5VllOZUtIX1JtSlJtU0hOcFdkSmtkQkxKNFRWT1NGOGlBXzhyYjNxTTBTRFhGYlFuRXN2R3RzamNnQUJQc3l3UDFJRktXaVkyVTNMY1k?oc=5\" target=\"_bla",
@@ -231,33 +245,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "BVB: Arsenal erwägt Abbruch der Nwaneri-Leihe im Winter",
-   "link": "https://www.transfermarkt.de/nwaneri-vor-vorzeitigem-bvb-abschied-arsenal-pruft-mogliche-ruckkehr-im-januar/view/news/491527",
-   "summary": "Die Leihe von Ethan Nwaneri an Borussia Dortmund k&ouml;nnte vorzeitig enden. Wie &bdquo;Sky&ldquo; berichtet, ist der FC Arsenal mit der bisherigen Entwicklung seines 19 Jahre alten...",
+   "title": "Bayern wieder offen für Wintertransfers – Auch Wolfsburg an Talent Binder interessiert",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTGp3T2xqbTZMdG1yRDdnT1N4Y2FKWGVYTVN1QU93eGFhdUFSTDhqWG85YUJzNWR0eUJPOXN0eS1FaF9WNGkyZzU0Tm1vSGI3MVNueDNRc0dxM1Nhdy1FZjNSVjZzWEw5RjVWM0RaOFEwNzBMVkdwSk1mZXdkaW9heUJZQVZhLVZoR1pCdkl4aVZlTHY3SnJod0RwUGhfXzZidFdNV0pnS1h5NFZiYlQzNURLTWFQYWtBZS1FajRIMWFOXzJWOVFpY1hn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNTGp3T2xqbTZMdG1yRDdnT1N4Y2FKWGVYTVN1QU93eGFhdUFSTDhqWG85YUJzNWR0eUJPOXN0eS1FaF9WNGkyZzU0Tm1vSGI3MVNueDNRc0dxM1Nhdy1FZjNSVjZzWEw5RjVWM0RaOFEwNzBMVkdwSk1mZXdkaW9heUJZQVZhLVZoR1pCdkl4aVZlTHY3SnJod0RwUGhfXzZidFdNV0pnS1h5NF",
    "source": "Transfermarkt",
-   "date": "2026-12-01T06:22:46.000Z",
+   "date": "2026-12-01T05:39:00.000Z",
    "fee": null,
    "clubs": [
-    "Dortmund",
-    "BVB",
-    "Arsenal"
+    "Bayern"
    ],
    "tags": [
-    "Leihe"
-   ]
-  },
-  {
-   "title": "BVB an Monza-Knipser dran! Füllkrug-Wechsel | Transfer Update XXL",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQW53SFhKSlNDLS1Ua2IxRlMza05tMmtVbnlkNXppLW1ReDJVNGpvdEVnM1Vic3laTVlvcGZaSU44RE5MemxZU2xJVEFBa0lFRUdhWGxrcE1LWkVlWWM1blpUUGlGQzdMM2lfd2NOUm9ESC1rZXEyLVV1NzI3XzdIZnh5R3FNazRKbmc4dHBTTm4wRjh2cmpYTENxOVdVV28xOEpRbkJQcmdMblVMejNCeFdQN0g4cG8?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQQW53SFhKSlNDLS1Ua2IxRlMza05tMmtVbnlkNXppLW1ReDJVNGpvdEVnM1Vic3laTVlvcGZaSU44RE5MemxZU2xJVEFBa0lFRUdhWGxrcE1LWkVlWWM1blpUUGlGQzdMM2lfd2NOUm9ESC1rZXEyLVV1NzI3XzdIZnh5R3FNazRKbmc4dHBTTm4wRjh2cmpYTENxOVdVV28xOEpRbkJQcmdMbl",
-   "source": "Sky.de",
-   "date": "2026-11-30T20:10:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
+    "Gerücht"
    ]
   },
   {
@@ -301,18 +299,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "50 Millionen? Freiburg-Star Matanovic weckt großes Interesse",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2p1SFNwQ0RIYmI4bGtYdDVLRk9NdjUzNFUxRUN6YWJ6QVRvcVhobDZuTGxwQURULUxNa2ZNbFVKSnplcmpHc0NTZl9Yc0k1YjloN1g3Q2V1YVZQejZEd1l4OFgwaU9LS09LbDdJRGJuaDNTYktHcEY5cEdHNzJ4c0V3OUdVcVJwTGlmbHZNdmZYT1pRVmpXY083SjBodGFQYlAzeFE2VmUzZmlwY0RuVC0zTQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2p1SFNwQ0RIYmI4bGtYdDVLRk9NdjUzNFUxRUN6YWJ6QVRvcVhobDZuTGxwQURULUxNa2ZNbFVKSnplcmpHc0NTZl9Yc0k1YjloN1g3Q2V1YVZQejZEd1l4OFgwaU9LS09LbDdJRGJuaDNTYktHcEY5cEdHNzJ4c0V3OUdVcVJwTGlmbHZNdmZYT1pRVmpXY083SjBodGFQYlAzeFE2VmUzZm",
-   "source": "Sky.de",
-   "date": "2026-11-30T17:40:00.000Z",
-   "fee": 50,
-   "clubs": [],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -383,6 +369,20 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Liverpool trifft erste Entscheidung zum Musiala-Transfer",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTG4tVldfOC1QYU1yTkhmWTUzWl90LUNDU3FqM3cxXy14aTItbEFfZlo5ek1ISmY1QzJhNHFJMkE5SEFRY3EzZzBQdjU1aGJSTGtvTkRlWE5VVnZGbXE3b3lrTmN4T3JIcmJYczExXzJDek1TWVhDS2d4SEVkb19pMXJzdlJ4ekJVUEdMQ0haZUc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOTG4tVldfOC1QYU1yTkhmWTUzWl90LUNDU3FqM3cxXy14aTItbEFfZlo5ek1ISmY1QzJhNHFJMkE5SEFRY3EzZzBQdjU1aGJSTGtvTkRlWE5VVnZGbXE3b3lrTmN4T3JIcmJYczExXzJDek1TWVhDS2d4SEVkb19pMXJzdlJ4ekJVUEdMQ0haZUc?oc=5\" target=\"_blank\">Liverpool tr",
+   "source": "fussballdaten.de",
+   "date": "2026-11-30T10:52:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
    ],
    "tags": [
     "Transfer"

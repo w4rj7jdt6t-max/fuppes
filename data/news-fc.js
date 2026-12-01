@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-01T12:29:19.217Z",
+ "updated": "2026-12-01T16:15:47.087Z",
  "items": [
   {
    "title": "Geheim-Klausel bei Köln-Star Bülter! Bleibt er noch länger am Rhein?",
@@ -128,16 +128,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Spieler loben FC-Trainer: Was Wagner viel lieber hören würde",
-   "link": "https://geissblog.koeln/2026/11/spieler-loben-fc-trainer-was-wagner-viel-lieber-hoeren-wuerde/",
-   "summary": "René Wagner bekommt nach dem Erfolg gegen die SV Elversberg Zuspruch von seinen Spielern. Wächst beim 1. FC Köln endlich etwas zusammen? Monatelang stand er... Der Beitrag Spieler loben FC-Trainer: Was Wagner viel lieber hören würde erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-11-30T08:30:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "Gala des 1. FC Köln: Borna Sosa: „Wir sind stolz auf das Trainerteam“",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5\" target=\"_blank\">Gala des 1. FC Köln:",
@@ -154,6 +144,17 @@ window.FUPPES_DATA["news-fc"] = {
    "source": "kicker",
    "date": "2026-11-27T13:00:53.000Z",
    "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Ist die Trainerdiskussion um René Wagner beim 1. FC Köln beendet?",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPamUyV294el9IZlotbV8yYXg4UWNmQ0Vrc3IySGdJb0VLUmVFak5lTDAtbWJ6MDFwRGNjZjBmZXlHclFNM25aVnkydlNoVXppSHgtb2MzVWxzU0hFRFFlempnTGx4Z090YlhtejBsX3JYMmZRcFhwWkR2cUc2eTFadkxOb1ZzX0hMODVfMEhHbnpqUnhsWlVaX0VoTHEya0RFdExEeVA0YnRmaDBZWnlzaFFZaXFxTWJROHFYQ29nTlBuUzlKSWZ5WGh6NkVBRDIxWWdn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPamUyV294el9IZlotbV8yYXg4UWNmQ0Vrc3IySGdJb0VLUmVFak5lTDAtbWJ6MDFwRGNjZjBmZXlHclFNM25aVnkydlNoVXppSHgtb2MzVWxzU0hFRFFlempnTGx4Z090YlhtejBsX3JYMmZRcFhwWkR2cUc2eTFadkxOb1ZzX0hMODVfMEhHbnpqUnhsWlVaX0VoTHEya0RFdExEeVA0YnRmaD",
+   "source": "tagesschau.de",
+   "date": "2026-11-26T21:51:40.000Z",
+   "tags": [
+    "Gerücht",
     "Verein"
    ]
   },

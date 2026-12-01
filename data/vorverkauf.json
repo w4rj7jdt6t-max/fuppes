@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:29:18.577Z",
+ "updated": "2026-12-01T16:15:46.412Z",
  "source": "1. FC Köln · Vorverkaufsstarts (calovo)",
  "subscribe": "webcal://i.cal.to/ical/218/fckoeln/1-fc-koeln-vorverkaufsstarts/12345.12345-54321.ics",
  "shop": "https://www.ticket-onlineshop.com/ols/fckoeln/",
@@ -265,6 +265,51 @@
     {
      "group": "U25",
      "start": "2026-12-07T15:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "6b0ee02475b2b@218.calovo",
+   "start": "2026-12-10T09:00:00.000Z",
+   "match": "SC Paderborn 07 - 1. FC Köln",
+   "competition": "1. Bundesliga",
+   "round": "17. Spieltag",
+   "phase": "Mitgliederverkauf",
+   "limit": "Die Begegnung ist auf eine Karte pro Mitglied begrenzt.",
+   "note": null,
+   "location": "Home-Deluxe-Arena",
+   "extraPhases": []
+  },
+  {
+   "id": "6b0ee0a2b5735@218.calovo",
+   "start": "2026-12-17T09:00:00.000Z",
+   "match": "TSG Hoffenheim - 1. FC Köln",
+   "competition": "1. Bundesliga",
+   "round": "18. Spieltag",
+   "phase": "Mitgliederverkauf",
+   "limit": "Die Begegnung ist auf eine Karte pro Mitglied begrenzt.",
+   "note": null,
+   "location": "SNP Arena",
+   "extraPhases": []
+  },
+  {
+   "id": "6b0ee188c52db@218.calovo",
+   "start": "2026-12-22T09:00:00.000Z",
+   "match": "1. FC Köln - VfB Stuttgart",
+   "competition": "1. Bundesliga",
+   "round": "19. Spieltag",
+   "phase": "Mitgliederverkauf",
+   "limit": "Die Begegnung ist auf zwei Karten pro Mitglied begrenzt.",
+   "note": "Der Vorverkauf 20+ beginnt am Freitag, 18. Dezember 2026, um 10 Uhr. Für U25 startet der Vorverkauf am Montag, 21. Dezember, 16 Uhr.",
+   "location": "RheinEnergieSTADION",
+   "extraPhases": [
+    {
+     "group": "20+",
+     "start": "2026-12-18T09:00:00.000Z"
+    },
+    {
+     "group": "U25",
+     "start": "2026-12-21T15:00:00.000Z"
     }
    ]
   }
