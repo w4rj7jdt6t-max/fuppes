@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-01T04:17:39.942Z",
+ "updated": "2026-12-01T08:40:58.545Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,15 +44,93 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Freiburg erwägt Matanović-Transfer über 50 Millionen Euro",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekg3SDkzR2kzUGhlRXdZWlZ5dkFUUjV3WnF2NUhGZFI5Q0h2aHE0WjJSbjJzX05EcWhSTC0tbklOV1kwSGstLXBYXzFBdVE3dTUtTUV4dTBQdi1jek1BZWdCMlRCZ2pvaUpYcTNkWjZQSERyRVcwcExmY2kzRzFCdzRwMmREdzNhRnhDNHk0ZzFfWG52TjBBejJOamxXVUNMQ1pkN0YzWDdpMWI5cEY5SjVSNW5qN0U?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOekg3SDkzR2kzUGhlRXdZWlZ5dkFUUjV3WnF2NUhGZFI5Q0h2aHE0WjJSbjJzX05EcWhSTC0tbklOV1kwSGstLXBYXzFBdVE3dTUtTUV4dTBQdi1jek1BZWdCMlRCZ2pvaUpYcTNkWjZQSERyRVcwcExmY2kzRzFCdzRwMmREdzNhRnhDNHk0ZzFfWG52TjBBejJOamxXVUNMQ1pkN0YzWDdpMW",
-   "source": "KarloBag.eu",
-   "date": "2026-12-01T01:13:47.000Z",
-   "fee": 50,
-   "clubs": [],
+   "title": "Fußball: Perfekt: Ex-Frankfurter Krösche wechselt zur AC Mailand",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEYyY3JtWDAzeDZ3c1QxcWkwR1lqaGZ4QVc1SHU1NkFJVHFnbWp1M0E1MWJzMElyLWJiN2wtSWd0a1RJbVhaTk5halFEUUJlRVNzYUNWT0pqSUxaNWJ1by10MzduVWRMNHVSOVFpbXhOU2k4VnR1UmtMMkx0dUNGRm1TeUk4N2k0cnVzM1pFaXlpenVKc2pOa01EWXpZRXlhb24xdWVnU1RXdzd5MXA3UV9ZQks0Zw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEYyY3JtWDAzeDZ3c1QxcWkwR1lqaGZ4QVc1SHU1NkFJVHFnbWp1M0E1MWJzMElyLWJiN2wtSWd0a1RJbVhaTk5halFEUUJlRVNzYUNWT0pqSUxaNWJ1by10MzduVWRMNHVSOVFpbXhOU2k4VnR1UmtMMkx0dUNGRm1TeUk4N2k0cnVzM1pFaXlpenVKc2pOa01EWXpZRXlhb24xdWVnU1RXdz",
+   "source": "Tagesspiegel",
+   "date": "2026-12-01T08:23:32.000Z",
+   "fee": null,
+   "clubs": [
+    "AC Mailand"
+   ],
    "tags": [
-    "Transfer"
+    "Fix"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: BVB heiß auf Man-United-Star? Ligue-1-Knipser auf Bayern-Shortlist?",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZdUhCel9QNm9BLV9CNmRKWWVEdzVCQjJjcDVTZ0pKc1YzeG1yQ3NfNG5LWEV0MmJTWmx2dnhoeHl5M0lSUkhjQ2VMZ0l0T0ZiVkwxa3RiUm1lVHZ6T2V3RWxYOWlodjZFZXh2aGJYNA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZdUhCel9QNm9BLV9CNmRKWWVEdzVCQjJjcDVTZ0pKc1YzeG1yQ3NfNG5LWEV0MmJTWmx2dnhoeHl5M0lSUkhjQ2VMZ0l0T0ZiVkwxa3RiUm1lVHZ6T2V3RWxYOWlodjZFZXh2aGJYNA?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: BVB heiß auf Man-United-S",
+   "source": "90min.de",
+   "date": "2026-12-01T08:16:22.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Krösche zur AC Mailand: Eintracht Frankfurt löst Vertrag auf für Millionen-Ablöse",
+   "link": "https://www.transfermarkt.de/krosche-wechsel-zu-milan-bestatigt-vertrag-in-frankfurt-aufgelost-ablose-in-millionenhohe/view/news/491532",
+   "summary": "Der Wechsel von Markus Kr&ouml;sche zur AC Mailand ist endg&uuml;ltig besiegelt. Dies teilten Eintracht Frankfurt und die Rossoneri am Dienstag mit. &bdquo;Eintracht Frankfurt und der italienische...",
+   "source": "Transfermarkt",
+   "date": "2026-12-01T08:08:21.000Z",
+   "fee": null,
+   "clubs": [
+    "Eintracht Frankfurt",
+    "Frankfurt",
+    "AC Mailand"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Transfer-Knall? Superstar des FC Bayern winkt Rekord-Gehalt",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE1EbmFiYlVpR0dYOGZxT2FOMkFoNVp6S0Z5bFVBSHJhdFVKaEVZMG1XRWMxb2J3eGxFOHF2cHlad3JkR1NuUmwxaTFZOUw5VllOZUtIX1JtSlJtU0hOcFdkSmtkQkxKNFRWT1NGOGlBXzhyYjNxTTBTRFhGYlFuRXN2R3RzamNnQUJQc3l3UDFJRktXaVkyVTNMY1k?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE1EbmFiYlVpR0dYOGZxT2FOMkFoNVp6S0Z5bFVBSHJhdFVKaEVZMG1XRWMxb2J3eGxFOHF2cHlad3JkR1NuUmwxaTFZOUw5VllOZUtIX1JtSlJtU0hOcFdkSmtkQkxKNFRWT1NGOGlBXzhyYjNxTTBTRFhGYlFuRXN2R3RzamNnQUJQc3l3UDFJRktXaVkyVTNMY1k?oc=5\" target=\"_bla",
+   "source": "sport.de",
+   "date": "2026-12-01T06:50:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB: Arsenal erwägt Abbruch der Nwaneri-Leihe im Winter",
+   "link": "https://www.transfermarkt.de/nwaneri-vor-vorzeitigem-bvb-abschied-arsenal-pruft-mogliche-ruckkehr-im-januar/view/news/491527",
+   "summary": "Die Leihe von Ethan Nwaneri an Borussia Dortmund k&ouml;nnte vorzeitig enden. Wie &bdquo;Sky&ldquo; berichtet, ist der FC Arsenal mit der bisherigen Entwicklung seines 19 Jahre alten...",
+   "source": "Transfermarkt",
+   "date": "2026-12-01T06:22:46.000Z",
+   "fee": null,
+   "clubs": [
+    "Dortmund",
+    "BVB",
+    "Arsenal"
+   ],
+   "tags": [
+    "Leihe"
+   ]
+  },
+  {
+   "title": "FC Bayern: Wintertransfers möglich – VfL Wolfsburg an Binder interessiert",
+   "link": "https://www.transfermarkt.de/bayern-wieder-offen-fur-wintertransfers-auch-wolfsburg-an-talent-binder-interessiert/view/news/491525",
+   "summary": "Die anhaltende Verletzungsmisere beim FC Bayern k&ouml;nnte laut &bdquo;Sky&ldquo;-Informationen f&uuml;r ein Umdenken auf dem Transfermarkt sorgen. Nachdem die Verantwortlichen des deutschen...",
+   "source": "Transfermarkt",
+   "date": "2026-12-01T05:39:01.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht",
+    "Personal"
    ]
   },
   {
@@ -125,21 +203,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "BVB-Abgang im Winter? Dortmund winkt Millionen-Ersparnis",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMERoSXFyeEpuLXY4aDE3YktOM0Jia0VhU3RRY0dmcUhZaVgyTW8yeHRUZ1U3WTV6ek92ajlSSHc1WDZVRTB0aUJGSGpVLWtMYWpndGFtZkFxdzN2UFZGMTJZV29zc0psS0ZRRUE5Wm8tcGkyYWVWS3YydHV2U2Z3dk5PazMtVjNjRmZZOVYzS0o?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQMERoSXFyeEpuLXY4aDE3YktOM0Jia0VhU3RRY0dmcUhZaVgyTW8yeHRUZ1U3WTV6ek92ajlSSHc1WDZVRTB0aUJGSGpVLWtMYWpndGFtZkFxdzN2UFZGMTJZV29zc0psS0ZRRUE5Wm8tcGkyYWVWS3YydHV2U2Z3dk5PazMtVjNjRmZZOVYzS0o?oc=5\" target=\"_blank\">BVB-Abgang i",
-   "source": "fussballdaten.de",
-   "date": "2026-11-30T17:15:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Neue Spekulationen um Transfer-Knall beim BVB",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0hyT1d6WHNZb3JVZjNYR1NNZGs2OWtLWkVpQWRQQWJKcTVSX3BwRFZ1cGlEVWwta3NqeGQwX2FoYnlSYThiSjFZTGN6d19mM3R2djZhdjMxenpKQ0VHcmJGQVE5VkUxSkVacjB4c2VWY3ZrYUNOdlVzT3NIb19SQVktcEtMZ1J5LUR3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0hyT1d6WHNZb3JVZjNYR1NNZGs2OWtLWkVpQWRQQWJKcTVSX3BwRFZ1cGlEVWwta3NqeGQwX2FoYnlSYThiSjFZTGN6d19mM3R2djZhdjMxenpKQ0VHcmJGQVE5VkUxSkVacjB4c2VWY3ZrYUNOdlVzT3NIb19SQVktcEtMZ1J5LUR3?oc=5\" target=\"_blank\">Neue Spekulationen ",
@@ -183,21 +246,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Bayer Leverkusen: Maza verlängert ohne Ausstiegsklausel",
-   "link": "https://www.transfermarkt.de/maza-verlangert-ohne-ausstiegsklausel-bei-bayer-will-in-den-kommenden-jahren-titel-gewinnen-quot-/view/news/491506",
-   "summary": "Bayer 04 Leverkusen hat den Vertrag mit Ibrahim Maza vorzeitig verl&auml;ngert. Der 21-J&auml;hrige unterzeichnete am Montag ein neues Arbeitspapier bis 2031. Trotz gro&szlig;en Interesses aus dem...",
-   "source": "Transfermarkt",
-   "date": "2026-11-30T14:33:59.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen",
-    "Bayer 04"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
    "title": "BVB-Leihe vor dem Aus? Arsenal prüft Nwaneri-Zukunft im Winter",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXQwSVI4ajdQcHF0Z2FJak5PbmpWSldUZkI0Tm1ieTRZbjZTRTJISzBRWUtWNnlpRUg5ams0ZFIzZ3ZreWhISmhtTEFtLUFlSFp5QWxxQmdINlJReTlYY1pWQTFqZWlPaFBMNTR0VWhZLTFyVjlxUVAyalgwbm1aQlNvdTM4aG1ZYzR1UG55N3FkM1FIbVJpWmFEMWNoTG84X29SVEhNUzQxeFRQcGZkMWJUajRsUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXQwSVI4ajdQcHF0Z2FJak5PbmpWSldUZkI0Tm1ieTRZbjZTRTJISzBRWUtWNnlpRUg5ams0ZFIzZ3ZreWhISmhtTEFtLUFlSFp5QWxxQmdINlJReTlYY1pWQTFqZWlPaFBMNTR0VWhZLTFyVjlxUVAyalgwbm1aQlNvdTM4aG1ZYzR1UG55N3FkM1FIbVJpWmFEMWNoTG84X29SVEhNUzQxeF",
@@ -215,8 +263,8 @@ window.FUPPES_DATA["transfers"] = {
   },
   {
    "title": "Transfer-Hammer beim BVB bahnt sich an",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSW1YOWZRTjlDRFI2U1psOTQ3cGdsQ0VpX0R3UDM4LVJxYW5Fdzh4OFV5NGRHZE9IUWh0V1JOWVRsSHVaQV9hS2RSRHl6b3hFUjh6WURMQjhXaTFjM2dzSHFxSFhFUlZ6cVJrOHFLeHc0ejZ6N1QxRkE4X1hScW1DMXRB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQSW1YOWZRTjlDRFI2U1psOTQ3cGdsQ0VpX0R3UDM4LVJxYW5Fdzh4OFV5NGRHZE9IUWh0V1JOWVRsSHVaQV9hS2RSRHl6b3hFUjh6WURMQjhXaTFjM2dzSHFxSFhFUlZ6cVJrOHFLeHc0ejZ6N1QxRkE4X1hScW1DMXRB?oc=5\" target=\"_blank\">Transfer-Hammer beim BVB bahnt ",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSE5qbjBYNVlzS09qbnJzeV8yZEk0NUhLR1RhamZsOU1IblpzRnhFeTFPRG9jZ1Fsc2U3V3M4eVVMYXJJTEdmU016MU8wOEhjR09BQlpnZ0NXWWhPYko0NHAtbEc3VHpjdG12dmJkVG9kSm01eUlyY0Ywd0o1MGdWaDhpZFhkV09HeUd4WHI3SXBhWmM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPSE5qbjBYNVlzS09qbnJzeV8yZEk0NUhLR1RhamZsOU1IblpzRnhFeTFPRG9jZ1Fsc2U3V3M4eVVMYXJJTEdmU016MU8wOEhjR09BQlpnZ0NXWWhPYko0NHAtbEc3VHpjdG12dmJkVG9kSm01eUlyY0Ywd0o1MGdWaDhpZFhkV09HeUd4WHI3SXBhWmM?oc=5\" target=\"_blank\">Transfer",
    "source": "sport.de",
    "date": "2026-11-30T13:45:00.000Z",
    "fee": null,
@@ -327,59 +375,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Fußball-Transfergerüchte heute: Olise-Tür für Real nun geöffnet? Zieht Barça per Klausel einen BVB-Star an Land?",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RcW5ab1lWZDQ5WXVYSkpxSURjekRoS3lTdUU4bDl1WTR0c3lUQktiYzhtQkQ4bmpsUnAwT0lHTGFPZWt2bHZjVFJvSWxLQWtxdUg4aVdDeXZ6ZVJvSEVORFZMWDg1RFBvY21fQ3YzTVY?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1RcW5ab1lWZDQ5WXVYSkpxSURjekRoS3lTdUU4bDl1WTR0c3lUQktiYzhtQkQ4bmpsUnAwT0lHTGFPZWt2bHZjVFJvSWxLQWtxdUg4aVdDeXZ6ZVJvSEVORFZMWDg1RFBvY21fQ3YzTVY?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Olise-Tür für Real nun g",
-   "source": "90min.de",
-   "date": "2026-11-29T10:21:21.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Barça"
-   ],
-   "tags": [
-    "Gerücht",
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Abgang von BVB-Neuzugang „so gut wie sicher“",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEJ4N0l2OThEZjMxUWctc19pNDRZNl9wVFNOSUxaeFY5Rm8xNkhMbjZycndoRVI3MDdYRTVLTzQxVnhwQk1kLTBkVTdZdUgwQmxZMW9EOER0ekg0NGlLT2JFc00tUGt2em1hWThBQnpKeFljdnE1NE9wZUtWS1l3ODRuUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEJ4N0l2OThEZjMxUWctc19pNDRZNl9wVFNOSUxaeFY5Rm8xNkhMbjZycndoRVI3MDdYRTVLTzQxVnhwQk1kLTBkVTdZdUgwQmxZMW9EOER0ekg0NGlLT2JFc00tUGt2em1hWThBQnpKeFljdnE1NE9wZUtWS1l3ODRuUQ?oc=5\" target=\"_blank\">Abgang von BVB-Neuzugang „so ",
-   "source": "fussballdaten.de",
-   "date": "2026-11-29T08:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Transfer-Ticker: BVB macht Jagd auf Shootingstar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1pBVnFXdFNLek9RellfU0RfNXd5dzlLZ1dvNllkTmdjSjRHN1FLc3FaeWpkd1JGX0tNTndGRE0tZHhjQTB1VW9Kc0FhTGhGRm93TDBEUjFHa3h4N1h0MGNZRndiZHhnZGEyRmhPckdjX3YwSldKbFhTV3VaaFREbGtnR3NiTzc0R2FqQ01B?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1pBVnFXdFNLek9RellfU0RfNXd5dzlLZ1dvNllkTmdjSjRHN1FLc3FaeWpkd1JGX0tNTndGRE0tZHhjQTB1VW9Kc0FhTGhGRm93TDBEUjFHa3h4N1h0MGNZRndiZHhnZGEyRmhPckdjX3YwSldKbFhTV3VaaFREbGtnR3NiTzc0R2FqQ01B?oc=5\" target=\"_blank\">Transfer-Ticker",
-   "source": "sport.de",
-   "date": "2026-11-29T07:38:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "90 Millionen: Williams vermeidet Transfer-Dementi",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVRIUzhoUmQ0RmYya2JkbFVHOUhLaUlrQ2FtLXZCWkhlLUZuTFdORGdoZV8wSnUxaWtRV18xU2liUkJNRkpKMnJxNUdWRVlZZXdnUFpxeEFBVDZiOWwwdnVBSkNHdkVNa0tLMjhHSjRub2FnTWlzdWNyRFlaZ0tIckpxT3dyckd5N1pJeWxZbGw4Z2JHOThtRm1xZm9NakE2QUhmdzd3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxORVRIUzhoUmQ0RmYya2JkbFVHOUhLaUlrQ2FtLXZCWkhlLUZuTFdORGdoZV8wSnUxaWtRV18xU2liUkJNRkpKMnJxNUdWRVlZZXdnUFpxeEFBVDZiOWwwdnVBSkNHdkVNa0tLMjhHSjRub2FnTWlzdWNyRFlaZ0tIckpxT3dyckd5N1pJeWxZbGw4Z2JHOThtRm1xZm9NakE2QUhmdzd3?oc=5\"",
+   "title": "Atlético: Ademola Lookman vor 40-Millionen-Wechsel?",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNV9lTjU0WTVjOTd5N0JUZ3hkRU1VRkRLaVpFQ0ZtM2dVZVpnQlNQZG1rX2tUVHZ1aGxLWkJYTExEb2k2NjRmZTdfemMwT1lwR3dBeE0wXzF4T0NRYktOU3VOel9WY3NYRkUteUFycktnTFNQRUd4VDd4T3FYaW9Oa01ONUM3c3NRT1JzblhUUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQNV9lTjU0WTVjOTd5N0JUZ3hkRU1VRkRLaVpFQ0ZtM2dVZVpnQlNQZG1rX2tUVHZ1aGxLWkJYTExEb2k2NjRmZTdfemMwT1lwR3dBeE0wXzF4T0NRYktOU3VOel9WY3NYRkUteUFycktnTFNQRUd4VDd4T3FYaW9Oa01ONUM3c3NRT1JzblhUUQ?oc=5\" target=\"_blank\">Atlético: Ade",
    "source": "Fussball Transfers",
-   "date": "2026-11-28T20:33:06.000Z",
-   "fee": 90,
-   "clubs": [],
+   "date": "2026-11-29T10:55:10.000Z",
+   "fee": null,
+   "clubs": [
+    "Atlético"
+   ],
    "tags": [
-    "Transfer"
+    "Gerücht"
    ]
   }
  ]
