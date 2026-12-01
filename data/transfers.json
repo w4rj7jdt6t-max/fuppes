@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:16:36.654Z",
+ "updated": "2026-12-01T20:27:19.470Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,35 @@
  },
  "items": [
   {
+   "title": "Bayern-Flirt auch beim BVB Thema - Könnte Transferrekord brechen",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaTMxNTN0eUZrRWVNUjFfdzdWRE9pUzlqN3U1Q19TVmppUVZaX0pXYUl3OEVneVRxMldDZmJNM2dZTWMxYVpyMGtHMzhLWm1SdVlKX2Q3VXE3YWJXU0psNU45OEliUndGMHFhdnpnZlh4QzJsS1M1bmhST3hQcS1ncmo0Yy1OdEVkMENpbEVMRQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOaTMxNTN0eUZrRWVNUjFfdzdWRE9pUzlqN3U1Q19TVmppUVZaX0pXYUl3OEVneVRxMldDZmJNM2dZTWMxYVpyMGtHMzhLWm1SdVlKX2Q3VXE3YWJXU0psNU45OEliUndGMHFhdnpnZlh4QzJsS1M1bmhST3hQcS1ncmo0Yy1OdEVkMENpbEVMRQ?oc=5\" target=\"_blank\">Bayern-Flirt ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-01T19:16:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "\"Ganz oben auf der Liste\": Angebliches Transferziel Nummer eins des FC Bayern im Winter enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVy05ZE9LVUdzQTdXTFgyVzZ1VmUzVXNvbXVYcUI2ZUJtSzh4TGdRV1BUV0lfTFJybDJYN0lZc0E4MUdENC1WTU9ndEY0WTVhcXlfQkdmRzlLUlhkdXdydmlIWk1vMm5iQVdLeTF4LU9NSmtrZU40TXBad3otbzRlUW52aERIQ2c4cjlZZ2V3WTNtZjhkT3RoV3Q2TGZ1SDFGY1BVeVRTR2p0QkxfR2FsT1J2cFg3Y3lrT3JicThVajYxcS01aFM3MFhjOVVYMGtIVW9ER0hVNXRoRWJvOUx6WkhwYw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVy05ZE9LVUdzQTdXTFgyVzZ1VmUzVXNvbXVYcUI2ZUJtSzh4TGdRV1BUV0lfTFJybDJYN0lZc0E4MUdENC1WTU9ndEY0WTVhcXlfQkdmRzlLUlhkdXdydmlIWk1vMm5iQVdLeTF4LU9NSmtrZU40TXBad3otbzRlUW52aERIQ2c4cjlZZ2V3WTNtZjhkT3RoV3Q2TGZ1SDFGY1BVeVRTR2p0Qk",
+   "source": "SPOX.com",
+   "date": "2026-12-01T18:37:17.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Folgt eine zeitnahme Arsenal-Entscheidung zu Nusa-Transfer?",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXUUF5M3dtaFdMMTNEM09uZGpjbTZYWE1VMlZZZ2s3OXVVQS1vUl9CVl9wajFSd1BtT1pfc25kTkFCZmk0M05RdUdmNlRRX0NLOU9Hd0hocGF4LTJpTXhxYUgxaG5BZVRWc1BMM0o2THE1SHhlT01YdUZjNE93S3FoYnFmdk9LTVZkU3N3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXUUF5M3dtaFdMMTNEM09uZGpjbTZYWE1VMlZZZ2s3OXVVQS1vUl9CVl9wajFSd1BtT1pfc25kTkFCZmk0M05RdUdmNlRRX0NLOU9Hd0hocGF4LTJpTXhxYUgxaG5BZVRWc1BMM0o2THE1SHhlT01YdUZjNE93S3FoYnFmdk9LTVZkU3N3?oc=5\" target=\"_blank\">Folgt eine zeit",
@@ -51,20 +80,6 @@
    "fee": null,
    "clubs": [
     "Arsenal"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Abgangs-Welle beim FC Liverpool: Gleich neun Stars vor dem Absprung?",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWlGMWpCU3dGRXhYM1FCT3FCaGIzSzhKUFFJS25meHZ5b3EybTBOTjVfcklnZkJ4MFd4UTE1ZnNVaUJTQzlnVm5DT1k1blpoRkJUUTlrMTBMeHdtOEVHS0xJZEt3MVlxZ3VINjdJa2l5c2FLdWJqWlM1UlcwX2FZM2UzeG1yWURjdUJuYm9OT1RFUHd5SmJWeEJnLV9fS1Y3OFREV0hVTnBsMm9DSGVIeGRLUmpKU01wa1dnZ2FR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWlGMWpCU3dGRXhYM1FCT3FCaGIzSzhKUFFJS25meHZ5b3EybTBOTjVfcklnZkJ4MFd4UTE1ZnNVaUJTQzlnVm5DT1k1blpoRkJUUTlrMTBMeHdtOEVHS0xJZEt3MVlxZ3VINjdJa2l5c2FLdWJqWlM1UlcwX2FZM2UzeG1yWURjdUJuYm9OT1RFUHd5SmJWeEJnLV9fS1Y3OFREV0hVTnBsMm",
-   "source": "SPOX.com",
-   "date": "2026-12-01T17:25:06.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
    ],
    "tags": [
     "Gerücht"
@@ -86,7 +101,7 @@
    ]
   },
   {
-   "title": "FC Bayern: Ngumoha-Transfer im Winter?",
+   "title": "FC Bayern München: Ngumoha-Transfer im Winter?",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnQxUUJxdXduTlVTbzN0aE1zNlYtN3phc014eFpGeUx0SDZWSVF1TzhubXRRVFkyek56NW5BeFNFQTlZcjhSd0NOLWJXOHNzY0pPWWw5YzFJek9ibGlNOGJjdjRpeUtBaFVMcERaTDE0SnpBUnpSbnBmVEpFYmNzemtxM1dsSnY4S29BRkRaeWtXcEJZeVE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnQxUUJxdXduTlVTbzN0aE1zNlYtN3phc014eFpGeUx0SDZWSVF1TzhubXRRVFkyek56NW5BeFNFQTlZcjhSd0NOLWJXOHNzY0pPWWw5YzFJek9ibGlNOGJjdjRpeUtBaFVMcERaTDE0SnpBUnpSbnBmVEpFYmNzemtxM1dsSnY4S29BRkRaeWtXcEJZeVE?oc=5\" target=\"_blank\">FC B",
    "source": "Fussball Transfers",
@@ -271,6 +286,20 @@
    ]
   },
   {
+   "title": "Transfer-Knall? Superstar des FC Bayern winkt Rekord-Gehalt",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE1EbmFiYlVpR0dYOGZxT2FOMkFoNVp6S0Z5bFVBSHJhdFVKaEVZMG1XRWMxb2J3eGxFOHF2cHlad3JkR1NuUmwxaTFZOUw5VllOZUtIX1JtSlJtU0hOcFdkSmtkQkxKNFRWT1NGOGlBXzhyYjNxTTBTRFhGYlFuRXN2R3RzamNnQUJQc3l3UDFJRktXaVkyVTNMY1k?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE1EbmFiYlVpR0dYOGZxT2FOMkFoNVp6S0Z5bFVBSHJhdFVKaEVZMG1XRWMxb2J3eGxFOHF2cHlad3JkR1NuUmwxaTFZOUw5VllOZUtIX1JtSlJtU0hOcFdkSmtkQkxKNFRWT1NGOGlBXzhyYjNxTTBTRFhGYlFuRXN2R3RzamNnQUJQc3l3UDFJRktXaVkyVTNMY1k?oc=5\" target=\"_bla",
+   "source": "sport.de",
+   "date": "2026-12-01T06:50:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Bayern wieder offen für Wintertransfers – Auch Wolfsburg an Talent Binder interessiert",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTGp3T2xqbTZMdG1yRDdnT1N4Y2FKWGVYTVN1QU93eGFhdUFSTDhqWG85YUJzNWR0eUJPOXN0eS1FaF9WNGkyZzU0Tm1vSGI3MVNueDNRc0dxM1Nhdy1FZjNSVjZzWEw5RjVWM0RaOFEwNzBMVkdwSk1mZXdkaW9heUJZQVZhLVZoR1pCdkl4aVZlTHY3SnJod0RwUGhfXzZidFdNV0pnS1h5NFZiYlQzNURLTWFQYWtBZS1FajRIMWFOXzJWOVFpY1hn?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNTGp3T2xqbTZMdG1yRDdnT1N4Y2FKWGVYTVN1QU93eGFhdUFSTDhqWG85YUJzNWR0eUJPOXN0eS1FaF9WNGkyZzU0Tm1vSGI3MVNueDNRc0dxM1Nhdy1FZjNSVjZzWEw5RjVWM0RaOFEwNzBMVkdwSk1mZXdkaW9heUJZQVZhLVZoR1pCdkl4aVZlTHY3SnJod0RwUGhfXzZidFdNV0pnS1h5NF",
@@ -282,18 +311,6 @@
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Freiburg erwägt Matanović-Transfer über 50 Millionen Euro",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekg3SDkzR2kzUGhlRXdZWlZ5dkFUUjV3WnF2NUhGZFI5Q0h2aHE0WjJSbjJzX05EcWhSTC0tbklOV1kwSGstLXBYXzFBdVE3dTUtTUV4dTBQdi1jek1BZWdCMlRCZ2pvaUpYcTNkWjZQSERyRVcwcExmY2kzRzFCdzRwMmREdzNhRnhDNHk0ZzFfWG52TjBBejJOamxXVUNMQ1pkN0YzWDdpMWI5cEY5SjVSNW5qN0U?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOekg3SDkzR2kzUGhlRXdZWlZ5dkFUUjV3WnF2NUhGZFI5Q0h2aHE0WjJSbjJzX05EcWhSTC0tbklOV1kwSGstLXBYXzFBdVE3dTUtTUV4dTBQdi1jek1BZWdCMlRCZ2pvaUpYcTNkWjZQSERyRVcwcExmY2kzRzFCdzRwMmREdzNhRnhDNHk0ZzFfWG52TjBBejJOamxXVUNMQ1pkN0YzWDdpMW",
-   "source": "KarloBag.eu",
-   "date": "2026-12-01T01:13:47.000Z",
-   "fee": 50,
-   "clubs": [],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -363,21 +380,6 @@
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031",
-   "link": "https://www.kicker.de/erwartungen-mehr-als-erfuellt-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel#omrss",
-   "summary": "Ibrahim Maza verlängert seinen Vertrag bei Bayer 04 Leverkusen vorzeitig um ein weiteres Jahr. Der neue Kontrakt läuft bis 2031.",
-   "source": "kicker",
-   "date": "2026-11-30T14:44:30.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen",
-    "Bayer 04"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   }
  ]

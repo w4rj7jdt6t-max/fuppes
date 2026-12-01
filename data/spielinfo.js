@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-01T18:16:37.269Z",
+ "updated": "2026-12-01T20:27:20.199Z",
  "fc": [
   {
    "start": "2025-12-06T14:30:00.000Z",
@@ -1618,7 +1618,7 @@ window.FUPPES_DATA["spielinfo"] = {
   },
   {
    "start": "2026-12-01T17:00:00.000Z",
-   "title": "Holstein Kiel - 1. FC Köln",
+   "title": "Holstein Kiel 5:2 1. FC Köln",
    "result": null,
    "stadium": "Holstein-Stadion",
    "city": "Kiel",

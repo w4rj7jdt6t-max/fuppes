@@ -1,7 +1,27 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-01T18:16:34.752Z",
+ "updated": "2026-12-01T20:27:17.684Z",
  "items": [
+  {
+   "title": "Zieler enttäuscht: \"Das ist eine Floskel, aber ...\"",
+   "link": "https://www.kicker.de/zieler-enttaeuscht-das-ist-eine-floskel-aber-1276956/video#omrss",
+   "summary": "Köln muss im Pokal eine herbe 2:5-Niederlage in Kiel hinnehmen, Torwart Ron-Robert Zieler hätte sich sein Comeback anders vorgestellt.",
+   "source": "kicker",
+   "date": "2026-12-01T20:03:06.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Kessler zerlegt die Kiel-Versager: „Jeder sollte sich Gedanken machen“",
+   "link": "https://geissblog.koeln/2026/12/kessler-zerlegt-die-kiel-versager-jeder-sollte-sich-gedanken-machen/",
+   "summary": "Thomas Kessler hat die Spieler des 1. FC Köln nach dem peinlichen DFB-Pokal-Aus bei Holstein Kiel hart kritisiert. Der Sport-Geschäftsführer zerlegte die Mannschaft in ihre... Der Beitrag Kessler zerlegt die Kiel-Versager: „Jeder sollte sich Gedanken machen“ erschien zuerst auf G",
+   "source": "GEISSBLOG",
+   "date": "2026-12-01T19:46:13.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Geheime Klausel: Marius Bülter vor Köln-Verbleib",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWXJPZU5EeVA3OHVqVF9jNnRLSDNXa3dlN1VhZjNVekdGZHdPVjd5X0JvUlBLY1ctZ3RQUXFyQVZjYTBUNjN2TnQ4Q25OOTZtZGZqR0t5WjJGdi00YnVNSHFZT010ejBBSkU0eDhBN2wxREdJRUpzeExzU1Y4T08wd0JuMmJKX2Y0R1dfTTNUYjJMS2lNUThMb3AwMEc1QQ?oc=5",
@@ -184,26 +204,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-11-27T13:00:53.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "Vierte Verletzung in 2026: FC-Profi wirft Fragen auf: „Jedes Steinchen umdrehen“",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUpaS1Y1VjhNakhkWHFJU2ZoVFNHUjNVZ08xSXlYT1NBVXR3a1NfdHpTSV9uNlJwZFJFbzVQYTcyaTVmRjMyaWVtbE9RcmstOV8wV2ZSdm5yX3lkT0VPeDJsR3M3T3A2MHZHbnZiUGx1eGxFa3hRUjc4UVFYZzM3cDdmNFdNWVlDMjlFSmFxV0NIUnpDMHowXzBnUEd0a0xXUkVxRU0tX3UzaVdlZTdFUzVJUkVZWjJVM1E?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUpaS1Y1VjhNakhkWHFJU2ZoVFNHUjNVZ08xSXlYT1NBVXR3a1NfdHpTSV9uNlJwZFJFbzVQYTcyaTVmRjMyaWVtbE9RcmstOV8wV2ZSdm5yX3lkT0VPeDJsR3M3T3A2MHZHbnZiUGx1eGxFa3hRUjc4UVFYZzM3cDdmNFdNWVlDMjlFSmFxV0NIUnpDMHowXzBnUEd0a0xXUkVxRU0tX3UzaV",
-   "source": "Express",
-   "date": "2026-11-27T11:30:25.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Die kuriose Klausel bei Hoffnungsträger Mikey Moore",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWmdoWnRnNzNPM09BVkZWYndVLThoZUR0LUJNbjlqNmxrZG9wOE9tdkVVUVJiRzdOR3E4MHhKZ1RPdVNHekVxYWtrN2Y5S2hTRGl2YUUtNzBtQmlyRHFuTEZ1OUJxUjJxem5JRngyRVU4aXlMcUFYQTRlblNPU2pzWW5tLXZYX2VnT1RJQkFuS05KdFR3SjZJOU5aR01ycExFbEZ1TGd3Q3FNdGtSdmRlLTVKVndzdU9XTEdwMGhhQmhVSkJqOWRLMGRSV3VqeTgxVnY0eGR1bkYwME5iWkItRi1lc1JGNk03QlRIeHVn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWmdoWnRnNzNPM09BVkZWYndVLThoZUR0LUJNbjlqNmxrZG9wOE9tdkVVUVJiRzdOR3E4MHhKZ1RPdVNHekVxYWtrN2Y5S2hTRGl2YUUtNzBtQmlyRHFuTEZ1OUJxUjJxem5JRngyRVU4aXlMcUFYQTRlblNPU2pzWW5tLXZYX2VnT1RJQkFuS05KdFR3SjZJOU5aR01ycExFbEZ1TGd3Q3FNdG",
-   "source": "WELT",
-   "date": "2026-11-27T06:17:35.000Z",
-   "tags": [
-    "Vertrag"
    ]
   }
  ]
