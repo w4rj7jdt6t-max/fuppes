@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-02T06:19:01.292Z",
+ "updated": "2026-12-02T10:45:15.301Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,152 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Personalnot beim FC Bayern nun auch im Tor: Diagnose bei Urbig verkündet",
+   "link": "https://www.transfermarkt.de/personalnot-nun-auch-im-tor-bayern-verkundet-diagnose-bei-urbig-nilsson-reumutig/view/news/491590",
+   "summary": "Dieser Artikel erschien auf Transfermarkt in seiner ersten Fassung um 06:30 Uhr und wurde mit der Diagnose bei Jonas Urbig und der Reaktion von Gustaf Nilsson aktualisiert. Erst Manuel Neuer, nun...",
+   "source": "Transfermarkt",
+   "date": "2026-12-02T10:22:45.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Krösches Start bei Milan: Hoffnung auf den neuen Maldini und ein Transferziel aus Madrid",
+   "link": "https://www.kicker.de/kroesches-start-bei-milan-hoffnung-auf-den-neuen-maldini-und-ein-transferziel-aus-madrid-1277088/artikel#omrss",
+   "summary": "Der neue CEO of Football Markus Krösche hofft bei der AC Mailand auf eine Symbiose aus Erfahrung und Talent. Der Nachwuchs soll den \"Qualitätssprung\" schaffen. Zudem sollen Titel her - und schon im Januar Real Madrids Edelreservist Endrick.",
+   "source": "kicker",
+   "date": "2026-12-02T10:12:39.000Z",
+   "fee": null,
+   "clubs": [
+    "AC Mailand",
+    "Milan"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Neymar-Einblicke: Geplatzter Transfer zu Manchester City & PSG-Streit mit Mbappé",
+   "link": "https://www.transfermarkt.de/neymars-einblicke-barca-wollte-mich-nicht-bezahlen-quot-zoff-mit-mbappe/view/news/491596",
+   "summary": "Neymar hat verraten, weshalb ein Transfer zu Manchester City und Pep Guardiola nach seinem Abschied von Paris Saint-Germain nicht Realit&auml;t geworden ist und weshalb er den FC Barcelona wirklich...",
+   "source": "Transfermarkt",
+   "date": "2026-12-02T10:03:39.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona",
+    "Manchester City",
+    "Paris Saint-Germain",
+    "PSG"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "VfB Stuttgart war offen für Abgang: Leweling bereut abgelehntes Angebot von AS Rom",
+   "link": "https://www.transfermarkt.de/-sport-bild-quot-leweling-bereut-abgelehntes-roma-angebot-vfb-war-offen-fur-abgang/view/news/491602",
+   "summary": "Am Deadline Day bot die AS Rom 35 Millionen Euro inklusive Boni f&uuml;r Nationalspieler Jamie Leweling vom VfB Stuttgart. Es stand sogar schon ein Privatjet bereit, um den 25 Jahre alten...",
+   "source": "Transfermarkt",
+   "date": "2026-12-02T09:20:23.000Z",
+   "fee": 35,
+   "clubs": [
+    "Stuttgart",
+    "VfB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer-Rat an den FC Bayern: Lewandowski als Kane-Ersatz?",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXU3aXh3X2ZmVHFDaEVWMHhteUlDdHpBMjdPNDVPRnZGTnp3eXNBUVBfZm9aR0dDaUtnX3kyV3RqWW9RUmdEajFNTEFXSHJpZmppM3VwYlYxOXNzM0ZWMV9jYVBtZjRYd1prWFVpT0ZCbllxdGw1QzA3MVdFWkdMaHZtS2JjTGpRdnI0c25FMkxSdHFsUWFmaVpUSElrbGU0WDFVcDFBZ3lId2tGOHc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXU3aXh3X2ZmVHFDaEVWMHhteUlDdHpBMjdPNDVPRnZGTnp3eXNBUVBfZm9aR0dDaUtnX3kyV3RqWW9RUmdEajFNTEFXSHJpZmppM3VwYlYxOXNzM0ZWMV9jYVBtZjRYd1prWFVpT0ZCbllxdGw1QzA3MVdFWkdMaHZtS2JjTGpRdnI0c25FMkxSdHFsUWFmaVpUSElrbGU0WDFVcDFBZ3lId2",
+   "source": "SPORT1",
+   "date": "2026-12-02T09:10:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Transfer von Man United zu Real Madrid weiterhin auf Kurs",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRERkRThjdkJ1SjBIcjR4cGY4Ymh0MDNNT0tOcEZQbkpyM3JvMGVfQXljbnh0OUxXckZFMzVWY1hNMzd3OVZhU2tiWGZxQ1Axa29NVW5XcVlRS0xNZFAwN01HcUk2aHAwZk1Ia2FYWXZwTHVNUDFHZXU2ZzZNQVZhWDN0RFRvckZC?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRERkRThjdkJ1SjBIcjR4cGY4Ymh0MDNNT0tOcEZQbkpyM3JvMGVfQXljbnh0OUxXckZFMzVWY1hNMzd3OVZhU2tiWGZxQ1Axa29NVW5XcVlRS0xNZFAwN01HcUk2aHAwZk1Ia2FYWXZwTHVNUDFHZXU2ZzZNQVZhWDN0RFRvckZC?oc=5\" target=\"_blank\">Transfer von Man United",
+   "source": "fussballdaten.de",
+   "date": "2026-12-02T08:12:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Real Madrid",
+    "Man United"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer-Verdacht rund um den FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkExVXo5U0NwajduNS00ZWZpd0FHNjVrRVUwQnJYcm52d2ZfWGxuNk5iclBBdzUzbUhwSS05SV9iR3o4YkxmamVYVUZZZjFmUGhZUWVmOEdxQXRNLXZUb2d1ODhhYTQ2YUE0cXU3RkhnQ2ZQOWZhUTVUMUc2bmxMYml4OA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkExVXo5U0NwajduNS00ZWZpd0FHNjVrRVUwQnJYcm52d2ZfWGxuNk5iclBBdzUzbUhwSS05SV9iR3o4YkxmamVYVUZZZjFmUGhZUWVmOEdxQXRNLXZUb2d1ODhhYTQ2YUE0cXU3RkhnQ2ZQOWZhUTVUMUc2bmxMYml4OA?oc=5\" target=\"_blank\">Transfer-Verdacht rund um den",
+   "source": "sport.de",
+   "date": "2026-12-02T07:57:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer-Ticker: Kahlschlag bei Bayer Leverkusen im Winter",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRVFHZnoyM0lWMmJqSVc1SnpsUFNwWWVJWkhKRk52Njl1TmVaa0t3eHltM2x5UWRnN0M3RFl6cU1ZMjNVYjlWYUY2VEctdXBrTS1JcWUxeW1CcHFjZXhOQkhDV1k0eU5seW4waGVQRkFoVklSeFkzZ043NnBBaU5EVHkyV0RrOFloRHdZOHFSNEdtVTJFT3RCNmxvQQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQRVFHZnoyM0lWMmJqSVc1SnpsUFNwWWVJWkhKRk52Njl1TmVaa0t3eHltM2x5UWRnN0M3RFl6cU1ZMjNVYjlWYUY2VEctdXBrTS1JcWUxeW1CcHFjZXhOQkhDV1k0eU5seW4waGVQRkFoVklSeFkzZ043NnBBaU5EVHkyV0RrOFloRHdZOHFSNEdtVTJFT3RCNmxvQQ?oc=5\" target=\"_blan",
+   "source": "sport.de",
+   "date": "2026-12-02T07:30:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Leverkusen"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern will Sperre für Kimmich anfechten - Rot gegen den HSV",
+   "link": "https://www.transfermarkt.de/fc-bayern-will-sperre-fur-kimmich-anfechten-bundesliga-jahr-ware-beendet/view/news/491570",
+   "summary": "Dieser Artikel erschien auf Transfermarkt in seiner ersten Fassung am 01.12. um 15:17 Uhr und wurde mit der Reaktion des FC Bayern aktualisiert. Der FC Bayern M&uuml;nchen will die...",
+   "source": "Transfermarkt",
+   "date": "2026-12-02T06:33:39.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "\"Ganz oben auf der Liste\": Angebliches Transferziel Nummer eins des FC Bayern im Winter enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVy05ZE9LVUdzQTdXTFgyVzZ1VmUzVXNvbXVYcUI2ZUJtSzh4TGdRV1BUV0lfTFJybDJYN0lZc0E4MUdENC1WTU9ndEY0WTVhcXlfQkdmRzlLUlhkdXdydmlIWk1vMm5iQVdLeTF4LU9NSmtrZU40TXBad3otbzRlUW52aERIQ2c4cjlZZ2V3WTNtZjhkT3RoV3Q2TGZ1SDFGY1BVeVRTR2p0QkxfR2FsT1J2cFg3Y3lrT3JicThVajYxcS01aFM3MFhjOVVYMGtIVW9ER0hVNXRoRWJvOUx6WkhwYw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVy05ZE9LVUdzQTdXTFgyVzZ1VmUzVXNvbXVYcUI2ZUJtSzh4TGdRV1BUV0lfTFJybDJYN0lZc0E4MUdENC1WTU9ndEY0WTVhcXlfQkdmRzlLUlhkdXdydmlIWk1vMm5iQVdLeTF4LU9NSmtrZU40TXBad3otbzRlUW52aERIQ2c4cjlZZ2V3WTNtZjhkT3RoV3Q2TGZ1SDFGY1BVeVRTR2p0Qk",
+   "source": "SPOX.com",
+   "date": "2026-12-01T18:37:17.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "Folgt eine zeitnahme Arsenal-Entscheidung zu Nusa-Transfer?",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXUUF5M3dtaFdMMTNEM09uZGpjbTZYWE1VMlZZZ2s3OXVVQS1vUl9CVl9wajFSd1BtT1pfc25kTkFCZmk0M05RdUdmNlRRX0NLOU9Hd0hocGF4LTJpTXhxYUgxaG5BZVRWc1BMM0o2THE1SHhlT01YdUZjNE93S3FoYnFmdk9LTVZkU3N3?oc=5",
@@ -229,159 +375,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Fußball: Perfekt: Ex-Frankfurter Krösche wechselt zur AC Mailand",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEYyY3JtWDAzeDZ3c1QxcWkwR1lqaGZ4QVc1SHU1NkFJVHFnbWp1M0E1MWJzMElyLWJiN2wtSWd0a1RJbVhaTk5halFEUUJlRVNzYUNWT0pqSUxaNWJ1by10MzduVWRMNHVSOVFpbXhOU2k4VnR1UmtMMkx0dUNGRm1TeUk4N2k0cnVzM1pFaXlpenVKc2pOa01EWXpZRXlhb24xdWVnU1RXdzd5MXA3UV9ZQks0Zw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEYyY3JtWDAzeDZ3c1QxcWkwR1lqaGZ4QVc1SHU1NkFJVHFnbWp1M0E1MWJzMElyLWJiN2wtSWd0a1RJbVhaTk5halFEUUJlRVNzYUNWT0pqSUxaNWJ1by10MzduVWRMNHVSOVFpbXhOU2k4VnR1UmtMMkx0dUNGRm1TeUk4N2k0cnVzM1pFaXlpenVKc2pOa01EWXpZRXlhb24xdWVnU1RXdz",
-   "source": "Tagesspiegel",
-   "date": "2026-12-01T08:23:32.000Z",
+   "title": "Ex-Eintracht Boss Krösche wechselt zum AC Mailand – ein Detail bleibt offen",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2E1LUZQRnF0TmlhU2ZhYVRYc3N5R1lDdW9tSGEzQmFMWWRkNVJJTHE5S01TdDF1Mm9SMVp3WE82ZnJlem9Oay1SS0N3aHpNcGhxQ213bk1LNENSV2dNNWxYc3JUQnNGR1lCUVp2V0tZcDA3UDNRaUxxOXlxNEhYdGpkZEtuaEg3RlVBTUxNVEFjWEY4akFiSWJRT1JhbjBQZHhRY2FCcWtYVm9ZNWhiUDg4SE43VGpwXzZ3VUpR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2E1LUZQRnF0TmlhU2ZhYVRYc3N5R1lDdW9tSGEzQmFMWWRkNVJJTHE5S01TdDF1Mm9SMVp3WE82ZnJlem9Oay1SS0N3aHpNcGhxQ213bk1LNENSV2dNNWxYc3JUQnNGR1lCUVp2V0tZcDA3UDNRaUxxOXlxNEhYdGpkZEtuaEg3RlVBTUxNVEFjWEY4akFiSWJRT1JhbjBQZHhRY2FCcWtYVm",
+   "source": "Soester Anzeiger",
+   "date": "2026-12-01T08:32:00.000Z",
    "fee": null,
    "clubs": [
     "AC Mailand"
    ],
    "tags": [
     "Fix"
-   ]
-  },
-  {
-   "title": "Fußball-Transfergerüchte heute: BVB heiß auf Man-United-Star? Ligue-1-Knipser auf Bayern-Shortlist?",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZdUhCel9QNm9BLV9CNmRKWWVEdzVCQjJjcDVTZ0pKc1YzeG1yQ3NfNG5LWEV0MmJTWmx2dnhoeHl5M0lSUkhjQ2VMZ0l0T0ZiVkwxa3RiUm1lVHZ6T2V3RWxYOWlodjZFZXh2aGJYNA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZdUhCel9QNm9BLV9CNmRKWWVEdzVCQjJjcDVTZ0pKc1YzeG1yQ3NfNG5LWEV0MmJTWmx2dnhoeHl5M0lSUkhjQ2VMZ0l0T0ZiVkwxa3RiUm1lVHZ6T2V3RWxYOWlodjZFZXh2aGJYNA?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: BVB heiß auf Man-United-S",
-   "source": "90min.de",
-   "date": "2026-12-01T08:16:22.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Offiziell: Milan holt Krösche – die Eintracht kassiert Millionen",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSkR5NDJFWktfU1YzbmZ3N3BUckhEb3F1ejA0dHZENVlTSUxTYTY5bHVpWTZWd3YyUVkyWkVzUF82WHBHLUljaGJSemp2RjZ3Y3pVeVIwSkllc2k0di03WWZNN2tVMGJOWTRpdWRoZWNNODdEOTBLMEtMY3MyUmpYdk5ieFJRV0lRYml6SnRNQWJZb3I1eTh0RUVRaENFNE1fTkRPM25DaE9TQnliVEZBVUFFbWNlVnY3Zllhb0xsc0l2MzlYcnFFVg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSkR5NDJFWktfU1YzbmZ3N3BUckhEb3F1ejA0dHZENVlTSUxTYTY5bHVpWTZWd3YyUVkyWkVzUF82WHBHLUljaGJSemp2RjZ3Y3pVeVIwSkllc2k0di03WWZNN2tVMGJOWTRpdWRoZWNNODdEOTBLMEtMY3MyUmpYdk5ieFJRV0lRYml6SnRNQWJZb3I1eTh0RUVRaENFNE1fTkRPM25DaE9TQn",
-   "source": "n-tv.de",
-   "date": "2026-12-01T08:14:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Milan"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Bayern wieder offen für Wintertransfers – Auch Wolfsburg an Talent Binder interessiert",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTGp3T2xqbTZMdG1yRDdnT1N4Y2FKWGVYTVN1QU93eGFhdUFSTDhqWG85YUJzNWR0eUJPOXN0eS1FaF9WNGkyZzU0Tm1vSGI3MVNueDNRc0dxM1Nhdy1FZjNSVjZzWEw5RjVWM0RaOFEwNzBMVkdwSk1mZXdkaW9heUJZQVZhLVZoR1pCdkl4aVZlTHY3SnJod0RwUGhfXzZidFdNV0pnS1h5NFZiYlQzNURLTWFQYWtBZS1FajRIMWFOXzJWOVFpY1hn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNTGp3T2xqbTZMdG1yRDdnT1N4Y2FKWGVYTVN1QU93eGFhdUFSTDhqWG85YUJzNWR0eUJPOXN0eS1FaF9WNGkyZzU0Tm1vSGI3MVNueDNRc0dxM1Nhdy1FZjNSVjZzWEw5RjVWM0RaOFEwNzBMVkdwSk1mZXdkaW9heUJZQVZhLVZoR1pCdkl4aVZlTHY3SnJod0RwUGhfXzZidFdNV0pnS1h5NF",
-   "source": "Transfermarkt",
-   "date": "2026-12-01T05:39:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Kehrtwende? So plant der FC Bayern den Transfer-Winter",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUlGTEpuOHROaUJHYXR6Q3dkdzR0MzRiUm83WlVsMzQ1ZHdJcnIzanhQNkNJRno5NUl2dkVZNUYxSDRZTnlKaFJyeVY2STFnbWVublpENVZQeUYwbXFBZWhXQmtLMzYwc1FKVTg0S3d2RGVuNms5MHVnNGxoRDk0b19kYjdiODkxNDRsdHgtU09HeVJQVDhJb05XYmwyaDVSUGNDVWJKQUl3amhxaTBnLW1ZVmNGQS1laEtXc0ZnOERBWWxX?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUlGTEpuOHROaUJHYXR6Q3dkdzR0MzRiUm83WlVsMzQ1ZHdJcnIzanhQNkNJRno5NUl2dkVZNUYxSDRZTnlKaFJyeVY2STFnbWVublpENVZQeUYwbXFBZWhXQmtLMzYwc1FKVTg0S3d2RGVuNms5MHVnNGxoRDk0b19kYjdiODkxNDRsdHgtU09HeVJQVDhJb05XYmwyaDVSUGNDVWJKQUl3am",
-   "source": "sport.de",
-   "date": "2026-11-30T18:13:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Beim BVB nur Joker – holt Arsenal Nwaneri im Winter zurück?",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNVZPZ3R2QWtwTFE1YnNSUE1EMVVyQXE5LWNHOERQSC1QLXIzXzRHUmlLdnJlUHJiREZNVUVfN0NNWUdNMnJ4ZUVIbk5KSzRDRE9DNmNreEx6NncyOFNYZXNpOFRoNlAyMHllNjJ0X253ZTc3cVBDRkF6NWhPUjNhZDNtVFZpMkwtZXVLbko0TnVocGUtakVhTnh4TUZtdXc1QlhzQ281UGcyR2hQZFNoaXBzdk9SaWhmMURCaXJFVmJVVG8xcVBjNllFT196YzZXNHNqMmJVYTlvRUEtU2dKT0VYSFc3SnhMelhLeVp5cTlOa0c4LVE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNVZPZ3R2QWtwTFE1YnNSUE1EMVVyQXE5LWNHOERQSC1QLXIzXzRHUmlLdnJlUHJiREZNVUVfN0NNWUdNMnJ4ZUVIbk5KSzRDRE9DNmNreEx6NncyOFNYZXNpOFRoNlAyMHllNjJ0X253ZTc3cVBDRkF6NWhPUjNhZDNtVFZpMkwtZXVLbko0TnVocGUtakVhTnh4TUZtdXc1QlhzQ281UGcyR2",
-   "source": "n-tv.de",
-   "date": "2026-11-30T17:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Arsenal"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Choupo-Moting wurde Bayern angeboten – er würde bis Sommer unterschreiben",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNlhPN2tJU3d6SHU4Ui0wQmw3WkZpWmwxNGhYVHBpNkpqdVZWckhOM2FrVTlhTEZGd0w0LWw1Z2pPMkQ3ZVNPYm5tMUw5NmxpUHUyNktHbWl2bkp1YWhXR1daNnhmZWRubFY0R1FCaUg2UmpfVWxLQ0Q2bzNmNHlUY3g4Y1k2M3dzWXhQdUVFazZJNWJKd0lUMndvNDVXalVYTjQ5ZHlqRzEzQ19tTnpqdTVLTDhpRkk4WFo4RXlFd2luMUNWUlY2Y0s4Y1NmSDVhMjVGZk1VWW9HX3RWRnI1NlVPd251dw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNlhPN2tJU3d6SHU4Ui0wQmw3WkZpWmwxNGhYVHBpNkpqdVZWckhOM2FrVTlhTEZGd0w0LWw1Z2pPMkQ3ZVNPYm5tMUw5NmxpUHUyNktHbWl2bkp1YWhXR1daNnhmZWRubFY0R1FCaUg2UmpfVWxLQ0Q2bzNmNHlUY3g4Y1k2M3dzWXhQdUVFazZJNWJKd0lUMndvNDVXalVYTjQ5ZHlqRzEzQ1",
-   "source": "n-tv.de",
-   "date": "2026-11-30T17:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "50 Millionen? Freiburg-Star Matanovic weckt großes Interesse",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2p1SFNwQ0RIYmI4bGtYdDVLRk9NdjUzNFUxRUN6YWJ6QVRvcVhobDZuTGxwQURULUxNa2ZNbFVKSnplcmpHc0NTZl9Yc0k1YjloN1g3Q2V1YVZQejZEd1l4OFgwaU9LS09LbDdJRGJuaDNTYktHcEY5cEdHNzJ4c0V3OUdVcVJwTGlmbHZNdmZYT1pRVmpXY083SjBodGFQYlAzeFE2VmUzZmlwY0RuVC0zTQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2p1SFNwQ0RIYmI4bGtYdDVLRk9NdjUzNFUxRUN6YWJ6QVRvcVhobDZuTGxwQURULUxNa2ZNbFVKSnplcmpHc0NTZl9Yc0k1YjloN1g3Q2V1YVZQejZEd1l4OFgwaU9LS09LbDdJRGJuaDNTYktHcEY5cEdHNzJ4c0V3OUdVcVJwTGlmbHZNdmZYT1pRVmpXY083SjBodGFQYlAzeFE2VmUzZm",
-   "source": "Sky.de",
-   "date": "2026-11-30T17:40:00.000Z",
-   "fee": 50,
-   "clubs": [],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Barca-Wechsel? Bayern-Star schließt Transfer-Hammer nicht aus",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVm4zYmxmOFVodkQ3ZHJfczRQdGVwRXhiX3BZY0dLa0ZoT2prT1hIT2E0Rm5BTVhTUHVkXzFzS0U0TjFBUllCQjZPQVFwMlZxazhaQTBHOVZuS2tLODVZbXB3amJwSmY1M3liWmVOOFM2alV6b3ZxTDJqUXRJX2tMazRkcF9VNzVLMnJwQklPWjBnWFc1MzNXN3k3Yk0tdTVlWmJ3cExoVHJqOEU?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVm4zYmxmOFVodkQ3ZHJfczRQdGVwRXhiX3BZY0dLa0ZoT2prT1hIT2E0Rm5BTVhTUHVkXzFzS0U0TjFBUllCQjZPQVFwMlZxazhaQTBHOVZuS2tLODVZbXB3amJwSmY1M3liWmVOOFM2alV6b3ZxTDJqUXRJX2tMazRkcF9VNzVLMnJwQklPWjBnWFc1MzNXN3k3Yk0tdTVlWmJ3cExoVHJqOE",
-   "source": "sport.de",
-   "date": "2026-11-30T16:23:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "BVB-Leihe vor dem Aus? Arsenal prüft Nwaneri-Zukunft im Winter",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXQwSVI4ajdQcHF0Z2FJak5PbmpWSldUZkI0Tm1ieTRZbjZTRTJISzBRWUtWNnlpRUg5ams0ZFIzZ3ZreWhISmhtTEFtLUFlSFp5QWxxQmdINlJReTlYY1pWQTFqZWlPaFBMNTR0VWhZLTFyVjlxUVAyalgwbm1aQlNvdTM4aG1ZYzR1UG55N3FkM1FIbVJpWmFEMWNoTG84X29SVEhNUzQxeFRQcGZkMWJUajRsUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXQwSVI4ajdQcHF0Z2FJak5PbmpWSldUZkI0Tm1ieTRZbjZTRTJISzBRWUtWNnlpRUg5ams0ZFIzZ3ZreWhISmhtTEFtLUFlSFp5QWxxQmdINlJReTlYY1pWQTFqZWlPaFBMNTR0VWhZLTFyVjlxUVAyalgwbm1aQlNvdTM4aG1ZYzR1UG55N3FkM1FIbVJpWmFEMWNoTG84X29SVEhNUzQxeF",
-   "source": "Sky.de",
-   "date": "2026-11-30T14:25:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Arsenal"
-   ],
-   "tags": [
-    "Gerücht",
-    "Leihe"
-   ]
-  },
-  {
-   "title": "Transfer-Hammer beim BVB bahnt sich an",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSE5qbjBYNVlzS09qbnJzeV8yZEk0NUhLR1RhamZsOU1IblpzRnhFeTFPRG9jZ1Fsc2U3V3M4eVVMYXJJTEdmU016MU8wOEhjR09BQlpnZ0NXWWhPYko0NHAtbEc3VHpjdG12dmJkVG9kSm01eUlyY0Ywd0o1MGdWaDhpZFhkV09HeUd4WHI3SXBhWmM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPSE5qbjBYNVlzS09qbnJzeV8yZEk0NUhLR1RhamZsOU1IblpzRnhFeTFPRG9jZ1Fsc2U3V3M4eVVMYXJJTEdmU016MU8wOEhjR09BQlpnZ0NXWWhPYko0NHAtbEc3VHpjdG12dmJkVG9kSm01eUlyY0Ywd0o1MGdWaDhpZFhkV09HeUd4WHI3SXBhWmM?oc=5\" target=\"_blank\">Transfer",
-   "source": "sport.de",
-   "date": "2026-11-30T13:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]
