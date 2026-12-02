@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-01T23:56:37.580Z",
+ "updated": "2026-12-02T02:29:02.107Z",
  "fc": [
   {
    "start": "2025-12-06T14:30:00.000Z",
@@ -1618,12 +1618,53 @@ window.FUPPES_DATA["spielinfo"] = {
   },
   {
    "start": "2026-12-01T17:00:00.000Z",
-   "title": "Holstein Kiel 5:2 1. FC Köln",
-   "result": null,
+   "title": "Holstein Kiel 5:2 (2:1) KOE",
+   "result": "Holstein Kiel 5:2 (2:1) 1. FC Köln",
    "stadium": "Holstein-Stadion",
    "city": "Kiel",
-   "lineups": [],
-   "goals": []
+   "lineups": [
+    {
+     "team": "Holstein Kiel",
+     "players": [
+      "Meffert",
+      "Weiner",
+      "Harres",
+      "Rosenboom (75. Parduzi)",
+      "de Regt (88. Kelati)",
+      "Therkelsen",
+      "Tolkin (88. Kvilitaia)",
+      "Davidsen (75. Ugoh)",
+      "Sekine",
+      "Balzi (80. Zec)",
+      "Madsen"
+     ]
+    },
+    {
+     "team": "1. FC Köln",
+     "players": [
+      "Zieler",
+      "Sosa",
+      "Maina (74. Thielmann)",
+      "Schmied",
+      "Bülter (65. Ache)",
+      "Krauß (74. El Mala)",
+      "Moore",
+      "Sebulonsen (87. Waldschmidt)",
+      "Simpson-Pusey",
+      "El Mala",
+      "Okon-Engstler (65. Jóhannesson)"
+     ]
+    }
+   ],
+   "goals": [
+    "1:0 de Regt (7.)",
+    "2:0 Therkelsen (9.)",
+    "2:1 El Mala (17.)",
+    "2:2 Maina (50.)",
+    "3:2 de Regt (63.)",
+    "4:2 de Regt (68.)",
+    "5:2 Harres (87.)"
+   ]
   },
   {
    "start": "2026-12-05T14:30:00.000Z",
