@@ -1,7 +1,19 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-02T14:28:17.036Z",
+ "updated": "2026-12-02T18:03:35.195Z",
  "items": [
+  {
+   "title": "Lukas Nmecha vor Leihe zum 1. FC Köln? Klausel bei Leeds hilft",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTNJZGN6YzByNXdCY3Z5T2l0ekYyY3RoMTZmVFMwWEJKaGR6cDJSU3Zadm9BUi1Jekw2N2Y0ZE9Ga1RGd21oQWNIaU9KWExWd3hlX0dGT3pJa0ZDMTJZTzliYlp6aVFkejNYQnJVR1ZfZjVUdEpOZ3V0RjNFb3FJWjEwSWFTMjEyMXgya081d01QQjRvOUlTRzBTUnZBdUFvZFBtbHBwcGtYdnc5UHBB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTNJZGN6YzByNXdCY3Z5T2l0ekYyY3RoMTZmVFMwWEJKaGR6cDJSU3Zadm9BUi1Jekw2N2Y0ZE9Ga1RGd21oQWNIaU9KWExWd3hlX0dGT3pJa0ZDMTJZTzliYlp6aVFkejNYQnJVR1ZfZjVUdEpOZ3V0RjNFb3FJWjEwSWFTMjEyMXgya081d01QQjRvOUlTRzBTUnZBdUFvZFBtbHBwcGtYdn",
+   "source": "Tu Futbolero",
+   "date": "2026-12-02T15:51:16.000Z",
+   "tags": [
+    "Gerücht",
+    "Leihe",
+    "Vertrag"
+   ]
+  },
   {
    "title": "Vertrag läuft aus: Zieler kündigt FC-Gespräche an",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb3dOZ3RtMWpYNGhlUTkzdlpaVGhQVmdIa3BNSER3bW1ZdnVyd05NVnFGR1BvaklmSWxwcFJXdjk1eV9pZnM2V05RNUNXdUVIeW85QmJqNDVGZnNyQlp0ZlQ3M0d2MVFzWDJTbWljdG5NTTVwQkN3WkwtQWJLNDB3OUJ3V0h2THJFdl9Jbjg2cFQzYWFRb1ZHRjI1a2d4d21XbmJWNXNXRzNlSHFGWFR1NzBSajc?oc=5",
@@ -114,6 +126,16 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "Geheime Klausel: Marius Bülter vor Köln-Verbleib",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWXJPZU5EeVA3OHVqVF9jNnRLSDNXa3dlN1VhZjNVekdGZHdPVjd5X0JvUlBLY1ctZ3RQUXFyQVZjYTBUNjN2TnQ4Q25OOTZtZGZqR0t5WjJGdi00YnVNSHFZT010ejBBSkU0eDhBN2wxREdJRUpzeExzU1Y4T08wd0JuMmJKX2Y0R1dfTTNUYjJMS2lNUThMb3AwMEc1QQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPWXJPZU5EeVA3OHVqVF9jNnRLSDNXa3dlN1VhZjNVekdGZHdPVjd5X0JvUlBLY1ctZ3RQUXFyQVZjYTBUNjN2TnQ4Q25OOTZtZGZqR0t5WjJGdi00YnVNSHFZT010ejBBSkU0eDhBN2wxREdJRUpzeExzU1Y4T08wd0JuMmJKX2Y0R1dfTTNUYjJMS2lNUThMb3AwMEc1QQ?oc=5\" target=\"_",
+   "source": "Fussball Europa",
+   "date": "2026-12-01T07:56:01.000Z",
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
    "title": "1. FC Köln: Geheime Klausel bei Marius Bülter",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWZGb015ZHBDWU1nbFdvWEcyRTdwcVNKbDB6MVpkeEpCVGVtV1p4MmlnbVNPYjhTLV92NWM2dGY3eTlYZl9NcEtlbWxOZFJjTWNSNDNWdmo2M1ZrOTlTQlpaRTYxMlNnZVYydTRhaVJmdUtva2dtZGpwWVVONU12NlpKRS15SGlRdTZEdzFB?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWZGb015ZHBDWU1nbFdvWEcyRTdwcVNKbDB6MVpkeEpCVGVtV1p4MmlnbVNPYjhTLV92NWM2dGY3eTlYZl9NcEtlbWxOZFJjTWNSNDNWdmo2M1ZrOTlTQlpaRTYxMlNnZVYydTRhaVJmdUtva2dtZGpwWVVONU12NlpKRS15SGlRdTZEdzFB?oc=5\" target=\"_blank\">1. FC Köln: Geh",
@@ -183,26 +205,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-11-29T14:22:16.000Z",
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Gala des 1. FC Köln: Borna Sosa: „Wir sind stolz auf das Trainerteam“",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5\" target=\"_blank\">Gala des 1. FC Köln:",
-   "source": "General-Anzeiger Bonn",
-   "date": "2026-11-29T13:06:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Nach später Niederlage: Köln-Konkurrent schmeißt Trainer raus – Ex-FC-Boss geht im Sommer",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTFxUHlIWnZxbDUxSGliaVlidGhTS0MtekV1V1pOU013ZTVRZEQwWXNCNTl2bmRkcC1jYWZMZm9RaVFmSktnV1FhRXJSQW91UEo2azFYQnVYS3YtTi1LWG5FSFQyWWFCRkduSUlXd2w5cXQ5WUhBMzFTU1c2cFJPSkI3aXR2TXQyLXlyMnlrRjZhZmdTMFpadi1VcHlITWdROUpacUc1ZlpyWndUa1pRVEVGNVhEck0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTFxUHlIWnZxbDUxSGliaVlidGhTS0MtekV1V1pOU013ZTVRZEQwWXNCNTl2bmRkcC1jYWZMZm9RaVFmSktnV1FhRXJSQW91UEo2azFYQnVYS3YtTi1LWG5FSFQyWWFCRkduSUlXd2w5cXQ5WUhBMzFTU1c2cFJPSkI3aXR2TXQyLXlyMnlrRjZhZmdTMFpadi1VcHlITWdROUpacUc1ZlpyWn",
-   "source": "Express",
-   "date": "2026-11-28T22:29:47.000Z",
-   "tags": [
-    "Verein"
    ]
   }
  ]

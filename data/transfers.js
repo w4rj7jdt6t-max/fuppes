@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-02T14:28:18.748Z",
+ "updated": "2026-12-02T18:03:36.694Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,49 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "FC Bayern ficht Sperre für Kimmich an – Rot gegen den HSV",
+   "link": "https://www.transfermarkt.de/verhandlungstermin-steht-fc-bayern-ficht-sperre-fur-kimmich-an-liga-jahr-ware-beendet/view/news/491570",
+   "summary": "Dieser Artikel erschien auf Transfermarkt in seiner ersten Fassung am 01.12. um 15:17 Uhr und wurde mit der Reaktion des FC Bayern und dem Termin f&uuml;r die Verhandlung aktualisiert. Der FC...",
+   "source": "Transfermarkt",
+   "date": "2026-12-02T15:51:30.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "FC Bayern: Transfer-Verwirrung um Offensiv-Youngster",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTlLRHlHMVpLUmRnT1c2X3R2TGdkczYwVmlLUGRYVHR6ZXhiWWVha0x2djlNS3liUGRjQTJXN0VJaTQxc1U2OV9tajFkLW5qVVp1WDFzeFFSNDBxVTJQTmpJLUp6UVJUaDJSTFZGYU84UUVfNFJqd1pxSDkwRjlGYk9KTnRuYWFDLTJqZVZSNGV2MVE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTlLRHlHMVpLUmRnT1c2X3R2TGdkczYwVmlLUGRYVHR6ZXhiWWVha0x2djlNS3liUGRjQTJXN0VJaTQxc1U2OV9tajFkLW5qVVp1WDFzeFFSNDBxVTJQTmpJLUp6UVJUaDJSTFZGYU84UUVfNFJqd1pxSDkwRjlGYk9KTnRuYWFDLTJqZVZSNGV2MVE?oc=5\" target=\"_blank\">FC Bayer",
+   "source": "sport.de",
+   "date": "2026-12-02T15:01:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Eintracht Frankfurt: Theate packt über Abgang aus und kritisiert Hütter",
+   "link": "https://www.transfermarkt.de/theate-hutters-ansage-vor-frankfurt-abgang-hat-richtig-wehgetan-quot-lehnte-zuvor-atletico-ab/view/news/491626",
+   "summary": "Ob Jean-Matt&eacute;o Bahoya (21), Michael Zetterer (31, beide Leeds) oder Hugo Larsson (22, Fulham) &ndash; Eintracht Frankfurt hatte im vergangenen Sommer einige sehr sp&auml;te Abg&auml;nge....",
+   "source": "Transfermarkt",
+   "date": "2026-12-02T14:31:07.000Z",
+   "fee": null,
+   "clubs": [
+    "Eintracht Frankfurt",
+    "Frankfurt"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "FC Bayern: Schreitet Liverpool wegen diesem Gerücht ein?",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRxU3lhSEI5eFVRSEpObEV4UmdDSmpRSVFJaFB4UmhQb1NOT0ZYREk2Rjl1RUdsaWlpQmNpWEZYaUZHTEtIU3R4UG1YZkV6SG1vTkJTSHB2enZpbHFCdE9QY0wwa1E5QTExbW04RFZKR0FlQ2RXZ2JCSk5BQU1NdTBrQ0pweFlGVWZ4Tk5WdGhqODVCbWVDblJWb1NURGdXMHc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRxU3lhSEI5eFVRSEpObEV4UmdDSmpRSVFJaFB4UmhQb1NOT0ZYREk2Rjl1RUdsaWlpQmNpWEZYaUZHTEtIU3R4UG1YZkV6SG1vTkJTSHB2enZpbHFCdE9QY0wwa1E5QTExbW04RFZKR0FlQ2RXZ2JCSk5BQU1NdTBrQ0pweFlGVWZ4Tk5WdGhqODVCbWVDblJWb1NURGdXMHc?oc=5\" targ",
@@ -53,20 +96,6 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "Bayern",
     "Liverpool"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "VfL Wolfsburg: Wildes Transfer-Gerücht! Pokert Wolfsburg um das Bayern-Juwel?",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcGdNcF9FNnQ2dHdmblVxT3UyUFZNRDlLRktGbGZUUnA3OGZqcEl0RGxIRU8wV0hTSGZDZzFYSUN2amRSdGpqSGVyRndYRHNCUGdNZ0RwTXBtcENtcDlMM1RUVGtVb29NNk9ZSjVENXdRY3R6YWJIbHN3d2RDaUFha1N3bmI3VnBlbUJjMElfeUIxWW9JUUxVdDFwa3c0TGxGSkZ1ZktMRkpVY1NVTTBQYUdFXzZqVkU4dVliREpoSEJGelZUN3lrQUdjTmZ4SmxV?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcGdNcF9FNnQ2dHdmblVxT3UyUFZNRDlLRktGbGZUUnA3OGZqcEl0RGxIRU8wV0hTSGZDZzFYSUN2amRSdGpqSGVyRndYRHNCUGdNZ0RwTXBtcENtcDlMM1RUVGtVb29NNk9ZSjVENXdRY3R6YWJIbHN3d2RDaUFha1N3bmI3VnBlbUJjMElfeUIxWW9JUUxVdDFwa3c0TGxGSkZ1ZktMRkpVY1",
-   "source": "BILD",
-   "date": "2026-12-02T14:09:19.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Gerücht"
@@ -119,21 +148,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Transfer-Ticker: 80-Mio.-Hammer bei RB Leipzig?",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDk1VWJZM0ZfRHhVTmU1VGhQTjRXWDdjS2N5T0g3dXBsWTd5QzcyLTZlamZJQnc3d3ljck9HTXdZazBXMFhXSUJ4aWxiR0hZMl8wbGVkcW54S0pFZUNoSFpHV3M3V1VOU1cxTXhNSUV4T25zZ3VwbDRZTHpucmVsQjZvZUhyeU5VbGc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDk1VWJZM0ZfRHhVTmU1VGhQTjRXWDdjS2N5T0g3dXBsWTd5QzcyLTZlamZJQnc3d3ljck9HTXdZazBXMFhXSUJ4aWxiR0hZMl8wbGVkcW54S0pFZUNoSFpHV3M3V1VOU1cxTXhNSUV4T25zZ3VwbDRZTHpucmVsQjZvZUhyeU5VbGc?oc=5\" target=\"_blank\">Transfer-Ticker: 80-",
-   "source": "sport.de",
-   "date": "2026-12-02T11:17:00.000Z",
-   "fee": null,
-   "clubs": [
-    "RB Leipzig",
-    "Leipzig"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Personalnot beim FC Bayern nun auch im Tor: Diagnose bei Urbig verkündet",
    "link": "https://www.transfermarkt.de/personalnot-nun-auch-im-tor-bayern-verkundet-diagnose-bei-urbig-nilsson-reumutig/view/news/491590",
    "summary": "Dieser Artikel erschien auf Transfermarkt in seiner ersten Fassung um 06:30 Uhr und wurde mit der Diagnose bei Jonas Urbig und der Reaktion von Gustaf Nilsson aktualisiert. Erst Manuel Neuer, nun...",
@@ -142,53 +156,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Krösches Start bei Milan: Hoffnung auf den neuen Maldini und ein Transferziel aus Madrid",
-   "link": "https://www.kicker.de/kroesches-start-bei-milan-hoffnung-auf-den-neuen-maldini-und-ein-transferziel-aus-madrid-1277088/artikel#omrss",
-   "summary": "Der neue CEO of Football Markus Krösche hofft bei der AC Mailand auf eine Symbiose aus Erfahrung und Talent. Der Nachwuchs soll den \"Qualitätssprung\" schaffen. Zudem sollen Titel her - und schon im Januar Real Madrids Edelreservist Endrick.",
-   "source": "kicker",
-   "date": "2026-12-02T10:12:39.000Z",
-   "fee": null,
-   "clubs": [
-    "AC Mailand",
-    "Milan"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Neymar-Einblicke: Geplatzter Transfer zu Manchester City & PSG-Streit mit Mbappé",
-   "link": "https://www.transfermarkt.de/neymars-einblicke-barca-wollte-mich-nicht-bezahlen-quot-zoff-mit-mbappe/view/news/491596",
-   "summary": "Neymar hat verraten, weshalb ein Transfer zu Manchester City und Pep Guardiola nach seinem Abschied von Paris Saint-Germain nicht Realit&auml;t geworden ist und weshalb er den FC Barcelona wirklich...",
-   "source": "Transfermarkt",
-   "date": "2026-12-02T10:03:39.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona",
-    "Manchester City",
-    "Paris Saint-Germain",
-    "PSG"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "VfB Stuttgart war offen für Abgang: Leweling bereut abgelehntes Angebot von AS Rom",
-   "link": "https://www.transfermarkt.de/-sport-bild-quot-leweling-bereut-abgelehntes-roma-angebot-vfb-war-offen-fur-abgang/view/news/491602",
-   "summary": "Am Deadline Day bot die AS Rom 35 Millionen Euro inklusive Boni f&uuml;r Nationalspieler Jamie Leweling vom VfB Stuttgart. Es stand sogar schon ein Privatjet bereit, um den 25 Jahre alten...",
-   "source": "Transfermarkt",
-   "date": "2026-12-02T09:20:23.000Z",
-   "fee": 35,
-   "clubs": [
-    "Stuttgart",
-    "VfB"
    ],
    "tags": [
     "Transfer"
@@ -249,49 +216,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern will Sperre für Kimmich anfechten - Rot gegen den HSV",
-   "link": "https://www.transfermarkt.de/fc-bayern-will-sperre-fur-kimmich-anfechten-bundesliga-jahr-ware-beendet/view/news/491570",
-   "summary": "Dieser Artikel erschien auf Transfermarkt in seiner ersten Fassung am 01.12. um 15:17 Uhr und wurde mit der Reaktion des FC Bayern aktualisiert. Der FC Bayern M&uuml;nchen will die...",
-   "source": "Transfermarkt",
-   "date": "2026-12-02T06:33:39.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "EKITIKE INJURY CONFUSION! + VAN DIJK WANTS TO STAY! Liverpool FC Latest Transfer News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1QzRW8zUko2QTQzYXJqSWRIemM5U28zM3hDdEVWV2RmYmd1ZE1BYWlXRWtMbmdieVI4NjYzXzJHeU5wNjVqNnlsSEU1Qi12NFJXb2t4TE9BSEJOOC1pdmZNbjhSa2lxM3R4Wkcwb2JkYUVtLXdQRmNsMlZ5c09TU1AyczlMYTNQZ1ZNQTJFOGd3NUJ1bDVLVHhHTmNwWXBDWG1LRGdyMWNBZjBVSldEbTlRaGZGN0ppdzRxOFlIZFc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1QzRW8zUko2QTQzYXJqSWRIemM5U28zM3hDdEVWV2RmYmd1ZE1BYWlXRWtMbmdieVI4NjYzXzJHeU5wNjVqNnlsSEU1Qi12NFJXb2t4TE9BSEJOOC1pdmZNbjhSa2lxM3R4Wkcwb2JkYUVtLXdQRmNsMlZ5c09TU1AyczlMYTNQZ1ZNQTJFOGd3NUJ1bDVLVHhHTmNwWXBDWG1LRGdyMWNBZj",
-   "source": "OneFootball",
-   "date": "2026-12-02T06:04:38.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "JUVENTUS WANT JEREMIE FRIMPONG! + CHIESA EXIT SOON? Liverpool FC Latest Transfer News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNjdzeVRkNUlHN2dMOHg4Zmp2dTJuLVpRRTNkNk4yTEFsLUppZGJjMW5zOGtfS3FsLWNiTTF0M0ZNWGdmaWV4QWluQ0l5dk1mZVVZWGJ0VFlaNllUVThoWHFDc0dsSzU2SUx0WEYycU5YQmtmOGVDSWxFbW0ycjVaZ3kxLTl0OWEyM1RTMnhZb2hrZ1ZYakhiMHE5Z0hlaV9RYjhrMndGRUVORU00eU1aQXF2bXNvUnBFN2pPME80ckQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNjdzeVRkNUlHN2dMOHg4Zmp2dTJuLVpRRTNkNk4yTEFsLUppZGJjMW5zOGtfS3FsLWNiTTF0M0ZNWGdmaWV4QWluQ0l5dk1mZVVZWGJ0VFlaNllUVThoWHFDc0dsSzU2SUx0WEYycU5YQmtmOGVDSWxFbW0ycjVaZ3kxLTl0OWEyM1RTMnhZb2hrZ1ZYakhiMHE5Z0hlaV9RYjhrMndGRUVORU",
-   "source": "OneFootball",
-   "date": "2026-12-02T00:04:04.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool",
-    "Juventus"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -367,7 +291,7 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern: Ngumoha-Transfer im Winter?",
+   "title": "FC Bayern München: Ngumoha-Transfer im Winter?",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnQxUUJxdXduTlVTbzN0aE1zNlYtN3phc014eFpGeUx0SDZWSVF1TzhubXRRVFkyek56NW5BeFNFQTlZcjhSd0NOLWJXOHNzY0pPWWw5YzFJek9ibGlNOGJjdjRpeUtBaFVMcERaTDE0SnpBUnpSbnBmVEpFYmNzemtxM1dsSnY4S29BRkRaeWtXcEJZeVE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnQxUUJxdXduTlVTbzN0aE1zNlYtN3phc014eFpGeUx0SDZWSVF1TzhubXRRVFkyek56NW5BeFNFQTlZcjhSd0NOLWJXOHNzY0pPWWw5YzFJek9ibGlNOGJjdjRpeUtBaFVMcERaTDE0SnpBUnpSbnBmVEpFYmNzemtxM1dsSnY4S29BRkRaeWtXcEJZeVE?oc=5\" target=\"_blank\">FC B",
    "source": "Fussball Transfers",
@@ -392,6 +316,78 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Bayern-Angebot für Liverpool-Juwel Rio Ngumoha enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFFPZU5DS3lfOGlzZmo0dkY2b3pWNXdsOVJpLWVXMTVmMTRuTXBkWkhCMDE1X1N3OTBXS1RyanQ1T3gzb1NiZXVZM0ZvSEZwUDRUTzF6S1gwVTlIc2dyWnFOZlk1dUh0Rld0VWFNOXdCNFJ5QTRTdUpFN3ZtbV9nUG9yN1VLRkZYNmtPODNkUkNTcmc2UzVPSmhqNjNTWkdMOC1yU0VFMm0yY3MxVGRn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFFPZU5DS3lfOGlzZmo0dkY2b3pWNXdsOVJpLWVXMTVmMTRuTXBkWkhCMDE1X1N3OTBXS1RyanQ1T3gzb1NiZXVZM0ZvSEZwUDRUTzF6S1gwVTlIc2dyWnFOZlk1dUh0Rld0VWFNOXdCNFJ5QTRTdUpFN3ZtbV9nUG9yN1VLRkZYNmtPODNkUkNTcmc2UzVPSmhqNjNTWkdMOC1yU0VFMm0yY3",
+   "source": "Sky.de",
+   "date": "2026-12-01T14:14:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "BVB, News: Barcelona kontaktierte wohl Berater von Nico Schlotterbeck wegen Transfer",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVRKQ1M1MWJDUXN2SmlGNnRVXzNoT3R2TjBJNHRLRXpJSWpEN1k1NjFLTHNqRTQ0SEF1dTB4LWEzWlJJU2c3Z0x2d2VVZllSd0xRY085N3VFX0xRbHQwejlGdk1UU1JzQkJwMW4yV1pxQlNrM3cxam90Mzdvbk1vWi1jSXduS2NyZkpwRXk5aGhMMXZpX0k5Ylpib2VMeXVQVFZ2Q2Y0a2ZQRWNZOGdCbmF5UGxOSGxNdUFYT0pUVUE2b2FOSU9jd2NEWDBHdTFxQjQ3ZVhHUVVTNEF1OTJN?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVRKQ1M1MWJDUXN2SmlGNnRVXzNoT3R2TjBJNHRLRXpJSWpEN1k1NjFLTHNqRTQ0SEF1dTB4LWEzWlJJU2c3Z0x2d2VVZllSd0xRY085N3VFX0xRbHQwejlGdk1UU1JzQkJwMW4yV1pxQlNrM3cxam90Mzdvbk1vWi1jSXduS2NyZkpwRXk5aGhMMXZpX0k5Ylpib2VMeXVQVFZ2Q2Y0a2ZQRW",
+   "source": "SPOX.com",
+   "date": "2026-12-01T13:02:05.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "FC Bayern plant nach Ausfällen neu – wie sieht der Transferwinter aus?",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUZveUw3VWhFQkhoZTdOd29DYzU2b1JiQTNzX0huSktKcUV0MjhPWFdpbVBqNE9vT29rWmRWNFZqckx2SFhjOVZCWklWRUxobXJwLUw4bG85eDJMaml1WlU1R0toMVlmQTdKSE5UQWZmRGlXdlI2WWkwWnB4dWNSemdHU211Xy1qaEI4ZGJ1VHpwV3BBU1p2bGVWVVNSaFU3bHR2UHpwMk1OVTlvSjFGeXBob3UwXzZJWTJHRmdaZDd1T3BKZUV2cG8zN2gxN0ZBaDFWSXdXZ3BQSDRTSkUwc0tQbE5YYk1GVDdhMA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUZveUw3VWhFQkhoZTdOd29DYzU2b1JiQTNzX0huSktKcUV0MjhPWFdpbVBqNE9vT29rWmRWNFZqckx2SFhjOVZCWklWRUxobXJwLUw4bG85eDJMaml1WlU1R0toMVlmQTdKSE5UQWZmRGlXdlI2WWkwWnB4dWNSemdHU211Xy1qaEI4ZGJ1VHpwV3BBU1p2bGVWVVNSaFU3bHR2UHpwMk1OVT",
+   "source": "T-Online",
+   "date": "2026-12-01T11:53:27.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "FC Bayern vor Transfer-Coup? Insider \"besorgt\"",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlVSZlZmTlpPa3pHZ1dFRzF6akFJM2EzWXNsWTZHczRtbUl4dXd1QS1zNVpQTnZJOEZ3NWxCekdKdUVGMl95NXJBWHRZUkYwbjdqb2pjdG4yaUFtVWpwT0htc1JGVEphT29fZDlFQWRHYzdMdV9ucGJrS2Y1dVl5Tkx0WGV6NXZx?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlVSZlZmTlpPa3pHZ1dFRzF6akFJM2EzWXNsWTZHczRtbUl4dXd1QS1zNVpQTnZJOEZ3NWxCekdKdUVGMl95NXJBWHRZUkYwbjdqb2pjdG4yaUFtVWpwT0htc1JGVEphT29fZDlFQWRHYzdMdV9ucGJrS2Y1dVl5Tkx0WGV6NXZx?oc=5\" target=\"_blank\">FC Bayern vor Transfer-",
+   "source": "sport.de",
+   "date": "2026-12-01T11:05:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Schlotterbeck-Transfer: Sportdirektor wird aktiv | BVB",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGlBVHp4OE1RNDJEQjhZeTU3TWR2Q3dTQXFmUUROaFNWX09mQmRPNGZFNTdaSk50bWxWS21HNFY4RllvemNjdWR6QzktUkhCeGhZN0o2NUJ4QkNSdzI4eE9FYWxybVZ6ODBFU0x4VThCYUJlS1hhWTNQaktuU1BEcnJYa0Z1aXh1LUtYQnNacFhaVU9oZnBzSkg5a2l2QnNycl9ZRg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGlBVHp4OE1RNDJEQjhZeTU3TWR2Q3dTQXFmUUROaFNWX09mQmRPNGZFNTdaSk50bWxWS21HNFY4RllvemNjdWR6QzktUkhCeGhZN0o2NUJ4QkNSdzI4eE9FYWxybVZ6ODBFU0x4VThCYUJlS1hhWTNQaktuU1BEcnJYa0Z1aXh1LUtYQnNacFhaVU9oZnBzSkg5a2l2QnNycl9ZRg?oc=5\" t",
+   "source": "Fussball Transfers",
+   "date": "2026-12-01T10:54:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Verein"
    ]
   }
  ]
