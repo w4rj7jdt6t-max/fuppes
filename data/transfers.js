@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-02T02:29:01.489Z",
+ "updated": "2026-12-02T06:19:01.292Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,50 +43,6 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
-  {
-   "title": "JUVENTUS WANT JEREMIE FRIMPONG! + CHIESA EXIT SOON? Liverpool FC Latest Transfer News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNjdzeVRkNUlHN2dMOHg4Zmp2dTJuLVpRRTNkNk4yTEFsLUppZGJjMW5zOGtfS3FsLWNiTTF0M0ZNWGdmaWV4QWluQ0l5dk1mZVVZWGJ0VFlaNllUVThoWHFDc0dsSzU2SUx0WEYycU5YQmtmOGVDSWxFbW0ycjVaZ3kxLTl0OWEyM1RTMnhZb2hrZ1ZYakhiMHE5Z0hlaV9RYjhrMndGRUVORU00eU1aQXF2bXNvUnBFN2pPME80ckQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNjdzeVRkNUlHN2dMOHg4Zmp2dTJuLVpRRTNkNk4yTEFsLUppZGJjMW5zOGtfS3FsLWNiTTF0M0ZNWGdmaWV4QWluQ0l5dk1mZVVZWGJ0VFlaNllUVThoWHFDc0dsSzU2SUx0WEYycU5YQmtmOGVDSWxFbW0ycjVaZ3kxLTl0OWEyM1RTMnhZb2hrZ1ZYakhiMHE5Z0hlaV9RYjhrMndGRUVORU",
-   "source": "OneFootball",
-   "date": "2026-12-02T00:04:04.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool",
-    "Juventus"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Brighton-Interesse an zwei Barcelona-Talenten",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEt4TUhEOWR5NEdmUVJZaWc0Tm1jRXNfRWI4V285bzB4ZWJQM3N5X0VEVnhLR3N0LUJDb2Q1V1BzdVFwYU9INzhNcUpPazBNaEhfYkZ3cGJ6aUNUcThrWVJyNmNWcGgweDJia0tmMlB4dUptNS1DTF9LSVpJMXU4a2FxV1k0OGs?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEt4TUhEOWR5NEdmUVJZaWc0Tm1jRXNfRWI4V285bzB4ZWJQM3N5X0VEVnhLR3N0LUJDb2Q1V1BzdVFwYU9INzhNcUpPazBNaEhfYkZ3cGJ6aUNUcThrWVJyNmNWcGgweDJia0tmMlB4dUptNS1DTF9LSVpJMXU4a2FxV1k0OGs?oc=5\" target=\"_blank\">Brighton-Interesse an zw",
-   "source": "fussballdaten.de",
-   "date": "2026-12-01T20:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Bayern-Flirt auch beim BVB Thema - Könnte Transferrekord brechen",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaTMxNTN0eUZrRWVNUjFfdzdWRE9pUzlqN3U1Q19TVmppUVZaX0pXYUl3OEVneVRxMldDZmJNM2dZTWMxYVpyMGtHMzhLWm1SdVlKX2Q3VXE3YWJXU0psNU45OEliUndGMHFhdnpnZlh4QzJsS1M1bmhST3hQcS1ncmo0Yy1OdEVkMENpbEVMRQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOaTMxNTN0eUZrRWVNUjFfdzdWRE9pUzlqN3U1Q19TVmppUVZaX0pXYUl3OEVneVRxMldDZmJNM2dZTWMxYVpyMGtHMzhLWm1SdVlKX2Q3VXE3YWJXU0psNU45OEliUndGMHFhdnpnZlh4QzJsS1M1bmhST3hQcS1ncmo0Yy1OdEVkMENpbEVMRQ?oc=5\" target=\"_blank\">Bayern-Flirt ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-01T19:16:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
   {
    "title": "Folgt eine zeitnahme Arsenal-Entscheidung zu Nusa-Transfer?",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXUUF5M3dtaFdMMTNEM09uZGpjbTZYWE1VMlZZZ2s3OXVVQS1vUl9CVl9wajFSd1BtT1pfc25kTkFCZmk0M05RdUdmNlRRX0NLOU9Hd0hocGF4LTJpTXhxYUgxaG5BZVRWc1BMM0o2THE1SHhlT01YdUZjNE93S3FoYnFmdk9LTVZkU3N3?oc=5",
@@ -273,20 +229,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Ex-Eintracht Boss Krösche wechselt zum AC Mailand – ein Detail bleibt offen",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2E1LUZQRnF0TmlhU2ZhYVRYc3N5R1lDdW9tSGEzQmFMWWRkNVJJTHE5S01TdDF1Mm9SMVp3WE82ZnJlem9Oay1SS0N3aHpNcGhxQ213bk1LNENSV2dNNWxYc3JUQnNGR1lCUVp2V0tZcDA3UDNRaUxxOXlxNEhYdGpkZEtuaEg3RlVBTUxNVEFjWEY4akFiSWJRT1JhbjBQZHhRY2FCcWtYVm9ZNWhiUDg4SE43VGpwXzZ3VUpR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2E1LUZQRnF0TmlhU2ZhYVRYc3N5R1lDdW9tSGEzQmFMWWRkNVJJTHE5S01TdDF1Mm9SMVp3WE82ZnJlem9Oay1SS0N3aHpNcGhxQ213bk1LNENSV2dNNWxYc3JUQnNGR1lCUVp2V0tZcDA3UDNRaUxxOXlxNEhYdGpkZEtuaEg3RlVBTUxNVEFjWEY4akFiSWJRT1JhbjBQZHhRY2FCcWtYVm",
-   "source": "Soester Anzeiger",
-   "date": "2026-12-01T08:32:00.000Z",
-   "fee": null,
-   "clubs": [
-    "AC Mailand"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
    "title": "Fußball: Perfekt: Ex-Frankfurter Krösche wechselt zur AC Mailand",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEYyY3JtWDAzeDZ3c1QxcWkwR1lqaGZ4QVc1SHU1NkFJVHFnbWp1M0E1MWJzMElyLWJiN2wtSWd0a1RJbVhaTk5halFEUUJlRVNzYUNWT0pqSUxaNWJ1by10MzduVWRMNHVSOVFpbXhOU2k4VnR1UmtMMkx0dUNGRm1TeUk4N2k0cnVzM1pFaXlpenVKc2pOa01EWXpZRXlhb24xdWVnU1RXdzd5MXA3UV9ZQks0Zw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEYyY3JtWDAzeDZ3c1QxcWkwR1lqaGZ4QVc1SHU1NkFJVHFnbWp1M0E1MWJzMElyLWJiN2wtSWd0a1RJbVhaTk5halFEUUJlRVNzYUNWT0pqSUxaNWJ1by10MzduVWRMNHVSOVFpbXhOU2k4VnR1UmtMMkx0dUNGRm1TeUk4N2k0cnVzM1pFaXlpenVKc2pOa01EWXpZRXlhb24xdWVnU1RXdz",
@@ -344,17 +286,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Der Transfer von Gvardiol zum FC Barcelona wurde erneut abgelehnt.",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OTjIxVEVhbmF0cVphUVgzYkZuek1MTEt2S1FlMmJmRlVuRXhfaGQwcUpMMHBXYklPRlZHNF8zN1c1UDhzdWlROWNreVMzVDc0Sk1rZ2UzVHU4M3lNaWdQVUV5X0s0Y3VGbzhiajBIdGRYbzZHdFFzcg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5OTjIxVEVhbmF0cVphUVgzYkZuek1MTEt2S1FlMmJmRlVuRXhfaGQwcUpMMHBXYklPRlZHNF8zN1c1UDhzdWlROWNreVMzVDc0Sk1rZ2UzVHU4M3lNaWdQVUV5X0s0Y3VGbzhiajBIdGRYbzZHdFFzcg?oc=5\" target=\"_blank\">Der Transfer von Gvardiol zum FC Barcelona wu",
-   "source": "Vietnam.vn",
-   "date": "2026-12-01T05:08:57.000Z",
+   "title": "Kehrtwende? So plant der FC Bayern den Transfer-Winter",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUlGTEpuOHROaUJHYXR6Q3dkdzR0MzRiUm83WlVsMzQ1ZHdJcnIzanhQNkNJRno5NUl2dkVZNUYxSDRZTnlKaFJyeVY2STFnbWVublpENVZQeUYwbXFBZWhXQmtLMzYwc1FKVTg0S3d2RGVuNms5MHVnNGxoRDk0b19kYjdiODkxNDRsdHgtU09HeVJQVDhJb05XYmwyaDVSUGNDVWJKQUl3amhxaTBnLW1ZVmNGQS1laEtXc0ZnOERBWWxX?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUlGTEpuOHROaUJHYXR6Q3dkdzR0MzRiUm83WlVsMzQ1ZHdJcnIzanhQNkNJRno5NUl2dkVZNUYxSDRZTnlKaFJyeVY2STFnbWVublpENVZQeUYwbXFBZWhXQmtLMzYwc1FKVTg0S3d2RGVuNms5MHVnNGxoRDk0b19kYjdiODkxNDRsdHgtU09HeVJQVDhJb05XYmwyaDVSUGNDVWJKQUl3am",
+   "source": "sport.de",
+   "date": "2026-11-30T18:13:00.000Z",
    "fee": null,
    "clubs": [
-    "Barcelona"
+    "Bayern"
    ],
    "tags": [
-    "Transfer"
+    "Gerücht"
    ]
   },
   {
@@ -381,6 +323,62 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "50 Millionen? Freiburg-Star Matanovic weckt großes Interesse",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2p1SFNwQ0RIYmI4bGtYdDVLRk9NdjUzNFUxRUN6YWJ6QVRvcVhobDZuTGxwQURULUxNa2ZNbFVKSnplcmpHc0NTZl9Yc0k1YjloN1g3Q2V1YVZQejZEd1l4OFgwaU9LS09LbDdJRGJuaDNTYktHcEY5cEdHNzJ4c0V3OUdVcVJwTGlmbHZNdmZYT1pRVmpXY083SjBodGFQYlAzeFE2VmUzZmlwY0RuVC0zTQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2p1SFNwQ0RIYmI4bGtYdDVLRk9NdjUzNFUxRUN6YWJ6QVRvcVhobDZuTGxwQURULUxNa2ZNbFVKSnplcmpHc0NTZl9Yc0k1YjloN1g3Q2V1YVZQejZEd1l4OFgwaU9LS09LbDdJRGJuaDNTYktHcEY5cEdHNzJ4c0V3OUdVcVJwTGlmbHZNdmZYT1pRVmpXY083SjBodGFQYlAzeFE2VmUzZm",
+   "source": "Sky.de",
+   "date": "2026-11-30T17:40:00.000Z",
+   "fee": 50,
+   "clubs": [],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Barca-Wechsel? Bayern-Star schließt Transfer-Hammer nicht aus",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVm4zYmxmOFVodkQ3ZHJfczRQdGVwRXhiX3BZY0dLa0ZoT2prT1hIT2E0Rm5BTVhTUHVkXzFzS0U0TjFBUllCQjZPQVFwMlZxazhaQTBHOVZuS2tLODVZbXB3amJwSmY1M3liWmVOOFM2alV6b3ZxTDJqUXRJX2tMazRkcF9VNzVLMnJwQklPWjBnWFc1MzNXN3k3Yk0tdTVlWmJ3cExoVHJqOEU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVm4zYmxmOFVodkQ3ZHJfczRQdGVwRXhiX3BZY0dLa0ZoT2prT1hIT2E0Rm5BTVhTUHVkXzFzS0U0TjFBUllCQjZPQVFwMlZxazhaQTBHOVZuS2tLODVZbXB3amJwSmY1M3liWmVOOFM2alV6b3ZxTDJqUXRJX2tMazRkcF9VNzVLMnJwQklPWjBnWFc1MzNXN3k3Yk0tdTVlWmJ3cExoVHJqOE",
+   "source": "sport.de",
+   "date": "2026-11-30T16:23:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB-Leihe vor dem Aus? Arsenal prüft Nwaneri-Zukunft im Winter",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXQwSVI4ajdQcHF0Z2FJak5PbmpWSldUZkI0Tm1ieTRZbjZTRTJISzBRWUtWNnlpRUg5ams0ZFIzZ3ZreWhISmhtTEFtLUFlSFp5QWxxQmdINlJReTlYY1pWQTFqZWlPaFBMNTR0VWhZLTFyVjlxUVAyalgwbm1aQlNvdTM4aG1ZYzR1UG55N3FkM1FIbVJpWmFEMWNoTG84X29SVEhNUzQxeFRQcGZkMWJUajRsUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXQwSVI4ajdQcHF0Z2FJak5PbmpWSldUZkI0Tm1ieTRZbjZTRTJISzBRWUtWNnlpRUg5ams0ZFIzZ3ZreWhISmhtTEFtLUFlSFp5QWxxQmdINlJReTlYY1pWQTFqZWlPaFBMNTR0VWhZLTFyVjlxUVAyalgwbm1aQlNvdTM4aG1ZYzR1UG55N3FkM1FIbVJpWmFEMWNoTG84X29SVEhNUzQxeF",
+   "source": "Sky.de",
+   "date": "2026-11-30T14:25:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Arsenal"
+   ],
+   "tags": [
+    "Gerücht",
+    "Leihe"
+   ]
+  },
+  {
+   "title": "Transfer-Hammer beim BVB bahnt sich an",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSE5qbjBYNVlzS09qbnJzeV8yZEk0NUhLR1RhamZsOU1IblpzRnhFeTFPRG9jZ1Fsc2U3V3M4eVVMYXJJTEdmU016MU8wOEhjR09BQlpnZ0NXWWhPYko0NHAtbEc3VHpjdG12dmJkVG9kSm01eUlyY0Ywd0o1MGdWaDhpZFhkV09HeUd4WHI3SXBhWmM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPSE5qbjBYNVlzS09qbnJzeV8yZEk0NUhLR1RhamZsOU1IblpzRnhFeTFPRG9jZ1Fsc2U3V3M4eVVMYXJJTEdmU016MU8wOEhjR09BQlpnZ0NXWWhPYko0NHAtbEc3VHpjdG12dmJkVG9kSm01eUlyY0Ywd0o1MGdWaDhpZFhkV09HeUd4WHI3SXBhWmM?oc=5\" target=\"_blank\">Transfer",
+   "source": "sport.de",
+   "date": "2026-11-30T13:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
    ],
    "tags": [
     "Transfer"

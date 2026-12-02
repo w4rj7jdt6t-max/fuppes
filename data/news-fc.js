@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-02T02:29:00.171Z",
+ "updated": "2026-12-02T06:19:00.009Z",
  "items": [
   {
    "title": "5:2 Pokalcoup gegen Köln: Trainerwechsel bei Holstein Kiel zahlt sich aus",
@@ -43,17 +43,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Geheim-Klausel bei Köln-Star Bülter! Bleibt er noch länger am Rhein?",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczgzcTd1TlZ4YjFPQ1dCN3BlTjY3T0dYNkt4TDFTZjhTajVWN1lkaUxpY3Y0Mk1lRlBVOUJjXzZMcjFwUEZZNXRjdzliNXdIc2hRSUE3NXdKUmZINDdpSVZBWnUxRGNETXctWkFVOE8ycXNiNEF5aDU5Y0E0SEpYd09aMl9LeGc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOczgzcTd1TlZ4YjFPQ1dCN3BlTjY3T0dYNkt4TDFTZjhTajVWN1lkaUxpY3Y0Mk1lRlBVOUJjXzZMcjFwUEZZNXRjdzliNXdIc2hRSUE3NXdKUmZINDdpSVZBWnUxRGNETXctWkFVOE8ycXNiNEF5aDU5Y0E0SEpYd09aMl9LeGc?oc=5\" target=\"_blank\">Geheim-Klausel bei Köln-",
-   "source": "DerWesten",
-   "date": "2026-12-01T09:30:56.000Z",
-   "tags": [
-    "Gerücht",
-    "Vertrag"
-   ]
-  },
-  {
    "title": "Der FC-Kader für Kiel: Doppeltes Torwart-Debüt nach Schwäbe-Ausfall",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQUY5cXV4dGxWUFJIWVpYSFRnZ2VuUHRmMC1sY01BUkVqMVFrd0ZjUnQzZHhtc1FkaWJQeEJ1bmtvSTVRQzlTY1JIdjc3eW1hdkJYemNHclNnbHhITWE2VjVOenJRSllwRElzUkR1OTRzSEgtNUJvYW9EYjdmV1Yzb3hMVWtVenRSX3FOOTFHVGRtWnctRTNQQmFVdE9WWTRsWm40ZDB2SWxCOE9tUkxKVDYzUkgwQWhYZjFUdmNYWQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOQUY5cXV4dGxWUFJIWVpYSFRnZ2VuUHRmMC1sY01BUkVqMVFrd0ZjUnQzZHhtc1FkaWJQeEJ1bmtvSTVRQzlTY1JIdjc3eW1hdkJYemNHclNnbHhITWE2VjVOenJRSllwRElzUkR1OTRzSEgtNUJvYW9EYjdmV1Yzb3hMVWtVenRSX3FOOTFHVGRtWnctRTNQQmFVdE9WWTRsWm40ZDB2SWxCOE",
@@ -74,16 +63,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "„Wenn es nach Mama geht, ...” Kölns Volksheld El Mala: Warum er nicht zu RB wechselte",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGpuOFhmYTJJVUFhY1dtSVFtUGZwVGlFMTFYTUZQdWVEamJLZkwzZE8tTHhNR2hweF9vNEdrRUpnWjNBRnFzeXJ2QkpYTUhXd2tSTXNvRVBia2tCZTgzWHNTRTZKc3ZzNUgzN1J4Zk9zQWVHZ1BKdFctQVBDOUNpMWNSSTFNLUdOSEJiMXNTRzdHX0JpS2xPWHpaUnRrYzdB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGpuOFhmYTJJVUFhY1dtSVFtUGZwVGlFMTFYTUZQdWVEamJLZkwzZE8tTHhNR2hweF9vNEdrRUpnWjNBRnFzeXJ2QkpYTUhXd2tSTXNvRVBia2tCZTgzWHNTRTZKc3ZzNUgzN1J4Zk9zQWVHZ1BKdFctQVBDOUNpMWNSSTFNLUdOSEJiMXNTRzdHX0JpS2xPWHpaUnRrYzdB?oc=5\" target=",
-   "source": "RBLive",
-   "date": "2026-12-01T07:45:00.000Z",
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
    "title": "Schlüssel für Transfer-Winter: FC träumt von „der ganz großen Nummer“",
    "link": "https://geissblog.koeln/2026/12/schluessel-fuer-transfer-winter-fc-traeumt-von-der-ganz-grossen-nummer/",
    "summary": "Das Pokal-Achtelfinale bei Holstein Kiel ist für den 1. FC Köln sowohl sportlich als auch finanziell eine riesige Chance. Neben dem zweiten Viertelfinal-Einzug der jüngeren... Der Beitrag Schlüssel für Transfer-Winter: FC träumt von „der ganz großen Nummer“ erschien zuerst auf GE",
@@ -91,6 +70,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-11-30T23:01:00.000Z",
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Köln will Borna Sosa halten, doch Kaufoption fehlt",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV1NaRHluXzRKUWdGMWwxd2JWNkc1NHo1UlJwbTM0UjNkTjVJLUZJZXJOSkNxY2JESlYyTHNHU09paFJRT29RdWVxenlZelpLWF9Cd195UGFHZWpHcHc2WFVHSXkwczhPdUZnU0NJZlRYZTIydkNELXpaUHdQMjJ0YzV6US00cXdGVklUTEFrb2dpeGcyTWczMXNSVFREdGhQZ1RnUllhN3Ezd2YtNDdRUS1HeEtqZW8?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNV1NaRHluXzRKUWdGMWwxd2JWNkc1NHo1UlJwbTM0UjNkTjVJLUZJZXJOSkNxY2JESlYyTHNHU09paFJRT29RdWVxenlZelpLWF9Cd195UGFHZWpHcHc2WFVHSXkwczhPdUZnU0NJZlRYZTIydkNELXpaUHdQMjJ0YzV6US00cXdGVklUTEFrb2dpeGcyTWczMXNSVFREdGhQZ1RnUllhN3Ezd2",
+   "source": "KarloBag.eu",
+   "date": "2026-11-30T21:51:33.000Z",
+   "tags": [
+    "Personal"
    ]
   },
   {
@@ -135,6 +124,17 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "Weitere Zukunft beim Effzeh? Überraschende Vertragsklausel bei Köln-Star enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGV3OXNTbThHZHpTblFNdlpSWloyRnRrRWVKdmM1QzlHb1pwRUZwM0xva3lrbzdLTDBqVU5ZeE01UUFKQ2dOSFNiRHlQM0NsV2xfd19JOVQ0VHlseThlYWVjYkc5S1Y4b3QtdWtHU0p1bEFTWjY5LVpLaDNJNEVwaG1KVUE3aU1BTjFTSVNQQk5TUWtNX3BHX29iNG1USUdzd2xN?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGV3OXNTbThHZHpTblFNdlpSWloyRnRrRWVKdmM1QzlHb1pwRUZwM0xva3lrbzdLTDBqVU5ZeE01UUFKQ2dOSFNiRHlQM0NsV2xfd19JOVQ0VHlseThlYWVjYkc5S1Y4b3QtdWtHU0p1bEFTWjY5LVpLaDNJNEVwaG1KVUE3aU1BTjFTSVNQQk5TUWtNX3BHX29iNG1USUdzd2xN?oc=5\" tar",
+   "source": "90min.de",
+   "date": "2026-11-30T13:09:15.000Z",
+   "tags": [
+    "Gerücht",
+    "Vertrag"
+   ]
+  },
+  {
    "title": "FC-Kapitän Schwäbe fällt im Pokal aus",
    "link": "https://www.kicker.de/fc-kapitaen-schwaebe-faellt-im-pokal-aus-1276470/artikel#omrss",
    "summary": "Beim 5:0 gegen Elversberg hielt Kölns Keeper Marvin Schwäbe 90 Minuten lang durch. Doch die Rückenprobleme machen dem FC-Kapitän vor dem Pokalspiel bei Holstein Kiel weiter zu schaffen.",
@@ -156,6 +156,16 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "Keine Kaufoption. Aber dieses Super-Schnäppchen will der 1. FC Köln behalten",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM3BTSy1QRXN5TkRDQzlaV3pNOFZ5dThQdWVlS1dESERxd2t0QXlPeC1QblMwX3kzUnk3bVJlVlFRbVVhM0tLVWlZQzFPWWhDVGktVGUwc2x2NlFOY2hiWS05M29vWEUyNXB4OU1LMmFxRFFjX0gxMW40RUJYa2o1aDZUOUdjT19BMjNBeU9GckJqTDRsS0I1RDdpOUNUbExoNlUtaEZ0TUUwdExMNk84S2k3VUxIMDBUTHRVdEVxZ2t3VXFnTDBOZFlBM0FacVBZS3c?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM3BTSy1QRXN5TkRDQzlaV3pNOFZ5dThQdWVlS1dESERxd2t0QXlPeC1QblMwX3kzUnk3bVJlVlFRbVVhM0tLVWlZQzFPWWhDVGktVGUwc2x2NlFOY2hiWS05M29vWEUyNXB4OU1LMmFxRFFjX0gxMW40RUJYa2o1aDZUOUdjT19BMjNBeU9GckJqTDRsS0I1RDdpOUNUbExoNlUtaEZ0TUUwdE",
+   "source": "BILD",
+   "date": "2026-11-29T14:22:16.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Gala des 1. FC Köln: Borna Sosa: „Wir sind stolz auf das Trainerteam“",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5\" target=\"_blank\">Gala des 1. FC Köln:",
@@ -166,41 +176,31 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "\"Keine Gründe für Kritik\": El Mala stärkt Kölns Trainer Wagner",
-   "link": "https://www.kicker.de/keine-gruende-fuer-kritik-el-mala-staerkt-koelns-trainer-wagner-1275615/artikel#omrss",
-   "summary": "Mit zehn Punkten nach zehn Spieltagen absolviert der 1. FC Köln bislang eine durchwachsene Saison. Doch Nationalspieler Said El Mala sieht keinerlei Gründe, Trainer René Wagner infrage zu stellen.",
-   "source": "kicker",
-   "date": "2026-11-27T13:00:53.000Z",
+   "title": "Nach später Niederlage: Köln-Konkurrent schmeißt Trainer raus – Ex-FC-Boss geht im Sommer",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTFxUHlIWnZxbDUxSGliaVlidGhTS0MtekV1V1pOU013ZTVRZEQwWXNCNTl2bmRkcC1jYWZMZm9RaVFmSktnV1FhRXJSQW91UEo2azFYQnVYS3YtTi1LWG5FSFQyWWFCRkduSUlXd2w5cXQ5WUhBMzFTU1c2cFJPSkI3aXR2TXQyLXlyMnlrRjZhZmdTMFpadi1VcHlITWdROUpacUc1ZlpyWndUa1pRVEVGNVhEck0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTFxUHlIWnZxbDUxSGliaVlidGhTS0MtekV1V1pOU013ZTVRZEQwWXNCNTl2bmRkcC1jYWZMZm9RaVFmSktnV1FhRXJSQW91UEo2azFYQnVYS3YtTi1LWG5FSFQyWWFCRkduSUlXd2w5cXQ5WUhBMzFTU1c2cFJPSkI3aXR2TXQyLXlyMnlrRjZhZmdTMFpadi1VcHlITWdROUpacUc1ZlpyWn",
+   "source": "Express",
+   "date": "2026-11-28T22:29:47.000Z",
    "tags": [
     "Verein"
    ]
   },
   {
-   "title": "1. FC Köln: Trainer Wagner trauert Sieg nach – „Froh über den Punkt, aber...“",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalpJUnBycVE5MGRfY19sMXluRlBwSlFKTWlLUW16ZG9SSXpRZFBEYUVwaDRPZy13NWVGRmlEeG83OXdFTjhwLTFmRkIwNWdXSmxjd2FBeEU4LWtIZmdBM1c5TDlaNTZNQzB1NGRWNDg3UXFWZ0NBNXpPdFc3RHZKMmppTVl2d25ycFd4QWFPbGs1Y09IN1dqWnZKMVhRZXBJTGw1aTdtWkpNckpOMkNCZk5rbl91eXh1b3BxM2ZuUFhfWHl2ZHZGbGR3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQalpJUnBycVE5MGRfY19sMXluRlBwSlFKTWlLUW16ZG9SSXpRZFBEYUVwaDRPZy13NWVGRmlEeG83OXdFTjhwLTFmRkIwNWdXSmxjd2FBeEU4LWtIZmdBM1c5TDlaNTZNQzB1NGRWNDg3UXFWZ0NBNXpPdFc3RHZKMmppTVl2d25ycFd4QWFPbGs1Y09IN1dqWnZKMVhRZXBJTGw1aTdtWkpNck",
-   "source": "Joyn",
-   "date": "2026-11-21T17:08:09.000Z",
+   "title": "Transfergerüchte: Gladbach und Köln im Duell, zwei Abgänge bei den Fohlen?",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1lSSUdnMzdUSHFtYm1XWTlMbjdYVkRPRnFrcVZ6VW5KcDNVZTVadG1VdDdMbVJSYXRiNmhZYUc4RW9SRWc4ME1YcHEtQWdiX2lfSkZ4WS13bnNfMnRpRUttaTlJeGE4Q2RuemlQdzVGYU1GVmhyVXVOOE9xUDBIaXJR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1lSSUdnMzdUSHFtYm1XWTlMbjdYVkRPRnFrcVZ6VW5KcDNVZTVadG1VdDdMbVJSYXRiNmhZYUc4RW9SRWc4ME1YcHEtQWdiX2lfSkZ4WS13bnNfMnRpRUttaTlJeGE4Q2RuemlQdzVGYU1GVmhyVXVOOE9xUDBIaXJR?oc=5\" target=\"_blank\">Transfergerüchte: Gladbach und ",
+   "source": "ComunioMagazin",
+   "date": "2026-11-27T15:52:54.000Z",
    "tags": [
-    "Verein"
+    "Gerücht"
    ]
   },
   {
-   "title": "Vincent Kompany: FC-Bayern-München-Trainer auf Bank gegen 1. FC Köln",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGJ6UGVPck9TNHlkc056bWtNaTJUcEdteTdCYnZCclNjNmVTQlJraDQ3NWNsTG5hb0pobG5VaU5PbElCX0hibkE0WDk2OWFNNHFlRFFubElxbDVhWTRjWDF6dE5OVFhic291R1NrRU5aMG4zX29DTExUeEcwOTBpYTNkemdMalo5cDBnY0ZLMlhuc1o0ZmNvcjNVcVpKZ2hCdnJ4TVBjbGo5WlVkXzVtdUlOSEhNNG1jTk03Y3ZDb21DTUpJSjl6eXRKbS1HLUwwQlVsRzA4cVVwZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGJ6UGVPck9TNHlkc056bWtNaTJUcEdteTdCYnZCclNjNmVTQlJraDQ3NWNsTG5hb0pobG5VaU5PbElCX0hibkE0WDk2OWFNNHFlRFFubElxbDVhWTRjWDF6dE5OVFhic291R1NrRU5aMG4zX29DTExUeEcwOTBpYTNkemdMalo5cDBnY0ZLMlhuc1o0ZmNvcjNVcVpKZ2hCdnJ4TVBjbGo5Wl",
-   "source": "FAZ",
-   "date": "2026-11-19T08:00:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln beim FC Bayern: Trainer Wagner spürt keinen Druck vom FC",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3E3STlteHU5WGNnbGtCcmxKMmFzY09wYk5ERDBuVUZSZ0U5SmJJbTgzWXM4cXdmbE5ORjBCT05WOFNPOEYzQUs5TE1nclRuWUJ1MzJEQ1NVMzNXR19BNkhpWTBHX3c0eVEtVjRpZHA1MVdyZGpCT09hMjN3MnZoT25rSVFzR2gzekV0dXF0OC1MRHFSMjB6Ng?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3E3STlteHU5WGNnbGtCcmxKMmFzY09wYk5ERDBuVUZSZ0U5SmJJbTgzWXM4cXdmbE5ORjBCT05WOFNPOEYzQUs5TE1nclRuWUJ1MzJEQ1NVMzNXR19BNkhpWTBHX3c0eVEtVjRpZHA1MVdyZGpCT09hMjN3MnZoT25rSVFzR2gzekV0dXF0OC1MRHFSMjB6Ng?oc=5\" target=\"_blank\">1",
-   "source": "sportschau.de",
-   "date": "2026-11-19T08:00:00.000Z",
+   "title": "El Mala offen: Was er über FC-Trainer Wagner und seinen Köln-Verbleib denkt",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3gxTER5eHRBdllXa2UzZWZxUE9GOWU4SkJqdURtVTZpb3hNTjVfaEVSbTItaFpuY19XTHdRTVB0X1gxNVY4dVZXc2VkeXZjdTRyVE1OeC1rTWF0RzN6dnlmSkZVOUp5eUs3U0RfQS1WZzRHMEpMSjRORXZzeXZ0NmZGNW1yMld3WDRsUFZBZUVyQWlaUHFkVklQMA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3gxTER5eHRBdllXa2UzZWZxUE9GOWU4SkJqdURtVTZpb3hNTjVfaEVSbTItaFpuY19XTHdRTVB0X1gxNVY4dVZXc2VkeXZjdTRyVE1OeC1rTWF0RzN6dnlmSkZVOUp5eUs3U0RfQS1WZzRHMEpMSjRORXZzeXZ0NmZGNW1yMld3WDRsUFZBZUVyQWlaUHFkVklQMA?oc=5\" target=\"_blan",
+   "source": "90min.de",
+   "date": "2026-11-27T14:58:28.000Z",
    "tags": [
     "Verein"
    ]
