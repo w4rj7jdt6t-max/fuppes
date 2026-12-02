@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-02T10:45:15.301Z",
+ "updated": "2026-12-02T14:28:18.748Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,96 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "FC Bayern: Schreitet Liverpool wegen diesem Gerücht ein?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRxU3lhSEI5eFVRSEpObEV4UmdDSmpRSVFJaFB4UmhQb1NOT0ZYREk2Rjl1RUdsaWlpQmNpWEZYaUZHTEtIU3R4UG1YZkV6SG1vTkJTSHB2enZpbHFCdE9QY0wwa1E5QTExbW04RFZKR0FlQ2RXZ2JCSk5BQU1NdTBrQ0pweFlGVWZ4Tk5WdGhqODVCbWVDblJWb1NURGdXMHc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRxU3lhSEI5eFVRSEpObEV4UmdDSmpRSVFJaFB4UmhQb1NOT0ZYREk2Rjl1RUdsaWlpQmNpWEZYaUZHTEtIU3R4UG1YZkV6SG1vTkJTSHB2enZpbHFCdE9QY0wwa1E5QTExbW04RFZKR0FlQ2RXZ2JCSk5BQU1NdTBrQ0pweFlGVWZ4Tk5WdGhqODVCbWVDblJWb1NURGdXMHc?oc=5\" targ",
+   "source": "SPORT1",
+   "date": "2026-12-02T14:17:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "VfL Wolfsburg: Wildes Transfer-Gerücht! Pokert Wolfsburg um das Bayern-Juwel?",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcGdNcF9FNnQ2dHdmblVxT3UyUFZNRDlLRktGbGZUUnA3OGZqcEl0RGxIRU8wV0hTSGZDZzFYSUN2amRSdGpqSGVyRndYRHNCUGdNZ0RwTXBtcENtcDlMM1RUVGtVb29NNk9ZSjVENXdRY3R6YWJIbHN3d2RDaUFha1N3bmI3VnBlbUJjMElfeUIxWW9JUUxVdDFwa3c0TGxGSkZ1ZktMRkpVY1NVTTBQYUdFXzZqVkU4dVliREpoSEJGelZUN3lrQUdjTmZ4SmxV?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcGdNcF9FNnQ2dHdmblVxT3UyUFZNRDlLRktGbGZUUnA3OGZqcEl0RGxIRU8wV0hTSGZDZzFYSUN2amRSdGpqSGVyRndYRHNCUGdNZ0RwTXBtcENtcDlMM1RUVGtVb29NNk9ZSjVENXdRY3R6YWJIbHN3d2RDaUFha1N3bmI3VnBlbUJjMElfeUIxWW9JUUxVdDFwa3c0TGxGSkZ1ZktMRkpVY1",
+   "source": "BILD",
+   "date": "2026-12-02T14:09:19.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Ewige DFB-Pokal-Tabelle: Überholt der BVB heute die Eintracht?",
+   "link": "https://www.kicker.de/ewige-dfb-pokal-tabelle-ueberholt-der-bvb-heute-die-eintracht-1277153/artikel#omrss",
+   "summary": "In den Top 10 der ewigen DFB-Pokal-Tabelle könnte es heute Abend in Frankfurt einen Wechsel geben. Auch der 1. FC Kaiserslautern kann seine starke Platzierung als bester Zweitligist untermauern.",
+   "source": "kicker",
+   "date": "2026-12-02T13:21:11.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Frankfurt"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Nach dem Aus von Wilcox: Vivell verlängert bei Manchester United",
+   "link": "https://www.kicker.de/nach-dem-aus-von-wilcox-vivell-verlaengert-bei-manchester-united-1277154/artikel#omrss",
+   "summary": "Während Fußball-Direktor Jason Wilcox bei Manchester United gehen muss, hat Christopher Vivell, der \"Director of Recruitment\", seinen Vertrag beim englischen Rekordmeister verlängert.",
+   "source": "kicker",
+   "date": "2026-12-02T12:59:05.000Z",
+   "fee": null,
+   "clubs": [
+    "Manchester United"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "BVB: Lucas Barrios lehnte Wechsel zu Man City & Man United ab",
+   "link": "https://www.transfermarkt.de/ex-bvb-knipser-barrios-widerstand-city-amp-united-wie-lewandowski-ihm-den-rang-ablief/view/news/491616",
+   "summary": "Bevor Robert Lewandowskis Stern bei Borussia Dortmund aufging, sorgte Lucas Barrios f&uuml;r die Vielzahl der St&uuml;rmertore bei den Schwarz-Gelben. Der in Argentinien geborene Paraguayer kam im...",
+   "source": "Transfermarkt",
+   "date": "2026-12-02T12:42:33.000Z",
+   "fee": null,
+   "clubs": [
+    "Dortmund",
+    "BVB",
+    "Man City",
+    "Man United"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer-Ticker: 80-Mio.-Hammer bei RB Leipzig?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDk1VWJZM0ZfRHhVTmU1VGhQTjRXWDdjS2N5T0g3dXBsWTd5QzcyLTZlamZJQnc3d3ljck9HTXdZazBXMFhXSUJ4aWxiR0hZMl8wbGVkcW54S0pFZUNoSFpHV3M3V1VOU1cxTXhNSUV4T25zZ3VwbDRZTHpucmVsQjZvZUhyeU5VbGc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDk1VWJZM0ZfRHhVTmU1VGhQTjRXWDdjS2N5T0g3dXBsWTd5QzcyLTZlamZJQnc3d3ljck9HTXdZazBXMFhXSUJ4aWxiR0hZMl8wbGVkcW54S0pFZUNoSFpHV3M3V1VOU1cxTXhNSUV4T25zZ3VwbDRZTHpucmVsQjZvZUhyeU5VbGc?oc=5\" target=\"_blank\">Transfer-Ticker: 80-",
+   "source": "sport.de",
+   "date": "2026-12-02T11:17:00.000Z",
+   "fee": null,
+   "clubs": [
+    "RB Leipzig",
+    "Leipzig"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "Personalnot beim FC Bayern nun auch im Tor: Diagnose bei Urbig verkündet",
    "link": "https://www.transfermarkt.de/personalnot-nun-auch-im-tor-bayern-verkundet-diagnose-bei-urbig-nilsson-reumutig/view/news/491590",
@@ -176,6 +266,50 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "EKITIKE INJURY CONFUSION! + VAN DIJK WANTS TO STAY! Liverpool FC Latest Transfer News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1QzRW8zUko2QTQzYXJqSWRIemM5U28zM3hDdEVWV2RmYmd1ZE1BYWlXRWtMbmdieVI4NjYzXzJHeU5wNjVqNnlsSEU1Qi12NFJXb2t4TE9BSEJOOC1pdmZNbjhSa2lxM3R4Wkcwb2JkYUVtLXdQRmNsMlZ5c09TU1AyczlMYTNQZ1ZNQTJFOGd3NUJ1bDVLVHhHTmNwWXBDWG1LRGdyMWNBZjBVSldEbTlRaGZGN0ppdzRxOFlIZFc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1QzRW8zUko2QTQzYXJqSWRIemM5U28zM3hDdEVWV2RmYmd1ZE1BYWlXRWtMbmdieVI4NjYzXzJHeU5wNjVqNnlsSEU1Qi12NFJXb2t4TE9BSEJOOC1pdmZNbjhSa2lxM3R4Wkcwb2JkYUVtLXdQRmNsMlZ5c09TU1AyczlMYTNQZ1ZNQTJFOGd3NUJ1bDVLVHhHTmNwWXBDWG1LRGdyMWNBZj",
+   "source": "OneFootball",
+   "date": "2026-12-02T06:04:38.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "JUVENTUS WANT JEREMIE FRIMPONG! + CHIESA EXIT SOON? Liverpool FC Latest Transfer News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNjdzeVRkNUlHN2dMOHg4Zmp2dTJuLVpRRTNkNk4yTEFsLUppZGJjMW5zOGtfS3FsLWNiTTF0M0ZNWGdmaWV4QWluQ0l5dk1mZVVZWGJ0VFlaNllUVThoWHFDc0dsSzU2SUx0WEYycU5YQmtmOGVDSWxFbW0ycjVaZ3kxLTl0OWEyM1RTMnhZb2hrZ1ZYakhiMHE5Z0hlaV9RYjhrMndGRUVORU00eU1aQXF2bXNvUnBFN2pPME80ckQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNjdzeVRkNUlHN2dMOHg4Zmp2dTJuLVpRRTNkNk4yTEFsLUppZGJjMW5zOGtfS3FsLWNiTTF0M0ZNWGdmaWV4QWluQ0l5dk1mZVVZWGJ0VFlaNllUVThoWHFDc0dsSzU2SUx0WEYycU5YQmtmOGVDSWxFbW0ycjVaZ3kxLTl0OWEyM1RTMnhZb2hrZ1ZYakhiMHE5Z0hlaV9RYjhrMndGRUVORU",
+   "source": "OneFootball",
+   "date": "2026-12-02T00:04:04.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool",
+    "Juventus"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Bayern-Flirt auch beim BVB Thema - Könnte Transferrekord brechen",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaTMxNTN0eUZrRWVNUjFfdzdWRE9pUzlqN3U1Q19TVmppUVZaX0pXYUl3OEVneVRxMldDZmJNM2dZTWMxYVpyMGtHMzhLWm1SdVlKX2Q3VXE3YWJXU0psNU45OEliUndGMHFhdnpnZlh4QzJsS1M1bmhST3hQcS1ncmo0Yy1OdEVkMENpbEVMRQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOaTMxNTN0eUZrRWVNUjFfdzdWRE9pUzlqN3U1Q19TVmppUVZaX0pXYUl3OEVneVRxMldDZmJNM2dZTWMxYVpyMGtHMzhLWm1SdVlKX2Q3VXE3YWJXU0psNU45OEliUndGMHFhdnpnZlh4QzJsS1M1bmhST3hQcS1ncmo0Yy1OdEVkMENpbEVMRQ?oc=5\" target=\"_blank\">Bayern-Flirt ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-01T19:16:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "\"Ganz oben auf der Liste\": Angebliches Transferziel Nummer eins des FC Bayern im Winter enthüllt",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVy05ZE9LVUdzQTdXTFgyVzZ1VmUzVXNvbXVYcUI2ZUJtSzh4TGdRV1BUV0lfTFJybDJYN0lZc0E4MUdENC1WTU9ndEY0WTVhcXlfQkdmRzlLUlhkdXdydmlIWk1vMm5iQVdLeTF4LU9NSmtrZU40TXBad3otbzRlUW52aERIQ2c4cjlZZ2V3WTNtZjhkT3RoV3Q2TGZ1SDFGY1BVeVRTR2p0QkxfR2FsT1J2cFg3Y3lrT3JicThVajYxcS01aFM3MFhjOVVYMGtIVW9ER0hVNXRoRWJvOUx6WkhwYw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVy05ZE9LVUdzQTdXTFgyVzZ1VmUzVXNvbXVYcUI2ZUJtSzh4TGdRV1BUV0lfTFJybDJYN0lZc0E4MUdENC1WTU9ndEY0WTVhcXlfQkdmRzlLUlhkdXdydmlIWk1vMm5iQVdLeTF4LU9NSmtrZU40TXBad3otbzRlUW52aERIQ2c4cjlZZ2V3WTNtZjhkT3RoV3Q2TGZ1SDFGY1BVeVRTR2p0Qk",
@@ -258,134 +392,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Bayern-Angebot für Liverpool-Juwel Rio Ngumoha enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFFPZU5DS3lfOGlzZmo0dkY2b3pWNXdsOVJpLWVXMTVmMTRuTXBkWkhCMDE1X1N3OTBXS1RyanQ1T3gzb1NiZXVZM0ZvSEZwUDRUTzF6S1gwVTlIc2dyWnFOZlk1dUh0Rld0VWFNOXdCNFJ5QTRTdUpFN3ZtbV9nUG9yN1VLRkZYNmtPODNkUkNTcmc2UzVPSmhqNjNTWkdMOC1yU0VFMm0yY3MxVGRn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFFPZU5DS3lfOGlzZmo0dkY2b3pWNXdsOVJpLWVXMTVmMTRuTXBkWkhCMDE1X1N3OTBXS1RyanQ1T3gzb1NiZXVZM0ZvSEZwUDRUTzF6S1gwVTlIc2dyWnFOZlk1dUh0Rld0VWFNOXdCNFJ5QTRTdUpFN3ZtbV9nUG9yN1VLRkZYNmtPODNkUkNTcmc2UzVPSmhqNjNTWkdMOC1yU0VFMm0yY3",
-   "source": "Sky.de",
-   "date": "2026-12-01T14:14:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Liverpool"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "BVB, News: Barcelona kontaktierte wohl Berater von Nico Schlotterbeck wegen Transfer",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVRKQ1M1MWJDUXN2SmlGNnRVXzNoT3R2TjBJNHRLRXpJSWpEN1k1NjFLTHNqRTQ0SEF1dTB4LWEzWlJJU2c3Z0x2d2VVZllSd0xRY085N3VFX0xRbHQwejlGdk1UU1JzQkJwMW4yV1pxQlNrM3cxam90Mzdvbk1vWi1jSXduS2NyZkpwRXk5aGhMMXZpX0k5Ylpib2VMeXVQVFZ2Q2Y0a2ZQRWNZOGdCbmF5UGxOSGxNdUFYT0pUVUE2b2FOSU9jd2NEWDBHdTFxQjQ3ZVhHUVVTNEF1OTJN?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVRKQ1M1MWJDUXN2SmlGNnRVXzNoT3R2TjBJNHRLRXpJSWpEN1k1NjFLTHNqRTQ0SEF1dTB4LWEzWlJJU2c3Z0x2d2VVZllSd0xRY085N3VFX0xRbHQwejlGdk1UU1JzQkJwMW4yV1pxQlNrM3cxam90Mzdvbk1vWi1jSXduS2NyZkpwRXk5aGhMMXZpX0k5Ylpib2VMeXVQVFZ2Q2Y0a2ZQRW",
-   "source": "SPOX.com",
-   "date": "2026-12-01T13:02:05.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Barcelona"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern plant nach Ausfällen neu – wie sieht der Transferwinter aus?",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUZveUw3VWhFQkhoZTdOd29DYzU2b1JiQTNzX0huSktKcUV0MjhPWFdpbVBqNE9vT29rWmRWNFZqckx2SFhjOVZCWklWRUxobXJwLUw4bG85eDJMaml1WlU1R0toMVlmQTdKSE5UQWZmRGlXdlI2WWkwWnB4dWNSemdHU211Xy1qaEI4ZGJ1VHpwV3BBU1p2bGVWVVNSaFU3bHR2UHpwMk1OVTlvSjFGeXBob3UwXzZJWTJHRmdaZDd1T3BKZUV2cG8zN2gxN0ZBaDFWSXdXZ3BQSDRTSkUwc0tQbE5YYk1GVDdhMA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUZveUw3VWhFQkhoZTdOd29DYzU2b1JiQTNzX0huSktKcUV0MjhPWFdpbVBqNE9vT29rWmRWNFZqckx2SFhjOVZCWklWRUxobXJwLUw4bG85eDJMaml1WlU1R0toMVlmQTdKSE5UQWZmRGlXdlI2WWkwWnB4dWNSemdHU211Xy1qaEI4ZGJ1VHpwV3BBU1p2bGVWVVNSaFU3bHR2UHpwMk1OVT",
-   "source": "T-Online",
-   "date": "2026-12-01T11:53:27.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern vor Transfer-Coup? Insider \"besorgt\"",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlVSZlZmTlpPa3pHZ1dFRzF6akFJM2EzWXNsWTZHczRtbUl4dXd1QS1zNVpQTnZJOEZ3NWxCekdKdUVGMl95NXJBWHRZUkYwbjdqb2pjdG4yaUFtVWpwT0htc1JGVEphT29fZDlFQWRHYzdMdV9ucGJrS2Y1dVl5Tkx0WGV6NXZx?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlVSZlZmTlpPa3pHZ1dFRzF6akFJM2EzWXNsWTZHczRtbUl4dXd1QS1zNVpQTnZJOEZ3NWxCekdKdUVGMl95NXJBWHRZUkYwbjdqb2pjdG4yaUFtVWpwT0htc1JGVEphT29fZDlFQWRHYzdMdV9ucGJrS2Y1dVl5Tkx0WGV6NXZx?oc=5\" target=\"_blank\">FC Bayern vor Transfer-",
-   "source": "sport.de",
-   "date": "2026-12-01T11:05:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Schlotterbeck-Transfer: Sportdirektor wird aktiv | BVB",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGlBVHp4OE1RNDJEQjhZeTU3TWR2Q3dTQXFmUUROaFNWX09mQmRPNGZFNTdaSk50bWxWS21HNFY4RllvemNjdWR6QzktUkhCeGhZN0o2NUJ4QkNSdzI4eE9FYWxybVZ6ODBFU0x4VThCYUJlS1hhWTNQaktuU1BEcnJYa0Z1aXh1LUtYQnNacFhaVU9oZnBzSkg5a2l2QnNycl9ZRg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGlBVHp4OE1RNDJEQjhZeTU3TWR2Q3dTQXFmUUROaFNWX09mQmRPNGZFNTdaSk50bWxWS21HNFY4RllvemNjdWR6QzktUkhCeGhZN0o2NUJ4QkNSdzI4eE9FYWxybVZ6ODBFU0x4VThCYUJlS1hhWTNQaktuU1BEcnJYa0Z1aXh1LUtYQnNacFhaVU9oZnBzSkg5a2l2QnNycl9ZRg?oc=5\" t",
-   "source": "Fussball Transfers",
-   "date": "2026-12-01T10:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Transfer-Entscheidung beim FC Bayern offen",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV1dsVF9Ma2NTd3V2ZHdQdEt6S2JsMmdQdVVHRjExYklnV0RfT2l3UjB3cU1lX1M1M3FlWVp6cllXcElrV0lIMXBYWmVWczFvUjU3emhXUGh3Sm9ZSnFuYndKUXRiVTVnWE9KdDItMkd0dlpFeWp0QmZzSmx0bWxmeXBuWlJtUUE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOV1dsVF9Ma2NTd3V2ZHdQdEt6S2JsMmdQdVVHRjExYklnV0RfT2l3UjB3cU1lX1M1M3FlWVp6cllXcElrV0lIMXBYWmVWczFvUjU3emhXUGh3Sm9ZSnFuYndKUXRiVTVnWE9KdDItMkd0dlpFeWp0QmZzSmx0bWxmeXBuWlJtUUE?oc=5\" target=\"_blank\">Transfer-Entscheidung be",
-   "source": "sport.de",
-   "date": "2026-12-01T10:00:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Vier Transferoptionen für Haaland – Man City legt sich fest",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0wzaTcwSWpERl9aS1I0a3Zxdm9IRk03TU56dXpyY3hseURzS0xxanRDOFdlUUVOLV9xdzBqZlN0Y0ttdTdFUk0zRHVKVkVmVV84YXViTV9jZjRiSklaOGFYTXlWOHZXbU05UmlJcGdaTk9iZ0VTX0Q1cXhsUUFiOW5nQlhwLXdOclVZWVZXeEFFQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0wzaTcwSWpERl9aS1I0a3Zxdm9IRk03TU56dXpyY3hseURzS0xxanRDOFdlUUVOLV9xdzBqZlN0Y0ttdTdFUk0zRHVKVkVmVV84YXViTV9jZjRiSklaOGFYTXlWOHZXbU05UmlJcGdaTk9iZ0VTX0Q1cXhsUUFiOW5nQlhwLXdOclVZWVZXeEFFQQ?oc=5\" target=\"_blank\">Vier Tran",
-   "source": "fussballdaten.de",
-   "date": "2026-12-01T09:29:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Man City"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Fußball: Krösche-Abgang in Frankfurt perfekt - Neustart in Mailand",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkFwNHJTN0xyVFFIVVhzWkdkYXFydHhuSGdJLW1tc1ZIZGRhb0w2OXItZTNKemlQWTFhSEM2MlFXLUZrS1MtbmdxdnlZaEc0ZUtTeVExNFEzQjZFcFkzazFVYWtVTkltUTlRVWpTdDNPNDMwR19aOE5HOWhKZXBHWmtnNWxteXZnUUJ4bFhuamtDY0FlalNZMWNxRVlNbzVrcklTM0tBXzVMTjZxNlgxNzkwWGFmRTVXM0c2VTRaX0dhdTRGVHRST2ExcS0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkFwNHJTN0xyVFFIVVhzWkdkYXFydHhuSGdJLW1tc1ZIZGRhb0w2OXItZTNKemlQWTFhSEM2MlFXLUZrS1MtbmdxdnlZaEc0ZUtTeVExNFEzQjZFcFkzazFVYWtVTkltUTlRVWpTdDNPNDMwR19aOE5HOWhKZXBHWmtnNWxteXZnUUJ4bFhuamtDY0FlalNZMWNxRVlNbzVrcklTM0tBXzVMTj",
-   "source": "STERN.de",
-   "date": "2026-12-01T09:10:20.000Z",
-   "fee": null,
-   "clubs": [
-    "Frankfurt"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Ex-Eintracht Boss Krösche wechselt zum AC Mailand – ein Detail bleibt offen",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2E1LUZQRnF0TmlhU2ZhYVRYc3N5R1lDdW9tSGEzQmFMWWRkNVJJTHE5S01TdDF1Mm9SMVp3WE82ZnJlem9Oay1SS0N3aHpNcGhxQ213bk1LNENSV2dNNWxYc3JUQnNGR1lCUVp2V0tZcDA3UDNRaUxxOXlxNEhYdGpkZEtuaEg3RlVBTUxNVEFjWEY4akFiSWJRT1JhbjBQZHhRY2FCcWtYVm9ZNWhiUDg4SE43VGpwXzZ3VUpR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2E1LUZQRnF0TmlhU2ZhYVRYc3N5R1lDdW9tSGEzQmFMWWRkNVJJTHE5S01TdDF1Mm9SMVp3WE82ZnJlem9Oay1SS0N3aHpNcGhxQ213bk1LNENSV2dNNWxYc3JUQnNGR1lCUVp2V0tZcDA3UDNRaUxxOXlxNEhYdGpkZEtuaEg3RlVBTUxNVEFjWEY4akFiSWJRT1JhbjBQZHhRY2FCcWtYVm",
-   "source": "Soester Anzeiger",
-   "date": "2026-12-01T08:32:00.000Z",
-   "fee": null,
-   "clubs": [
-    "AC Mailand"
-   ],
-   "tags": [
-    "Fix"
    ]
   }
  ]
