@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-02T18:03:36.694Z",
+ "updated": "2026-12-02T20:10:34.353Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,51 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Doppel-Rot und Rudelbildung: RB siegt 5:4 bei Bayer",
+   "link": "https://www.kicker.de/doppel-rot-und-rudelbildung-rb-siegt-5-4-bei-bayer-1277284/artikel#omrss",
+   "summary": "Bayer 04 Leverkusen und RB Leipzig liefern sich ein Spektakel im Achtelfinale des DFB-Pokals. Erst ging es hin und her, dann mit einem 3:3 in die Verlängerung, in der noch drei weitere Tore fielen - und zwei Rote Karten gezeigt wurden.",
+   "source": "kicker",
+   "date": "2026-12-02T19:37:32.000Z",
+   "fee": null,
+   "clubs": [
+    "Leverkusen",
+    "Bayer 04",
+    "RB Leipzig",
+    "Leipzig"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Bayern-Spieler plant Transfer",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93RXF4c1J6bDl6RUJrWWtsZzZVOExsdzI5M3Btd0syY1hUYUNhVWNSSXR1eTk0dEJ3Y2x3aTlreUNEcW5KaFZseUVxMGZwSWpmQUZQelRwSFpZaW9tNlAybmR5MVc4cVhMekstTWtpRWNXdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE93RXF4c1J6bDl6RUJrWWtsZzZVOExsdzI5M3Btd0syY1hUYUNhVWNSSXR1eTk0dEJ3Y2x3aTlreUNEcW5KaFZseUVxMGZwSWpmQUZQelRwSFpZaW9tNlAybmR5MVc4cVhMekstTWtpRWNXdw?oc=5\" target=\"_blank\">Bayern-Spieler plant Transfer</a>&nbsp;&nbsp;<font co",
+   "source": "fussballdaten.de",
+   "date": "2026-12-02T18:54:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Ex-Bayern-Star Herzog: ER ist der perfekte Kane-Ersatz",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPODNEWHU0cjRva3BMX3E4R3k4MnZZQW1MaFNKSjJhSURucWNfdjY1V1pvQ19DelFkYmVETk55Q1prcU9zTVBSWE92Z2xjSU1Hb00tMTNIRUl2dzQ0REotUWZ2STlqelZNWDJyVVJqdk1pOEdqMXc5NFdZTl9PSzdhbG84bVBkYUhKN3psMVdiX2dIb2N5MWNZTjlUZTd3ZFZadno5V2laSTE4aFphUXJFX1h4UEY4eGhtV25zNHFkUTN0X2RZRXdHb2hxbGg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPODNEWHU0cjRva3BMX3E4R3k4MnZZQW1MaFNKSjJhSURucWNfdjY1V1pvQ19DelFkYmVETk55Q1prcU9zTVBSWE92Z2xjSU1Hb00tMTNIRUl2dzQ0REotUWZ2STlqelZNWDJyVVJqdk1pOEdqMXc5NFdZTl9PSzdhbG84bVBkYUhKN3psMVdiX2dIb2N5MWNZTjlUZTd3ZFZadno5V2laSTE4aF",
+   "source": "SPORT BILD",
+   "date": "2026-12-02T17:37:31.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
    "title": "FC Bayern ficht Sperre für Kimmich an – Rot gegen den HSV",
    "link": "https://www.transfermarkt.de/verhandlungstermin-steht-fc-bayern-ficht-sperre-fur-kimmich-an-liga-jahr-ware-beendet/view/news/491570",
    "summary": "Dieser Artikel erschien auf Transfermarkt in seiner ersten Fassung am 01.12. um 15:17 Uhr und wurde mit der Reaktion des FC Bayern und dem Termin f&uuml;r die Verhandlung aktualisiert. Der FC...",
@@ -63,6 +108,20 @@ window.FUPPES_DATA["transfers"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTlLRHlHMVpLUmRnT1c2X3R2TGdkczYwVmlLUGRYVHR6ZXhiWWVha0x2djlNS3liUGRjQTJXN0VJaTQxc1U2OV9tajFkLW5qVVp1WDFzeFFSNDBxVTJQTmpJLUp6UVJUaDJSTFZGYU84UUVfNFJqd1pxSDkwRjlGYk9KTnRuYWFDLTJqZVZSNGV2MVE?oc=5\" target=\"_blank\">FC Bayer",
    "source": "sport.de",
    "date": "2026-12-02T15:01:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern: Tim Binder führt Transfer-Gespräche",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnlZcmxBT2RTY0Vjcm5fdktuQnBXQVNZWmxpRko4NlVwLXlrcnhkR3p2ckNCUEMwRmNmSlhjeE5lTG1lczdwWjBaeDdjazlybUVtQVRfX3JIYnFXVS1vVTFZTDhFa3h6Q1NGaUQxNURTMkUwZ041U1FWZ2dXMWtXT1ZqeDVDTE53NG8zY1pnMHMzOGlyUHd3eGs4dVk1UQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOSnlZcmxBT2RTY0Vjcm5fdktuQnBXQVNZWmxpRko4NlVwLXlrcnhkR3p2ckNCUEMwRmNmSlhjeE5lTG1lczdwWjBaeDdjazlybUVtQVRfX3JIYnFXVS1vVTFZTDhFa3h6Q1NGaUQxNURTMkUwZ041U1FWZ2dXMWtXT1ZqeDVDTE53NG8zY1pnMHMzOGlyUHd3eGs4dVk1UQ?oc=5\" target=\"_",
+   "source": "Fussball Transfers",
+   "date": "2026-12-02T14:54:17.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -102,77 +161,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Ewige DFB-Pokal-Tabelle: Überholt der BVB heute die Eintracht?",
-   "link": "https://www.kicker.de/ewige-dfb-pokal-tabelle-ueberholt-der-bvb-heute-die-eintracht-1277153/artikel#omrss",
-   "summary": "In den Top 10 der ewigen DFB-Pokal-Tabelle könnte es heute Abend in Frankfurt einen Wechsel geben. Auch der 1. FC Kaiserslautern kann seine starke Platzierung als bester Zweitligist untermauern.",
-   "source": "kicker",
-   "date": "2026-12-02T13:21:11.000Z",
+   "title": "Guardiola-Deal geplatzt: Neymar packt über PSG-Abschied aus",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3NFQ1BKRzZlZDZkWGNkWEdEY2hMbUFmY3RkMlpWR0Ric01ydldxTi05RDhpN2ZMcklBZ0R5SFBERTNDb2lUSGx6WF81c0MyRkRmN21UeGhtNUo1R2g5WEtfMGdkYkhzcE9BRk1BVjV0dTFtVDUzYUpsSk9FTnJLVXd1RFZJVHFQYmFrZ0FNZkRTVzNHSVBxNHdod090MGNrNjZzTw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3NFQ1BKRzZlZDZkWGNkWEdEY2hMbUFmY3RkMlpWR0Ric01ydldxTi05RDhpN2ZMcklBZ0R5SFBERTNDb2lUSGx6WF81c0MyRkRmN21UeGhtNUo1R2g5WEtfMGdkYkhzcE9BRk1BVjV0dTFtVDUzYUpsSk9FTnJLVXd1RFZJVHFQYmFrZ0FNZkRTVzNHSVBxNHdod090MGNrNjZzTw?oc=5\" t",
+   "source": "Fussball Europa",
+   "date": "2026-12-02T11:32:01.000Z",
    "fee": null,
    "clubs": [
-    "BVB",
-    "Frankfurt"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Nach dem Aus von Wilcox: Vivell verlängert bei Manchester United",
-   "link": "https://www.kicker.de/nach-dem-aus-von-wilcox-vivell-verlaengert-bei-manchester-united-1277154/artikel#omrss",
-   "summary": "Während Fußball-Direktor Jason Wilcox bei Manchester United gehen muss, hat Christopher Vivell, der \"Director of Recruitment\", seinen Vertrag beim englischen Rekordmeister verlängert.",
-   "source": "kicker",
-   "date": "2026-12-02T12:59:05.000Z",
-   "fee": null,
-   "clubs": [
-    "Manchester United"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "BVB: Lucas Barrios lehnte Wechsel zu Man City & Man United ab",
-   "link": "https://www.transfermarkt.de/ex-bvb-knipser-barrios-widerstand-city-amp-united-wie-lewandowski-ihm-den-rang-ablief/view/news/491616",
-   "summary": "Bevor Robert Lewandowskis Stern bei Borussia Dortmund aufging, sorgte Lucas Barrios f&uuml;r die Vielzahl der St&uuml;rmertore bei den Schwarz-Gelben. Der in Argentinien geborene Paraguayer kam im...",
-   "source": "Transfermarkt",
-   "date": "2026-12-02T12:42:33.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB",
-    "Man City",
-    "Man United"
+    "PSG"
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Personalnot beim FC Bayern nun auch im Tor: Diagnose bei Urbig verkündet",
-   "link": "https://www.transfermarkt.de/personalnot-nun-auch-im-tor-bayern-verkundet-diagnose-bei-urbig-nilsson-reumutig/view/news/491590",
-   "summary": "Dieser Artikel erschien auf Transfermarkt in seiner ersten Fassung um 06:30 Uhr und wurde mit der Diagnose bei Jonas Urbig und der Reaktion von Gustaf Nilsson aktualisiert. Erst Manuel Neuer, nun...",
-   "source": "Transfermarkt",
-   "date": "2026-12-02T10:22:45.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Rat an den FC Bayern: Lewandowski als Kane-Ersatz?",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXU3aXh3X2ZmVHFDaEVWMHhteUlDdHpBMjdPNDVPRnZGTnp3eXNBUVBfZm9aR0dDaUtnX3kyV3RqWW9RUmdEajFNTEFXSHJpZmppM3VwYlYxOXNzM0ZWMV9jYVBtZjRYd1prWFVpT0ZCbllxdGw1QzA3MVdFWkdMaHZtS2JjTGpRdnI0c25FMkxSdHFsUWFmaVpUSElrbGU0WDFVcDFBZ3lId2tGOHc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXU3aXh3X2ZmVHFDaEVWMHhteUlDdHpBMjdPNDVPRnZGTnp3eXNBUVBfZm9aR0dDaUtnX3kyV3RqWW9RUmdEajFNTEFXSHJpZmppM3VwYlYxOXNzM0ZWMV9jYVBtZjRYd1prWFVpT0ZCbllxdGw1QzA3MVdFWkdMaHZtS2JjTGpRdnI0c25FMkxSdHFsUWFmaVpUSElrbGU0WDFVcDFBZ3lId2",
-   "source": "SPORT1",
-   "date": "2026-12-02T09:10:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -188,6 +187,21 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: Hat Bayern den United-Kapitän auf dem Zettel? Ex-BVB-Stürmer heiß begehrt",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IRDExUWd5MWU3aGdkMzdUZEI3ZlI1cGd2SDhYTDg5VE1VcUdRZVhYb2ZmZXJvLUJ2dWZtQVJVXzBHT1FHV0lFVkxPM283LXlSX3lDa2E4MXN3dmdTX2I3bjVPZV9PRUZqcHdPX3hSNA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5IRDExUWd5MWU3aGdkMzdUZEI3ZlI1cGd2SDhYTDg5VE1VcUdRZVhYb2ZmZXJvLUJ2dWZtQVJVXzBHT1FHV0lFVkxPM283LXlSX3lDa2E4MXN3dmdTX2I3bjVPZV9PRUZqcHdPX3hSNA?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Hat Bayern den United-Kap",
+   "source": "90min.de",
+   "date": "2026-12-02T07:58:34.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -216,6 +230,34 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "EKITIKE INJURY CONFUSION! + VAN DIJK WANTS TO STAY! Liverpool FC Latest Transfer News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1QzRW8zUko2QTQzYXJqSWRIemM5U28zM3hDdEVWV2RmYmd1ZE1BYWlXRWtMbmdieVI4NjYzXzJHeU5wNjVqNnlsSEU1Qi12NFJXb2t4TE9BSEJOOC1pdmZNbjhSa2lxM3R4Wkcwb2JkYUVtLXdQRmNsMlZ5c09TU1AyczlMYTNQZ1ZNQTJFOGd3NUJ1bDVLVHhHTmNwWXBDWG1LRGdyMWNBZjBVSldEbTlRaGZGN0ppdzRxOFlIZFc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1QzRW8zUko2QTQzYXJqSWRIemM5U28zM3hDdEVWV2RmYmd1ZE1BYWlXRWtMbmdieVI4NjYzXzJHeU5wNjVqNnlsSEU1Qi12NFJXb2t4TE9BSEJOOC1pdmZNbjhSa2lxM3R4Wkcwb2JkYUVtLXdQRmNsMlZ5c09TU1AyczlMYTNQZ1ZNQTJFOGd3NUJ1bDVLVHhHTmNwWXBDWG1LRGdyMWNBZj",
+   "source": "OneFootball",
+   "date": "2026-12-02T06:04:38.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Brighton-Interesse an zwei Barcelona-Talenten",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEt4TUhEOWR5NEdmUVJZaWc0Tm1jRXNfRWI4V285bzB4ZWJQM3N5X0VEVnhLR3N0LUJDb2Q1V1BzdVFwYU9INzhNcUpPazBNaEhfYkZ3cGJ6aUNUcThrWVJyNmNWcGgweDJia0tmMlB4dUptNS1DTF9LSVpJMXU4a2FxV1k0OGs?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEt4TUhEOWR5NEdmUVJZaWc0Tm1jRXNfRWI4V285bzB4ZWJQM3N5X0VEVnhLR3N0LUJDb2Q1V1BzdVFwYU9INzhNcUpPazBNaEhfYkZ3cGJ6aUNUcThrWVJyNmNWcGgweDJia0tmMlB4dUptNS1DTF9LSVpJMXU4a2FxV1k0OGs?oc=5\" target=\"_blank\">Brighton-Interesse an zw",
+   "source": "fussballdaten.de",
+   "date": "2026-12-01T20:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -346,48 +388,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern plant nach Ausfällen neu – wie sieht der Transferwinter aus?",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUZveUw3VWhFQkhoZTdOd29DYzU2b1JiQTNzX0huSktKcUV0MjhPWFdpbVBqNE9vT29rWmRWNFZqckx2SFhjOVZCWklWRUxobXJwLUw4bG85eDJMaml1WlU1R0toMVlmQTdKSE5UQWZmRGlXdlI2WWkwWnB4dWNSemdHU211Xy1qaEI4ZGJ1VHpwV3BBU1p2bGVWVVNSaFU3bHR2UHpwMk1OVTlvSjFGeXBob3UwXzZJWTJHRmdaZDd1T3BKZUV2cG8zN2gxN0ZBaDFWSXdXZ3BQSDRTSkUwc0tQbE5YYk1GVDdhMA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUZveUw3VWhFQkhoZTdOd29DYzU2b1JiQTNzX0huSktKcUV0MjhPWFdpbVBqNE9vT29rWmRWNFZqckx2SFhjOVZCWklWRUxobXJwLUw4bG85eDJMaml1WlU1R0toMVlmQTdKSE5UQWZmRGlXdlI2WWkwWnB4dWNSemdHU211Xy1qaEI4ZGJ1VHpwV3BBU1p2bGVWVVNSaFU3bHR2UHpwMk1OVT",
-   "source": "T-Online",
-   "date": "2026-12-01T11:53:27.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern vor Transfer-Coup? Insider \"besorgt\"",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlVSZlZmTlpPa3pHZ1dFRzF6akFJM2EzWXNsWTZHczRtbUl4dXd1QS1zNVpQTnZJOEZ3NWxCekdKdUVGMl95NXJBWHRZUkYwbjdqb2pjdG4yaUFtVWpwT0htc1JGVEphT29fZDlFQWRHYzdMdV9ucGJrS2Y1dVl5Tkx0WGV6NXZx?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlVSZlZmTlpPa3pHZ1dFRzF6akFJM2EzWXNsWTZHczRtbUl4dXd1QS1zNVpQTnZJOEZ3NWxCekdKdUVGMl95NXJBWHRZUkYwbjdqb2pjdG4yaUFtVWpwT0htc1JGVEphT29fZDlFQWRHYzdMdV9ucGJrS2Y1dVl5Tkx0WGV6NXZx?oc=5\" target=\"_blank\">FC Bayern vor Transfer-",
-   "source": "sport.de",
-   "date": "2026-12-01T11:05:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Schlotterbeck-Transfer: Sportdirektor wird aktiv | BVB",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGlBVHp4OE1RNDJEQjhZeTU3TWR2Q3dTQXFmUUROaFNWX09mQmRPNGZFNTdaSk50bWxWS21HNFY4RllvemNjdWR6QzktUkhCeGhZN0o2NUJ4QkNSdzI4eE9FYWxybVZ6ODBFU0x4VThCYUJlS1hhWTNQaktuU1BEcnJYa0Z1aXh1LUtYQnNacFhaVU9oZnBzSkg5a2l2QnNycl9ZRg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGlBVHp4OE1RNDJEQjhZeTU3TWR2Q3dTQXFmUUROaFNWX09mQmRPNGZFNTdaSk50bWxWS21HNFY4RllvemNjdWR6QzktUkhCeGhZN0o2NUJ4QkNSdzI4eE9FYWxybVZ6ODBFU0x4VThCYUJlS1hhWTNQaktuU1BEcnJYa0Z1aXh1LUtYQnNacFhaVU9oZnBzSkg5a2l2QnNycl9ZRg?oc=5\" t",
-   "source": "Fussball Transfers",
-   "date": "2026-12-01T10:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Verein"
    ]
   }
  ]
