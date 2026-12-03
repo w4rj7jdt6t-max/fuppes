@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:08:57.056Z",
+ "updated": "2026-12-03T00:09:16.568Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -97,20 +97,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Ex-Bayern-Star Herzog: ER ist der perfekte Kane-Ersatz",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPODNEWHU0cjRva3BMX3E4R3k4MnZZQW1MaFNKSjJhSURucWNfdjY1V1pvQ19DelFkYmVETk55Q1prcU9zTVBSWE92Z2xjSU1Hb00tMTNIRUl2dzQ0REotUWZ2STlqelZNWDJyVVJqdk1pOEdqMXc5NFdZTl9PSzdhbG84bVBkYUhKN3psMVdiX2dIb2N5MWNZTjlUZTd3ZFZadno5V2laSTE4aFphUXJFX1h4UEY4eGhtV25zNHFkUTN0X2RZRXdHb2hxbGg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPODNEWHU0cjRva3BMX3E4R3k4MnZZQW1MaFNKSjJhSURucWNfdjY1V1pvQ19DelFkYmVETk55Q1prcU9zTVBSWE92Z2xjSU1Hb00tMTNIRUl2dzQ0REotUWZ2STlqelZNWDJyVVJqdk1pOEdqMXc5NFdZTl9PSzdhbG84bVBkYUhKN3psMVdiX2dIb2N5MWNZTjlUZTd3ZFZadno5V2laSTE4aF",
-   "source": "SPORT BILD",
-   "date": "2026-12-02T17:37:31.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Fix"
    ]
   },
   {
@@ -383,6 +369,20 @@
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Fußball: Krösche-Abgang in Frankfurt perfekt - Neustart in Mailand",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkFwNHJTN0xyVFFIVVhzWkdkYXFydHhuSGdJLW1tc1ZIZGRhb0w2OXItZTNKemlQWTFhSEM2MlFXLUZrS1MtbmdxdnlZaEc0ZUtTeVExNFEzQjZFcFkzazFVYWtVTkltUTlRVWpTdDNPNDMwR19aOE5HOWhKZXBHWmtnNWxteXZnUUJ4bFhuamtDY0FlalNZMWNxRVlNbzVrcklTM0tBXzVMTjZxNlgxNzkwWGFmRTVXM0c2VTRaX0dhdTRGVHRST2ExcS0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkFwNHJTN0xyVFFIVVhzWkdkYXFydHhuSGdJLW1tc1ZIZGRhb0w2OXItZTNKemlQWTFhSEM2MlFXLUZrS1MtbmdxdnlZaEc0ZUtTeVExNFEzQjZFcFkzazFVYWtVTkltUTlRVWpTdDNPNDMwR19aOE5HOWhKZXBHWmtnNWxteXZnUUJ4bFhuamtDY0FlalNZMWNxRVlNbzVrcklTM0tBXzVMTj",
+   "source": "STERN.de",
+   "date": "2026-12-01T09:10:20.000Z",
+   "fee": null,
+   "clubs": [
+    "Frankfurt"
+   ],
+   "tags": [
+    "Fix"
    ]
   }
  ]
