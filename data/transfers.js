@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-03T06:37:13.226Z",
+ "updated": "2026-12-03T10:52:54.751Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,7 +44,94 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "„Das ist unbeschreiblich“: Frankfurt feiert Ebnoutalib – Book schweigt zu BVB-Gerüchten",
+   "title": "RB Leipzig: Schäfer bestätigt Angebot für Raum – Fixgehalt sinkt",
+   "link": "https://www.transfermarkt.de/schafer-bestatigt-angebot-fur-raum-fixgehalt-von-leipzig-kapitan-wurde-sinken/view/news/491677",
+   "summary": "David Raum ist Kapit&auml;n und Leistungstr&auml;ger bei RB Leipzig und mit einem Marktwert von 25 Millionen Euro der mit Abstand wertvollste Deutsche, dessen Vertrag im Sommer endet. Die Sachsen...",
+   "source": "Transfermarkt",
+   "date": "2026-12-03T09:26:18.000Z",
+   "fee": 25,
+   "clubs": [
+    "RB Leipzig",
+    "Leipzig"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: FC Bayern im Rennen um Stürmer-Jungstars – BVB will Kobel-Interesse abwehren",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFOTBab0NtSnlEWGFsVGphSUk1LUdGZUlpSEM3RU5UYVpnRF9SdktOaG1pLThseHF4bmhVaXh0aVNNallxdWplcU5yLVg2Ql9WejFUUUNZMHZrclpwZHJMbFY1elNQVkxYcnhJLTNtaw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBFOTBab0NtSnlEWGFsVGphSUk1LUdGZUlpSEM3RU5UYVpnRF9SdktOaG1pLThseHF4bmhVaXh0aVNNallxdWplcU5yLVg2Ql9WejFUUUNZMHZrclpwZHJMbFY1elNQVkxYcnhJLTNtaw?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: FC Bayern im Rennen um St",
+   "source": "90min.de",
+   "date": "2026-12-03T09:10:51.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB-Transfer von Marcel Regula rückt in weite Ferne",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVBoQmVtZXlwU29Ob3BzSFBiR0xHVDJuVjFJRHJxWXd4RGdZbzd2WnAtRTUxaW53VzZIblJla1FBTFRxMXU4bkN4QnpRWldxdmNaTDZhWS16Z01vb3ViZWFSM0ZsZXpTYklfcEhiSFI4VWg5V0VWQjFoOW5hOVlGZDZSR1RtYVM0QXJTY0JoTlA2RDF3MG9ud3RTNA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVBoQmVtZXlwU29Ob3BzSFBiR0xHVDJuVjFJRHJxWXd4RGdZbzd2WnAtRTUxaW53VzZIblJla1FBTFRxMXU4bkN4QnpRWldxdmNaTDZhWS16Z01vb3ViZWFSM0ZsZXpTYklfcEhiSFI4VWg5V0VWQjFoOW5hOVlGZDZSR1RtYVM0QXJTY0JoTlA2RDF3MG9ud3RTNA?oc=5\" target=\"_blan",
+   "source": "Fussball Europa",
+   "date": "2026-12-03T08:03:01.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Gladbach holt Sohn von Klub-Ikone des FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMlhibVEwQnJQX2dBb2Y1VzFkUEJGejhpdWFCTDZQaXJZNThJczU5RXVybHNXUTlaX0hxMUd2X3ZDMDBza293VHRwdzlLSjd1VzZFU1NHTlI0d0VHVUItYl9MblF6VTE4WUZ5aU1Ub3A5UFRvNVUya0RUdFBaaHBTX1h4QlF1eFBOVkYyTmpR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOMlhibVEwQnJQX2dBb2Y1VzFkUEJGejhpdWFCTDZQaXJZNThJczU5RXVybHNXUTlaX0hxMUd2X3ZDMDBza293VHRwdzlLSjd1VzZFU1NHTlI0d0VHVUItYl9MblF6VTE4WUZ5aU1Ub3A5UFRvNVUya0RUdFBaaHBTX1h4QlF1eFBOVkYyTmpR?oc=5\" target=\"_blank\">Gladbach holt S",
+   "source": "sport.de",
+   "date": "2026-12-03T07:35:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Er gilt als oberste Transferpriorität: Macht Liverpool dem FC Bayern einen Strich durch die Rechnung?",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdm5ydk5tRUY4UzZVcmQ0Y1RZN1ZOYTd1QmZHaFhEMVg0Ym9VLU9seHgyb1ZKeXUxLUdyTXhvWEs0RzBMUHNiMjFYQ0dHLXBoWGU0Z1FDRWVWOXZWcEIzSkNPYnFmd0JLN0Qwdmtaa080UVZoNm44YTYzUDlOeWhGNHEyYnBmZC1RYWpJbzFodWd5bmU2WkVmRE9rN1pUNzVUdXdVOUhmeFVQWXJxdTF5Z0J6ZElSdzdYWlVXQWczSUNpSFJwdFNkWXBuUkxJYjBIaHVwOVM1cHdxYlRqVkw1eE1VUWxBd2MxYzNr?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdm5ydk5tRUY4UzZVcmQ0Y1RZN1ZOYTd1QmZHaFhEMVg0Ym9VLU9seHgyb1ZKeXUxLUdyTXhvWEs0RzBMUHNiMjFYQ0dHLXBoWGU0Z1FDRWVWOXZWcEIzSkNPYnFmd0JLN0Qwdmtaa080UVZoNm44YTYzUDlOeWhGNHEyYnBmZC1RYWpJbzFodWd5bmU2WkVmRE9rN1pUNzVUdXdVOUhmeFVQWX",
+   "source": "SPOX.com",
+   "date": "2026-12-03T07:03:40.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Transfer-Ticker: Neuer Anlauf! VfB-Star vor Winter-Wechsel?",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVJGLWRiZTgyeUdlaVZwR01ROUFEY0FzMVBhNnJHTGlWbmFraGloNXZhVE9XT2prS3FKSkhyZW05TkFxRVRjcnFUdFJ0QjNXQUc2WDN2UlpjWnRpQi1MUGM5dFphRURwRTdYdWRLaHQtT0xGUGl4N2JNQkl6d3BTSFpMeFBGRWhYVkNMQ2dZcGh5UGhQTVVkYmJZd2M4V2M?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVJGLWRiZTgyeUdlaVZwR01ROUFEY0FzMVBhNnJHTGlWbmFraGloNXZhVE9XT2prS3FKSkhyZW05TkFxRVRjcnFUdFJ0QjNXQUc2WDN2UlpjWnRpQi1MUGM5dFphRURwRTdYdWRLaHQtT0xGUGl4N2JNQkl6d3BTSFpMeFBGRWhYVkNMQ2dZcGh5UGhQTVVkYmJZd2M4V2M?oc=5\" target=\"",
+   "source": "sport.de",
+   "date": "2026-12-03T06:52:00.000Z",
+   "fee": null,
+   "clubs": [
+    "VfB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Eintracht Frankfurt feiert Ebnoutalib – Book schweigt zu BVB-Gerüchten",
    "link": "https://www.transfermarkt.de/-das-ist-unbeschreiblich-quot-frankfurt-feiert-ebnoutalib-book-schweigt-zu-bvb-geruchten/view/news/491664",
    "summary": "Es war der wohl bisher beste Abend in der Karriere von Younes Ebnoutalib. Der 23 Jahre alte Mittelst&uuml;rmer schoss Eintracht Frankfurt mit einem Dreierpack beim 5:2 gegen...",
    "source": "Transfermarkt",
@@ -57,22 +144,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "In der 118. Minute: Nkunku entscheidet Neun-Tore-Spektakel",
-   "link": "https://www.kicker.de/in-der-118-minute-nkunku-entscheidet-neun-tore-spektakel-1277316/video#omrss",
-   "summary": "RB Leipzig gewann gegen Bayer Leverkusen spektakulär mit 5:4 nach Verlängerung. Die Highlights der Partie gibt es hier im Video.",
-   "source": "kicker",
-   "date": "2026-12-03T06:00:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen",
-    "RB Leipzig",
-    "Leipzig"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   },
   {
@@ -177,34 +248,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Ex-Bayern-Star Herzog: ER ist der perfekte Kane-Ersatz",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPODNEWHU0cjRva3BMX3E4R3k4MnZZQW1MaFNKSjJhSURucWNfdjY1V1pvQ19DelFkYmVETk55Q1prcU9zTVBSWE92Z2xjSU1Hb00tMTNIRUl2dzQ0REotUWZ2STlqelZNWDJyVVJqdk1pOEdqMXc5NFdZTl9PSzdhbG84bVBkYUhKN3psMVdiX2dIb2N5MWNZTjlUZTd3ZFZadno5V2laSTE4aFphUXJFX1h4UEY4eGhtV25zNHFkUTN0X2RZRXdHb2hxbGg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPODNEWHU0cjRva3BMX3E4R3k4MnZZQW1MaFNKSjJhSURucWNfdjY1V1pvQ19DelFkYmVETk55Q1prcU9zTVBSWE92Z2xjSU1Hb00tMTNIRUl2dzQ0REotUWZ2STlqelZNWDJyVVJqdk1pOEdqMXc5NFdZTl9PSzdhbG84bVBkYUhKN3psMVdiX2dIb2N5MWNZTjlUZTd3ZFZadno5V2laSTE4aF",
-   "source": "Sport Bild",
-   "date": "2026-12-02T17:37:31.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "FC Bayern ficht Sperre für Kimmich an – Rot gegen den HSV",
-   "link": "https://www.transfermarkt.de/verhandlungstermin-steht-fc-bayern-ficht-sperre-fur-kimmich-an-liga-jahr-ware-beendet/view/news/491570",
-   "summary": "Dieser Artikel erschien auf Transfermarkt in seiner ersten Fassung am 01.12. um 15:17 Uhr und wurde mit der Reaktion des FC Bayern und dem Termin f&uuml;r die Verhandlung aktualisiert. Der FC...",
-   "source": "Transfermarkt",
-   "date": "2026-12-02T15:51:30.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
    "title": "FC Bayern: Schreitet Liverpool wegen diesem Gerücht ein?",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRxU3lhSEI5eFVRSEpObEV4UmdDSmpRSVFJaFB4UmhQb1NOT0ZYREk2Rjl1RUdsaWlpQmNpWEZYaUZHTEtIU3R4UG1YZkV6SG1vTkJTSHB2enZpbHFCdE9QY0wwa1E5QTExbW04RFZKR0FlQ2RXZ2JCSk5BQU1NdTBrQ0pweFlGVWZ4Tk5WdGhqODVCbWVDblJWb1NURGdXMHc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRxU3lhSEI5eFVRSEpObEV4UmdDSmpRSVFJaFB4UmhQb1NOT0ZYREk2Rjl1RUdsaWlpQmNpWEZYaUZHTEtIU3R4UG1YZkV6SG1vTkJTSHB2enZpbHFCdE9QY0wwa1E5QTExbW04RFZKR0FlQ2RXZ2JCSk5BQU1NdTBrQ0pweFlGVWZ4Tk5WdGhqODVCbWVDblJWb1NURGdXMHc?oc=5\" targ",
@@ -217,6 +260,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Manchester City | Bericht: Erling Haaland trifft Wechsel-Entscheidung",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUHV4QWZ3WlpFLWlnRWotNWYzQXZaTEJ6cFg4c0Y1QThMdGtoUGlRZDZqSkJWREllV0FObEVIUmpkbnpianI0TmRDNGs2aHJhZndmMDRZaVRBTDFIb2szUWx4UXNld2swTjZsWTE2YUU1VndfV3RsQmV3XzFWUG40Yk1ScWFLcjd0eThKVmc4a0NaTlFUMGZRSTlwVXF6eEdIc1J1emM2VWQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUHV4QWZ3WlpFLWlnRWotNWYzQXZaTEJ6cFg4c0Y1QThMdGtoUGlRZDZqSkJWREllV0FObEVIUmpkbnpianI0TmRDNGs2aHJhZndmMDRZaVRBTDFIb2szUWx4UXNld2swTjZsWTE2YUU1VndfV3RsQmV3XzFWUG40Yk1ScWFLcjd0eThKVmc4a0NaTlFUMGZRSTlwVXF6eEdIc1J1emM2VWQ?oc",
+   "source": "sport.de",
+   "date": "2026-12-02T13:01:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Manchester City"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -326,63 +383,6 @@ window.FUPPES_DATA["transfers"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVy05ZE9LVUdzQTdXTFgyVzZ1VmUzVXNvbXVYcUI2ZUJtSzh4TGdRV1BUV0lfTFJybDJYN0lZc0E4MUdENC1WTU9ndEY0WTVhcXlfQkdmRzlLUlhkdXdydmlIWk1vMm5iQVdLeTF4LU9NSmtrZU40TXBad3otbzRlUW52aERIQ2c4cjlZZ2V3WTNtZjhkT3RoV3Q2TGZ1SDFGY1BVeVRTR2p0Qk",
    "source": "SPOX.com",
    "date": "2026-12-01T18:37:17.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Folgt eine zeitnahme Arsenal-Entscheidung zu Nusa-Transfer?",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXUUF5M3dtaFdMMTNEM09uZGpjbTZYWE1VMlZZZ2s3OXVVQS1vUl9CVl9wajFSd1BtT1pfc25kTkFCZmk0M05RdUdmNlRRX0NLOU9Hd0hocGF4LTJpTXhxYUgxaG5BZVRWc1BMM0o2THE1SHhlT01YdUZjNE93S3FoYnFmdk9LTVZkU3N3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXUUF5M3dtaFdMMTNEM09uZGpjbTZYWE1VMlZZZ2s3OXVVQS1vUl9CVl9wajFSd1BtT1pfc25kTkFCZmk0M05RdUdmNlRRX0NLOU9Hd0hocGF4LTJpTXhxYUgxaG5BZVRWc1BMM0o2THE1SHhlT01YdUZjNE93S3FoYnFmdk9LTVZkU3N3?oc=5\" target=\"_blank\">Folgt eine zeit",
-   "source": "fussballdaten.de",
-   "date": "2026-12-01T17:59:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Abgangs-Welle beim FC Liverpool: Gleich neun Stars vor dem Absprung?",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWlGMWpCU3dGRXhYM1FCT3FCaGIzSzhKUFFJS25meHZ5b3EybTBOTjVfcklnZkJ4MFd4UTE1ZnNVaUJTQzlnVm5DT1k1blpoRkJUUTlrMTBMeHdtOEVHS0xJZEt3MVlxZ3VINjdJa2l5c2FLdWJqWlM1UlcwX2FZM2UzeG1yWURjdUJuYm9OT1RFUHd5SmJWeEJnLV9fS1Y3OFREV0hVTnBsMm9DSGVIeGRLUmpKU01wa1dnZ2FR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWlGMWpCU3dGRXhYM1FCT3FCaGIzSzhKUFFJS25meHZ5b3EybTBOTjVfcklnZkJ4MFd4UTE1ZnNVaUJTQzlnVm5DT1k1blpoRkJUUTlrMTBMeHdtOEVHS0xJZEt3MVlxZ3VINjdJa2l5c2FLdWJqWlM1UlcwX2FZM2UzeG1yWURjdUJuYm9OT1RFUHd5SmJWeEJnLV9fS1Y3OFREV0hVTnBsMm",
-   "source": "SPOX.com",
-   "date": "2026-12-01T17:25:06.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern jagt Liverpool-Juwel: Brisante Vertragsdetails enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2ZSU1JjZC1ta0tUakhKQ1RpRUs4T3ZnVEt3ODJvVXpLWEhmVFItQlVPMHNPaHc3VkZkbzdhVEREbDdRam5aUXZYSE9CMVBXMG4zdzhaNEpXMUVrR09CWFhJdzdZUnBDMHpkNnRnRkxQbHVLb3FLVjdwbUszdUx4SXZkMnF1c3p5N1ZKYnpBLVVRMjdjeG1OSElzcjN1UWMyTHc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2ZSU1JjZC1ta0tUakhKQ1RpRUs4T3ZnVEt3ODJvVXpLWEhmVFItQlVPMHNPaHc3VkZkbzdhVEREbDdRam5aUXZYSE9CMVBXMG4zdzhaNEpXMUVrR09CWFhJdzdZUnBDMHpkNnRnRkxQbHVLb3FLVjdwbUszdUx4SXZkMnF1c3p5N1ZKYnpBLVVRMjdjeG1OSElzcjN1UWMyTHc?oc=5\" targ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-01T16:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Liverpool"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "FC Bayern München: Ngumoha-Transfer im Winter?",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnQxUUJxdXduTlVTbzN0aE1zNlYtN3phc014eFpGeUx0SDZWSVF1TzhubXRRVFkyek56NW5BeFNFQTlZcjhSd0NOLWJXOHNzY0pPWWw5YzFJek9ibGlNOGJjdjRpeUtBaFVMcERaTDE0SnpBUnpSbnBmVEpFYmNzemtxM1dsSnY4S29BRkRaeWtXcEJZeVE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnQxUUJxdXduTlVTbzN0aE1zNlYtN3phc014eFpGeUx0SDZWSVF1TzhubXRRVFkyek56NW5BeFNFQTlZcjhSd0NOLWJXOHNzY0pPWWw5YzFJek9ibGlNOGJjdjRpeUtBaFVMcERaTDE0SnpBUnpSbnBmVEpFYmNzemtxM1dsSnY4S29BRkRaeWtXcEJZeVE?oc=5\" target=\"_blank\">FC B",
-   "source": "Fussball Transfers",
-   "date": "2026-12-01T16:31:54.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
