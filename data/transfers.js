@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-03T00:09:16.568Z",
+ "updated": "2026-12-03T02:40:50.054Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -72,7 +72,7 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Auch Barca war dran: Real Madrid und Manchester United in direkten Transfer-Verhandlungen",
+   "title": "Auch Barça war dran: Real Madrid und Manchester United in direkten Transfer-Verhandlungen",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZC1adExiMlNCdnNYaEFuZllyam04aWdpaFRVRkxNeUFhdEZSdlFJMWI2cGNHbkR0SVk4S3FJWDZjM0dKN0k1RmxDNEM2Z3N2eEtob3ZVQ0xSWDRJbGhVd1V0bWdUUjlISmZEaEhsc3ZWY2dIa1NSQWxtX01SR1U5b1NPWjZWX0tZdUxRZDRPUDNFSFVaMHVDc0Ziak9IMW5OUDJuaFFWMmhkQmt6ZWVtNmdET0JfVzZNYllScEdfbUROOXdRN3F1UUNXRFY?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOZC1adExiMlNCdnNYaEFuZllyam04aWdpaFRVRkxNeUFhdEZSdlFJMWI2cGNHbkR0SVk4S3FJWDZjM0dKN0k1RmxDNEM2Z3N2eEtob3ZVQ0xSWDRJbGhVd1V0bWdUUjlISmZEaEhsc3ZWY2dIa1NSQWxtX01SR1U5b1NPWjZWX0tZdUxRZDRPUDNFSFVaMHVDc0Ziak9IMW5OUDJuaFFWMmhkQm",
    "source": "Fussball Europa",
@@ -80,6 +80,7 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Real Madrid",
+    "Barça",
     "Manchester United"
    ],
    "tags": [
@@ -87,17 +88,18 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Bayern-Spieler plant Transfer",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93RXF4c1J6bDl6RUJrWWtsZzZVOExsdzI5M3Btd0syY1hUYUNhVWNSSXR1eTk0dEJ3Y2x3aTlreUNEcW5KaFZseUVxMGZwSWpmQUZQelRwSFpZaW9tNlAybmR5MVc4cVhMekstTWtpRWNXdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE93RXF4c1J6bDl6RUJrWWtsZzZVOExsdzI5M3Btd0syY1hUYUNhVWNSSXR1eTk0dEJ3Y2x3aTlreUNEcW5KaFZseUVxMGZwSWpmQUZQelRwSFpZaW9tNlAybmR5MVc4cVhMekstTWtpRWNXdw?oc=5\" target=\"_blank\">Bayern-Spieler plant Transfer</a>&nbsp;&nbsp;<font co",
-   "source": "fussballdaten.de",
-   "date": "2026-12-02T18:54:00.000Z",
+   "title": "Manchester United oder Real Madrid? Nico Paz verfolgt ganz anderen Transferplan",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXhQMmFNSWtadkRxNHBldWlUSGxpcWJid0tnY1lpeTN5WHQzYjhkNWlYME1kVENJYnFTeVRBVkZpa3NvTTh3VlRkbVdzSWtMcmIyZDNVTmRoMnNiQkVWbG52QkRZV2tuenpIUkNzYk9haEIzemlwV1o0ZlBYa2J1LU1sbjlXVXYyUmh4NExkMGxnVWR6OUktcDA4OHJlcTlXVWFlcnM3ZnVNcEkwT0sxN1RVYU4yMDJYZzN2OTBxZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXhQMmFNSWtadkRxNHBldWlUSGxpcWJid0tnY1lpeTN5WHQzYjhkNWlYME1kVENJYnFTeVRBVkZpa3NvTTh3VlRkbVdzSWtMcmIyZDNVTmRoMnNiQkVWbG52QkRZV2tuenpIUkNzYk9haEIzemlwV1o0ZlBYa2J1LU1sbjlXVXYyUmh4NExkMGxnVWR6OUktcDA4OHJlcTlXVWFlcnM3ZnVNcE",
+   "source": "Fussball Europa",
+   "date": "2026-12-02T19:04:01.000Z",
    "fee": null,
    "clubs": [
-    "Bayern"
+    "Real Madrid",
+    "Manchester United"
    ],
    "tags": [
-    "Transfer"
+    "Gerücht"
    ]
   },
   {
@@ -144,6 +146,49 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Guardiola-Deal geplatzt: Neymar packt über PSG-Abschied aus",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3NFQ1BKRzZlZDZkWGNkWEdEY2hMbUFmY3RkMlpWR0Ric01ydldxTi05RDhpN2ZMcklBZ0R5SFBERTNDb2lUSGx6WF81c0MyRkRmN21UeGhtNUo1R2g5WEtfMGdkYkhzcE9BRk1BVjV0dTFtVDUzYUpsSk9FTnJLVXd1RFZJVHFQYmFrZ0FNZkRTVzNHSVBxNHdod090MGNrNjZzTw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3NFQ1BKRzZlZDZkWGNkWEdEY2hMbUFmY3RkMlpWR0Ric01ydldxTi05RDhpN2ZMcklBZ0R5SFBERTNDb2lUSGx6WF81c0MyRkRmN21UeGhtNUo1R2g5WEtfMGdkYkhzcE9BRk1BVjV0dTFtVDUzYUpsSk9FTnJLVXd1RFZJVHFQYmFrZ0FNZkRTVzNHSVBxNHdod090MGNrNjZzTw?oc=5\" t",
+   "source": "Fussball Europa",
+   "date": "2026-12-02T11:32:01.000Z",
+   "fee": null,
+   "clubs": [
+    "PSG"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer-Ticker: 80-Mio.-Hammer bei RB Leipzig?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDk1VWJZM0ZfRHhVTmU1VGhQTjRXWDdjS2N5T0g3dXBsWTd5QzcyLTZlamZJQnc3d3ljck9HTXdZazBXMFhXSUJ4aWxiR0hZMl8wbGVkcW54S0pFZUNoSFpHV3M3V1VOU1cxTXhNSUV4T25zZ3VwbDRZTHpucmVsQjZvZUhyeU5VbGc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDk1VWJZM0ZfRHhVTmU1VGhQTjRXWDdjS2N5T0g3dXBsWTd5QzcyLTZlamZJQnc3d3ljck9HTXdZazBXMFhXSUJ4aWxiR0hZMl8wbGVkcW54S0pFZUNoSFpHV3M3V1VOU1cxTXhNSUV4T25zZ3VwbDRZTHpucmVsQjZvZUhyeU5VbGc?oc=5\" target=\"_blank\">Transfer-Ticker: 80-",
+   "source": "sport.de",
+   "date": "2026-12-02T11:17:00.000Z",
+   "fee": null,
+   "clubs": [
+    "RB Leipzig",
+    "Leipzig"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Bayern bleibt an Rio Ngumoha dran – Vertrag war fertig",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWEzLXo2UDVaVHlPNEZ4WGpySTZoZThRZFl2YWI5YnlUVWxvelNSVmtkSkMtTTF3bW84QmJodEtJWEN1RlBtZ0RCaC1aSDluZ2RQd1pBdV91czVPTjJON2NFMlN3SkdUbDRLb1Zod2lleE14UFNvN05BQS13OHMxYzFURzdIMnNoZzdfb3F6MUJaY01EOU1ESEdmQ2E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWEzLXo2UDVaVHlPNEZ4WGpySTZoZThRZFl2YWI5YnlUVWxvelNSVmtkSkMtTTF3bW84QmJodEtJWEN1RlBtZ0RCaC1aSDluZ2RQd1pBdV91czVPTjJON2NFMlN3SkdUbDRLb1Zod2lleE14UFNvN05BQS13OHMxYzFURzdIMnNoZzdfb3F6MUJaY01EOU1ESEdmQ2E?oc=5\" target=\"_bla",
+   "source": "Fussball Europa",
+   "date": "2026-12-02T10:11:01.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
    "title": "Transfer von Man United zu Real Madrid weiterhin auf Kurs",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRERkRThjdkJ1SjBIcjR4cGY4Ymh0MDNNT0tOcEZQbkpyM3JvMGVfQXljbnh0OUxXckZFMzVWY1hNMzd3OVZhU2tiWGZxQ1Axa29NVW5XcVlRS0xNZFAwN01HcUk2aHAwZk1Ia2FYWXZwTHVNUDFHZXU2ZzZNQVZhWDN0RFRvckZC?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRERkRThjdkJ1SjBIcjR4cGY4Ymh0MDNNT0tOcEZQbkpyM3JvMGVfQXljbnh0OUxXckZFMzVWY1hNMzd3OVZhU2tiWGZxQ1Axa29NVW5XcVlRS0xNZFAwN01HcUk2aHAwZk1Ia2FYWXZwTHVNUDFHZXU2ZzZNQVZhWDN0RFRvckZC?oc=5\" target=\"_blank\">Transfer von Man United",
@@ -153,6 +198,35 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "Real Madrid",
     "Man United"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: Hat Bayern den United-Kapitän auf dem Zettel? Ex-BVB-Stürmer heiß begehrt",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IRDExUWd5MWU3aGdkMzdUZEI3ZlI1cGd2SDhYTDg5VE1VcUdRZVhYb2ZmZXJvLUJ2dWZtQVJVXzBHT1FHV0lFVkxPM283LXlSX3lDa2E4MXN3dmdTX2I3bjVPZV9PRUZqcHdPX3hSNA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5IRDExUWd5MWU3aGdkMzdUZEI3ZlI1cGd2SDhYTDg5VE1VcUdRZVhYb2ZmZXJvLUJ2dWZtQVJVXzBHT1FHV0lFVkxPM283LXlSX3lDa2E4MXN3dmdTX2I3bjVPZV9PRUZqcHdPX3hSNA?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Hat Bayern den United-Kap",
+   "source": "90min.de",
+   "date": "2026-12-02T07:58:34.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Transfer-Verdacht rund um den FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkExVXo5U0NwajduNS00ZWZpd0FHNjVrRVUwQnJYcm52d2ZfWGxuNk5iclBBdzUzbUhwSS05SV9iR3o4YkxmamVYVUZZZjFmUGhZUWVmOEdxQXRNLXZUb2d1ODhhYTQ2YUE0cXU3RkhnQ2ZQOWZhUTVUMUc2bmxMYml4OA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkExVXo5U0NwajduNS00ZWZpd0FHNjVrRVUwQnJYcm52d2ZfWGxuNk5iclBBdzUzbUhwSS05SV9iR3o4YkxmamVYVUZZZjFmUGhZUWVmOEdxQXRNLXZUb2d1ODhhYTQ2YUE0cXU3RkhnQ2ZQOWZhUTVUMUc2bmxMYml4OA?oc=5\" target=\"_blank\">Transfer-Verdacht rund um den",
+   "source": "sport.de",
+   "date": "2026-12-02T07:57:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
    ],
    "tags": [
     "Transfer"
@@ -273,20 +347,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern München: Ngumoha-Transfer im Winter?",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnQxUUJxdXduTlVTbzN0aE1zNlYtN3phc014eFpGeUx0SDZWSVF1TzhubXRRVFkyek56NW5BeFNFQTlZcjhSd0NOLWJXOHNzY0pPWWw5YzFJek9ibGlNOGJjdjRpeUtBaFVMcERaTDE0SnpBUnpSbnBmVEpFYmNzemtxM1dsSnY4S29BRkRaeWtXcEJZeVE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnQxUUJxdXduTlVTbzN0aE1zNlYtN3phc014eFpGeUx0SDZWSVF1TzhubXRRVFkyek56NW5BeFNFQTlZcjhSd0NOLWJXOHNzY0pPWWw5YzFJek9ibGlNOGJjdjRpeUtBaFVMcERaTDE0SnpBUnpSbnBmVEpFYmNzemtxM1dsSnY4S29BRkRaeWtXcEJZeVE?oc=5\" target=\"_blank\">FC B",
-   "source": "Fussball Transfers",
-   "date": "2026-12-01T16:31:54.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Bayern-Angebot für Liverpool-Juwel Rio Ngumoha enthüllt",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFFPZU5DS3lfOGlzZmo0dkY2b3pWNXdsOVJpLWVXMTVmMTRuTXBkWkhCMDE1X1N3OTBXS1RyanQ1T3gzb1NiZXVZM0ZvSEZwUDRUTzF6S1gwVTlIc2dyWnFOZlk1dUh0Rld0VWFNOXdCNFJ5QTRTdUpFN3ZtbV9nUG9yN1VLRkZYNmtPODNkUkNTcmc2UzVPSmhqNjNTWkdMOC1yU0VFMm0yY3MxVGRn?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFFPZU5DS3lfOGlzZmo0dkY2b3pWNXdsOVJpLWVXMTVmMTRuTXBkWkhCMDE1X1N3OTBXS1RyanQ1T3gzb1NiZXVZM0ZvSEZwUDRUTzF6S1gwVTlIc2dyWnFOZlk1dUh0Rld0VWFNOXdCNFJ5QTRTdUpFN3ZtbV9nUG9yN1VLRkZYNmtPODNkUkNTcmc2UzVPSmhqNjNTWkdMOC1yU0VFMm0yY3",
@@ -317,73 +377,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern plant nach Ausfällen neu – wie sieht der Transferwinter aus?",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUZveUw3VWhFQkhoZTdOd29DYzU2b1JiQTNzX0huSktKcUV0MjhPWFdpbVBqNE9vT29rWmRWNFZqckx2SFhjOVZCWklWRUxobXJwLUw4bG85eDJMaml1WlU1R0toMVlmQTdKSE5UQWZmRGlXdlI2WWkwWnB4dWNSemdHU211Xy1qaEI4ZGJ1VHpwV3BBU1p2bGVWVVNSaFU3bHR2UHpwMk1OVTlvSjFGeXBob3UwXzZJWTJHRmdaZDd1T3BKZUV2cG8zN2gxN0ZBaDFWSXdXZ3BQSDRTSkUwc0tQbE5YYk1GVDdhMA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUZveUw3VWhFQkhoZTdOd29DYzU2b1JiQTNzX0huSktKcUV0MjhPWFdpbVBqNE9vT29rWmRWNFZqckx2SFhjOVZCWklWRUxobXJwLUw4bG85eDJMaml1WlU1R0toMVlmQTdKSE5UQWZmRGlXdlI2WWkwWnB4dWNSemdHU211Xy1qaEI4ZGJ1VHpwV3BBU1p2bGVWVVNSaFU3bHR2UHpwMk1OVT",
-   "source": "T-Online",
-   "date": "2026-12-01T11:53:27.000Z",
+   "title": "Wolfsburg: Weiterer Interessent an Bayern-Talent Binder",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZVZFMnVxdmVkbktrN2FDak5aRkQxeXlaTWlXRkcwU1RLX3N2VUptZlNRVE5SZTJjVkFXUE45MzB0TmVlU3ltNUUyYkUyOUhxc0VxU3UySDliLUZPa2tfcEdGeS1VT2FkR3pyY0lIU196SUM1a3RlVmFPZlJTV1JaNzN6QnctZlp6c3BfajVWTQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNZVZFMnVxdmVkbktrN2FDak5aRkQxeXlaTWlXRkcwU1RLX3N2VUptZlNRVE5SZTJjVkFXUE45MzB0TmVlU3ltNUUyYkUyOUhxc0VxU3UySDliLUZPa2tfcEdGeS1VT2FkR3pyY0lIU196SUM1a3RlVmFPZlJTV1JaNzN6QnctZlp6c3BfajVWTQ?oc=5\" target=\"_blank\">Wolfsburg: We",
+   "source": "fussballdaten.de",
+   "date": "2026-12-01T12:47:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Schlotterbeck-Transfer: Sportdirektor wird aktiv | BVB",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGlBVHp4OE1RNDJEQjhZeTU3TWR2Q3dTQXFmUUROaFNWX09mQmRPNGZFNTdaSk50bWxWS21HNFY4RllvemNjdWR6QzktUkhCeGhZN0o2NUJ4QkNSdzI4eE9FYWxybVZ6ODBFU0x4VThCYUJlS1hhWTNQaktuU1BEcnJYa0Z1aXh1LUtYQnNacFhaVU9oZnBzSkg5a2l2QnNycl9ZRg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGlBVHp4OE1RNDJEQjhZeTU3TWR2Q3dTQXFmUUROaFNWX09mQmRPNGZFNTdaSk50bWxWS21HNFY4RllvemNjdWR6QzktUkhCeGhZN0o2NUJ4QkNSdzI4eE9FYWxybVZ6ODBFU0x4VThCYUJlS1hhWTNQaktuU1BEcnJYa0Z1aXh1LUtYQnNacFhaVU9oZnBzSkg5a2l2QnNycl9ZRg?oc=5\" t",
-   "source": "Fussball Transfers",
-   "date": "2026-12-01T10:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Transfer-Entscheidung beim FC Bayern offen",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV1dsVF9Ma2NTd3V2ZHdQdEt6S2JsMmdQdVVHRjExYklnV0RfT2l3UjB3cU1lX1M1M3FlWVp6cllXcElrV0lIMXBYWmVWczFvUjU3emhXUGh3Sm9ZSnFuYndKUXRiVTVnWE9KdDItMkd0dlpFeWp0QmZzSmx0bWxmeXBuWlJtUUE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOV1dsVF9Ma2NTd3V2ZHdQdEt6S2JsMmdQdVVHRjExYklnV0RfT2l3UjB3cU1lX1M1M3FlWVp6cllXcElrV0lIMXBYWmVWczFvUjU3emhXUGh3Sm9ZSnFuYndKUXRiVTVnWE9KdDItMkd0dlpFeWp0QmZzSmx0bWxmeXBuWlJtUUE?oc=5\" target=\"_blank\">Transfer-Entscheidung be",
-   "source": "sport.de",
-   "date": "2026-12-01T10:00:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Vier Transferoptionen für Haaland – Man City legt sich fest",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0wzaTcwSWpERl9aS1I0a3Zxdm9IRk03TU56dXpyY3hseURzS0xxanRDOFdlUUVOLV9xdzBqZlN0Y0ttdTdFUk0zRHVKVkVmVV84YXViTV9jZjRiSklaOGFYTXlWOHZXbU05UmlJcGdaTk9iZ0VTX0Q1cXhsUUFiOW5nQlhwLXdOclVZWVZXeEFFQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0wzaTcwSWpERl9aS1I0a3Zxdm9IRk03TU56dXpyY3hseURzS0xxanRDOFdlUUVOLV9xdzBqZlN0Y0ttdTdFUk0zRHVKVkVmVV84YXViTV9jZjRiSklaOGFYTXlWOHZXbU05UmlJcGdaTk9iZ0VTX0Q1cXhsUUFiOW5nQlhwLXdOclVZWVZXeEFFQQ?oc=5\" target=\"_blank\">Vier Tran",
-   "source": "fussballdaten.de",
-   "date": "2026-12-01T09:29:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Man City"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Fußball: Krösche-Abgang in Frankfurt perfekt - Neustart in Mailand",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkFwNHJTN0xyVFFIVVhzWkdkYXFydHhuSGdJLW1tc1ZIZGRhb0w2OXItZTNKemlQWTFhSEM2MlFXLUZrS1MtbmdxdnlZaEc0ZUtTeVExNFEzQjZFcFkzazFVYWtVTkltUTlRVWpTdDNPNDMwR19aOE5HOWhKZXBHWmtnNWxteXZnUUJ4bFhuamtDY0FlalNZMWNxRVlNbzVrcklTM0tBXzVMTjZxNlgxNzkwWGFmRTVXM0c2VTRaX0dhdTRGVHRST2ExcS0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkFwNHJTN0xyVFFIVVhzWkdkYXFydHhuSGdJLW1tc1ZIZGRhb0w2OXItZTNKemlQWTFhSEM2MlFXLUZrS1MtbmdxdnlZaEc0ZUtTeVExNFEzQjZFcFkzazFVYWtVTkltUTlRVWpTdDNPNDMwR19aOE5HOWhKZXBHWmtnNWxteXZnUUJ4bFhuamtDY0FlalNZMWNxRVlNbzVrcklTM0tBXzVMTj",
-   "source": "STERN.de",
-   "date": "2026-12-01T09:10:20.000Z",
-   "fee": null,
-   "clubs": [
-    "Frankfurt"
-   ],
-   "tags": [
-    "Fix"
    ]
   }
  ]

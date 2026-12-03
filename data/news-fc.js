@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-03T00:09:13.841Z",
+ "updated": "2026-12-03T02:40:48.598Z",
  "items": [
   {
    "title": "Lukas Nmecha vor Leihe zum 1. FC Köln? Klausel bei Leeds hilft",
