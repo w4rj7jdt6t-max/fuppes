@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-03T18:12:27.568Z",
+ "updated": "2026-12-03T20:11:38.696Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,17 +44,74 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "FC Bayern will Linus Güther von Union Berlin verpflichten",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMXZ5TFZWMDgwUlFfMGozT0hpeUtOU1RMakVSSGJrcjFWMTZIVVFLb1A4a3JJNWtDeUxmZGdlU2xfVHlqRjVVRkNhQVM0anRTYVkwUTloRDVZLVFfNXRnZnlSbGxLY21YSHVGZVpzQUQwNGQ2cm5fZ1B3TkxjZlhma09FWmpNWnRaTHV0dHltWVVDOXQydzdod3N3M0MxM19TeEtkVnFPSUZUYUtoYnJjTw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOMXZ5TFZWMDgwUlFfMGozT0hpeUtOU1RMakVSSGJrcjFWMTZIVVFLb1A4a3JJNWtDeUxmZGdlU2xfVHlqRjVVRkNhQVM0anRTYVkwUTloRDVZLVFfNXRnZnlSbGxLY21YSHVGZVpzQUQwNGQ2cm5fZ1B3TkxjZlhma09FWmpNWnRaTHV0dHltWVVDOXQydzdod3N3M0MxM19TeEtkVnFPSUZUYU",
+   "title": "Bayern will Ngumoha & Güther - Jetzt spricht Diaz | Transfer Update Fan Club",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGVQbVh5c2J6UTB6YVppejhSblhjbWtoZi1rNURtc2M1Mm51b0FPNW9tZ1p2OTAzQnJVdGhOY3diellIb3RVTE9hbWoxS1J6TGJSMVEtM0djS3Y1VXZkUHlPSVRCZEtKQUMxYWkydDk4M2ltdWlySGVZNVc2UHZtREpxUzhmUUFtOUNhUTBITmhQYXZUM3NzaEVYaVFENmhDdUFGWnJqdkNycFZVMWN0bE1Vdk1sWkhwOHVnbEpxWXhNZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGVQbVh5c2J6UTB6YVppejhSblhjbWtoZi1rNURtc2M1Mm51b0FPNW9tZ1p2OTAzQnJVdGhOY3diellIb3RVTE9hbWoxS1J6TGJSMVEtM0djS3Y1VXZkUHlPSVRCZEtKQUMxYWkydDk4M2ltdWlySGVZNVc2UHZtREpxUzhmUUFtOUNhUTBITmhQYXZUM3NzaEVYaVFENmhDdUFGWnJqdkNycF",
    "source": "Sky.de",
-   "date": "2026-12-03T18:04:00.000Z",
+   "date": "2026-12-03T19:41:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern will Union-Juwel Güther verpflichten",
+   "link": "https://www.kicker.de/fc-bayern-will-union-juwel-guether-verpflichten-1277605/artikel#omrss",
+   "summary": "Im Alter von 16 Jahren hat Linus Güther bereits vier Bundesliga-Einsätze absolviert und sich in den Fokus der Topklubs gespielt. Der FC Bayern München will das Nachwuchs-Juwel von Union Berlin verpflichten - und führt schon seit September Gespräche.",
+   "source": "kicker",
+   "date": "2026-12-03T19:21:03.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
    ],
    "tags": [
     "Fix"
+   ]
+  },
+  {
+   "title": "FC Bayern: Dieser Millionen-Transfer ist plötzlich in Gefahr",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGViZlg0cE5vRWltRkN1UWZPaEpUbDFEckJud2VnTWE2empNOHV0YjRXbUxGVXdYM01xZlFBVDM1Y0tFcjZrcWo5Y2pYQ0lIeHg0QlpHMEd5bXFyRlBzbnBqbTZKaEdyRWJIVEtKekxWWG5MaXMzWjhlLUx5ODNqcDZmNGN6ZlBNSVFvOUV1eEp4RW9ZOHZSOXVPM3YyU1hoemhRTkEzQkx5bUROMnlweXU1LTVqcGp0c3JDbQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGViZlg0cE5vRWltRkN1UWZPaEpUbDFEckJud2VnTWE2empNOHV0YjRXbUxGVXdYM01xZlFBVDM1Y0tFcjZrcWo5Y2pYQ0lIeHg0QlpHMEd5bXFyRlBzbnBqbTZKaEdyRWJIVEtKekxWWG5MaXMzWjhlLUx5ODNqcDZmNGN6ZlBNSVFvOUV1eEp4RW9ZOHZSOXVPM3YyU1hoemhRTkEzQkx5bU",
+   "source": "BILD",
+   "date": "2026-12-03T18:40:16.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern arbeitet wohl an Transfer von 16-jährigem DFB-Talent: Gespräche laufen bereits",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHpYLVRkRlBsQ0k0TWtvMWhCM2FmVEhhX0Z3cF9jaHU5cGpURldhTmdoUDJJR0tkLXo1YUItVWJNdHdEcENwTVFyT1B1TUI3THB4QXluTldNR0NrMVVUbG03RWREaTg2UEdpMEdXZnY3X0hfZ21lcTVKRjdmWlFqdkZHeERabl9KaWFvZmZPV3ZqWTNiQ0FrQ2lJUENGNlNvZm1uZTRXRzlfbFZHS194V2gycUZpQjNw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHpYLVRkRlBsQ0k0TWtvMWhCM2FmVEhhX0Z3cF9jaHU5cGpURldhTmdoUDJJR0tkLXo1YUItVWJNdHdEcENwTVFyT1B1TUI3THB4QXluTldNR0NrMVVUbG03RWREaTg2UEdpMEdXZnY3X0hfZ21lcTVKRjdmWlFqdkZHeERabl9KaWFvZmZPV3ZqWTNiQ0FrQ2lJUENGNlNvZm1uZTRXRzlfbF",
+   "source": "Merkur",
+   "date": "2026-12-03T18:19:29.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Ex-BVB-Star als Kane-Ersatz zum FC Bayern? Transfer-Experte mit spektakulärer Idee",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeE1yaTRqc3RKUEN5UG5nQmRZRFhMc0dxUFdDcEdydG1EanE4ZExNdFg4QkpmZVQ2YTJBSHhweEx0R3ZWbmxfWlY2ZzNiUUlTZ2RTSnp4MlhJOXN5dG5TWXNrUXFKc3pSNlMxdVc5RmV2dnV4U2pKVEZaN2Q2Ymt1R1NvV0RLdVA0UnVRZzdQb0RNajJyT3N6V09CV0s4VDFKU2owMzJlR3U?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeE1yaTRqc3RKUEN5UG5nQmRZRFhMc0dxUFdDcEdydG1EanE4ZExNdFg4QkpmZVQ2YTJBSHhweEx0R3ZWbmxfWlY2ZzNiUUlTZ2RTSnp4MlhJOXN5dG5TWXNrUXFKc3pSNlMxdVc5RmV2dnV4U2pKVEZaN2Q2Ymt1R1NvV0RLdVA0UnVRZzdQb0RNajJyT3N6V09CV0s4VDFKU2owMzJlR3U?oc",
+   "source": "fussballdaten.de",
+   "date": "2026-12-03T18:15:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -157,21 +214,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Transfer-Hammer? FC Bayern und BVB mischen bei Superstar mit",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSjN3UlhfMGN1WFZhRzB4ZUU4dnhybzkwOERZTFZ5Rzhac0swUC03aDF5d3V1T3JPbzVlV0o4UWYwWUgzQ0w2bHVocERYRlV3bjljVFk5U0NaSExLUU91d1hHUV9ILW1BcW8yQnlwYjFLYUVMcENwT2llYTdfWXByMmdNcnJTVXdRQ3RfM21weUtsYjdwcFlhelZlVTNGdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNSjN3UlhfMGN1WFZhRzB4ZUU4dnhybzkwOERZTFZ5Rzhac0swUC03aDF5d3V1T3JPbzVlV0o4UWYwWUgzQ0w2bHVocERYRlV3bjljVFk5U0NaSExLUU91d1hHUV9ILW1BcW8yQnlwYjFLYUVMcENwT2llYTdfWXByMmdNcnJTVXdRQ3RfM21weUtsYjdwcFlhelZlVTNGdw?oc=5\" target=\"_",
-   "source": "sport.de",
-   "date": "2026-12-03T16:10:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Wechsel zum BVB? Ebnoutalib erhält klaren Rat von Schweinsteiger",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM215ZE5GUlB2Y0RqNG84MFpCb3V3X3NIMXlNOGdhZWZTQXhZVXVSLWNYdVB4dTY1a3NoTmNRVGRSY1NhYmJCZm9MYldxazUzSVNCQko1NGtkZk0tZ2EtWFF5ZDV0UVNwMEVGSUFVTkpZeURHdFNSbVRUekEwbXI1cVRGaFVwU2ZlQ2ZMcWZDTU1PMVQwZEE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQM215ZE5GUlB2Y0RqNG84MFpCb3V3X3NIMXlNOGdhZWZTQXhZVXVSLWNYdVB4dTY1a3NoTmNRVGRSY1NhYmJCZm9MYldxazUzSVNCQko1NGtkZk0tZ2EtWFF5ZDV0UVNwMEVGSUFVTkpZeURHdFNSbVRUekEwbXI1cVRGaFVwU2ZlQ2ZMcWZDTU1PMVQwZEE?oc=5\" target=\"_blank\">Wech",
@@ -186,20 +228,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Brisante Klausel enthüllt: Millionen-Deal des FC Bayern wackelt plötzlich",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeE1nZkdYUGhteDVDdXEtaWYwTDBxNGdOR3g0QkotWk5Ya21adTJBMHBkc040emloZnJwcmw4OU1BZ0ZuQ3plN1gxcUJHMHNxbWxueC1mWE9Lb2Y5MURsdVVETnRkTTAtNGlhX1EwRDJUaTA1a0l5OXNVaEhUVVdXNXFvSV9jTl9aVVBrTVNwLU5lOVZoTXVVWA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOeE1nZkdYUGhteDVDdXEtaWYwTDBxNGdOR3g0QkotWk5Ya21adTJBMHBkc040emloZnJwcmw4OU1BZ0ZuQ3plN1gxcUJHMHNxbWxueC1mWE9Lb2Y5MURsdVVETnRkTTAtNGlhX1EwRDJUaTA1a0l5OXNVaEhUVVdXNXFvSV9jTl9aVVBrTVNwLU5lOVZoTXVVWA?oc=5\" target=\"_blank\">B",
-   "source": "90min.de",
-   "date": "2026-12-03T13:51:37.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
    "title": "\"Überhaupt nicht angebracht\": BVB-Boss reagiert pikiert auf Nachfragen über möglichen Transfer-Hammer",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcGpPVG1vdlBVbHVkdlIzNkhObFhYcTdQQldIeTQzRy16WlRodTRvQzdsZ2lSb1M4YlBKemxVTjQwUGE4NjYzLW5FNzE2SVM5SzFkSWZTUlFMX0gwMWNuOVpPMjN1WmdEbTdkb0lna0ZlRnE4TjY5SnhObGJyRzlRSl9Pd2RTUkZ3Y0VlTjFGcmFmRy1fekk5Njd6SVBLZ3FHdllCTFJoRVZIMTR4Z1J3cUJQdVk2S1pPZFNrQnE3elpIRGNFeFEzQlJiaGhnTGxmZ25STUJnUFFRYU51cmJIOElHU2xrUDZ2cWRfMg?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcGpPVG1vdlBVbHVkdlIzNkhObFhYcTdQQldIeTQzRy16WlRodTRvQzdsZ2lSb1M4YlBKemxVTjQwUGE4NjYzLW5FNzE2SVM5SzFkSWZTUlFMX0gwMWNuOVpPMjN1WmdEbTdkb0lna0ZlRnE4TjY5SnhObGJyRzlRSl9Pd2RTUkZ3Y0VlTjFGcmFmRy1fekk5Njd6SVBLZ3FHdllCTFJoRVZIMT",
@@ -211,35 +239,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Wo liegt Florian Wirtz? Ranking aller 100-Millionen-Transfers im Fußball",
-   "link": "https://www.transfermarkt.de/vom-flop-zum-leistungstrager-wo-liegt-wirtz-im-ranking-aller-100-millionen-transfers-/view/news/491686",
-   "summary": "[SocialEmbed=1] Florian Wirtz befindet sich in der besten Form seit seinem Wechsel zum FC Liverpool und ist auf einem guten Weg, seinen Status als Transferflop abzulegen. Der 23-J&auml;hrige steht...",
-   "source": "Transfermarkt",
-   "date": "2026-12-03T11:45:45.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Fußball-Transfergerüchte heute: FC Bayern im Rennen um Stürmer-Jungstars – BVB will Kobel-Interesse abwehren",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFOTBab0NtSnlEWGFsVGphSUk1LUdGZUlpSEM3RU5UYVpnRF9SdktOaG1pLThseHF4bmhVaXh0aVNNallxdWplcU5yLVg2Ql9WejFUUUNZMHZrclpwZHJMbFY1elNQVkxYcnhJLTNtaw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBFOTBab0NtSnlEWGFsVGphSUk1LUdGZUlpSEM3RU5UYVpnRF9SdktOaG1pLThseHF4bmhVaXh0aVNNallxdWplcU5yLVg2Ql9WejFUUUNZMHZrclpwZHJMbFY1elNQVkxYcnhJLTNtaw?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: FC Bayern im Rennen um St",
-   "source": "90min.de",
-   "date": "2026-12-03T09:10:51.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -314,20 +313,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "HUGE EKITIKE BOOST! + NYONI DEAL CLOSE & ROMANO VVD UPDATE! Liverpool FC Latest Transfer News",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdnVzaWpRNlhjSWxhanJTbENvY1padUpSdWVyeWtTYVRtVHc5OXNfUkFubTlYU1ZuLVVUWjN5ZDNlV1psOFJPOHJUb01GRS1IRFVkUWlSa2hNM2gwdTZFMjdnNnFkMVhCcnoxa055UVFDN2NhNUVYUTQxQ0RSMTBqbG1YSC13SS1TbTQ1d0d6Zmhxb2FxZDFnMVNjZGFUTlBuS0ZSV0NCTW9oTVBmT1FaVkx5VnR6UE4yVU9Fdkl0dTExVktUbVdYNw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdnVzaWpRNlhjSWxhanJTbENvY1padUpSdWVyeWtTYVRtVHc5OXNfUkFubTlYU1ZuLVVUWjN5ZDNlV1psOFJPOHJUb01GRS1IRFVkUWlSa2hNM2gwdTZFMjdnNnFkMVhCcnoxa055UVFDN2NhNUVYUTQxQ0RSMTBqbG1YSC13SS1TbTQ1d0d6Zmhxb2FxZDFnMVNjZGFUTlBuS0ZSV0NCTW9oTV",
-   "source": "OneFootball",
-   "date": "2026-12-02T23:48:48.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Transfer-Verwirrung um Bayern-Juwel",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmo4Y1JsOVhwQThCZnNLeFJvVjFubWhmQnZaN3FtZ1ZXaHdoN0JJMGVGYjFlU3JYdXpPWlZGWERXUVMzSnlONzN6Ry1GSVZWalA0NEtYRkNsZkRaMnNMT2RXU2poSGFZZDlGblhxUW9xaFJSZUc4QldGSWpzNGRmblNZQnRNMzdRT1JhbnFRTm5FQQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmo4Y1JsOVhwQThCZnNLeFJvVjFubWhmQnZaN3FtZ1ZXaHdoN0JJMGVGYjFlU3JYdXpPWlZGWERXUVMzSnlONzN6Ry1GSVZWalA0NEtYRkNsZkRaMnNMT2RXU2poSGFZZDlGblhxUW9xaFJSZUc4QldGSWpzNGRmblNZQnRNMzdRT1JhbnFRTm5FQQ?oc=5\" target=\"_blank\">Transfer-",
@@ -372,15 +357,29 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Manchester United oder Real Madrid? Nico Paz verfolgt ganz anderen Transferplan",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXhQMmFNSWtadkRxNHBldWlUSGxpcWJid0tnY1lpeTN5WHQzYjhkNWlYME1kVENJYnFTeVRBVkZpa3NvTTh3VlRkbVdzSWtMcmIyZDNVTmRoMnNiQkVWbG52QkRZV2tuenpIUkNzYk9haEIzemlwV1o0ZlBYa2J1LU1sbjlXVXYyUmh4NExkMGxnVWR6OUktcDA4OHJlcTlXVWFlcnM3ZnVNcEkwT0sxN1RVYU4yMDJYZzN2OTBxZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXhQMmFNSWtadkRxNHBldWlUSGxpcWJid0tnY1lpeTN5WHQzYjhkNWlYME1kVENJYnFTeVRBVkZpa3NvTTh3VlRkbVdzSWtMcmIyZDNVTmRoMnNiQkVWbG52QkRZV2tuenpIUkNzYk9haEIzemlwV1o0ZlBYa2J1LU1sbjlXVXYyUmh4NExkMGxnVWR6OUktcDA4OHJlcTlXVWFlcnM3ZnVNcE",
-   "source": "Fussball Europa",
-   "date": "2026-12-02T19:04:01.000Z",
+   "title": "Bayern-Spieler plant Transfer",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93RXF4c1J6bDl6RUJrWWtsZzZVOExsdzI5M3Btd0syY1hUYUNhVWNSSXR1eTk0dEJ3Y2x3aTlreUNEcW5KaFZseUVxMGZwSWpmQUZQelRwSFpZaW9tNlAybmR5MVc4cVhMekstTWtpRWNXdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE93RXF4c1J6bDl6RUJrWWtsZzZVOExsdzI5M3Btd0syY1hUYUNhVWNSSXR1eTk0dEJ3Y2x3aTlreUNEcW5KaFZseUVxMGZwSWpmQUZQelRwSFpZaW9tNlAybmR5MVc4cVhMekstTWtpRWNXdw?oc=5\" target=\"_blank\">Bayern-Spieler plant Transfer</a>&nbsp;&nbsp;<font co",
+   "source": "fussballdaten.de",
+   "date": "2026-12-02T18:54:00.000Z",
    "fee": null,
    "clubs": [
-    "Real Madrid",
-    "Manchester United"
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern: Schreitet Liverpool wegen diesem Gerücht ein?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRxU3lhSEI5eFVRSEpObEV4UmdDSmpRSVFJaFB4UmhQb1NOT0ZYREk2Rjl1RUdsaWlpQmNpWEZYaUZHTEtIU3R4UG1YZkV6SG1vTkJTSHB2enZpbHFCdE9QY0wwa1E5QTExbW04RFZKR0FlQ2RXZ2JCSk5BQU1NdTBrQ0pweFlGVWZ4Tk5WdGhqODVCbWVDblJWb1NURGdXMHc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRxU3lhSEI5eFVRSEpObEV4UmdDSmpRSVFJaFB4UmhQb1NOT0ZYREk2Rjl1RUdsaWlpQmNpWEZYaUZHTEtIU3R4UG1YZkV6SG1vTkJTSHB2enZpbHFCdE9QY0wwa1E5QTExbW04RFZKR0FlQ2RXZ2JCSk5BQU1NdTBrQ0pweFlGVWZ4Tk5WdGhqODVCbWVDblJWb1NURGdXMHc?oc=5\" targ",
+   "source": "SPORT1",
+   "date": "2026-12-02T14:17:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
    ],
    "tags": [
     "Gerücht"
