@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-03T20:11:37.217Z",
+ "updated": "2026-12-03T22:03:47.435Z",
  "items": [
   {
    "title": "Nach Pokal-Blamage: FC-Sorgen vor Augsburg-Reise: Profi fehlt weiter",
@@ -169,17 +169,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Ist die Trainerdiskussion um René Wagner beim 1. FC Köln beendet?",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPamUyV294el9IZlotbV8yYXg4UWNmQ0Vrc3IySGdJb0VLUmVFak5lTDAtbWJ6MDFwRGNjZjBmZXlHclFNM25aVnkydlNoVXppSHgtb2MzVWxzU0hFRFFlempnTGx4Z090YlhtejBsX3JYMmZRcFhwWkR2cUc2eTFadkxOb1ZzX0hMODVfMEhHbnpqUnhsWlVaX0VoTHEya0RFdExEeVA0YnRmaDBZWnlzaFFZaXFxTWJROHFYQ29nTlBuUzlKSWZ5WGh6NkVBRDIxWWdn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPamUyV294el9IZlotbV8yYXg4UWNmQ0Vrc3IySGdJb0VLUmVFak5lTDAtbWJ6MDFwRGNjZjBmZXlHclFNM25aVnkydlNoVXppSHgtb2MzVWxzU0hFRFFlempnTGx4Z090YlhtejBsX3JYMmZRcFhwWkR2cUc2eTFadkxOb1ZzX0hMODVfMEhHbnpqUnhsWlVaX0VoTHEya0RFdExEeVA0YnRmaD",
-   "source": "tagesschau.de",
-   "date": "2026-11-26T21:51:40.000Z",
-   "tags": [
-    "Gerücht",
-    "Verein"
-   ]
-  },
-  {
    "title": "1. FC Köln: Trainer Wagner trauert Sieg nach – „Froh über den Punkt, aber...“",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalpJUnBycVE5MGRfY19sMXluRlBwSlFKTWlLUW16ZG9SSXpRZFBEYUVwaDRPZy13NWVGRmlEeG83OXdFTjhwLTFmRkIwNWdXSmxjd2FBeEU4LWtIZmdBM1c5TDlaNTZNQzB1NGRWNDg3UXFWZ0NBNXpPdFc3RHZKMmppTVl2d25ycFd4QWFPbGs1Y09IN1dqWnZKMVhRZXBJTGw1aTdtWkpNckpOMkNCZk5rbl91eXh1b3BxM2ZuUFhfWHl2ZHZGbGR3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQalpJUnBycVE5MGRfY19sMXluRlBwSlFKTWlLUW16ZG9SSXpRZFBEYUVwaDRPZy13NWVGRmlEeG83OXdFTjhwLTFmRkIwNWdXSmxjd2FBeEU4LWtIZmdBM1c5TDlaNTZNQzB1NGRWNDg3UXFWZ0NBNXpPdFc3RHZKMmppTVl2d25ycFd4QWFPbGs1Y09IN1dqWnZKMVhRZXBJTGw1aTdtWkpNck",
@@ -187,6 +176,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-11-21T17:08:09.000Z",
    "tags": [
     "Verein"
+   ]
+  },
+  {
+   "title": "Kein Sieg und doppeltes Verletzungspech! Starker 1. FC Köln schockt zahnlose Bayern",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZXA5QUxPck5YV09wZVR0WUkxRUhtcksyMVJMd25mUkdYUFdsX1ZuYVdvaHlscFl6Sy1Ma3BBU3RNa2dCLUR6UDlTT0xCVkNuZzd2Qm4zTnhVaUhQZE5rVjlITEVkdVQ4QkkxUWlHQWxRdm8wMWJVLTlRdUdLSWNVRHFoTFFKMHY2Z1JXZmZQTVVYLTZkd3loQ09GWlZjNzJkWEVtUV8tYS00R1FxX0hETC02NlYxNEg2dXBfbUx1cnhSRXJfN1Fhb2NMeEZST291ZDRN?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZXA5QUxPck5YV09wZVR0WUkxRUhtcksyMVJMd25mUkdYUFdsX1ZuYVdvaHlscFl6Sy1Ma3BBU3RNa2dCLUR6UDlTT0xCVkNuZzd2Qm4zTnhVaUhQZE5rVjlITEVkdVQ4QkkxUWlHQWxRdm8wMWJVLTlRdUdLSWNVRHFoTFFKMHY2Z1JXZmZQTVVYLTZkd3loQ09GWlZjNzJkWEVtUV8tYS00R1",
+   "source": "SPOX.com",
+   "date": "2026-11-20T08:00:00.000Z",
+   "tags": [
+    "Personal"
    ]
   }
  ]

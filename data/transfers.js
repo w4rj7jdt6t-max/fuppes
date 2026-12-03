@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-03T20:11:38.696Z",
+ "updated": "2026-12-03T22:03:49.178Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,20 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Entscheidung pro AC Mailand – Endrick-Transfer im Januar?",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS19vcXg3eWsxNUdnT0lBMlZ6Wko5SjBQaVRsSWhrQ0JOMFZDSF9EMlV6SVZWSHREMmJGOHBzczdmNVRjVmFFZFAyZ0lsMEc2VmpNLUZzcFhpeVkzY2VSMG5MbWJvcy1CdGNSdnVQTlhrSmp5ZHY1ejhXcjlMZGhtWXJjcWIwVkhZdmJUaFg2Yw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPS19vcXg3eWsxNUdnT0lBMlZ6Wko5SjBQaVRsSWhrQ0JOMFZDSF9EMlV6SVZWSHREMmJGOHBzczdmNVRjVmFFZFAyZ0lsMEc2VmpNLUZzcFhpeVkzY2VSMG5MbWJvcy1CdGNSdnVQTlhrSmp5ZHY1ejhXcjlMZGhtWXJjcWIwVkhZdmJUaFg2Yw?oc=5\" target=\"_blank\">Entscheidung ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-03T21:17:00.000Z",
+   "fee": null,
+   "clubs": [
+    "AC Mailand"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Bayern will Ngumoha & Güther - Jetzt spricht Diaz | Transfer Update Fan Club",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGVQbVh5c2J6UTB6YVppejhSblhjbWtoZi1rNURtc2M1Mm51b0FPNW9tZ1p2OTAzQnJVdGhOY3diellIb3RVTE9hbWoxS1J6TGJSMVEtM0djS3Y1VXZkUHlPSVRCZEtKQUMxYWkydDk4M2ltdWlySGVZNVc2UHZtREpxUzhmUUFtOUNhUTBITmhQYXZUM3NzaEVYaVFENmhDdUFGWnJqdkNycFZVMWN0bE1Vdk1sWkhwOHVnbEpxWXhNZw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGVQbVh5c2J6UTB6YVppejhSblhjbWtoZi1rNURtc2M1Mm51b0FPNW9tZ1p2OTAzQnJVdGhOY3diellIb3RVTE9hbWoxS1J6TGJSMVEtM0djS3Y1VXZkUHlPSVRCZEtKQUMxYWkydDk4M2ltdWlySGVZNVc2UHZtREpxUzhmUUFtOUNhUTBITmhQYXZUM3NzaEVYaVFENmhDdUFGWnJqdkNycF",
@@ -72,6 +86,21 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Wildes Gerücht: 80-Mio.-Mann bei BVB und FC Bayern gehandelt",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbEQtcWFOS3IybFdNaW9nRlUySkRQN0I5a25NcHJXTXdOMVI1SUNvMENGVU5CZllpSXpnTzY2dGsxOGsxdUFUd0hRVExiNXUycmI3dFctVkxyYlNNV3JkQTQxRFczMEgwUHctTXlvX1Q1LXVFRFpWd0pxZWZTYlpKT3Z0WWhGRjFCN0VrM1dJV1o3c1BSNlI5dm1BY0o2UQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQbEQtcWFOS3IybFdNaW9nRlUySkRQN0I5a25NcHJXTXdOMVI1SUNvMENGVU5CZllpSXpnTzY2dGsxOGsxdUFUd0hRVExiNXUycmI3dFctVkxyYlNNV3JkQTQxRFczMEgwUHctTXlvX1Q1LXVFRFpWd0pxZWZTYlpKT3Z0WWhGRjFCN0VrM1dJV1o3c1BSNlI5dm1BY0o2UQ?oc=5\" target=\"_",
+   "source": "sport.de",
+   "date": "2026-12-03T18:57:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "FC Bayern: Dieser Millionen-Transfer ist plötzlich in Gefahr",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGViZlg0cE5vRWltRkN1UWZPaEpUbDFEckJud2VnTWE2empNOHV0YjRXbUxGVXdYM01xZlFBVDM1Y0tFcjZrcWo5Y2pYQ0lIeHg0QlpHMEd5bXFyRlBzbnBqbTZKaEdyRWJIVEtKekxWWG5MaXMzWjhlLUx5ODNqcDZmNGN6ZlBNSVFvOUV1eEp4RW9ZOHZSOXVPM3YyU1hoemhRTkEzQkx5bUROMnlweXU1LTVqcGp0c3JDbQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGViZlg0cE5vRWltRkN1UWZPaEpUbDFEckJud2VnTWE2empNOHV0YjRXbUxGVXdYM01xZlFBVDM1Y0tFcjZrcWo5Y2pYQ0lIeHg0QlpHMEd5bXFyRlBzbnBqbTZKaEdyRWJIVEtKekxWWG5MaXMzWjhlLUx5ODNqcDZmNGN6ZlBNSVFvOUV1eEp4RW9ZOHZSOXVPM3YyU1hoemhRTkEzQkx5bU",
@@ -83,6 +112,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer schon im Winter? Dieser Stürmer ist eine heiße Bayern-Option",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQkNwaWpOQ2pyTVdYR2JZRUhxZjZfSk9JbG5TTzlvNzF6N2txQmFLMU1QajhkTkV2c09NQU1LTTQ0Ynpka1RZa1daa3dCWmh5czZXSzVxVllPNjBDLUtVQ045ajM3TDdPNHBnVERBMmpQX2daRzNpQ2h5clZteWNfUVM3LTNWN3ZvM205UDVsTDN2M0c5VVBTX3hfbUZacXV2Q1JJSzBTV3dsVG5OdUtCeUdB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQQkNwaWpOQ2pyTVdYR2JZRUhxZjZfSk9JbG5TTzlvNzF6N2txQmFLMU1QajhkTkV2c09NQU1LTTQ0Ynpka1RZa1daa3dCWmh5czZXSzVxVllPNjBDLUtVQ045ajM3TDdPNHBnVERBMmpQX2daRzNpQ2h5clZteWNfUVM3LTNWN3ZvM205UDVsTDN2M0c5VVBTX3hfbUZacXV2Q1JJSzBTV3dsVG",
+   "source": "OneFootball",
+   "date": "2026-12-03T18:30:39.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -242,6 +285,21 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Fußball-Transfergerüchte heute: FC Bayern im Rennen um Stürmer-Jungstars – BVB will Kobel-Interesse abwehren",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFOTBab0NtSnlEWGFsVGphSUk1LUdGZUlpSEM3RU5UYVpnRF9SdktOaG1pLThseHF4bmhVaXh0aVNNallxdWplcU5yLVg2Ql9WejFUUUNZMHZrclpwZHJMbFY1elNQVkxYcnhJLTNtaw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBFOTBab0NtSnlEWGFsVGphSUk1LUdGZUlpSEM3RU5UYVpnRF9SdktOaG1pLThseHF4bmhVaXh0aVNNallxdWplcU5yLVg2Ql9WejFUUUNZMHZrclpwZHJMbFY1elNQVkxYcnhJLTNtaw?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: FC Bayern im Rennen um St",
+   "source": "90min.de",
+   "date": "2026-12-03T09:10:51.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "BVB-Transfer von Marcel Regula rückt in weite Ferne",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVBoQmVtZXlwU29Ob3BzSFBiR0xHVDJuVjFJRHJxWXd4RGdZbzd2WnAtRTUxaW53VzZIblJla1FBTFRxMXU4bkN4QnpRWldxdmNaTDZhWS16Z01vb3ViZWFSM0ZsZXpTYklfcEhiSFI4VWg5V0VWQjFoOW5hOVlGZDZSR1RtYVM0QXJTY0JoTlA2RDF3MG9ud3RTNA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVBoQmVtZXlwU29Ob3BzSFBiR0xHVDJuVjFJRHJxWXd4RGdZbzd2WnAtRTUxaW53VzZIblJla1FBTFRxMXU4bkN4QnpRWldxdmNaTDZhWS16Z01vb3ViZWFSM0ZsZXpTYklfcEhiSFI4VWg5V0VWQjFoOW5hOVlGZDZSR1RtYVM0QXJTY0JoTlA2RDF3MG9ud3RTNA?oc=5\" target=\"_blan",
@@ -324,65 +382,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Flick empfiehlt Barcelona eine Verpflichtung von Schlotterbeck",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fbHlsOVFuajI2VTRXNzZJNmxfVWttOFRHWXRQc05pOXV0cjQ1X0g0R3VWY2dCQjJ4YktIYzZvWll0eFpWNVBfcTNMamNnSWZncXFQZU5tUk1oYUVZSHBFMGoxdU04VkJJTmFyQU1rZ3Q?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9fbHlsOVFuajI2VTRXNzZJNmxfVWttOFRHWXRQc05pOXV0cjQ1X0g0R3VWY2dCQjJ4YktIYzZvWll0eFpWNVBfcTNMamNnSWZncXFQZU5tUk1oYUVZSHBFMGoxdU04VkJJTmFyQU1rZ3Q?oc=5\" target=\"_blank\">Flick empfiehlt Barcelona eine Verpflichtung von Schlott",
-   "source": "SuaraGarut.ID",
-   "date": "2026-12-02T21:47:44.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Auch Barça war dran: Real Madrid und Manchester United in direkten Transfer-Verhandlungen",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZC1adExiMlNCdnNYaEFuZllyam04aWdpaFRVRkxNeUFhdEZSdlFJMWI2cGNHbkR0SVk4S3FJWDZjM0dKN0k1RmxDNEM2Z3N2eEtob3ZVQ0xSWDRJbGhVd1V0bWdUUjlISmZEaEhsc3ZWY2dIa1NSQWxtX01SR1U5b1NPWjZWX0tZdUxRZDRPUDNFSFVaMHVDc0Ziak9IMW5OUDJuaFFWMmhkQmt6ZWVtNmdET0JfVzZNYllScEdfbUROOXdRN3F1UUNXRFY?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOZC1adExiMlNCdnNYaEFuZllyam04aWdpaFRVRkxNeUFhdEZSdlFJMWI2cGNHbkR0SVk4S3FJWDZjM0dKN0k1RmxDNEM2Z3N2eEtob3ZVQ0xSWDRJbGhVd1V0bWdUUjlISmZEaEhsc3ZWY2dIa1NSQWxtX01SR1U5b1NPWjZWX0tZdUxRZDRPUDNFSFVaMHVDc0Ziak9IMW5OUDJuaFFWMmhkQm",
-   "source": "Fussball Europa",
-   "date": "2026-12-02T20:15:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid",
-    "Barça",
-    "Manchester United"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Bayern-Spieler plant Transfer",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93RXF4c1J6bDl6RUJrWWtsZzZVOExsdzI5M3Btd0syY1hUYUNhVWNSSXR1eTk0dEJ3Y2x3aTlreUNEcW5KaFZseUVxMGZwSWpmQUZQelRwSFpZaW9tNlAybmR5MVc4cVhMekstTWtpRWNXdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE93RXF4c1J6bDl6RUJrWWtsZzZVOExsdzI5M3Btd0syY1hUYUNhVWNSSXR1eTk0dEJ3Y2x3aTlreUNEcW5KaFZseUVxMGZwSWpmQUZQelRwSFpZaW9tNlAybmR5MVc4cVhMekstTWtpRWNXdw?oc=5\" target=\"_blank\">Bayern-Spieler plant Transfer</a>&nbsp;&nbsp;<font co",
-   "source": "fussballdaten.de",
-   "date": "2026-12-02T18:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern: Schreitet Liverpool wegen diesem Gerücht ein?",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRxU3lhSEI5eFVRSEpObEV4UmdDSmpRSVFJaFB4UmhQb1NOT0ZYREk2Rjl1RUdsaWlpQmNpWEZYaUZHTEtIU3R4UG1YZkV6SG1vTkJTSHB2enZpbHFCdE9QY0wwa1E5QTExbW04RFZKR0FlQ2RXZ2JCSk5BQU1NdTBrQ0pweFlGVWZ4Tk5WdGhqODVCbWVDblJWb1NURGdXMHc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVRxU3lhSEI5eFVRSEpObEV4UmdDSmpRSVFJaFB4UmhQb1NOT0ZYREk2Rjl1RUdsaWlpQmNpWEZYaUZHTEtIU3R4UG1YZkV6SG1vTkJTSHB2enZpbHFCdE9QY0wwa1E5QTExbW04RFZKR0FlQ2RXZ2JCSk5BQU1NdTBrQ0pweFlGVWZ4Tk5WdGhqODVCbWVDblJWb1NURGdXMHc?oc=5\" targ",
-   "source": "SPORT1",
-   "date": "2026-12-02T14:17:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Liverpool"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
