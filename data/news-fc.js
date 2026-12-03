@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-03T22:03:47.435Z",
+ "updated": "2026-12-03T23:59:02.639Z",
  "items": [
   {
    "title": "Nach Pokal-Blamage: FC-Sorgen vor Augsburg-Reise: Profi fehlt weiter",
@@ -63,16 +63,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-02T13:21:11.000Z",
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Beim Pokal-Debakel angeschlagen raus: So geht’s Krauß",
-   "link": "https://geissblog.koeln/2026/12/beim-pokal-debakel-angeschlagen-raus-so-gehts-krauss/",
-   "summary": "Tom Krauß hat das Pokal-Aus in Kiel offenbar ohne ernsthafte Verletzung überstanden. Der Defensivspieler des 1. FC Köln musste nach der 2:5-Niederlage nicht näher untersucht... Der Beitrag Beim Pokal-Debakel angeschlagen raus: So geht’s Krauß erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-02T12:00:00.000Z",
-   "tags": [
-    "Personal"
    ]
   },
   {
