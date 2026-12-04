@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-04T07:41:35.446Z",
+ "updated": "2026-12-04T09:28:09.382Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,63 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Millionen-Deal des FC Bayern in Gefahr",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3VBVVJna2JmNVY4MjBVVFY4RWNGM2pMMHNwdGRob3FPaVd5UkNPOTdxQm5IbUR6ZnpSeTFSNEQ3a0dkVmhOSE42OTdwcEhYcEk1THJUWTFyZl9lZC1FSUFlNkdZSnVqa3dqSWZ5d3lGV2thUzhwa3Z5dTdoRkE3T3h3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3VBVVJna2JmNVY4MjBVVFY4RWNGM2pMMHNwdGRob3FPaVd5UkNPOTdxQm5IbUR6ZnpSeTFSNEQ3a0dkVmhOSE42OTdwcEhYcEk1THJUWTFyZl9lZC1FSUFlNkdZSnVqa3dqSWZ5d3lGV2thUzhwa3Z5dTdoRkE3T3h3?oc=5\" target=\"_blank\">Millionen-Deal des FC Bayern in",
+   "source": "sport.de",
+   "date": "2026-12-04T08:20:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Argentiniens Top-Talent Escobar: Chelsea und Brighton zeigen Interesse",
+   "link": "https://www.transfermarkt.de/simon-escobar-training-mit-messi-amp-druck-vom-prasidenten-hatte-maradona-marke-im-blick/view/news/491332",
+   "summary": "In der Historie gab es genau einen Spieler, der im Alter von 16 Jahren f&uuml;r die argentinische Nationalmannschaft auf dem Platz stand: Diego Maradona im Februar 1977. Vor einem halben Jahr...",
+   "source": "Transfermarkt",
+   "date": "2026-12-04T08:10:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Chelsea"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Dani Olmo verkündet seine Entscheidung nach Bayern-Gerüchten",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGNCeXAtXzZiMjN0OTI0M09SVGY2c0IxWGJUQkRqellycGxyUUgtWC1qczdvX1B2OEdVaXNablFOSU9qSnR2eGpfemJDWkhvaEEyWWxaWHI5YVgwbzB2M09qTHlQdGl0VElxN3A0SzlLUHBMLWhtcV9XOVY2NFFHSm5oQ0ZFMVJsajZnc3RGWTlKeEg1N3RF?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGNCeXAtXzZiMjN0OTI0M09SVGY2c0IxWGJUQkRqellycGxyUUgtWC1qczdvX1B2OEdVaXNablFOSU9qSnR2eGpfemJDWkhvaEEyWWxaWHI5YVgwbzB2M09qTHlQdGl0VElxN3A0SzlLUHBMLWhtcV9XOVY2NFFHSm5oQ0ZFMVJsajZnc3RGWTlKeEg1N3RF?oc=5\" target=\"_blank\">Dan",
+   "source": "fussballdaten.de",
+   "date": "2026-12-04T08:09:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: Bayern heiß auf zwei Wunderkinder – Bayer-Star zu Man United?",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TM3c2a0R6aVV3TS16cXRaTG9ITk5IZzB0T2dZYS1vcWxMTEt1UFpBTmhjWVVPUUVHVmU3TGhtd2h2bHlnME0wSDF2VVhKR25JaDZabllzWWJNZ0x6X21SUzVnMTBZdWlFSzY4RUE2NA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5TM3c2a0R6aVV3TS16cXRaTG9ITk5IZzB0T2dZYS1vcWxMTEt1UFpBTmhjWVVPUUVHVmU3TGhtd2h2bHlnME0wSDF2VVhKR25JaDZabllzWWJNZ0x6X21SUzVnMTBZdWlFSzY4RUE2NA?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Bayern heiß auf zwei Wund",
+   "source": "90min.de",
+   "date": "2026-12-04T07:55:16.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Man United"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "Lewandowski ist offen für ein Angebot des FC Bayern",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3Z080LTBJUndWYnVWWWNlS2lBWmF5TC04UGQtWE43VjJsbTJqOGpxRDYtU2R1eUJsT1NWR1l4d1llLTV0MC1oZktwVkZyaTNRY2VTSzJrV1NuZXRSWlhKcDZQV2RhTW5zc1BGMFA3UkdOZUNvWGxvVDF3?oc=5",
@@ -87,42 +144,15 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "BVB-Neuzugang Joey Veerman: Unverzichtbar, aber noch mit Makeln",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWnR5djFjdkU1M1V1RzM1MWZCMnlXSzFrQWx4cWJyaHd2UUxnVXE4UEdRb1hkN25DdHc2NTNrUDRZQ3l6SlNXdTdBUU1sNXZaQnNsZ1YwRWVXYWRoaWpKSkR3UGdSc1ktRVRwbEdzcVBEb0pZMWctczU1YU1EV0ltbXB2TDB5WF9FWVhIMmdmSGx2OXdzbW4zVl9wSVNHMjBjRU1tUEd3VFZqTkZyQ05ESk9FRVVwdnJ1R1VmTm9ZRmJpZ2loNGhTUEZ0eDVBcVFDLWVoUFlnMm0tRHlaNWJsWg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWnR5djFjdkU1M1V1RzM1MWZCMnlXSzFrQWx4cWJyaHd2UUxnVXE4UEdRb1hkN25DdHc2NTNrUDRZQ3l6SlNXdTdBUU1sNXZaQnNsZ1YwRWVXYWRoaWpKSkR3UGdSc1ktRVRwbEdzcVBEb0pZMWctczU1YU1EV0ltbXB2TDB5WF9FWVhIMmdmSGx2OXdzbW4zVl9wSVNHMjBjRU1tUEd3VFZqTk",
+   "title": "FC Bayern hat Zehner der Zukunft an der Angel! Wechselt ein DFB-Juwel schon im Januar zum FCB?",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRzNjRENZbmNUaGZFQXRsc3NVRkxjSUhteEhIN2NjNnV6NlAyUHFVSEF1Qk5ja0lwb29zQ2ZIZG1qZy1GRjF6X3d4UkF3c2lmNGZYTXRacnQyaVRoTmV6SUx1OGlTWktxTFR4Sjh5bnlYVHlocElxWlpCUWppQTNTWm9yeFlSajRhNTRFUFZ3MW1rRFlWZWFySUI4RURmY3A0M1BDQXNCN1BZSkVyeEZWcm5FSldvTkhjN1d3cTZuODRLdmN6TWRiWklHdTNnWkhMNEpuTTJ0ZTBJNzdIT2ZqTlJQa0twTTRhcnpPVDJxX2tfbnBjMHdjRFJoM2l2QU45aU9QZE5qdVUyeWc5UEs5V1FQbU5SY2s?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxNRzNjRENZbmNUaGZFQXRsc3NVRkxjSUhteEhIN2NjNnV6NlAyUHFVSEF1Qk5ja0lwb29zQ2ZIZG1qZy1GRjF6X3d4UkF3c2lmNGZYTXRacnQyaVRoTmV6SUx1OGlTWktxTFR4Sjh5bnlYVHlocElxWlpCUWppQTNTWm9yeFlSajRhNTRFUFZ3MW1rRFlWZWFySUI4RURmY3A0M1BDQXNCN1BZSk",
    "source": "SPOX.com",
-   "date": "2026-12-04T07:14:51.000Z",
+   "date": "2026-12-04T05:25:47.000Z",
    "fee": null,
    "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Schlechte Transfer-Nachricht für den FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHQyZHpoTDFvMXN1R3hMM25JMUFrSV82QkpfRkdLQW96eUMzcmY1NFhzeXJtdjZscmpjVjAzMDBkSWxNbXVycFFUTGp4OXViMUttYjRoemlEWG1BckVZMjJTRlF4VXU2SGNqSTgwaFZrYmQtbHRMNnlESDRMX21OYWhTdGtTUVItdFJRNnFR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHQyZHpoTDFvMXN1R3hMM25JMUFrSV82QkpfRkdLQW96eUMzcmY1NFhzeXJtdjZscmpjVjAzMDBkSWxNbXVycFFUTGp4OXViMUttYjRoemlEWG1BckVZMjJTRlF4VXU2SGNqSTgwaFZrYmQtbHRMNnlESDRMX21OYWhTdGtTUVItdFJRNnFR?oc=5\" target=\"_blank\">Schlechte Trans",
-   "source": "sport.de",
-   "date": "2026-12-04T06:58:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Millionen-Deal im Winter? FC Bayern heiß auf Bundesliga-Juwel",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2hZbks5MjVTUGoxcDhrT0VOV2FNT0VfSXpOYjMtcml0bVV5ZDZjUDFwcUhFckE1MWx2Z1VYWHlrMWxfdDV1ZWI0cHM3bW5lTFR6VHB4TkN6aGhWSHBiOXViXzFjTUMwbVZoMGJYTGt5RkdxNjk5X2tyVjJEZnZtY2hPSndaNkpWajgxZHJXZFd4R3RBV0ltdTBHM2k0N3RK?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2hZbks5MjVTUGoxcDhrT0VOV2FNT0VfSXpOYjMtcml0bVV5ZDZjUDFwcUhFckE1MWx2Z1VYWHlrMWxfdDV1ZWI0cHM3bW5lTFR6VHB4TkN6aGhWSHBiOXViXzFjTUMwbVZoMGJYTGt5RkdxNjk5X2tyVjJEZnZtY2hPSndaNkpWajgxZHJXZFd4R3RBV0ltdTBHM2k0N3RK?oc=5\" target=",
-   "source": "sport.de",
-   "date": "2026-12-04T05:59:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
+    "Bayern",
+    "FCB"
    ],
    "tags": [
     "Gerücht"
@@ -350,34 +380,6 @@ window.FUPPES_DATA["transfers"] = {
    "summary": "Fl&uuml;gelst&uuml;rmer Marcel Costly vom 1. FC Heidenheim hat f&uuml;r Transfermarkt den 12. Bundesliga-Spieltag getippt und tritt gegen die TM-Community an. Der 31-J&auml;hrige ist davon...",
    "source": "Transfermarkt",
    "date": "2026-12-03T17:00:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Wechsel zum BVB? Ebnoutalib erhält klaren Rat von Schweinsteiger",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM215ZE5GUlB2Y0RqNG84MFpCb3V3X3NIMXlNOGdhZWZTQXhZVXVSLWNYdVB4dTY1a3NoTmNRVGRSY1NhYmJCZm9MYldxazUzSVNCQko1NGtkZk0tZ2EtWFF5ZDV0UVNwMEVGSUFVTkpZeURHdFNSbVRUekEwbXI1cVRGaFVwU2ZlQ2ZMcWZDTU1PMVQwZEE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQM215ZE5GUlB2Y0RqNG84MFpCb3V3X3NIMXlNOGdhZWZTQXhZVXVSLWNYdVB4dTY1a3NoTmNRVGRSY1NhYmJCZm9MYldxazUzSVNCQko1NGtkZk0tZ2EtWFF5ZDV0UVNwMEVGSUFVTkpZeURHdFNSbVRUekEwbXI1cVRGaFVwU2ZlQ2ZMcWZDTU1PMVQwZEE?oc=5\" target=\"_blank\">Wech",
-   "source": "fussballdaten.de",
-   "date": "2026-12-03T15:10:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "\"Überhaupt nicht angebracht\": BVB-Boss reagiert pikiert auf Nachfragen über möglichen Transfer-Hammer",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcGpPVG1vdlBVbHVkdlIzNkhObFhYcTdQQldIeTQzRy16WlRodTRvQzdsZ2lSb1M4YlBKemxVTjQwUGE4NjYzLW5FNzE2SVM5SzFkSWZTUlFMX0gwMWNuOVpPMjN1WmdEbTdkb0lna0ZlRnE4TjY5SnhObGJyRzlRSl9Pd2RTUkZ3Y0VlTjFGcmFmRy1fekk5Njd6SVBLZ3FHdllCTFJoRVZIMTR4Z1J3cUJQdVk2S1pPZFNrQnE3elpIRGNFeFEzQlJiaGhnTGxmZ25STUJnUFFRYU51cmJIOElHU2xrUDZ2cWRfMg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcGpPVG1vdlBVbHVkdlIzNkhObFhYcTdQQldIeTQzRy16WlRodTRvQzdsZ2lSb1M4YlBKemxVTjQwUGE4NjYzLW5FNzE2SVM5SzFkSWZTUlFMX0gwMWNuOVpPMjN1WmdEbTdkb0lna0ZlRnE4TjY5SnhObGJyRzlRSl9Pd2RTUkZ3Y0VlTjFGcmFmRy1fekk5Njd6SVBLZ3FHdllCTFJoRVZIMT",
-   "source": "SPOX.com",
-   "date": "2026-12-03T12:29:28.000Z",
    "fee": null,
    "clubs": [
     "BVB"
