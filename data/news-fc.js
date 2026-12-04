@@ -1,7 +1,47 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-04T13:35:37.495Z",
+ "updated": "2026-12-04T15:23:24.028Z",
  "items": [
+  {
+   "title": "1. FC Köln: Trainer Wagner reagiert auf Littbarskis Kindergarten-Kritik",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaTVXQ3kyalViWDJjQUNVZHdUczJvTVlKMXhmZWhfOG9WNFNfMDhRQW9YQXBaSm0yV1MwLW5xSlQzT3R6TTlDTG4wOTJYVEp6TWM2NE4ybFFjVDVJdlliSFg5c2tGbzh5a2NIT3cyU2hXVkJEWXlEb1l6WU5ibjJKNU9uNGRZN1F6M0xzSGlJRVBFZUpCQWdtOS1CM1JTcnB6NWVOOWRINV9JZWg3YnI0cUlLNDZvcENZUzRYRkYtZ1lTTHYzVF9UaVZn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQaTVXQ3kyalViWDJjQUNVZHdUczJvTVlKMXhmZWhfOG9WNFNfMDhRQW9YQXBaSm0yV1MwLW5xSlQzT3R6TTlDTG4wOTJYVEp6TWM2NE4ybFFjVDVJdlliSFg5c2tGbzh5a2NIT3cyU2hXVkJEWXlEb1l6WU5ibjJKNU9uNGRZN1F6M0xzSGlJRVBFZUpCQWdtOS1CM1JTcnB6NWVOOWRINV9JZW",
+   "source": "BILD",
+   "date": "2026-12-04T15:17:53.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Fußball-Bundesliga: Verteidiger Schmied fehlt dem 1. FC Köln bis Jahresende",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbVRnSEZEUV9xRVo0c01WR1p5MzlKZ1JVVUZQMEVmdGczRXEzT19aT2ZyM2J0dUIySTQ3MDV6YTRMUzN0TDBLalE0SVVjVmNXeHpvUi1xTW5US1dsU0VETzRpTkpNbURHTU9KRUhqcXNLZVRDQUxMZTZ4dGdJQi1ZSzdwMEtuemNqN1RYc2FVNk5yYzZ5Q1ZIU0hFLTdpSGNQUGdzalhlMUozUWVxZ1ROMGhqYTh0Sm9sZHRUWVZUVkFOdjltRzliSm5pcUVVWWdZYnhvM0tBdk4?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbVRnSEZEUV9xRVo0c01WR1p5MzlKZ1JVVUZQMEVmdGczRXEzT19aT2ZyM2J0dUIySTQ3MDV6YTRMUzN0TDBLalE0SVVjVmNXeHpvUi1xTW5US1dsU0VETzRpTkpNbURHTU9KRUhqcXNLZVRDQUxMZTZ4dGdJQi1ZSzdwMEtuemNqN1RYc2FVNk5yYzZ5Q1ZIU0hFLTdpSGNQUGdzalhlMUozUW",
+   "source": "STERN.de",
+   "date": "2026-12-04T14:09:18.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Debüt für Eigengewächs! Mit diesem Kader reist der FC nach Augsburg",
+   "link": "https://geissblog.koeln/2026/12/debuet-fuer-eigengewaechs-mit-diesem-kader-reist-der-fc-nach-augsburg/",
+   "summary": "Mit Marvin Schwäbe, aber ohne Joel Schmied ist der 1. FC Köln auf dem Weg nach Augsburg. Nach der Verletzung des Schweizers feiert Luis Stapelmann... Der Beitrag Debüt für Eigengewächs! Mit diesem Kader reist der FC nach Augsburg erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-04T14:08:19.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Schmied fehlt Köln bis Jahresende - Schwäbe zurück zwischen den Pfosten",
+   "link": "https://www.kicker.de/schmied-fehlt-koeln-bis-jahresende-schwaebe-zurueck-zwischen-den-pfosten-1277781/artikel#omrss",
+   "summary": "Der 1. FC Köln will beim FC Augsburg die 2:5-Pokalklatsche in Kiel vergessen machen. Dafür nicht mit von der Partie sein wird Joel Schmied, der mit einer Muskelverletzung länger fehlen wird. Marvin Schwäbe kehrt hingegen zurück.",
+   "source": "kicker",
+   "date": "2026-12-04T13:57:31.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
   {
    "title": "Jahres-Aus für FC-Profi: Schwäbe zurück, aber nächste Muskelverletzung!",
    "link": "https://geissblog.koeln/2026/12/jahres-aus-fuer-fc-profi-schwaebe-zurueck-aber-naechste-muskelverletzung/",
@@ -162,48 +202,6 @@ window.FUPPES_DATA["news-fc"] = {
    "source": "Fussball Transfers",
    "date": "2026-11-30T16:15:29.000Z",
    "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Rothenhagen oder Weiner gegen 1. FC Köln? Holstein-Trainer Kniat lässt Torwart-Frage offen",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMGJqVkVYaFgxRXZDTHNaLTFXSU5FU2hPUXpteWYtcWx4U0tNbXFXczB0ZVZKMEZsbm1kc21SeWNyU0VSWFZRVEFRYXV5LXp4eEE0N3NQa3Nxd3NIRzEtYlZvalZoVDFvNGhHdjJWVnlUOVZFTzd1ZnhNbGN1RjRxZ3JDdGNSOWdSbGhXY215bmJoS19PVjIyUFpYNXFoSkRpQ084eWZmdnNnbUVqUmM5MVNEaHAzanZ0OE43V3VVY0dpOGkzR1E4T01RYUF5WmE2bXRPU3YyZHEydTZTNm9mT3FGcXFWdUxvQXlOVG1WeTVpcm510gGQAkFVX3lxTE1GTVUyUE1BZ0d0QXZaWlZZeTBGYlZjSTlXcmxDaVdTUGZPRlNoNGdaaUF4WVZ0WEwySGZoaTFlRF9FUFFPTklHd0hQcThGdExDSjhmQzI4el8xcHZ3by1Tdlc2VFducmpJeTRxUHdpcTVUZjZOVnAwS1B5UG1oYVhyRmpYWl9CQVV4Ti1kX3BBTXBoNEtpLUx5Zml4N2ZSdlM5MFFTemdrWFlTS1E5ZlJTaFhIOC1KWkxfZEhCVm9HWGJhbHVEd0s2RVg2VllWSXdwaGxQS2JYZWxvbDVKeVd5c2NHbEE4VnRDa1c4WmFycW10U1BheGF2UHdsRXlzUzFidUVGUEtsZ3A4VGI1Tlgz?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMGJqVkVYaFgxRXZDTHNaLTFXSU5FU2hPUXpteWYtcWx4U0tNbXFXczB0ZVZKMEZsbm1kc21SeWNyU0VSWFZRVEFRYXV5LXp4eEE0N3NQa3Nxd3NIRzEtYlZvalZoVDFvNGhHdjJWVnlUOVZFTzd1ZnhNbGN1RjRxZ3JDdGNSOWdSbGhXY215bmJoS19PVjIyUFpYNXFoSkRpQ084eWZmdnNnbU",
-   "source": "Kieler Nachrichten",
-   "date": "2026-11-30T15:58:36.000Z",
-   "tags": [
-    "Gerücht",
-    "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln im Pokal in Kiel: FC-Trainer Wagner träumt schon vom Finale in Berlin",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVFCaDFXU2RkWDV4dmpvSGtpNXNpU3QtQURoQlRLWTk2QVpDTk9uN2FLeTRaZTQ3d0V6d0JkTk12YV9wN1FvcDZHbEY4c20teld2TVlyVExvNlhRMFE0VWdXc2NSd3Mtb2h3c0VFdVV6VGE2VmxFeHhYYnYzSHotZ1RJNG1nbHlXT3Ryb2lmWGNVLUFwaG9JTHh3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVFCaDFXU2RkWDV4dmpvSGtpNXNpU3QtQURoQlRLWTk2QVpDTk9uN2FLeTRaZTQ3d0V6d0JkTk12YV9wN1FvcDZHbEY4c20teld2TVlyVExvNlhRMFE0VWdXc2NSd3Mtb2h3c0VFdVV6VGE2VmxFeHhYYnYzSHotZ1RJNG1nbHlXT3Ryb2lmWGNVLUFwaG9JTHh3?oc=5\" target=\"_blank\"",
-   "source": "General-Anzeiger Bonn",
-   "date": "2026-11-30T15:15:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Wagner zu Bülter: \"Kommt darauf an, wie schnell er den Hattrick macht\"",
-   "link": "https://www.kicker.de/wagner-zu-buelter-kommt-darauf-an-wie-schnell-er-den-hattrick-macht-1276586/video#omrss",
-   "summary": "Köln-Trainer René Wagner spricht auf der Pressekonferenz vor dem Pokalspiel gegen Holstein Kiel über Marius Bülter und seinen Hattrick gegen Elversberg. Ob Bülter in der Startelf ist, will Wagner noch nicht verraten.",
-   "source": "kicker",
-   "date": "2026-11-30T13:42:07.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Weitere Zukunft beim Effzeh? Überraschende Vertragsklausel bei Köln-Star enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGV3OXNTbThHZHpTblFNdlpSWloyRnRrRWVKdmM1QzlHb1pwRUZwM0xva3lrbzdLTDBqVU5ZeE01UUFKQ2dOSFNiRHlQM0NsV2xfd19JOVQ0VHlseThlYWVjYkc5S1Y4b3QtdWtHU0p1bEFTWjY5LVpLaDNJNEVwaG1KVUE3aU1BTjFTSVNQQk5TUWtNX3BHX29iNG1USUdzd2xN?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGV3OXNTbThHZHpTblFNdlpSWloyRnRrRWVKdmM1QzlHb1pwRUZwM0xva3lrbzdLTDBqVU5ZeE01UUFKQ2dOSFNiRHlQM0NsV2xfd19JOVQ0VHlseThlYWVjYkc5S1Y4b3QtdWtHU0p1bEFTWjY5LVpLaDNJNEVwaG1KVUE3aU1BTjFTSVNQQk5TUWtNX3BHX29iNG1USUdzd2xN?oc=5\" tar",
-   "source": "90min.de",
-   "date": "2026-11-30T13:09:15.000Z",
-   "tags": [
-    "Gerücht",
     "Vertrag"
    ]
   }
