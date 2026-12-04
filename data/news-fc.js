@@ -1,7 +1,27 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-04T11:13:30.062Z",
+ "updated": "2026-12-04T13:35:37.495Z",
  "items": [
+  {
+   "title": "Jahres-Aus für FC-Profi: Schwäbe zurück, aber nächste Muskelverletzung!",
+   "link": "https://geissblog.koeln/2026/12/jahres-aus-fuer-fc-profi-schwaebe-zurueck-aber-naechste-muskelverletzung/",
+   "summary": "Der 1. FC Köln kann in Augsburg wieder auf Marvin Schwäbe setzen. Der Torhüter, der im DFB-Pokal gegen Holstein Kiel aufgrund von Rückenproblemen fehlte, ist... Der Beitrag Jahres-Aus für FC-Profi: Schwäbe zurück, aber nächste Muskelverletzung! erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-04T13:11:59.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Heimspiel gegen Köln: Gouweleeuw und Massengo vor Comeback beim FC Augsburg",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNkxaSk8xRkIteS1nejBtaGdNZjVwSTYxdU1xWjlTUFhLcWRySVpZbHp1ZnZXRUhFdG5QZGdiSHA5S1had211bHFIYzBxTUtpeHVJMWdNYXVaNHJWY1B5dEEwMVE2RF9pVzRaXzgwa0wxUVZoQnZwZkVGWER4WnRTUFJuQm1pWjFpT1JGR3UwZWk5REdnMDE3YU9qQmlHcWdZLTYxd3VzTU1sM2JNY3BVWjZLZkhtUWRTeVBKQy1yb25fZ3AxcTBvdUd3ZGctam5hdWszWDhvSQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNkxaSk8xRkIteS1nejBtaGdNZjVwSTYxdU1xWjlTUFhLcWRySVpZbHp1ZnZXRUhFdG5QZGdiSHA5S1had211bHFIYzBxTUtpeHVJMWdNYXVaNHJWY1B5dEEwMVE2RF9pVzRaXzgwa0wxUVZoQnZwZkVGWER4WnRTUFJuQm1pWjFpT1JGR3UwZWk5REdnMDE3YU9qQmlHcWdZLTYxd3VzTU1sM2",
+   "source": "STERN.de",
+   "date": "2026-12-04T13:04:29.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
   {
    "title": "Sieben Profis verletzt: FC-Lazarett: Rückkehr bahnt sich an",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLVNmOW5HQU5PNHBpcU5veThmdlJsczIwSU9QczdPTjlIQTFXUDRmWlp1S19SM3J2S0NiM2p3Y2dSVDdEQ0ZHUmRMZlVPTnhKUTQ0TnNWYVNnaVFuOHg4YUZhSU1GMWd3T1Bmak90NXFPRWxNSzNJcjVmbjZwOXNNT181c1FJNTd0RTczQm1NSDhPUmF4ZW1wNmNYNWlPM1dPTW5oYmg2Y21ILVd0YzlSRUNCVHE?oc=5",
@@ -20,6 +40,18 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-03T10:53:16.000Z",
    "tags": [
     "Personal"
+   ]
+  },
+  {
+   "title": "Lukas Nmecha vor Leihe zum 1. FC Köln? Klausel bei Leeds hilft",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTNJZGN6YzByNXdCY3Z5T2l0ekYyY3RoMTZmVFMwWEJKaGR6cDJSU3Zadm9BUi1Jekw2N2Y0ZE9Ga1RGd21oQWNIaU9KWExWd3hlX0dGT3pJa0ZDMTJZTzliYlp6aVFkejNYQnJVR1ZfZjVUdEpOZ3V0RjNFb3FJWjEwSWFTMjEyMXgya081d01QQjRvOUlTRzBTUnZBdUFvZFBtbHBwcGtYdnc5UHBB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTNJZGN6YzByNXdCY3Z5T2l0ekYyY3RoMTZmVFMwWEJKaGR6cDJSU3Zadm9BUi1Jekw2N2Y0ZE9Ga1RGd21oQWNIaU9KWExWd3hlX0dGT3pJa0ZDMTJZTzliYlp6aVFkejNYQnJVR1ZfZjVUdEpOZ3V0RjNFb3FJWjEwSWFTMjEyMXgya081d01QQjRvOUlTRzBTUnZBdUFvZFBtbHBwcGtYdn",
+   "source": "Tu Futbolero",
+   "date": "2026-12-02T15:51:16.000Z",
+   "tags": [
+    "Gerücht",
+    "Leihe",
+    "Vertrag"
    ]
   },
   {
@@ -114,6 +146,16 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "„Wenn es nach Mama geht, ...”: Warum Kölns Volksheld Said El Mala nicht zu RB wechselte",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGpuOFhmYTJJVUFhY1dtSVFtUGZwVGlFMTFYTUZQdWVEamJLZkwzZE8tTHhNR2hweF9vNEdrRUpnWjNBRnFzeXJ2QkpYTUhXd2tSTXNvRVBia2tCZTgzWHNTRTZKc3ZzNUgzN1J4Zk9zQWVHZ1BKdFctQVBDOUNpMWNSSTFNLUdOSEJiMXNTRzdHX0JpS2xPWHpaUnRrYzdB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGpuOFhmYTJJVUFhY1dtSVFtUGZwVGlFMTFYTUZQdWVEamJLZkwzZE8tTHhNR2hweF9vNEdrRUpnWjNBRnFzeXJ2QkpYTUhXd2tSTXNvRVBia2tCZTgzWHNTRTZKc3ZzNUgzN1J4Zk9zQWVHZ1BKdFctQVBDOUNpMWNSSTFNLUdOSEJiMXNTRzdHX0JpS2xPWHpaUnRrYzdB?oc=5\" target=",
+   "source": "RBLive",
+   "date": "2026-12-01T07:45:00.000Z",
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
    "title": "1. FC Köln: Geheime Klausel bei Marius Bülter",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWZGb015ZHBDWU1nbFdvWEcyRTdwcVNKbDB6MVpkeEpCVGVtV1p4MmlnbVNPYjhTLV92NWM2dGY3eTlYZl9NcEtlbWxOZFJjTWNSNDNWdmo2M1ZrOTlTQlpaRTYxMlNnZVYydTRhaVJmdUtva2dtZGpwWVVONU12NlpKRS15SGlRdTZEdzFB?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWZGb015ZHBDWU1nbFdvWEcyRTdwcVNKbDB6MVpkeEpCVGVtV1p4MmlnbVNPYjhTLV92NWM2dGY3eTlYZl9NcEtlbWxOZFJjTWNSNDNWdmo2M1ZrOTlTQlpaRTYxMlNnZVYydTRhaVJmdUtva2dtZGpwWVVONU12NlpKRS15SGlRdTZEdzFB?oc=5\" target=\"_blank\">1. FC Köln: Geh",
@@ -131,6 +173,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-11-30T15:58:36.000Z",
    "tags": [
     "Gerücht",
+    "Verein"
+   ]
+  },
+  {
+   "title": "1. FC Köln im Pokal in Kiel: FC-Trainer Wagner träumt schon vom Finale in Berlin",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVFCaDFXU2RkWDV4dmpvSGtpNXNpU3QtQURoQlRLWTk2QVpDTk9uN2FLeTRaZTQ3d0V6d0JkTk12YV9wN1FvcDZHbEY4c20teld2TVlyVExvNlhRMFE0VWdXc2NSd3Mtb2h3c0VFdVV6VGE2VmxFeHhYYnYzSHotZ1RJNG1nbHlXT3Ryb2lmWGNVLUFwaG9JTHh3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVFCaDFXU2RkWDV4dmpvSGtpNXNpU3QtQURoQlRLWTk2QVpDTk9uN2FLeTRaZTQ3d0V6d0JkTk12YV9wN1FvcDZHbEY4c20teld2TVlyVExvNlhRMFE0VWdXc2NSd3Mtb2h3c0VFdVV6VGE2VmxFeHhYYnYzSHotZ1RJNG1nbHlXT3Ryb2lmWGNVLUFwaG9JTHh3?oc=5\" target=\"_blank\"",
+   "source": "General-Anzeiger Bonn",
+   "date": "2026-11-30T15:15:00.000Z",
+   "tags": [
     "Verein"
    ]
   },
@@ -153,57 +205,6 @@ window.FUPPES_DATA["news-fc"] = {
    "tags": [
     "Gerücht",
     "Vertrag"
-   ]
-  },
-  {
-   "title": "FC-Kapitän Schwäbe fällt im Pokal aus",
-   "link": "https://www.kicker.de/fc-kapitaen-schwaebe-faellt-im-pokal-aus-1276470/artikel#omrss",
-   "summary": "Beim 5:0 gegen Elversberg hielt Kölns Keeper Marvin Schwäbe 90 Minuten lang durch. Doch die Rückenprobleme machen dem FC-Kapitän vor dem Pokalspiel bei Holstein Kiel weiter zu schaffen.",
-   "source": "kicker",
-   "date": "2026-11-30T11:34:11.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Das sind die Bundesliga-Trainer der Saison 2026/27",
-   "link": "https://www.kicker.de/das-sind-die-bundesliga-trainer-der-saison-2026-27-902978/slideshow#omrss",
-   "summary": "Wer steht bei den 18 Bundesligisten in der Saison 2026/27 an der Seitenlinie? Eine Übersicht - samt Vertragslaufzeiten ...",
-   "source": "kicker",
-   "date": "2026-11-30T09:08:22.000Z",
-   "tags": [
-    "Vertrag",
-    "Verein"
-   ]
-  },
-  {
-   "title": "Gala des 1. FC Köln: Borna Sosa: „Wir sind stolz auf das Trainerteam“",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcURPZXIzeGZzam5SZXFqbFBocFQ1S3FVdndQNHpwYVpoN00xNkZQOWNLZXpoTjJLbTh3bU5LWTF3NndOU1oyVUUwdldlWEpTSWtMMTI4MllQQjF1bzdSMkhGRXNZSWhNeWRRRWllTmlLdFZZeElTR3VJSmc4V3dTd3RoUkNrU3FpUXc?oc=5\" target=\"_blank\">Gala des 1. FC Köln:",
-   "source": "General-Anzeiger Bonn",
-   "date": "2026-11-29T13:06:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Nach später Niederlage: Köln-Konkurrent schmeißt Trainer raus – Ex-FC-Boss geht im Sommer",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTFxUHlIWnZxbDUxSGliaVlidGhTS0MtekV1V1pOU013ZTVRZEQwWXNCNTl2bmRkcC1jYWZMZm9RaVFmSktnV1FhRXJSQW91UEo2azFYQnVYS3YtTi1LWG5FSFQyWWFCRkduSUlXd2w5cXQ5WUhBMzFTU1c2cFJPSkI3aXR2TXQyLXlyMnlrRjZhZmdTMFpadi1VcHlITWdROUpacUc1ZlpyWndUa1pRVEVGNVhEck0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTFxUHlIWnZxbDUxSGliaVlidGhTS0MtekV1V1pOU013ZTVRZEQwWXNCNTl2bmRkcC1jYWZMZm9RaVFmSktnV1FhRXJSQW91UEo2azFYQnVYS3YtTi1LWG5FSFQyWWFCRkduSUlXd2w5cXQ5WUhBMzFTU1c2cFJPSkI3aXR2TXQyLXlyMnlrRjZhZmdTMFpadi1VcHlITWdROUpacUc1ZlpyWn",
-   "source": "Express",
-   "date": "2026-11-28T22:29:47.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Diskussion um Trainer Wagner hält an",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNlNhOTBtYXhvdXRjbVktb2pxeGZ5aXpFMWc4SmdIdGlYR29fV0hSMHJkb2c0Q3pQOHhiaTl6b1oxU1dmNGV3VFIyN3U1UXpDenF0cVVtSFR5bUl6LWMzWV9Cdi1ERW16OC1rNHEtdjlnMmFvQ3Z6eGQwYXlFbnJiSA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNNlNhOTBtYXhvdXRjbVktb2pxeGZ5aXpFMWc4SmdIdGlYR29fV0hSMHJkb2c0Q3pQOHhiaTl6b1oxU1dmNGV3VFIyN3U1UXpDenF0cVVtSFR5bUl6LWMzWV9Cdi1ERW16OC1rNHEtdjlnMmFvQ3Z6eGQwYXlFbnJiSA?oc=5\" target=\"_blank\">1. FC Köln: Diskussion um Trainer",
-   "source": "Lindweiler.de",
-   "date": "2026-11-27T18:07:25.000Z",
-   "tags": [
-    "Verein"
    ]
   }
  ]
