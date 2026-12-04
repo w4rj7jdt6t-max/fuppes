@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-03T23:59:02.639Z",
+ "updated": "2026-12-04T02:33:30.890Z",
  "items": [
   {
    "title": "Nach Pokal-Blamage: FC-Sorgen vor Augsburg-Reise: Profi fehlt weiter",

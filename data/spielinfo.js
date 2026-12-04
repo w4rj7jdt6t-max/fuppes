@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-03T23:59:04.874Z",
+ "updated": "2026-12-04T02:33:33.081Z",
  "fc": [
   {
    "start": "2025-12-06T14:30:00.000Z",
@@ -1943,11 +1943,11 @@ window.FUPPES_DATA["spielinfo"] = {
    "matchday": 12
   },
   {
-   "title": "Die Schiedsrichter-Ansetzungen am 13. Spieltag",
+   "title": "Die Schiedsrichter-Ansetzungen am 14. Spieltag",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGh2RkFDSUF6YnNNQkRIOWRLLVVtQzZuTDVoa1VELWNIbVV2V2tZdS1iTUVfcW1tckdwbU1hY18xM01mc3g3TzFRTWFDVkdrXzR1MzgwTm95cGJPWEgzUGRPOXdKeFdwMy1TZHhMV3k4NXd6MkZnZ2duQ2hCSmlWM09vaEpaNzdYTldfcUVlR0hCSmRFOTNuT0huZUtFX0It?oc=5",
    "source": "Bundesliga | official website",
-   "date": "2026-11-26T08:00:00.000Z",
-   "matchday": 13
+   "date": "2018-12-20T16:25:45.000Z",
+   "matchday": 14
   },
   {
    "title": "Voraussichtliche Aufstellungen und Ausfälle am 10. Spieltag",
