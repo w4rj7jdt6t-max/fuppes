@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-04T19:23:32.524Z",
+ "updated": "2026-12-04T21:03:28.814Z",
  "items": [
   {
    "title": "„Gedanklich nicht abgeschlossen“: Pokal-Blamage lässt FC-Trainer Wagner nicht los",
@@ -103,6 +103,17 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "Nach Dallinga-Verletzung: Köln prüft Bundesliga-Leihen und hat auch Nmecha auf dem Zettel",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMFFsNEpqYzJzM2V1c3ZjSFBoZjVNSW10eHVBTG5waHZTeDRxMXRRREpUamtEeGdKSlJfUHQ4ZUx6TlRoc0xReEZhSi1rTXg1YkVWcUJlakN0SlVZbUFtd2FhUGQ3dDMtclgwbkZ1TTdPYVVzTE1XdlpXMnByak1naktpQk9LUWpvQWNYMGpxWHlmS29iYVkxUTBNQmlNZnBDdFdXU0JGREExXzhZeXpiY1c4OGNXb1VmbnBGcXRob0l2WXdy0gHKAUFVX3lxTE1rQmdWRUQxOHd4YkRLaUZPenZkMVZLVktjSDhleUppSTA1ZlNIT3V0MzkySkNpTXBJVVY0YV9KaEtWOENja016WmVmNjZwdWxsd0dWanlXREFTOExUaEZ6bUZvYVRRaE03R2J5M3BpZ2l5Rmx6bDQ1aEN3emZRN2lFSkQ2c3NNazA5ZnFfbzVrMnpiVFhaZHFweGlEd2pCU3pLalMtbW9rLXp4a0F1ZDljbHNCWlRIWVN2ZF96MkJZaHRTUEZZcGJZY0E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNMFFsNEpqYzJzM2V1c3ZjSFBoZjVNSW10eHVBTG5waHZTeDRxMXRRREpUamtEeGdKSlJfUHQ4ZUx6TlRoc0xReEZhSi1rTXg1YkVWcUJlakN0SlVZbUFtd2FhUGQ3dDMtclgwbkZ1TTdPYVVzTE1XdlpXMnByak1naktpQk9LUWpvQWNYMGpxWHlmS29iYVkxUTBNQmlNZnBDdFdXU0JGREExXz",
+   "source": "Tribuna.com",
+   "date": "2026-12-03T10:12:00.000Z",
+   "tags": [
+    "Leihe",
+    "Personal"
+   ]
+  },
+  {
    "title": "Lukas Nmecha vor Leihe zum 1. FC Köln? Klausel bei Leeds hilft",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTNJZGN6YzByNXdCY3Z5T2l0ekYyY3RoMTZmVFMwWEJKaGR6cDJSU3Zadm9BUi1Jekw2N2Y0ZE9Ga1RGd21oQWNIaU9KWExWd3hlX0dGT3pJa0ZDMTJZTzliYlp6aVFkejNYQnJVR1ZfZjVUdEpOZ3V0RjNFb3FJWjEwSWFTMjEyMXgya081d01QQjRvOUlTRzBTUnZBdUFvZFBtbHBwcGtYdnc5UHBB?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTNJZGN6YzByNXdCY3Z5T2l0ekYyY3RoMTZmVFMwWEJKaGR6cDJSU3Zadm9BUi1Jekw2N2Y0ZE9Ga1RGd21oQWNIaU9KWExWd3hlX0dGT3pJa0ZDMTJZTzliYlp6aVFkejNYQnJVR1ZfZjVUdEpOZ3V0RjNFb3FJWjEwSWFTMjEyMXgya081d01QQjRvOUlTRzBTUnZBdUFvZFBtbHBwcGtYdn",
@@ -176,6 +187,17 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "Geheim-Klausel bei Köln-Star Bülter! Bleibt er noch länger am Rhein?",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczgzcTd1TlZ4YjFPQ1dCN3BlTjY3T0dYNkt4TDFTZjhTajVWN1lkaUxpY3Y0Mk1lRlBVOUJjXzZMcjFwUEZZNXRjdzliNXdIc2hRSUE3NXdKUmZINDdpSVZBWnUxRGNETXctWkFVOE8ycXNiNEF5aDU5Y0E0SEpYd09aMl9LeGc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOczgzcTd1TlZ4YjFPQ1dCN3BlTjY3T0dYNkt4TDFTZjhTajVWN1lkaUxpY3Y0Mk1lRlBVOUJjXzZMcjFwUEZZNXRjdzliNXdIc2hRSUE3NXdKUmZINDdpSVZBWnUxRGNETXctWkFVOE8ycXNiNEF5aDU5Y0E0SEpYd09aMl9LeGc?oc=5\" target=\"_blank\">Geheim-Klausel bei Köln-",
+   "source": "DerWesten",
+   "date": "2026-12-01T09:30:56.000Z",
+   "tags": [
+    "Gerücht",
+    "Vertrag"
+   ]
+  },
+  {
    "title": "Der FC-Kader für Kiel: Doppeltes Torwart-Debüt nach Schwäbe-Ausfall",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQUY5cXV4dGxWUFJIWVpYSFRnZ2VuUHRmMC1sY01BUkVqMVFrd0ZjUnQzZHhtc1FkaWJQeEJ1bmtvSTVRQzlTY1JIdjc3eW1hdkJYemNHclNnbHhITWE2VjVOenJRSllwRElzUkR1OTRzSEgtNUJvYW9EYjdmV1Yzb3hMVWtVenRSX3FOOTFHVGRtWnctRTNQQmFVdE9WWTRsWm40ZDB2SWxCOE9tUkxKVDYzUkgwQWhYZjFUdmNYWQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOQUY5cXV4dGxWUFJIWVpYSFRnZ2VuUHRmMC1sY01BUkVqMVFrd0ZjUnQzZHhtc1FkaWJQeEJ1bmtvSTVRQzlTY1JIdjc3eW1hdkJYemNHclNnbHhITWE2VjVOenJRSllwRElzUkR1OTRzSEgtNUJvYW9EYjdmV1Yzb3hMVWtVenRSX3FOOTFHVGRtWnctRTNQQmFVdE9WWTRsWm40ZDB2SWxCOE",
@@ -183,26 +205,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-01T08:51:00.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "Geheime Klausel: Marius Bülter vor Köln-Verbleib",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWXJPZU5EeVA3OHVqVF9jNnRLSDNXa3dlN1VhZjNVekdGZHdPVjd5X0JvUlBLY1ctZ3RQUXFyQVZjYTBUNjN2TnQ4Q25OOTZtZGZqR0t5WjJGdi00YnVNSHFZT010ejBBSkU0eDhBN2wxREdJRUpzeExzU1Y4T08wd0JuMmJKX2Y0R1dfTTNUYjJMS2lNUThMb3AwMEc1QQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPWXJPZU5EeVA3OHVqVF9jNnRLSDNXa3dlN1VhZjNVekdGZHdPVjd5X0JvUlBLY1ctZ3RQUXFyQVZjYTBUNjN2TnQ4Q25OOTZtZGZqR0t5WjJGdi00YnVNSHFZT010ejBBSkU0eDhBN2wxREdJRUpzeExzU1Y4T08wd0JuMmJKX2Y0R1dfTTNUYjJMS2lNUThMb3AwMEc1QQ?oc=5\" target=\"_",
-   "source": "Fussball Europa",
-   "date": "2026-12-01T07:56:01.000Z",
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "„Wenn es nach Mama geht, ...”: Warum Kölns Volksheld Said El Mala nicht zu RB wechselte",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGpuOFhmYTJJVUFhY1dtSVFtUGZwVGlFMTFYTUZQdWVEamJLZkwzZE8tTHhNR2hweF9vNEdrRUpnWjNBRnFzeXJ2QkpYTUhXd2tSTXNvRVBia2tCZTgzWHNTRTZKc3ZzNUgzN1J4Zk9zQWVHZ1BKdFctQVBDOUNpMWNSSTFNLUdOSEJiMXNTRzdHX0JpS2xPWHpaUnRrYzdB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGpuOFhmYTJJVUFhY1dtSVFtUGZwVGlFMTFYTUZQdWVEamJLZkwzZE8tTHhNR2hweF9vNEdrRUpnWjNBRnFzeXJ2QkpYTUhXd2tSTXNvRVBia2tCZTgzWHNTRTZKc3ZzNUgzN1J4Zk9zQWVHZ1BKdFctQVBDOUNpMWNSSTFNLUdOSEJiMXNTRzdHX0JpS2xPWHpaUnRrYzdB?oc=5\" target=",
-   "source": "RBLive",
-   "date": "2026-12-01T07:45:00.000Z",
-   "tags": [
-    "Fix"
    ]
   }
  ]

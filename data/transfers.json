@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:23:34.275Z",
+ "updated": "2026-12-04T21:03:30.083Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,62 @@
  },
  "items": [
   {
+   "title": "Trotz Verletzungsmisere: Eberl überrascht mit Aussagen zu Bayern-Transfers",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa2FIamhyOE5ZNkk4Rld4YVFieGg2Y2s2alZTS1ZlV2NUNGdzOVNyMDZVeTdiMmQzRFEtTXVRWjVtMmZBNEN3aVVwZkZWS3JVMkNDUzB6MUgwb25LZmszZlZLUkY3Xy1rOXhKbW40Sm82LWdCMGZPbmt6d2hWdWlQbmIzLVhfRzhQV1NnMlNtMTFNTU1yREZKeEd2b3R2N0UxUzU5WA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNa2FIamhyOE5ZNkk4Rld4YVFieGg2Y2s2alZTS1ZlV2NUNGdzOVNyMDZVeTdiMmQzRFEtTXVRWjVtMmZBNEN3aVVwZkZWS3JVMkNDUzB6MUgwb25LZmszZlZLUkY3Xy1rOXhKbW40Sm82LWdCMGZPbmt6d2hWdWlQbmIzLVhfRzhQV1NnMlNtMTFNTU1yREZKeEd2b3R2N0UxUzU5WA?oc=5\" t",
+   "source": "fussballdaten.de",
+   "date": "2026-12-04T20:50:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "BVB jagt seinen Pokal-Schreck Ebnoutalib: Transfer-Details enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVpPeVo5bEpka0llU1ZyTDl6X3p5Y2xzeTdWRndPeXliQ0dRMWdXSnhmMTVwQmZwTzZHY1Fqc05WS3ZhMFpQelJSOXIzLWE5cW5PZVFCNmd5OGRlWEw5U2lPRDlIY3pxbG02blA2ZXVhRGpKYmJVNnc3UVpDQUs3bmp2cmxvOHlQcWd1c05veGhxNXFoaVNEa0dLbV9Dd2NYRnBvTg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVpPeVo5bEpka0llU1ZyTDl6X3p5Y2xzeTdWRndPeXliQ0dRMWdXSnhmMTVwQmZwTzZHY1Fqc05WS3ZhMFpQelJSOXIzLWE5cW5PZVFCNmd5OGRlWEw5U2lPRDlIY3pxbG02blA2ZXVhRGpKYmJVNnc3UVpDQUs3bmp2cmxvOHlQcWd1c05veGhxNXFoaVNEa0dLbV9Dd2NYRnBvTg?oc=5\" t",
+   "source": "fussballdaten.de",
+   "date": "2026-12-04T20:15:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern: Eberl dämpft Erwartungen an Winter-Transfers",
+   "link": "https://www.transfermarkt.de/eberl-dampft-erwartungen-an-winter-transfers-beim-fc-bayern-budget-habe-ich-noch-nicht-quot-/view/news/491798",
+   "summary": "Trotz der vielen verletzten Spieler beim FC Bayern M&uuml;nchen hat Sportvorstand Max Eberl die Erwartung an Wintertransfers ged&auml;mpft. &bdquo;Das Budget habe ich noch gar nicht, weil wir noch...",
+   "source": "Transfermarkt",
+   "date": "2026-12-04T20:10:27.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Fußball-Bundesliga: Eberl über Bayern-Transfers: «Budget habe ich noch nicht»",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZE9nT0ViSDVzdmZ3TjBSMm8zeS1EYVVsMkhHZjNzV0tjVnlOdWQ0TjFNUHVRUEF5aW1lOHQ4d1NlUk9QdkVpUzRZdmJZZVJrbkJRU0hfaENBUzdpVDR6Q3RfU29HUXZ5aV9EYS1VTnpmV2RYYnROd0FjeDl5TzJmaGhKTlN1Z0R4ZVhDemtfQ3BUaDUyNlE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOZE9nT0ViSDVzdmZ3TjBSMm8zeS1EYVVsMkhHZjNzV0tjVnlOdWQ0TjFNUHVRUEF5aW1lOHQ4d1NlUk9QdkVpUzRZdmJZZVJrbkJRU0hfaENBUzdpVDR6Q3RfU29HUXZ5aV9EYS1VTnpmV2RYYnROd0FjeDl5TzJmaGhKTlN1Z0R4ZVhDemtfQ3BUaDUyNlE?oc=5\" target=\"_blank\">Fußb",
+   "source": "DIE ZEIT",
+   "date": "2026-12-04T19:55:59.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "FC Bayern muss plötzlich um Millionen-Deal bangen",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVRNX25JS2ZLZ1QtcHBhdk0zYzVTaW5SVlNaU3ZRRVJ6ZW5qU0dwd2xFNUdNdV9BYVRKdGV6NUhERnBPZkM4THZTak5qWlpmNmU2Y0c1VTl6Mm4wcUlvVDk1MEM4dS1pNUFkTW5RVHFUaTlPdExRRzZsLXRlZ3plOVc3dDVTXzhDaUwwU3FR?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVRNX25JS2ZLZ1QtcHBhdk0zYzVTaW5SVlNaU3ZRRVJ6ZW5qU0dwd2xFNUdNdV9BYVRKdGV6NUhERnBPZkM4THZTak5qWlpmNmU2Y0c1VTl6Mm4wcUlvVDk1MEM4dS1pNUFkTW5RVHFUaTlPdExRRzZsLXRlZ3plOVc3dDVTXzhDaUwwU3FR?oc=5\" target=\"_blank\">FC Bayern muss ",
@@ -68,6 +124,20 @@
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Offiziell: FC Bayern verlängert mit Torhüter",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDlsZEJrbmMyZDJ5RzFUYnlyUFkxUGlzcm5KNWczOEctZ1VBY0pSME10LXQ4UHNfZVFNN3F3T3hMRThQeDIxRDdRRkVEelZPM2VhX2tLb0JETTBaaEZudVRIbTZSZ2s4Q0phM2F0Z25zNF9vZW5xT1oya0EyYW5jMUxkZGRpdkk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDlsZEJrbmMyZDJ5RzFUYnlyUFkxUGlzcm5KNWczOEctZ1VBY0pSME10LXQ4UHNfZVFNN3F3T3hMRThQeDIxRDdRRkVEelZPM2VhX2tLb0JETTBaaEZudVRIbTZSZ2s4Q0phM2F0Z25zNF9vZW5xT1oya0EyYW5jMUxkZGRpdkk?oc=5\" target=\"_blank\">Offiziell: FC Bayern ver",
+   "source": "fussballdaten.de",
+   "date": "2026-12-04T14:48:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Vertrag"
    ]
   },
   {
@@ -168,20 +238,6 @@
    "tags": [
     "Gerücht",
     "Leihe"
-   ]
-  },
-  {
-   "title": "Bayern-Flirt ordnet Transfer-Gerüchte ein",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGRvcEpXVFVnalhXanpDR0NybTE5VG44dlhpWWFXblJTdC1KSmR0OTV2SjhWU0pZeTAwVF9CeFlKSHFVR0t2OTVhMlFMb3ZZMXQtU1hyVXdhM3VFZzRXQkVvSlVnWWpsZ3haMWNZdXlPTUpscVZ4NHVzRTBrQ01UT1l0YnB1OGl6Z2Rncy1VMmUzRHRLRnRWVVdCZV8?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGRvcEpXVFVnalhXanpDR0NybTE5VG44dlhpWWFXblJTdC1KSmR0OTV2SjhWU0pZeTAwVF9CeFlKSHFVR0t2OTVhMlFMb3ZZMXQtU1hyVXdhM3VFZzRXQkVvSlVnWWpsZ3haMWNZdXlPTUpscVZ4NHVzRTBrQ01UT1l0YnB1OGl6Z2Rncy1VMmUzRHRLRnRWVVdCZV8?oc=5\" target=\"_bla",
-   "source": "sport.de",
-   "date": "2026-12-04T11:01:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -326,64 +382,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern wohl an Mega-Transfer interessiert",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUpjZE5rd09Yd3VuMHRpQXRoVWZDelVPTm5VWnlicG1IM2EyeVdTR25yTUx3MVJCdGF6M2FpVlFOQmdaY0R0T1lyUk80dTJkU0FjQzJyaVlQUVNiaFAtVkxYd3lqYS1BSnZNYXppOEg0dWxJZ1VCWl9SZUFEUVhkcW5YRHNic0VfLVE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUpjZE5rd09Yd3VuMHRpQXRoVWZDelVPTm5VWnlicG1IM2EyeVdTR25yTUx3MVJCdGF6M2FpVlFOQmdaY0R0T1lyUk80dTJkU0FjQzJyaVlQUVNiaFAtVkxYd3lqYS1BSnZNYXppOEg0dWxJZ1VCWl9SZUFEUVhkcW5YRHNic0VfLVE?oc=5\" target=\"_blank\">FC Bayern wohl an Me",
-   "source": "sport.de",
-   "date": "2026-12-04T07:07:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern hat Zehner der Zukunft an der Angel! Wechselt ein DFB-Juwel schon im Januar zum FCB?",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRzNjRENZbmNUaGZFQXRsc3NVRkxjSUhteEhIN2NjNnV6NlAyUHFVSEF1Qk5ja0lwb29zQ2ZIZG1qZy1GRjF6X3d4UkF3c2lmNGZYTXRacnQyaVRoTmV6SUx1OGlTWktxTFR4Sjh5bnlYVHlocElxWlpCUWppQTNTWm9yeFlSajRhNTRFUFZ3MW1rRFlWZWFySUI4RURmY3A0M1BDQXNCN1BZSkVyeEZWcm5FSldvTkhjN1d3cTZuODRLdmN6TWRiWklHdTNnWkhMNEpuTTJ0ZTBJNzdIT2ZqTlJQa0twTTRhcnpPVDJxX2tfbnBjMHdjRFJoM2l2QU45aU9QZE5qdVUyeWc5UEs5V1FQbU5SY2s?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxNRzNjRENZbmNUaGZFQXRsc3NVRkxjSUhteEhIN2NjNnV6NlAyUHFVSEF1Qk5ja0lwb29zQ2ZIZG1qZy1GRjF6X3d4UkF3c2lmNGZYTXRacnQyaVRoTmV6SUx1OGlTWktxTFR4Sjh5bnlYVHlocElxWlpCUWppQTNTWm9yeFlSajRhNTRFUFZ3MW1rRFlWZWFySUI4RURmY3A0M1BDQXNCN1BZSk",
-   "source": "SPOX",
-   "date": "2026-12-04T05:25:47.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "FCB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Arsenal fürchtet PSG-Coup bei 80-Millionen-Transfer, nachdem Josh Kroenke grünes Licht gab",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVAwai1rWUkzeTBJVkRtWEpCXzJvQ2J1S1A0YjFTbGxQWl9WS3NYWTN4RG5UNGFZcGdGR1c4OHZKM21aMzFSemJoTmtuVllpNjBja3BENGhHNVNxUzZwOHNBakdaVk9oOVM4bVVBaTFhY0ZrRzQyUW5qY3pqWXhIb0lBbmhjdFExZXJFRzVUYzdSVGRpWWJuMHU5d0xRSmVkeTA1YW5kZWFVLWR4UmZZaklCZmdpSFRFQnZaSFVfczk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVAwai1rWUkzeTBJVkRtWEpCXzJvQ2J1S1A0YjFTbGxQWl9WS3NYWTN4RG5UNGFZcGdGR1c4OHZKM21aMzFSemJoTmtuVllpNjBja3BENGhHNVNxUzZwOHNBakdaVk9oOVM4bVVBaTFhY0ZrRzQyUW5qY3pqWXhIb0lBbmhjdFExZXJFRzVUYzdSVGRpWWJuMHU5d0xRSmVkeTA1YW5kZWFVLW",
-   "source": "Lente Desportiva",
-   "date": "2026-12-03T21:30:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal",
-    "PSG"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Entscheidung pro AC Mailand – Endrick-Transfer im Januar?",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS19vcXg3eWsxNUdnT0lBMlZ6Wko5SjBQaVRsSWhrQ0JOMFZDSF9EMlV6SVZWSHREMmJGOHBzczdmNVRjVmFFZFAyZ0lsMEc2VmpNLUZzcFhpeVkzY2VSMG5MbWJvcy1CdGNSdnVQTlhrSmp5ZHY1ejhXcjlMZGhtWXJjcWIwVkhZdmJUaFg2Yw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPS19vcXg3eWsxNUdnT0lBMlZ6Wko5SjBQaVRsSWhrQ0JOMFZDSF9EMlV6SVZWSHREMmJGOHBzczdmNVRjVmFFZFAyZ0lsMEc2VmpNLUZzcFhpeVkzY2VSMG5MbWJvcy1CdGNSdnVQTlhrSmp5ZHY1ejhXcjlMZGhtWXJjcWIwVkhZdmJUaFg2Yw?oc=5\" target=\"_blank\">Entscheidung ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-03T21:17:00.000Z",
-   "fee": null,
-   "clubs": [
-    "AC Mailand"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
