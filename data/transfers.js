@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-04T17:17:49.878Z",
+ "updated": "2026-12-04T19:23:34.275Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,18 +44,31 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Napoli-Star vor Abgang – kehrt Ex-Bayern-Goalgetter zurück?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON3RWdXZRWDRhVy05OEZMNnVpU0lYTnZMclRxTThrUHI0enFENEtISTBvcVUydDY2UTBIY3hUSy1STzZSZWw2SDVlYV95cWpFY0NFWlM2NTJvcG5rV18xd2dCcWcwRDNpYzlqLXVvYW9tS3pneVp1c1VkNWs3RU9BTlFYOTZsaFBOdU54R3dFZVdaSTFKZXdCcEE3YTJZUVE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxON3RWdXZRWDRhVy05OEZMNnVpU0lYTnZMclRxTThrUHI0enFENEtISTBvcVUydDY2UTBIY3hUSy1STzZSZWw2SDVlYV95cWpFY0NFWlM2NTJvcG5rV18xd2dCcWcwRDNpYzlqLXVvYW9tS3pneVp1c1VkNWs3RU9BTlFYOTZsaFBOdU54R3dFZVdaSTFKZXdCcEE3YTJZUVE?oc=5\" target=\"",
-   "source": "Blick",
-   "date": "2026-12-04T15:26:55.000Z",
+   "title": "FC Bayern muss plötzlich um Millionen-Deal bangen",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVRNX25JS2ZLZ1QtcHBhdk0zYzVTaW5SVlNaU3ZRRVJ6ZW5qU0dwd2xFNUdNdV9BYVRKdGV6NUhERnBPZkM4THZTak5qWlpmNmU2Y0c1VTl6Mm4wcUlvVDk1MEM4dS1pNUFkTW5RVHFUaTlPdExRRzZsLXRlZ3plOVc3dDVTXzhDaUwwU3FR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVRNX25JS2ZLZ1QtcHBhdk0zYzVTaW5SVlNaU3ZRRVJ6ZW5qU0dwd2xFNUdNdV9BYVRKdGV6NUhERnBPZkM4THZTak5qWlpmNmU2Y0c1VTl6Mm4wcUlvVDk1MEM4dS1pNUFkTW5RVHFUaTlPdExRRzZsLXRlZ3plOVc3dDVTXzhDaUwwU3FR?oc=5\" target=\"_blank\">FC Bayern muss ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-04T17:50:00.000Z",
    "fee": null,
    "clubs": [
-    "Bayern",
-    "Napoli"
+    "Bayern"
    ],
    "tags": [
-    "Gerücht"
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Ausgerechnet der BVB: Schalke-Held enthüllt geplatzten Transfer",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWZ4NXdzWmlkcFN4V3RnUmhLMlkyYXVuRFgxQ1RyXzhzbTdkcU1lNUVsMWFCVEphTWpiTFV5LTVZT2VFRHVYRFExc0lQQkZnamtOblRPRG5RaDgyVXZ1YmtrMF9RU0xlcEFYR1Q2Wkt2RXJyc3ZabzBESWZwWVp1bXVDLXZiY25lc0wyd3pNTWRsVHVMN3l1X0tR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWZ4NXdzWmlkcFN4V3RnUmhLMlkyYXVuRFgxQ1RyXzhzbTdkcU1lNUVsMWFCVEphTWpiTFV5LTVZT2VFRHVYRFExc0lQQkZnamtOblRPRG5RaDgyVXZ1YmtrMF9RU0xlcEFYR1Q2Wkt2RXJyc3ZabzBESWZwWVp1bXVDLXZiY25lc0wyd3pNTWRsVHVMN3l1X0tR?oc=5\" target=\"_blank\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-04T17:30:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -129,21 +142,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Ex-Bayern-Transferziel sagt öffentlich „Ja“ zu Real Madrid",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5\" target=\"_blank\">Ex-Bayer",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T11:13:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Real Madrid"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Keine Rettung für ManCity | Liverpool plant 70-Millionen-Transfer",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzVJMUtLbGJ6QkJfWklNWE9SdWdpRlY3ZEwxVzQ5d2p6LXpwR2hxMFAzZDN1ZE1lc0c2OU9NWm5LeEdEcnhiaExYUDZMTXIzT21Pb2UzY1RUX1BpN0VFU0Njckp0TTFNY04yelA3am5JNjJtWVF5SVR6TWduejE5am93bEdNVS1kU3FkME16OUUxbERKX3Nmc1cxNW5TeWJyaThyVEVxeVhrdDg1ZHRucFg5aV9aSktUNVE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzVJMUtLbGJ6QkJfWklNWE9SdWdpRlY3ZEwxVzQ5d2p6LXpwR2hxMFAzZDN1ZE1lc0c2OU9NWm5LeEdEcnhiaExYUDZMTXIzT21Pb2UzY1RUX1BpN0VFU0Njckp0TTFNY04yelA3am5JNjJtWVF5SVR6TWduejE5am93bEdNVS1kU3FkME16OUUxbERKX3Nmc1cxNW5TeWJyaThyVEVxeVhrdD",
@@ -188,24 +186,10 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "BVB wappnet sich für Guirassy-Abgang – 99-Tore-Stürmer im Visier",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNUpqaVEzVl9ueGM3dDdpbEwyM2J3am43d2I4X0RKelhUMU1uQWZEZnRwX3BncFZYNXRDVVpIV2xjbUhDQUg5dVUzNXBsVGlXUncwYnJpdnd4emxfVE90YkNVUDhaelpOcFVXaW5FWEdBcEFUbnlmR2dJdTBUV1VnMk9WT2FHNk44UFFqeUJoaHhPZXR4M2c?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPNUpqaVEzVl9ueGM3dDdpbEwyM2J3am43d2I4X0RKelhUMU1uQWZEZnRwX3BncFZYNXRDVVpIV2xjbUhDQUg5dVUzNXBsVGlXUncwYnJpdnd4emxfVE90YkNVUDhaelpOcFVXaW5FWEdBcEFUbnlmR2dJdTBUV1VnMk9WT2FHNk44UFFqeUJoaHhPZXR4M2c?oc=5\" target=\"_blank\">BVB ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T10:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Wichtigster BVB-Transfer: Das fehlt Joey Veerman noch zu Vorbild Pirlo",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWnR5djFjdkU1M1V1RzM1MWZCMnlXSzFrQWx4cWJyaHd2UUxnVXE4UEdRb1hkN25DdHc2NTNrUDRZQ3l6SlNXdTdBUU1sNXZaQnNsZ1YwRWVXYWRoaWpKSkR3UGdSc1ktRVRwbEdzcVBEb0pZMWctczU1YU1EV0ltbXB2TDB5WF9FWVhIMmdmSGx2OXdzbW4zVl9wSVNHMjBjRU1tUEd3VFZqTkZyQ05ESk9FRVVwdnJ1R1VmTm9ZRmJpZ2loNGhTUEZ0eDVBcVFDLWVoUFlnMm0tRHlaNWJsWg?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWnR5djFjdkU1M1V1RzM1MWZCMnlXSzFrQWx4cWJyaHd2UUxnVXE4UEdRb1hkN25DdHc2NTNrUDRZQ3l6SlNXdTdBUU1sNXZaQnNsZ1YwRWVXYWRoaWpKSkR3UGdSc1ktRVRwbEdzcVBEb0pZMWctczU1YU1EV0ltbXB2TDB5WF9FWVhIMmdmSGx2OXdzbW4zVl9wSVNHMjBjRU1tUEd3VFZqTk",
-   "source": "SPOX.com",
+   "source": "SPOX",
    "date": "2026-12-04T10:50:51.000Z",
    "fee": null,
    "clubs": [
@@ -260,10 +244,25 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Dayot Upamecano: Interesse von Real, Barça und Liverpool",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVY0UUo4NEl5T2pDcHBxbks2Rmg4YnlnRm92SjZ4NHpCTlJqUEFneEdmeTlsbGNaSEhFb0J2YUdkcEQ5S0U3V3N2dDVIb2trSG9GUzdITkc4TS1hbXB5ZlJBY1hxRUZ5RGhSb3paZHpwVE9NSmZUeHdSQm9vWXdnX3ZUa0pKNGJjaVVYcGVFeUhKZFNTV0dIOExfN2tqY01IMnhkbGxCYk1QRy0wZmpQeHRPdGE4ejQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVY0UUo4NEl5T2pDcHBxbks2Rmg4YnlnRm92SjZ4NHpCTlJqUEFneEdmeTlsbGNaSEhFb0J2YUdkcEQ5S0U3V3N2dDVIb2trSG9GUzdITkc4TS1hbXB5ZlJBY1hxRUZ5RGhSb3paZHpwVE9NSmZUeHdSQm9vWXdnX3ZUa0pKNGJjaVVYcGVFeUhKZFNTV0dIOExfN2tqY01IMnhkbGxCYk1QRy",
+   "source": "KarloBag.eu",
+   "date": "2026-12-04T08:40:12.000Z",
+   "fee": null,
+   "clubs": [
+    "Barça",
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "\"Er kann es sich vorstellen\": Holt der FC Bayern München Robert Lewandowski zurück?",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeTI5c2ppNjZ4UTFZZDRlM3Z5UDd0bHpVRjRCNW1tU1hYaEs0RGd5UWVmQlV0SHM2T1VUcU0zQ0paWmkzTjVtakhxeFNkd3FZc3VfSHRyM1g5ZElqeFpvaXFoM2Y1NkVLRzNZUmM3LUR4ZUgzTkVVSkdtU1lZUmJfMFh1SmFqMWxLM0NSQUtWOS1xTWFnOWNfNnVhTEZYS244RENJVjZveHpXb2ZjQUZDbVZLa3lLd3J2RnFDOVgwREtpX3h3YVA0Z0MyZk00M25Xb3lUYmg0XzZ5Y0lWcTlDSVEyVXBnckRjR2pXUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeTI5c2ppNjZ4UTFZZDRlM3Z5UDd0bHpVRjRCNW1tU1hYaEs0RGd5UWVmQlV0SHM2T1VUcU0zQ0paWmkzTjVtakhxeFNkd3FZc3VfSHRyM1g5ZElqeFpvaXFoM2Y1NkVLRzNZUmM3LUR4ZUgzTkVVSkdtU1lZUmJfMFh1SmFqMWxLM0NSQUtWOS1xTWFnOWNfNnVhTEZYS244RENJVjZveHpXb2",
-   "source": "SPOX.com",
+   "source": "SPOX",
    "date": "2026-12-04T08:34:10.000Z",
    "fee": null,
    "clubs": [
@@ -271,20 +270,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Millionen-Deal des FC Bayern in Gefahr",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3VBVVJna2JmNVY4MjBVVFY4RWNGM2pMMHNwdGRob3FPaVd5UkNPOTdxQm5IbUR6ZnpSeTFSNEQ3a0dkVmhOSE42OTdwcEhYcEk1THJUWTFyZl9lZC1FSUFlNkdZSnVqa3dqSWZ5d3lGV2thUzhwa3Z5dTdoRkE3T3h3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3VBVVJna2JmNVY4MjBVVFY4RWNGM2pMMHNwdGRob3FPaVd5UkNPOTdxQm5IbUR6ZnpSeTFSNEQ3a0dkVmhOSE42OTdwcEhYcEk1THJUWTFyZl9lZC1FSUFlNkdZSnVqa3dqSWZ5d3lGV2thUzhwa3Z5dTdoRkE3T3h3?oc=5\" target=\"_blank\">Millionen-Deal des FC Bayern in",
-   "source": "sport.de",
-   "date": "2026-12-04T08:20:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -362,7 +347,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "FC Bayern hat Zehner der Zukunft an der Angel! Wechselt ein DFB-Juwel schon im Januar zum FCB?",
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRzNjRENZbmNUaGZFQXRsc3NVRkxjSUhteEhIN2NjNnV6NlAyUHFVSEF1Qk5ja0lwb29zQ2ZIZG1qZy1GRjF6X3d4UkF3c2lmNGZYTXRacnQyaVRoTmV6SUx1OGlTWktxTFR4Sjh5bnlYVHlocElxWlpCUWppQTNTWm9yeFlSajRhNTRFUFZ3MW1rRFlWZWFySUI4RURmY3A0M1BDQXNCN1BZSkVyeEZWcm5FSldvTkhjN1d3cTZuODRLdmN6TWRiWklHdTNnWkhMNEpuTTJ0ZTBJNzdIT2ZqTlJQa0twTTRhcnpPVDJxX2tfbnBjMHdjRFJoM2l2QU45aU9QZE5qdVUyeWc5UEs5V1FQbU5SY2s?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxNRzNjRENZbmNUaGZFQXRsc3NVRkxjSUhteEhIN2NjNnV6NlAyUHFVSEF1Qk5ja0lwb29zQ2ZIZG1qZy1GRjF6X3d4UkF3c2lmNGZYTXRacnQyaVRoTmV6SUx1OGlTWktxTFR4Sjh5bnlYVHlocElxWlpCUWppQTNTWm9yeFlSajRhNTRFUFZ3MW1rRFlWZWFySUI4RURmY3A0M1BDQXNCN1BZSk",
-   "source": "SPOX.com",
+   "source": "SPOX",
    "date": "2026-12-04T05:25:47.000Z",
    "fee": null,
    "clubs": [
@@ -374,16 +359,29 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "BVB, News und Gerüchte: So will Borussia Dortmund den Rückstand auf Bayern München verkleinern",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcXlGUTdSak5GS29URUJXbmNLcko3X3h6TlFuQ0ZlU0JpcHVCNUs1VXB5YkRNTTMtZWlfM0ZvR2NwbTdLT1YyWXhEb0lGMVlmMmJsdWtuUkpXYnhpczJDNEFGZ2pwVzcwcXI5TUlfR1BLZDgzcjBjSGliTWlaWlFSVTRKVThWYVhQMzJDTXdLaWdBNHVseXFIOW5NZG1VZ3hDOEhVM1U1WDZwUTlOU0pldUdHMDF3czF0Z29DVUw2YTRMV05mb05uOXc0UlhUOUdCOW00QjI3dUZobmpaSUJrdHk0aGg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcXlGUTdSak5GS29URUJXbmNLcko3X3h6TlFuQ0ZlU0JpcHVCNUs1VXB5YkRNTTMtZWlfM0ZvR2NwbTdLT1YyWXhEb0lGMVlmMmJsdWtuUkpXYnhpczJDNEFGZ2pwVzcwcXI5TUlfR1BLZDgzcjBjSGliTWlaWlFSVTRKVThWYVhQMzJDTXdLaWdBNHVseXFIOW5NZG1VZ3hDOEhVM1U1WDZwUT",
-   "source": "SPOX.com",
-   "date": "2026-12-04T05:25:47.000Z",
+   "title": "Arsenal fürchtet PSG-Coup bei 80-Millionen-Transfer, nachdem Josh Kroenke grünes Licht gab",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVAwai1rWUkzeTBJVkRtWEpCXzJvQ2J1S1A0YjFTbGxQWl9WS3NYWTN4RG5UNGFZcGdGR1c4OHZKM21aMzFSemJoTmtuVllpNjBja3BENGhHNVNxUzZwOHNBakdaVk9oOVM4bVVBaTFhY0ZrRzQyUW5qY3pqWXhIb0lBbmhjdFExZXJFRzVUYzdSVGRpWWJuMHU5d0xRSmVkeTA1YW5kZWFVLWR4UmZZaklCZmdpSFRFQnZaSFVfczk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVAwai1rWUkzeTBJVkRtWEpCXzJvQ2J1S1A0YjFTbGxQWl9WS3NYWTN4RG5UNGFZcGdGR1c4OHZKM21aMzFSemJoTmtuVllpNjBja3BENGhHNVNxUzZwOHNBakdaVk9oOVM4bVVBaTFhY0ZrRzQyUW5qY3pqWXhIb0lBbmhjdFExZXJFRzVUYzdSVGRpWWJuMHU5d0xRSmVkeTA1YW5kZWFVLW",
+   "source": "Lente Desportiva",
+   "date": "2026-12-03T21:30:00.000Z",
    "fee": null,
    "clubs": [
-    "Bayern",
-    "Dortmund",
-    "BVB"
+    "Arsenal",
+    "PSG"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Entscheidung pro AC Mailand – Endrick-Transfer im Januar?",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS19vcXg3eWsxNUdnT0lBMlZ6Wko5SjBQaVRsSWhrQ0JOMFZDSF9EMlV6SVZWSHREMmJGOHBzczdmNVRjVmFFZFAyZ0lsMEc2VmpNLUZzcFhpeVkzY2VSMG5MbWJvcy1CdGNSdnVQTlhrSmp5ZHY1ejhXcjlMZGhtWXJjcWIwVkhZdmJUaFg2Yw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPS19vcXg3eWsxNUdnT0lBMlZ6Wko5SjBQaVRsSWhrQ0JOMFZDSF9EMlV6SVZWSHREMmJGOHBzczdmNVRjVmFFZFAyZ0lsMEc2VmpNLUZzcFhpeVkzY2VSMG5MbWJvcy1CdGNSdnVQTlhrSmp5ZHY1ejhXcjlMZGhtWXJjcWIwVkhZdmJUaFg2Yw?oc=5\" target=\"_blank\">Entscheidung ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-03T21:17:00.000Z",
+   "fee": null,
+   "clubs": [
+    "AC Mailand"
    ],
    "tags": [
     "Gerücht"
