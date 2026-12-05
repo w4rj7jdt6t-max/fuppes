@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-05T19:09:30.913Z",
+ "updated": "2026-12-05T21:00:18.335Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -83,6 +83,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB-Star trifft Wechsel-Entscheidung",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iT2dWWkVndUNTWVU4ZnlnQy1ySmMzaDFtVFY4NjBVWWtYNElfb1dVSE5fVGxYSWJfLVo2N2ljZVFSdVJIOHVKODRvT0lmWlFjQTAxdzNsZU1qRlBSUFQxc0V4RFBLUGI5WWdCUi1reGw4X0YzMllQTDRoaw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9iT2dWWkVndUNTWVU4ZnlnQy1ySmMzaDFtVFY4NjBVWWtYNElfb1dVSE5fVGxYSWJfLVo2N2ljZVFSdVJIOHVKODRvT0lmWlFjQTAxdzNsZU1qRlBSUFQxc0V4RFBLUGI5WWdCUi1reGw4X0YzMllQTDRoaw?oc=5\" target=\"_blank\">BVB-Star trifft Wechsel-Entscheidung</a>&",
+   "source": "fussballdaten.de",
+   "date": "2026-12-05T13:33:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -367,20 +381,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Überraschendes Transfer-Gerücht beim FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUU3SHd0SlV0WnJfdmZqN0tfaU1HS0xPcGcwUGpSRmRHMjFkR25lcGtUX3lxLTNWMUlnVFg4ZXBvZGk0SURvOHZ3cnZYeDdaNjN0czNtenB1T2RuQWpGNEtEbmxKcHFXbnRyMXI5U2p2TEE4RTVoRXJGQmgta21WZDJ2cXZWYkJZSEZwZEFKYw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUU3SHd0SlV0WnJfdmZqN0tfaU1HS0xPcGcwUGpSRmRHMjFkR25lcGtUX3lxLTNWMUlnVFg4ZXBvZGk0SURvOHZ3cnZYeDdaNjN0czNtenB1T2RuQWpGNEtEbmxKcHFXbnRyMXI5U2p2TEE4RTVoRXJGQmgta21WZDJ2cXZWYkJZSEZwZEFKYw?oc=5\" target=\"_blank\">Überraschende",
-   "source": "sport.de",
-   "date": "2026-12-04T13:04:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]

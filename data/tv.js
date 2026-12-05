@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-05T19:09:32.148Z",
+ "updated": "2026-12-05T21:00:19.444Z",
  "matches": [
   {
    "matchID": 83260,
@@ -111,6 +111,15 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-10T17:45:00Z",
    "team1": "SC Freiburg",
    "team2": "Panathinaikos FC",
+   "channels": [],
+   "evidence": [],
+   "kicker": null
+  },
+  {
+   "matchID": 88379,
+   "kick": "2026-12-17T20:00:00Z",
+   "team1": "FK Kauno Žalgiris",
+   "team2": "SC Freiburg",
    "channels": [],
    "evidence": [],
    "kicker": null
