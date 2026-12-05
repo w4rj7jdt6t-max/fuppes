@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-05T03:15:17.462Z",
+ "updated": "2026-12-05T05:17:15.435Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -114,6 +114,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Personal"
+   ]
+  },
+  {
+   "title": "Bayern-Star wird zum Transferziel",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS1BIQlU4THVySGxrYW1oUnRKS1hvaU1sdVdYellBX01NTFlWTmQ4Rk5meWFuUzJ2YWJkRDAxRHlvWG1NQTZ4TmlYbGtSQWxhbDRzZjktd3FlRlRRQkNodmVKbGNVV1FvODNyMlBkbmlUdzVxRVFrMXM2Y0RYN056cnlFTDl2eWFtRlQyRkhXSzNFdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPS1BIQlU4THVySGxrYW1oUnRKS1hvaU1sdVdYellBX01NTFlWTmQ4Rk5meWFuUzJ2YWJkRDAxRHlvWG1NQTZ4TmlYbGtSQWxhbDRzZjktd3FlRlRRQkNodmVKbGNVV1FvODNyMlBkbmlUdzVxRVFrMXM2Y0RYN056cnlFTDl2eWFtRlQyRkhXSzNFdw?oc=5\" target=\"_blank\">Bayern-St",
+   "source": "Fussball Transfers",
+   "date": "2026-12-04T17:52:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -358,20 +372,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Millionen-Deal des FC Bayern in Gefahr",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3VBVVJna2JmNVY4MjBVVFY4RWNGM2pMMHNwdGRob3FPaVd5UkNPOTdxQm5IbUR6ZnpSeTFSNEQ3a0dkVmhOSE42OTdwcEhYcEk1THJUWTFyZl9lZC1FSUFlNkdZSnVqa3dqSWZ5d3lGV2thUzhwa3Z5dTdoRkE3T3h3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3VBVVJna2JmNVY4MjBVVFY4RWNGM2pMMHNwdGRob3FPaVd5UkNPOTdxQm5IbUR6ZnpSeTFSNEQ3a0dkVmhOSE42OTdwcEhYcEk1THJUWTFyZl9lZC1FSUFlNkdZSnVqa3dqSWZ5d3lGV2thUzhwa3Z5dTdoRkE3T3h3?oc=5\" target=\"_blank\">Millionen-Deal des FC Bayern in",
-   "source": "sport.de",
-   "date": "2026-12-04T08:20:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
