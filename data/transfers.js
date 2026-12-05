@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-04T23:08:08.584Z",
+ "updated": "2026-12-05T01:43:00.640Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,22 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Was Kettemann zum \"perfekten Spiel\" fehlte",
+   "link": "https://www.kicker.de/was-kettemann-zum-perfekten-spiel-fehlte-1277934/artikel#omrss",
+   "summary": "Folgt man den xGoals hätte der SC Paderborn 07 mindestens zwei Tore beim FC Bayern verdient gehabt. Am Ende stand beim Aufsteiger allerdings die Null. Zwar überwog bei Trainer Ralf Kettemann der Stolz, dennoch hatte er an der knappen Niederlage zu knabbern.",
+   "source": "kicker",
+   "date": "2026-12-04T23:15:22.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Fix",
+    "Personal",
+    "Verein"
+   ]
+  },
   {
    "title": "„Transfer-Rambazamba“ im Winter -Wer kommt, wer geht bei Eintracht Frankfurt?",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83OHNTcjIwdU5GbGxGbUxybm8td0xGRUVzQUFsNmZaSlB2UnBGcVBfTG9iMFQtNGxHUG02MUo3OXpCVk95OVBiQ0VWb1NaYnFUQWxMWXh6ZjgzcWFqWUNCZDlXR2I3RW5KemJ0OU1yeFk1aXh0Y1pOVWwtaw?oc=5",
@@ -143,20 +159,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Gegen Paderborn erneut im Kader: FC Bayern bindet 16-jährigen Podar-Stiube",
-   "link": "https://www.kicker.de/gegen-paderborn-erneut-im-kader-fc-bayern-bindet-16-jaehrigen-podar-stiube-1277812/artikel#omrss",
-   "summary": "David Podar-Stiube bleibt dem FC Bayern länger erhalten. Die Münchner verlängerten den Vertrag mit dem Nachwuchskeeper, der in dieser Saison mit 16 Jahren bereits Profiluft schnuppern durfte, vorzeitig.",
-   "source": "kicker",
-   "date": "2026-12-04T14:43:02.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
    "title": "FC Bayern bindet Torwarttalent David Podar-Stiube – Vor Bundesliga-Premiere",
    "link": "https://www.transfermarkt.de/fc-bayern-bindet-torwarttalent-podar-stiube-mit-16-als-ulreich-ersatz-auf-der-bank/view/news/491764",
    "summary": "Der FC Bayern hat den Vertrag von David Podar-Stiube vorzeitig um zwei Jahre verl&auml;ngert. Das 16 Jahre alte Torwarttalent, das schon zum erweiterten Kreis der Profimannschaft geh&ouml;rt,...",
@@ -207,6 +209,21 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Ex-Bayern-Transferziel sagt öffentlich „Ja“ zu Real Madrid",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5\" target=\"_blank\">Ex-Bayer",
+   "source": "fussballdaten.de",
+   "date": "2026-12-04T11:13:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Real Madrid"
    ],
    "tags": [
     "Transfer"
@@ -344,6 +361,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Millionen-Deal des FC Bayern in Gefahr",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3VBVVJna2JmNVY4MjBVVFY4RWNGM2pMMHNwdGRob3FPaVd5UkNPOTdxQm5IbUR6ZnpSeTFSNEQ3a0dkVmhOSE42OTdwcEhYcEk1THJUWTFyZl9lZC1FSUFlNkdZSnVqa3dqSWZ5d3lGV2thUzhwa3Z5dTdoRkE3T3h3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3VBVVJna2JmNVY4MjBVVFY4RWNGM2pMMHNwdGRob3FPaVd5UkNPOTdxQm5IbUR6ZnpSeTFSNEQ3a0dkVmhOSE42OTdwcEhYcEk1THJUWTFyZl9lZC1FSUFlNkdZSnVqa3dqSWZ5d3lGV2thUzhwa3Z5dTdoRkE3T3h3?oc=5\" target=\"_blank\">Millionen-Deal des FC Bayern in",
+   "source": "sport.de",
+   "date": "2026-12-04T08:20:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Dani Olmo verkündet seine Entscheidung nach Bayern-Gerüchten",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGNCeXAtXzZiMjN0OTI0M09SVGY2c0IxWGJUQkRqellycGxyUUgtWC1qczdvX1B2OEdVaXNablFOSU9qSnR2eGpfemJDWkhvaEEyWWxaWHI5YVgwbzB2M09qTHlQdGl0VElxN3A0SzlLUHBMLWhtcV9XOVY2NFFHSm5oQ0ZFMVJsajZnc3RGWTlKeEg1N3RF?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGNCeXAtXzZiMjN0OTI0M09SVGY2c0IxWGJUQkRqellycGxyUUgtWC1qczdvX1B2OEdVaXNablFOSU9qSnR2eGpfemJDWkhvaEEyWWxaWHI5YVgwbzB2M09qTHlQdGl0VElxN3A0SzlLUHBMLWhtcV9XOVY2NFFHSm5oQ0ZFMVJsajZnc3RGWTlKeEg1N3RF?oc=5\" target=\"_blank\">Dan",
@@ -355,35 +386,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Fußball-Transfergerüchte heute: Bayern heiß auf zwei Wunderkinder – Bayer-Star zu Man United?",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TM3c2a0R6aVV3TS16cXRaTG9ITk5IZzB0T2dZYS1vcWxMTEt1UFpBTmhjWVVPUUVHVmU3TGhtd2h2bHlnME0wSDF2VVhKR25JaDZabllzWWJNZ0x6X21SUzVnMTBZdWlFSzY4RUE2NA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5TM3c2a0R6aVV3TS16cXRaTG9ITk5IZzB0T2dZYS1vcWxMTEt1UFpBTmhjWVVPUUVHVmU3TGhtd2h2bHlnME0wSDF2VVhKR25JaDZabllzWWJNZ0x6X21SUzVnMTBZdWlFSzY4RUE2NA?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Bayern heiß auf zwei Wund",
-   "source": "90min.de",
-   "date": "2026-12-04T07:55:17.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Man United"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Lewandowski ist offen für ein Angebot des FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3Z080LTBJUndWYnVWWWNlS2lBWmF5TC04UGQtWE43VjJsbTJqOGpxRDYtU2R1eUJsT1NWR1l4d1llLTV0MC1oZktwVkZyaTNRY2VTSzJrV1NuZXRSWlhKcDZQV2RhTW5zc1BGMFA3UkdOZUNvWGxvVDF3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFA3Z080LTBJUndWYnVWWWNlS2lBWmF5TC04UGQtWE43VjJsbTJqOGpxRDYtU2R1eUJsT1NWR1l4d1llLTV0MC1oZktwVkZyaTNRY2VTSzJrV1NuZXRSWlhKcDZQV2RhTW5zc1BGMFA3UkdOZUNvWGxvVDF3?oc=5\" target=\"_blank\">Lewandowski ist offen für ein Angebot des F",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T07:33:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]
