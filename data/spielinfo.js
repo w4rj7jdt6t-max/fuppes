@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-05T13:20:19.494Z",
+ "updated": "2026-12-05T14:57:03.706Z",
  "fc": [
   {
    "start": "2025-12-06T14:30:00.000Z",
@@ -1929,13 +1929,6 @@ window.FUPPES_DATA["spielinfo"] = {
  ],
  "referees": [
   {
-   "title": "Die Schiedsrichter-Ansetzungen am 10. Spieltag",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCODc4YkpXaFFjclEwMkFZLTAtdk1XUndGX3YyV01rdm40TTVZVm8zNUR3TUdoSTQ3WXhOUkFHb2cyYmNCQXFya0FsRnZCNXR1MDJzVGM4RFZmcjJpUUJ3TXYwTDBDQTItYzdNUURTWmlELUh3TVltMjdPYw?oc=5",
-   "source": "Bundesliga | official website",
-   "date": "2026-11-19T08:00:00.000Z",
-   "matchday": 10
-  },
-  {
    "title": "Die Schiedsrichter-Ansetzungen am 12. Spieltag",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG1KVnAzSFJwVTdJTHFCbEFsUWZrQmtkZXh3UUJNWm1nNW81dXF1NGFrNWN0bkdMLVkxSHJaaHZDeFRPcG11M2xveGNzS2F3T3Z2UXI5cnBhWjBvU3RNcXlReHNrYjJYWkZXek1FVDVJb2pxRG1hQ2FzVTVMQTFGTktGUXFOdS1CbVRFZ3NoSzVObnNpcVhXRGVCNA?oc=5",
    "source": "Bundesliga | official website",
@@ -1946,7 +1939,7 @@ window.FUPPES_DATA["spielinfo"] = {
    "title": "Die Schiedsrichter-Ansetzungen am 14. Spieltag",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGh2RkFDSUF6YnNNQkRIOWRLLVVtQzZuTDVoa1VELWNIbVV2V2tZdS1iTUVfcW1tckdwbU1hY18xM01mc3g3TzFRTWFDVkdrXzR1MzgwTm95cGJPWEgzUGRPOXdKeFdwMy1TZHhMV3k4NXd6MkZnZ2duQ2hCSmlWM09vaEpaNzdYTldfcUVlR0hCSmRFOTNuT0huZUtFX0It?oc=5",
    "source": "Bundesliga | official website",
-   "date": "2018-12-20T16:25:45.000Z",
+   "date": "2026-12-03T08:00:00.000Z",
    "matchday": 14
   },
   {

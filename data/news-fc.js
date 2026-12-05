@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-05T13:20:17.291Z",
+ "updated": "2026-12-05T14:57:00.332Z",
  "items": [
   {
    "title": "Wieder am Ball: Erhält Transfer-Kandidat doch noch eine Chance?",

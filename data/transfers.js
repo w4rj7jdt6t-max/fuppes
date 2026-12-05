@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-05T13:20:18.904Z",
+ "updated": "2026-12-05T14:57:02.996Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,17 +44,17 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "LIVE! Liverpool schwimmt - und hat zweimal VAR-Glück",
-   "link": "https://www.kicker.de/chelsea-gegen-liverpool-2026-premier-league-5213403/spielbericht#omrss",
-   "summary": "Der FC Liverpool holte aus seinen letzten fünf Pflichtspielen vier Siege und ein Remis. Florian Wirtz überragte dabei. Nun geht es zu schwächelnden Blues, die zuletzt immerhin Schlusslicht Crystal Palace schlagen konnten.",
-   "source": "kicker",
-   "date": "2026-12-05T11:52:44.000Z",
+   "title": "BVB: Jobe Bellingham trifft offenbar Transfer-Entscheidung",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXp3T010UVpnWkhDeUpHLVR1dnA2US1kWHFobExwaXg0aEVsNnQ4eThHcVJFQkY1SVE1cEZub1ZtY1A5Y2xkOUxsdGd6U0hnM2V3WjZuMHRya0UzM1l5Ul9LVHhMVElkb2lsWm1UeHpjdnJNZUNpMDRWZW85SEhiSk1EMS1uU0V0bU1BQ3VscEtnLXJzSk4zLUtmaw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXp3T010UVpnWkhDeUpHLVR1dnA2US1kWHFobExwaXg0aEVsNnQ4eThHcVJFQkY1SVE1cEZub1ZtY1A5Y2xkOUxsdGd6U0hnM2V3WjZuMHRya0UzM1l5Ul9LVHhMVElkb2lsWm1UeHpjdnJNZUNpMDRWZW85SEhiSk1EMS1uU0V0bU1BQ3VscEtnLXJzSk4zLUtmaw?oc=5\" target=\"_blan",
+   "source": "sport.de",
+   "date": "2026-12-05T14:21:00.000Z",
    "fee": null,
    "clubs": [
-    "Liverpool"
+    "BVB"
    ],
    "tags": [
-    "Fix"
+    "Gerücht"
    ]
   },
   {
@@ -97,6 +97,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Unions Top-Talent Güther vor Wechsel zum FC Bayern? Eberl klärt auf",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkpkdkN2RV9FRUhvY1pWdk1DU25VNTIyQzJ1U0dhVWFwczNPdVc5UWxHYS0ydGRmM1A4aFpNZjdTYl9mTVdBODRtUlZZSjJpZVA4N1BNcWR0YndrUkczTk9ZNDRjS0U2Y29UV3o2clZPeEg3UWtyYTJGbHhKVF9HZHNMNlQ2NnRsUjR3dUM0aFpSYmNVNDVBR2h5V2dMcnVPQ05xWlJvNWtua2tNZ3ZPY3E4ZXB6aklBNmJFVnhNN1Q?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkpkdkN2RV9FRUhvY1pWdk1DU25VNTIyQzJ1U0dhVWFwczNPdVc5UWxHYS0ydGRmM1A4aFpNZjdTYl9mTVdBODRtUlZZSjJpZVA4N1BNcWR0YndrUkczTk9ZNDRjS0U2Y29UV3o2clZPeEg3UWtyYTJGbHhKVF9HZHNMNlQ2NnRsUjR3dUM0aFpSYmNVNDVBR2h5V2dMcnVPQ05xWlJvNWtua2",
+   "source": "SPORT1",
+   "date": "2026-12-05T10:35:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -366,21 +380,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Ex-Bayern-Transferziel sagt öffentlich „Ja“ zu Real Madrid",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5\" target=\"_blank\">Ex-Bayer",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T11:13:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Real Madrid"
    ],
    "tags": [
     "Transfer"
