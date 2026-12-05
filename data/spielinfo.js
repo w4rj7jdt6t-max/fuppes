@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-05T14:57:03.706Z",
+ "updated": "2026-12-05T17:02:27.850Z",
  "fc": [
   {
    "start": "2025-12-06T14:30:00.000Z",
@@ -1668,7 +1668,7 @@ window.FUPPES_DATA["spielinfo"] = {
   },
   {
    "start": "2026-12-05T14:30:00.000Z",
-   "title": "FC Augsburg - 1. FC Köln",
+   "title": "FC Augsburg 2:0 1. FC Köln",
    "result": null,
    "stadium": "WWK ARENA",
    "city": "Augsburg",

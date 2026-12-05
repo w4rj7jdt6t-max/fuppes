@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-05T14:57:02.996Z",
+ "updated": "2026-12-05T17:02:27.056Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,34 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Transfer? Sonderlob für Codjo-Evora | FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGxNaEF2dm13ZFMxWlprWGNQRUx0LXB1OFhmLS1nMlEtVVVuN1QzSy0xY0hLSEVNTmQyNGVzNm9BZ0YyR1JGcGxPanRXaGhsNkxmV0dtNkkydjVWanFOZ0pJY3dzMFhPR2UtM1dFTmRMQlBjX1dQZzR1dFAwMU1KaUFFUGN2M0FEenZrQ0xZb0FGTlpkUVYzbnQ3akJBNUk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGxNaEF2dm13ZFMxWlprWGNQRUx0LXB1OFhmLS1nMlEtVVVuN1QzSy0xY0hLSEVNTmQyNGVzNm9BZ0YyR1JGcGxPanRXaGhsNkxmV0dtNkkydjVWanFOZ0pJY3dzMFhPR2UtM1dFTmRMQlBjX1dQZzR1dFAwMU1KaUFFUGN2M0FEenZrQ0xZb0FGTlpkUVYzbnQ3akJBNUk?oc=5\" target=\"",
+   "source": "Fussball Transfers",
+   "date": "2026-12-05T16:51:05.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Späte Antwort zum Remis: Heindl verlängert die Serie der Bayern-U-23",
+   "link": "https://www.kicker.de/schweinfurt-gegen-bayern-ii-2026-regionalliga-bayern-5234719/spielbericht#omrss",
+   "summary": "Die Bayern-U-23 stand in Schweinfurt kurz vor der ersten Niederlage seit Wochen. Doch tief in der Nachspielzeit schlugen die Gäste doch noch zu und retteten das 2:2. Für die Schnüdel bleibt ein unbefriedigender Jahresabschluss.",
+   "source": "kicker",
+   "date": "2026-12-05T15:58:06.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
   {
    "title": "BVB: Jobe Bellingham trifft offenbar Transfer-Entscheidung",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXp3T010UVpnWkhDeUpHLVR1dnA2US1kWHFobExwaXg0aEVsNnQ4eThHcVJFQkY1SVE1cEZub1ZtY1A5Y2xkOUxsdGd6U0hnM2V3WjZuMHRya0UzM1l5Ul9LVHhMVElkb2lsWm1UeHpjdnJNZUNpMDRWZW85SEhiSk1EMS1uU0V0bU1BQ3VscEtnLXJzSk4zLUtmaw?oc=5",
@@ -288,20 +316,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern: Eberl dämpft Erwartungen an Winter-Transfers",
-   "link": "https://www.transfermarkt.de/eberl-dampft-erwartungen-an-winter-transfers-beim-fc-bayern-budget-habe-ich-noch-nicht-quot-/view/news/491798",
-   "summary": "Trotz der vielen verletzten Spieler beim FC Bayern M&uuml;nchen hat Sportvorstand Max Eberl die Erwartung an Wintertransfers ged&auml;mpft. &bdquo;Das Budget habe ich noch gar nicht, weil wir noch...",
-   "source": "Transfermarkt",
-   "date": "2026-12-04T20:10:27.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
    "title": "FC Bayern muss plötzlich um Millionen-Deal bangen",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVRNX25JS2ZLZ1QtcHBhdk0zYzVTaW5SVlNaU3ZRRVJ6ZW5qU0dwd2xFNUdNdV9BYVRKdGV6NUhERnBPZkM4THZTak5qWlpmNmU2Y0c1VTl6Mm4wcUlvVDk1MEM4dS1pNUFkTW5RVHFUaTlPdExRRzZsLXRlZ3plOVc3dDVTXzhDaUwwU3FR?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVRNX25JS2ZLZ1QtcHBhdk0zYzVTaW5SVlNaU3ZRRVJ6ZW5qU0dwd2xFNUdNdV9BYVRKdGV6NUhERnBPZkM4THZTak5qWlpmNmU2Y0c1VTl6Mm4wcUlvVDk1MEM4dS1pNUFkTW5RVHFUaTlPdExRRzZsLXRlZ3plOVc3dDVTXzhDaUwwU3FR?oc=5\" target=\"_blank\">FC Bayern muss ",
@@ -330,6 +344,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Transfer schon im Winter? Dieser Stürmer ist eine heiße Bayern-Option",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWFudGpPejI3dXl5MDNqSnFoYzZFUGx0eG9kZTdMNENSYmxaNUN0UTNZalVNU0NiT08xM01ncFROSlIxRjU0YklxcWE4bnJ5TXBMRThXNWgtR1ZaQlNRVjFZd0hRWmV0eW1ZYXpYbzNORjJhbkVic1ZHZzA2bjgzc2p2dWpIdnVLV3BtRTc4YktiZU5McFR1ajh2V1hBNW9TSjNnU2hNTGptX1FYSVVzWEtn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWFudGpPejI3dXl5MDNqSnFoYzZFUGx0eG9kZTdMNENSYmxaNUN0UTNZalVNU0NiT08xM01ncFROSlIxRjU0YklxcWE4bnJ5TXBMRThXNWgtR1ZaQlNRVjFZd0hRWmV0eW1ZYXpYbzNORjJhbkVic1ZHZzA2bjgzc2p2dWpIdnVLV3BtRTc4YktiZU5McFR1ajh2V1hBNW9TSjNnU2hNTGptX1",
+   "source": "OneFootball",
+   "date": "2026-12-04T14:53:01.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Offiziell: FC Bayern verlängert mit Torhüter",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDlsZEJrbmMyZDJ5RzFUYnlyUFkxUGlzcm5KNWczOEctZ1VBY0pSME10LXQ4UHNfZVFNN3F3T3hMRThQeDIxRDdRRkVEelZPM2VhX2tLb0JETTBaaEZudVRIbTZSZ2s4Q0phM2F0Z25zNF9vZW5xT1oya0EyYW5jMUxkZGRpdkk?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDlsZEJrbmMyZDJ5RzFUYnlyUFkxUGlzcm5KNWczOEctZ1VBY0pSME10LXQ4UHNfZVFNN3F3T3hMRThQeDIxRDdRRkVEelZPM2VhX2tLb0JETTBaaEZudVRIbTZSZ2s4Q0phM2F0Z25zNF9vZW5xT1oya0EyYW5jMUxkZGRpdkk?oc=5\" target=\"_blank\">Offiziell: FC Bayern ver",
@@ -352,34 +380,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Liverpool"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Überraschendes Transfer-Gerücht beim FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUU3SHd0SlV0WnJfdmZqN0tfaU1HS0xPcGcwUGpSRmRHMjFkR25lcGtUX3lxLTNWMUlnVFg4ZXBvZGk0SURvOHZ3cnZYeDdaNjN0czNtenB1T2RuQWpGNEtEbmxKcHFXbnRyMXI5U2p2TEE4RTVoRXJGQmgta21WZDJ2cXZWYkJZSEZwZEFKYw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUU3SHd0SlV0WnJfdmZqN0tfaU1HS0xPcGcwUGpSRmRHMjFkR25lcGtUX3lxLTNWMUlnVFg4ZXBvZGk0SURvOHZ3cnZYeDdaNjN0czNtenB1T2RuQWpGNEtEbmxKcHFXbnRyMXI5U2p2TEE4RTVoRXJGQmgta21WZDJ2cXZWYkJZSEZwZEFKYw?oc=5\" target=\"_blank\">Überraschende",
-   "source": "sport.de",
-   "date": "2026-12-04T13:04:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "„Wird passieren“ – Bayern-Kandidat kündigt Transfer an",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGxJQzBXWUFvVzVhNDJ2Um5zUTFHMmVXdHE3UkhvRXpTR0c3YXkxbEJLWDA5UnhmSElwenRoV2ZMU1R4aS1zVy1fX1NlbE1kSEdsUURpRVh1LUVZS3FZZDdxV2FSQVJ3bS1nck92STVSdHdnYmlNQU1adGFlbnQ4ZGhNYXBkVnVUemNr?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGxJQzBXWUFvVzVhNDJ2Um5zUTFHMmVXdHE3UkhvRXpTR0c3YXkxbEJLWDA5UnhmSElwenRoV2ZMU1R4aS1zVy1fX1NlbE1kSEdsUURpRVh1LUVZS3FZZDdxV2FSQVJ3bS1nck92STVSdHdnYmlNQU1adGFlbnQ4ZGhNYXBkVnVUemNr?oc=5\" target=\"_blank\">„Wird passieren“ – ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T12:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Transfer"
