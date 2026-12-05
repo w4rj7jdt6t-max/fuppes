@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-05T05:17:15.435Z",
+ "updated": "2026-12-05T07:28:54.830Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,34 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Schweinsteiger sähe diesen Wechsel nicht gerne - neuer Rekordtransfer beim BVB?",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcXE5X0piekFVVTZYNGUxa3ZBT0F4OG9kUjRNVko4WEtFUXR5ZHlNd2FXWlQ2Q1RaVjUzaUpiQUY2a04wRTJCclZyVDYtRV92aE9vMnZWX1FYaFdRQkVPcng1MWNxR3pFQUZ1ZUFEd1VZU3pGM01JaENHQmVuV0NwNDI5MmFxTXVlT210UWxJVVowcHVDQ2U3MzBZN0xXR2FoNnpuUlJ4NWJ0N2dCZFRmZDlMdTJBOGxKcThwbnBuTWFqeHBvWEtkNnd0MzVMNnRpVlJlQ09CaklaYWFMSjRfWUtuZ3h2TVE2MlRGRS1HbTlRUWFLZ1UxRDFEa1pPa19UcXg0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxQcXE5X0piekFVVTZYNGUxa3ZBT0F4OG9kUjRNVko4WEtFUXR5ZHlNd2FXWlQ2Q1RaVjUzaUpiQUY2a04wRTJCclZyVDYtRV92aE9vMnZWX1FYaFdRQkVPcng1MWNxR3pFQUZ1ZUFEd1VZU3pGM01JaENHQmVuV0NwNDI5MmFxTXVlT210UWxJVVowcHVDQ2U3MzBZN0xXR2FoNnpuUlJ4NWJ0N2",
+   "source": "SPOX",
+   "date": "2026-12-05T06:40:47.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Transfer-Ticker: Ulreich kündigt Gespräche mit dem FC Bayern an",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPckwza3R3WEFCVXlVQjFDT3E0RnVxaDVDdFdULWRFRUs3SnRhUDFGZHpabDFwS08wZ2trQ19Vclo2dmRVcGJSOUM3b1dfSVhhME9lbEJQUG1kcXhkM2pBNHpJcUVLeWVHZFppM21vdnpVZll6OWd2Z0tLOXI3dmFJd0U3OXhGenNDZ01oLWhwWk9MVjdHdVZwWGZlcEpjeWN3dkFOWg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPckwza3R3WEFCVXlVQjFDT3E0RnVxaDVDdFdULWRFRUs3SnRhUDFGZHpabDFwS08wZ2trQ19Vclo2dmRVcGJSOUM3b1dfSVhhME9lbEJQUG1kcXhkM2pBNHpJcUVLeWVHZFppM21vdnpVZll6OWd2Z0tLOXI3dmFJd0U3OXhGenNDZ01oLWhwWk9MVjdHdVZwWGZlcEpjeWN3dkFOWg?oc=5\" t",
+   "source": "sport.de",
+   "date": "2026-12-05T06:00:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "Was Kettemann zum \"perfekten Spiel\" fehlte",
    "link": "https://www.kicker.de/was-kettemann-zum-perfekten-spiel-fehlte-1277934/artikel#omrss",
@@ -355,34 +383,6 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "Barça",
     "Liverpool"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "\"Er kann es sich vorstellen\": Holt der FC Bayern München Robert Lewandowski zurück?",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeTI5c2ppNjZ4UTFZZDRlM3Z5UDd0bHpVRjRCNW1tU1hYaEs0RGd5UWVmQlV0SHM2T1VUcU0zQ0paWmkzTjVtakhxeFNkd3FZc3VfSHRyM1g5ZElqeFpvaXFoM2Y1NkVLRzNZUmM3LUR4ZUgzTkVVSkdtU1lZUmJfMFh1SmFqMWxLM0NSQUtWOS1xTWFnOWNfNnVhTEZYS244RENJVjZveHpXb2ZjQUZDbVZLa3lLd3J2RnFDOVgwREtpX3h3YVA0Z0MyZk00M25Xb3lUYmg0XzZ5Y0lWcTlDSVEyVXBnckRjR2pXUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeTI5c2ppNjZ4UTFZZDRlM3Z5UDd0bHpVRjRCNW1tU1hYaEs0RGd5UWVmQlV0SHM2T1VUcU0zQ0paWmkzTjVtakhxeFNkd3FZc3VfSHRyM1g5ZElqeFpvaXFoM2Y1NkVLRzNZUmM3LUR4ZUgzTkVVSkdtU1lZUmJfMFh1SmFqMWxLM0NSQUtWOS1xTWFnOWNfNnVhTEZYS244RENJVjZveHpXb2",
-   "source": "SPOX",
-   "date": "2026-12-04T08:34:10.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Dani Olmo verkündet seine Entscheidung nach Bayern-Gerüchten",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGNCeXAtXzZiMjN0OTI0M09SVGY2c0IxWGJUQkRqellycGxyUUgtWC1qczdvX1B2OEdVaXNablFOSU9qSnR2eGpfemJDWkhvaEEyWWxaWHI5YVgwbzB2M09qTHlQdGl0VElxN3A0SzlLUHBMLWhtcV9XOVY2NFFHSm5oQ0ZFMVJsajZnc3RGWTlKeEg1N3RF?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGNCeXAtXzZiMjN0OTI0M09SVGY2c0IxWGJUQkRqellycGxyUUgtWC1qczdvX1B2OEdVaXNablFOSU9qSnR2eGpfemJDWkhvaEEyWWxaWHI5YVgwbzB2M09qTHlQdGl0VElxN3A0SzlLUHBMLWhtcV9XOVY2NFFHSm5oQ0ZFMVJsajZnc3RGWTlKeEg1N3RF?oc=5\" target=\"_blank\">Dan",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T08:09:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Gerücht"
