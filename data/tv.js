@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-05T07:28:56.045Z",
+ "updated": "2026-12-05T09:07:08.233Z",
  "matches": [
   {
    "matchID": 83260,
@@ -51,16 +51,8 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-09T20:00:00Z",
    "team1": "Borussia Dortmund",
    "team2": "Inter Mailand",
-   "channels": [
-    "DAZN"
-   ],
-   "evidence": [
-    {
-     "title": "Borussia Dortmund (BVB) - Inter Mailand live ► Die Übertragung der Champions League auf DAZN ✅",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ0diUTdPZEpkTTdCUFV3TUttZjJoaWlPWTFtekdrdGcxVGpXREktaVFnYXB3OTRJa1YycjJqMDJZRFItQjBFd2NZQTkzTlo5eVQzMzZnbVdFZUt2alhQa2xuMVlUSHY0WGgzOEJTTWZmQVVtMzlkM3ZSamJKYXlyUWJwY3I4eGF5NVBJYi0ydEJPYk1rcWZ2bXRGM0lWZnVJRHNiLWhHWFJ3dTBBSk05LXFSa0FUcG1WcWJhOFZjajlUVHZidGwzWU9ZTlVfN1ZTRVMwa0xLdVc3NkhVXzh0NmZNRlU1OHo5RWc?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": null
   },
   {

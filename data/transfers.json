@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:28:54.830Z",
+ "updated": "2026-12-05T09:07:07.141Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,35 @@
  },
  "items": [
   {
+   "title": "Transfer-Ticker: Ulreich-Entscheidung beim FC Bayern rückt näher",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlZJRWM4RVQtdXZ0MTdFa1BuUUZIcnktZFlyR0txRk50VU5nOU8wQ1k2Xy1Gcml3T29yTUExc3pmRzViVHBfekJkRXRwSkxZLVR1X1hfcU53blZhSEVad09OTHRMS0tMTmRMM2N0QzRoOWNlQmxUZG0ySUkwczVyRW5CS3NCQy1LU3Q1RzVzelVFdHN2SzJ2dUxtZzc1clBSVW1rb1BB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlZJRWM4RVQtdXZ0MTdFa1BuUUZIcnktZFlyR0txRk50VU5nOU8wQ1k2Xy1Gcml3T29yTUExc3pmRzViVHBfekJkRXRwSkxZLVR1X1hfcU53blZhSEVad09OTHRMS0tMTmRMM2N0QzRoOWNlQmxUZG0ySUkwczVyRW5CS3NCQy1LU3Q1RzVzelVFdHN2SzJ2dUxtZzc1clBSVW1rb1BB?oc=5\"",
+   "source": "sport.de",
+   "date": "2026-12-05T08:54:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Karim Adeyemi: Barça reagiert auf Transferwunsch von PSG",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTnZCOGhHdS1LVWlpYXNyV2JZdkJKRHFGV3BVX1E1TUJxWno3azBQRnVFeHFXdUVzZXJQNXNpdHI5ajkyNWFUNzFkS1prUEFfN2RwVVdYMk16dHFkMzN5a1hMSlM4WlBnaWgzSkVlTlNYbFptRXl5RTNnRjJMcjBlcmlHSG5tZldDQXRDX1lVWm9QUTc4ZmEwVktMOVc4WENBV2NhZ19EZjFDa3VPUEM3OHllQ2xVMXYxajh0N2NQZkwybmhjenNHSHo1cy00dVgyVl9CSE5Pdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTnZCOGhHdS1LVWlpYXNyV2JZdkJKRHFGV3BVX1E1TUJxWno3azBQRnVFeHFXdUVzZXJQNXNpdHI5ajkyNWFUNzFkS1prUEFfN2RwVVdYMk16dHFkMzN5a1hMSlM4WlBnaWgzSkVlTlNYbFptRXl5RTNnRjJMcjBlcmlHSG5tZldDQXRDX1lVWm9QUTc4ZmEwVktMOVc4WENBV2NhZ19EZjFDa3",
+   "source": "Sport Bild",
+   "date": "2026-12-05T07:29:27.000Z",
+   "fee": null,
+   "clubs": [
+    "Barça",
+    "PSG"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Schweinsteiger sähe diesen Wechsel nicht gerne - neuer Rekordtransfer beim BVB?",
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcXE5X0piekFVVTZYNGUxa3ZBT0F4OG9kUjRNVko4WEtFUXR5ZHlNd2FXWlQ2Q1RaVjUzaUpiQUY2a04wRTJCclZyVDYtRV92aE9vMnZWX1FYaFdRQkVPcng1MWNxR3pFQUZ1ZUFEd1VZU3pGM01JaENHQmVuV0NwNDI5MmFxTXVlT210UWxJVVowcHVDQ2U3MzBZN0xXR2FoNnpuUlJ4NWJ0N2dCZFRmZDlMdTJBOGxKcThwbnBuTWFqeHBvWEtkNnd0MzVMNnRpVlJlQ09CaklaYWFMSjRfWUtuZ3h2TVE2MlRGRS1HbTlRUWFLZ1UxRDFEa1pPa19UcXg0?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxQcXE5X0piekFVVTZYNGUxa3ZBT0F4OG9kUjRNVko4WEtFUXR5ZHlNd2FXWlQ2Q1RaVjUzaUpiQUY2a04wRTJCclZyVDYtRV92aE9vMnZWX1FYaFdRQkVPcng1MWNxR3pFQUZ1ZUFEd1VZU3pGM01JaENHQmVuV0NwNDI5MmFxTXVlT210UWxJVVowcHVDQ2U3MzBZN0xXR2FoNnpuUlJ4NWJ0N2",
@@ -57,17 +86,31 @@
    ]
   },
   {
-   "title": "Transfer-Ticker: Ulreich kündigt Gespräche mit dem FC Bayern an",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPckwza3R3WEFCVXlVQjFDT3E0RnVxaDVDdFdULWRFRUs3SnRhUDFGZHpabDFwS08wZ2trQ19Vclo2dmRVcGJSOUM3b1dfSVhhME9lbEJQUG1kcXhkM2pBNHpJcUVLeWVHZFppM21vdnpVZll6OWd2Z0tLOXI3dmFJd0U3OXhGenNDZ01oLWhwWk9MVjdHdVZwWGZlcEpjeWN3dkFOWg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPckwza3R3WEFCVXlVQjFDT3E0RnVxaDVDdFdULWRFRUs3SnRhUDFGZHpabDFwS08wZ2trQ19Vclo2dmRVcGJSOUM3b1dfSVhhME9lbEJQUG1kcXhkM2pBNHpJcUVLeWVHZFppM21vdnpVZll6OWd2Z0tLOXI3dmFJd0U3OXhGenNDZ01oLWhwWk9MVjdHdVZwWGZlcEpjeWN3dkFOWg?oc=5\" t",
-   "source": "sport.de",
-   "date": "2026-12-05T06:00:00.000Z",
+   "title": "\"Mit dem Präsidenten gesprochen\": Sturmkandidat darf im Winter nicht zum FC Bayern wechseln",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZUI3Wktsd0oySmdrWHBjZXdvMXpsMnFUN0l3VFZjajJSM2pQTFdaYVFlaGhWRkM1QktZc01LbTRqeU5kY1NhU1JJOGNFcjlWS0NnQ3NRTHBXck9kSFVqdWc4Um9OVnVDbWJVWTVfQ2J3ZmYtR2dpV0huQkxXN19DUEZxVklrQU9yNHdoN09MMmlzSlRqdGhRN2c3cTVrTWNBUlJsR0lsR3E1RjRDYXV4MHBXR0t1aDJBRExBTWFlOW5Hd0NHbjNjemkxZmJnblVoZ1V0dHNMS0I0TGktME8yMDFkcTctVWxvbVFTNnVldF9ldlMzd0RXTTYya055RzdQdWl0NmFhVjMxVUNXR2c?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxOZUI3Wktsd0oySmdrWHBjZXdvMXpsMnFUN0l3VFZjajJSM2pQTFdaYVFlaGhWRkM1QktZc01LbTRqeU5kY1NhU1JJOGNFcjlWS0NnQ3NRTHBXck9kSFVqdWc4Um9OVnVDbWJVWTVfQ2J3ZmYtR2dpV0huQkxXN19DUEZxVklrQU9yNHdoN09MMmlzSlRqdGhRN2c3cTVrTWNBUlJsR0lsR3E1Rj",
+   "source": "SPOX",
+   "date": "2026-12-05T06:39:59.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern tütet Vertragsverlängerung ein",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3FxZzFXVmJGWGtrY0V1cGtDbDdXbWZocGZmblZrRlJ4cHNqNVA1eU5JdlpoQVZpaDhvY3F5RlM5OWNBSERiTFhNbDg3U0VYMGFxU1RPbTRtM3FGVktscWhKZF9xN3o1VWRmQTQyYThfQVhNbWRHUGFMUnhkOUFqdmpJa1l3STQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3FxZzFXVmJGWGtrY0V1cGtDbDdXbWZocGZmblZrRlJ4cHNqNVA1eU5JdlpoQVZpaDhvY3F5RlM5OWNBSERiTFhNbDg3U0VYMGFxU1RPbTRtM3FGVktscWhKZF9xN3o1VWRmQTQyYThfQVhNbWRHUGFMUnhkOUFqdmpJa1l3STQ?oc=5\" target=\"_blank\">FC Bayern tütet Vertrags",
+   "source": "sport.de",
+   "date": "2026-12-05T06:24:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Vertrag"
    ]
   },
   {
@@ -141,20 +184,6 @@
    ],
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "Bayern-Star wird zum Transferziel",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS1BIQlU4THVySGxrYW1oUnRKS1hvaU1sdVdYellBX01NTFlWTmQ4Rk5meWFuUzJ2YWJkRDAxRHlvWG1NQTZ4TmlYbGtSQWxhbDRzZjktd3FlRlRRQkNodmVKbGNVV1FvODNyMlBkbmlUdzVxRVFrMXM2Y0RYN056cnlFTDl2eWFtRlQyRkhXSzNFdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPS1BIQlU4THVySGxrYW1oUnRKS1hvaU1sdVdYellBX01NTFlWTmQ4Rk5meWFuUzJ2YWJkRDAxRHlvWG1NQTZ4TmlYbGtSQWxhbDRzZjktd3FlRlRRQkNodmVKbGNVV1FvODNyMlBkbmlUdzVxRVFrMXM2Y0RYN056cnlFTDl2eWFtRlQyRkhXSzNFdw?oc=5\" target=\"_blank\">Bayern-St",
-   "source": "Fussball Transfers",
-   "date": "2026-12-04T17:52:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -355,36 +384,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Auch der FC Barcelona wollte ihn! Luis Diaz erklärt Gründe für Transfer zum FC Bayern München",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc0FUQW02a2lnc3RCT0YzZHUzaGNIRlV4Nnc5VjAzODlPQzVkRkdEUk1QVDBCUWFsWjJRejBNeFNxUTVyRjEwTGc4bUdDTTctdjZXX1ozZnJ3anE2TUN5U09aRXhOcVJjTHRtbUZTNmFfdl85M1VoQnN5STVTLUJKbFlvajBrQWNPN0pmQ05nUVZOQjFpREpKSXNGSms0bVg0UHVWRWtnUUxNeDBVVy1qY09yWkNKQVpfTml5S0JYRjVFYWJGeHJja0JqUnpYRXdBUmtCd2sxcTN5RExoNG8weTRsYTc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc0FUQW02a2lnc3RCT0YzZHUzaGNIRlV4Nnc5VjAzODlPQzVkRkdEUk1QVDBCUWFsWjJRejBNeFNxUTVyRjEwTGc4bUdDTTctdjZXX1ozZnJ3anE2TUN5U09aRXhOcVJjTHRtbUZTNmFfdl85M1VoQnN5STVTLUJKbFlvajBrQWNPN0pmQ05nUVZOQjFpREpKSXNGSms0bVg0UHVWRWtnUUxNeD",
-   "source": "Goal.com",
-   "date": "2026-12-04T09:33:15.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Barcelona"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Dayot Upamecano: Interesse von Real, Barça und Liverpool",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVY0UUo4NEl5T2pDcHBxbks2Rmg4YnlnRm92SjZ4NHpCTlJqUEFneEdmeTlsbGNaSEhFb0J2YUdkcEQ5S0U3V3N2dDVIb2trSG9GUzdITkc4TS1hbXB5ZlJBY1hxRUZ5RGhSb3paZHpwVE9NSmZUeHdSQm9vWXdnX3ZUa0pKNGJjaVVYcGVFeUhKZFNTV0dIOExfN2tqY01IMnhkbGxCYk1QRy0wZmpQeHRPdGE4ejQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVY0UUo4NEl5T2pDcHBxbks2Rmg4YnlnRm92SjZ4NHpCTlJqUEFneEdmeTlsbGNaSEhFb0J2YUdkcEQ5S0U3V3N2dDVIb2trSG9GUzdITkc4TS1hbXB5ZlJBY1hxRUZ5RGhSb3paZHpwVE9NSmZUeHdSQm9vWXdnX3ZUa0pKNGJjaVVYcGVFeUhKZFNTV0dIOExfN2tqY01IMnhkbGxCYk1QRy",
-   "source": "KarloBag.eu",
-   "date": "2026-12-04T08:40:12.000Z",
-   "fee": null,
-   "clubs": [
-    "Barça",
-    "Liverpool"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
