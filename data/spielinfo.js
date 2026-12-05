@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-05T11:08:06.193Z",
+ "updated": "2026-12-05T13:20:19.494Z",
  "fc": [
   {
    "start": "2025-12-06T14:30:00.000Z",
@@ -1927,5 +1927,34 @@ window.FUPPES_DATA["spielinfo"] = {
    ]
   }
  ],
- "referees": []
+ "referees": [
+  {
+   "title": "Die Schiedsrichter-Ansetzungen am 10. Spieltag",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCODc4YkpXaFFjclEwMkFZLTAtdk1XUndGX3YyV01rdm40TTVZVm8zNUR3TUdoSTQ3WXhOUkFHb2cyYmNCQXFya0FsRnZCNXR1MDJzVGM4RFZmcjJpUUJ3TXYwTDBDQTItYzdNUURTWmlELUh3TVltMjdPYw?oc=5",
+   "source": "Bundesliga | official website",
+   "date": "2026-11-19T08:00:00.000Z",
+   "matchday": 10
+  },
+  {
+   "title": "Die Schiedsrichter-Ansetzungen am 12. Spieltag",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG1KVnAzSFJwVTdJTHFCbEFsUWZrQmtkZXh3UUJNWm1nNW81dXF1NGFrNWN0bkdMLVkxSHJaaHZDeFRPcG11M2xveGNzS2F3T3Z2UXI5cnBhWjBvU3RNcXlReHNrYjJYWkZXek1FVDVJb2pxRG1hQ2FzVTVMQTFGTktGUXFOdS1CbVRFZ3NoSzVObnNpcVhXRGVCNA?oc=5",
+   "source": "Bundesliga | official website",
+   "date": "2026-12-03T08:00:00.000Z",
+   "matchday": 12
+  },
+  {
+   "title": "Die Schiedsrichter-Ansetzungen am 14. Spieltag",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGh2RkFDSUF6YnNNQkRIOWRLLVVtQzZuTDVoa1VELWNIbVV2V2tZdS1iTUVfcW1tckdwbU1hY18xM01mc3g3TzFRTWFDVkdrXzR1MzgwTm95cGJPWEgzUGRPOXdKeFdwMy1TZHhMV3k4NXd6MkZnZ2duQ2hCSmlWM09vaEpaNzdYTldfcUVlR0hCSmRFOTNuT0huZUtFX0It?oc=5",
+   "source": "Bundesliga | official website",
+   "date": "2018-12-20T16:25:45.000Z",
+   "matchday": 14
+  },
+  {
+   "title": "Voraussichtliche Aufstellungen und Ausfälle am 10. Spieltag",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVk4aDdyU3QwRlF0ZklFd3ZCRVhZRVQ4MmdvYlM5U3hDLXpqNmNjLURFM1E5aFdvaVBiNkpCT0NrWHdLbEhwTzg1N1BjME5VTnBuRjJkY2xidjZDZ3BaNXMxbnB1U1lMdkFsQ0RneHJVajBRUm04dHpwcXhybUlibF9vNDA1VER5ckw3aDZIRldnMlU4SDQ0Yy1kbGpwaUN6S0dWdWVZUU5JRG55R3lkbUtzQ2NzdFBkdHUxWUM2VllQdw?oc=5",
+   "source": "Bundesliga | official website",
+   "date": "2026-11-20T08:00:00.000Z",
+   "matchday": 10
+  }
+ ]
 };
