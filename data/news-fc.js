@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-05T01:42:59.302Z",
+ "updated": "2026-12-05T03:15:16.210Z",
  "items": [
   {
    "title": "Transferpläne: Diese Spieler könnten den 1. FC Köln im Winter verlassen",
