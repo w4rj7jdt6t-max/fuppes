@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-05T17:02:27.056Z",
+ "updated": "2026-12-05T19:09:30.913Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -58,20 +58,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Späte Antwort zum Remis: Heindl verlängert die Serie der Bayern-U-23",
-   "link": "https://www.kicker.de/schweinfurt-gegen-bayern-ii-2026-regionalliga-bayern-5234719/spielbericht#omrss",
-   "summary": "Die Bayern-U-23 stand in Schweinfurt kurz vor der ersten Niederlage seit Wochen. Doch tief in der Nachspielzeit schlugen die Gäste doch noch zu und retteten das 2:2. Für die Schnüdel bleibt ein unbefriedigender Jahresabschluss.",
-   "source": "kicker",
-   "date": "2026-12-05T15:58:06.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
    "title": "BVB: Jobe Bellingham trifft offenbar Transfer-Entscheidung",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXp3T010UVpnWkhDeUpHLVR1dnA2US1kWHFobExwaXg0aEVsNnQ4eThHcVJFQkY1SVE1cEZub1ZtY1A5Y2xkOUxsdGd6U0hnM2V3WjZuMHRya0UzM1l5Ul9LVHhMVElkb2lsWm1UeHpjdnJNZUNpMDRWZW85SEhiSk1EMS1uU0V0bU1BQ3VscEtnLXJzSk4zLUtmaw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXp3T010UVpnWkhDeUpHLVR1dnA2US1kWHFobExwaXg0aEVsNnQ4eThHcVJFQkY1SVE1cEZub1ZtY1A5Y2xkOUxsdGd6U0hnM2V3WjZuMHRya0UzM1l5Ul9LVHhMVElkb2lsWm1UeHpjdnJNZUNpMDRWZW85SEhiSk1EMS1uU0V0bU1BQ3VscEtnLXJzSk4zLUtmaw?oc=5\" target=\"_blan",
@@ -80,6 +66,20 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Lukaku zum FC Bayern? Kompany soll auf Transfer drängen",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU3k4dFU1Vl9mRzczeHJTV3k5OEI3MzNGZzBGdXRjUmlzLTdIOWh2b2dsSldkNW83VDhTbDJqcFl1NTh3WURmYURRYUtDd0FFY0xHLWNxZkpJVXJucnlxTWUxcXlIemNNWDNlR3dLcHFpLXAzbUk1eUlpTk9zNEkxal91cnRUWXZka2RaaDRaUmFhYm5wR0NSSWNFbUtvQWM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQU3k4dFU1Vl9mRzczeHJTV3k5OEI3MzNGZzBGdXRjUmlzLTdIOWh2b2dsSldkNW83VDhTbDJqcFl1NTh3WURmYURRYUtDd0FFY0xHLWNxZkpJVXJucnlxTWUxcXlIemNNWDNlR3dLcHFpLXAzbUk1eUlpTk9zNEkxal91cnRUWXZka2RaaDRaUmFhYm5wR0NSSWNFbUtvQWM?oc=5\" target=\"",
+   "source": "Fussball Europa",
+   "date": "2026-12-05T14:13:01.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
    ],
    "tags": [
     "Gerücht"
@@ -257,22 +257,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Was Kettemann zum \"perfekten Spiel\" fehlte",
-   "link": "https://www.kicker.de/was-kettemann-zum-perfekten-spiel-fehlte-1277934/artikel#omrss",
-   "summary": "Folgt man den xGoals hätte der SC Paderborn 07 mindestens zwei Tore beim FC Bayern verdient gehabt. Am Ende stand beim Aufsteiger allerdings die Null. Zwar überwog bei Trainer Ralf Kettemann der Stolz, dennoch hatte er an der knappen Niederlage zu knabbern.",
-   "source": "kicker",
-   "date": "2026-12-04T23:15:22.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Fix",
-    "Personal",
-    "Verein"
-   ]
-  },
-  {
    "title": "„Transfer-Rambazamba“ im Winter -Wer kommt, wer geht bei Eintracht Frankfurt?",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83OHNTcjIwdU5GbGxGbUxybm8td0xGRUVzQUFsNmZaSlB2UnBGcVBfTG9iMFQtNGxHUG02MUo3OXpCVk95OVBiQ0VWb1NaYnFUQWxMWXh6ZjgzcWFqWUNCZDlXR2I3RW5KemJ0OU1yeFk1aXh0Y1pOVWwtaw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE83OHNTcjIwdU5GbGxGbUxybm8td0xGRUVzQUFsNmZaSlB2UnBGcVBfTG9iMFQtNGxHUG02MUo3OXpCVk95OVBiQ0VWb1NaYnFUQWxMWXh6ZjgzcWFqWUNCZDlXR2I3RW5KemJ0OU1yeFk1aXh0Y1pOVWwtaw?oc=5\" target=\"_blank\">„Transfer-Rambazamba“ im Winter -Wer komm",
@@ -383,6 +367,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Überraschendes Transfer-Gerücht beim FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUU3SHd0SlV0WnJfdmZqN0tfaU1HS0xPcGcwUGpSRmRHMjFkR25lcGtUX3lxLTNWMUlnVFg4ZXBvZGk0SURvOHZ3cnZYeDdaNjN0czNtenB1T2RuQWpGNEtEbmxKcHFXbnRyMXI5U2p2TEE4RTVoRXJGQmgta21WZDJ2cXZWYkJZSEZwZEFKYw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUU3SHd0SlV0WnJfdmZqN0tfaU1HS0xPcGcwUGpSRmRHMjFkR25lcGtUX3lxLTNWMUlnVFg4ZXBvZGk0SURvOHZ3cnZYeDdaNjN0czNtenB1T2RuQWpGNEtEbmxKcHFXbnRyMXI5U2p2TEE4RTVoRXJGQmgta21WZDJ2cXZWYkJZSEZwZEFKYw?oc=5\" target=\"_blank\">Überraschende",
+   "source": "sport.de",
+   "date": "2026-12-04T13:04:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   }
  ]

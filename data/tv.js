@@ -1,14 +1,22 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-05T17:02:28.643Z",
+ "updated": "2026-12-05T19:09:32.148Z",
  "matches": [
   {
    "matchID": 83260,
    "kick": "2026-12-05T14:30:00Z",
    "team1": "FC Augsburg",
    "team2": "1. FC Köln",
-   "channels": [],
-   "evidence": [],
+   "channels": [
+    "DAZN"
+   ],
+   "evidence": [
+    {
+     "title": "FC Augsburg - 1. FC Köln Live Stream | Jetzt Anmelden | DAZN DE",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlYxaGZfRldrOVl2SGV1cUJsNGUwTFJ3VTRsR0ctbUJVQ20ydWJvcFU2NVN4Z2ZhRWZXOVpKcExsazlvRUwzUzhLLWp0d3B2V2JmRzVyQ0tNb3ZjSGthYVJGZXV5a0t0TUN5VVVDYU4wcERUbWNKV2UyNWhsekJkemc2REhlLVd1ZVJYbg?oc=5"
+    }
+   ],
    "kicker": null
   },
   {

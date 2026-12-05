@@ -1,7 +1,88 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-05T17:02:22.059Z",
+ "updated": "2026-12-05T19:09:29.263Z",
  "items": [
+  {
+   "title": "„Wagner raus“ Kölner Fans fordern Trainer-Entlassung, da wird Klub-Boss deutlich",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcTNQVlJuVmVSZHcwZTR6eDlKZ3lIUHNqc2Q4SnRCVGhlay1Pa3ZQbmc0TU5UYTFvcU5jUHl4UFVVd09mZHJDdkZ2dFpqbXhwUGRrcWltZ09FTk5XaF9SNjZnblN1OGRyWGlUdURQRHM2WDlPTU1hUVFTOHdJZ24xR1FzV2M1bF84UXVMUmlKbFlHNTBObG42MERhLWVtOVRndmtOM0htTFF1SVFJRGZhYm5Wck5KQVRQWS1RRnJ2UzVoS1p4Tk1VemdpVkRZSVE1SmpiRzVKQmJuRFJvSFlJbVlkaWJsTlRnVkhiRQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcTNQVlJuVmVSZHcwZTR6eDlKZ3lIUHNqc2Q4SnRCVGhlay1Pa3ZQbmc0TU5UYTFvcU5jUHl4UFVVd09mZHJDdkZ2dFpqbXhwUGRrcWltZ09FTk5XaF9SNjZnblN1OGRyWGlUdURQRHM2WDlPTU1hUVFTOHdJZ24xR1FzV2M1bF84UXVMUmlKbFlHNTBObG42MERhLWVtOVRndmtOM0htTFF1SV",
+   "source": "FOCUS online",
+   "date": "2026-12-05T19:04:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Kessler schießt zurück: Köln-Fans brüllen Trainer Wagner ihren Frust lautstark entgegen",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2pDYWNMS0czN1RFSzdBbTQwcEVzNGxLaUNvS2hhNC1saXhBdTVzaFBibFpKdEl6WmNiQTZoNl92VS1Td3VXY05nV2p1VVNybHlSR0VDM0k5bmg1UFM1QzNoYkNZRlEyZGVmeE50aHlDaGNMMnNZa0tleFhaWVoxRVB5Zm9SdXFjcXRUaFJpVkhXSVg4bXdvclJhcGQ2bndwUGRqZnpHYUxIQ09KM2lNOTJpdkhENEU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2pDYWNMS0czN1RFSzdBbTQwcEVzNGxLaUNvS2hhNC1saXhBdTVzaFBibFpKdEl6WmNiQTZoNl92VS1Td3VXY05nV2p1VVNybHlSR0VDM0k5bmg1UFM1QzNoYkNZRlEyZGVmeE50aHlDaGNMMnNZa0tleFhaWVoxRVB5Zm9SdXFjcXRUaFJpVkhXSVg4bXdvclJhcGQ2bndwUGRqZnpHYUxIQ0",
+   "source": "n-tv.de",
+   "date": "2026-12-05T18:58:07.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Köln-Boss spricht Machtwort zur Trainerdebatte",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaERRZ2xEU2JSZ3UwNlp0X2lFWlJtVnNJQmQya2s2T1NKQkZqQUdhY0dXWjRzZVZrQ2YtQ3RlOS1rZVlDOUY5RkI2QUdJYVEwaFV3Z1NtcnFqVV9BZllBeXdMT2tYcWpUZlRkeVhWQmxkUHdMV0ZrMmZLdVpERGkxemhlVG9RMi1aM3BGM25scVNjNDNWVDhhOQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOaERRZ2xEU2JSZ3UwNlp0X2lFWlJtVnNJQmQya2s2T1NKQkZqQUdhY0dXWjRzZVZrQ2YtQ3RlOS1rZVlDOUY5RkI2QUdJYVEwaFV3Z1NtcnFqVV9BZllBeXdMT2tYcWpUZlRkeVhWQmxkUHdMV0ZrMmZLdVpERGkxemhlVG9RMi1aM3BGM25scVNjNDNWVDhhOQ?oc=5\" target=\"_blank\">K",
+   "source": "sport.de",
+   "date": "2026-12-05T18:45:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "„Ob es an ihm liegt, kann man schwer sagen“: Schwäbe spricht über Wagner",
+   "link": "https://geissblog.koeln/2026/12/ob-es-an-ihm-liegt-kann-man-schwer-sagen-schwaebe-spricht-ueber-wagner/",
+   "summary": "Der 1. FC Köln verliert beim FC Augsburg mit 0:2 (0:0). Hinterher sprechen Spieler und Trainer über die Partie, FC-Kapitän Marvin Schwäbe zudem über die... Der Beitrag „Ob es an ihm liegt, kann man schwer sagen“: Schwäbe spricht über Wagner erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-05T18:13:17.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Pfiffe aus dem Kölner Block: Geschäftsführer stützt Trainer",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sREt1WDZXcUdKdTl4aGVDbWJR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sRE",
+   "source": "Vodafone live",
+   "date": "2026-12-05T18:06:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Fußball-Bundesliga: Pfiffe aus dem Kölner Block: Geschäftsführer stützt Trainer",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV25DLTNVR1RORG5NcXpsZ2Fad25GVGt3bzhham1haW1TZVlIOUhfYUxyZnFNOGgtNGhPX0Y1LWVESWR1ZnFrN2ZKQnRQbk5hTG1GOGR0Y2dwSkdQcUNBY1J5eDJLZDNuVzgyejNtdGEwVVFqSWFfeWdTRzF4LTd6dUZ0N2FWbEdqQXd2WVJWWVZWa0ZCWkNESENkY0Z5OFRmeDhDX2gzVl9sWVI4UFFpNjU2X01SRzhjblZlV00yQjQxSG5IVF9zUmlB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPV25DLTNVR1RORG5NcXpsZ2Fad25GVGt3bzhham1haW1TZVlIOUhfYUxyZnFNOGgtNGhPX0Y1LWVESWR1ZnFrN2ZKQnRQbk5hTG1GOGR0Y2dwSkdQcUNBY1J5eDJLZDNuVzgyejNtdGEwVVFqSWFfeWdTRzF4LTd6dUZ0N2FWbEdqQXd2WVJWWVZWa0ZCWkNESENkY0Z5OFRmeDhDX2gzVl9sWV",
+   "source": "Tagesspiegel",
+   "date": "2026-12-05T18:03:47.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Kessler stärkt Wagner den Rücken: \"Es kann nicht sein ...\"",
+   "link": "https://www.kicker.de/kessler-staerkt-wagner-den-ruecken-es-kann-nicht-sein-1278146/artikel#omrss",
+   "summary": "Nach dem Pokal-Aus in Kiel wollte der 1. FC Köln an diesem Samstag in Augsburg eine Reaktion zeigen, verlor aber 0:2. Das veranlasste einige Fans zum wiederholten Male zu \"Wagner-raus\"-Rufen. Forderungen, die Geschäftsführer Thomas Kessler in den Katakomben der WWK-Arena einordne",
+   "source": "kicker",
+   "date": "2026-12-05T17:55:08.000Z",
+   "tags": [
+    "Fix",
+    "Verein"
+   ]
+  },
+  {
+   "title": "„Es kann nicht sein!“ Kessler appelliert nach „Wagner raus“-Rufen an Fans",
+   "link": "https://geissblog.koeln/2026/12/es-kann-nicht-sein-kessler-appelliert-nach-wagner-raus-rufen-an-fans/",
+   "summary": "Der 1. FC Köln verliert in Augsburg, die Fans richten sich gegen René Wagner. Sportchef Thomas Kessler appelliert nach dem 0:2 in leidenschaftlichen Worten an... Der Beitrag „Es kann nicht sein!“ Kessler appelliert nach „Wagner raus“-Rufen an Fans erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-05T17:34:36.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Wieder am Ball: Erhält Transfer-Kandidat doch noch eine Chance?",
    "link": "https://geissblog.koeln/2026/12/wieder-am-ball-erhaelt-transfer-kandidat-doch-noch-eine-chance/",
@@ -103,16 +184,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Jahres-Aus für FC-Profi: Schwäbe zurück, aber nächste Muskelverletzung!",
-   "link": "https://geissblog.koeln/2026/12/jahres-aus-fuer-fc-profi-schwaebe-zurueck-aber-naechste-muskelverletzung/",
-   "summary": "Der 1. FC Köln kann in Augsburg wieder auf Marvin Schwäbe setzen. Der Torhüter, der im DFB-Pokal gegen Holstein Kiel aufgrund von Rückenproblemen fehlte, ist... Der Beitrag Jahres-Aus für FC-Profi: Schwäbe zurück, aber nächste Muskelverletzung! erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-04T13:11:59.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
    "title": "Heimspiel gegen Köln: Gouweleeuw und Massengo vor Comeback beim FC Augsburg",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNkxaSk8xRkIteS1nejBtaGdNZjVwSTYxdU1xWjlTUFhLcWRySVpZbHp1ZnZXRUhFdG5QZGdiSHA5S1had211bHFIYzBxTUtpeHVJMWdNYXVaNHJWY1B5dEEwMVE2RF9pVzRaXzgwa0wxUVZoQnZwZkVGWER4WnRTUFJuQm1pWjFpT1JGR3UwZWk5REdnMDE3YU9qQmlHcWdZLTYxd3VzTU1sM2JNY3BVWjZLZkhtUWRTeVBKQy1yb25fZ3AxcTBvdUd3ZGctam5hdWszWDhvSQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNkxaSk8xRkIteS1nejBtaGdNZjVwSTYxdU1xWjlTUFhLcWRySVpZbHp1ZnZXRUhFdG5QZGdiSHA5S1had211bHFIYzBxTUtpeHVJMWdNYXVaNHJWY1B5dEEwMVE2RF9pVzRaXzgwa0wxUVZoQnZwZkVGWER4WnRTUFJuQm1pWjFpT1JGR3UwZWk5REdnMDE3YU9qQmlHcWdZLTYxd3VzTU1sM2",
@@ -130,79 +201,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-04T06:00:00.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "1. FC Köln nach Pokal-Aus in Kiel: Kritik an Trainer Wagner wächst",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGJUNGpaOXV1aXV1LVZENXNsWFBuUzdobUZBNl9ybjlLSjAwM09QMjZBTmU4ZnR3SWc5R0NvWUt4V25RN2hoc2FETW9VR21IYVoyYWtscEV6Q3lRc0E5elpENTVtbTk5dHk0T0NlQkMtRlQ2S3RBZTNHeVF4VjFmeVVocE5sNXlINjlvdjVkem9EV1BhOTlDZWxwSUM4NkpmbGZHMnFjVm5tN2twNmc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGJUNGpaOXV1aXV1LVZENXNsWFBuUzdobUZBNl9ybjlLSjAwM09QMjZBTmU4ZnR3SWc5R0NvWUt4V25RN2hoc2FETW9VR21IYVoyYWtscEV6Q3lRc0E5elpENTVtbTk5dHk0T0NlQkMtRlQ2S3RBZTNHeVF4VjFmeVVocE5sNXlINjlvdjVkem9EV1BhOTlDZWxwSUM4NkpmbGZHMnFjVm5tN2",
-   "source": "Dosya Haber",
-   "date": "2026-12-03T17:03:27.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Nach Pokal-Blamage: FC-Sorgen vor Augsburg-Reise: Profi fehlt weiter",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09zRVFCM2NPY0hNcjhTMnlkTEhYUWtYc0pHYW0xaFVkM0YyVHRqT3FHM3J6XzE2ZkZvV3hkY2VPbDFGRzlHdGZ4RFo4Y1RpLXZycXozSDRYb2FfMFZhOWdUWTlYVUZicjNVWFdrc0xIYXJnRDdDSlpMcml4ekEtOWVuUl9MeXNrU2xqXzFqc0puYW14Y2pXVldxWDZqdk1jOGtqMTAxczBTdElmVUhMdFdBQUVkQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09zRVFCM2NPY0hNcjhTMnlkTEhYUWtYc0pHYW0xaFVkM0YyVHRqT3FHM3J6XzE2ZkZvV3hkY2VPbDFGRzlHdGZ4RFo4Y1RpLXZycXozSDRYb2FfMFZhOWdUWTlYVUZicjNVWFdrc0xIYXJnRDdDSlpMcml4ekEtOWVuUl9MeXNrU2xqXzFqc0puYW14Y2pXVldxWDZqdk1jOGtqMTAxczBTdE",
-   "source": "Express",
-   "date": "2026-12-03T10:53:16.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Nach Dallinga-Verletzung: Köln prüft Bundesliga-Leihen und hat auch Nmecha auf dem Zettel",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMFFsNEpqYzJzM2V1c3ZjSFBoZjVNSW10eHVBTG5waHZTeDRxMXRRREpUamtEeGdKSlJfUHQ4ZUx6TlRoc0xReEZhSi1rTXg1YkVWcUJlakN0SlVZbUFtd2FhUGQ3dDMtclgwbkZ1TTdPYVVzTE1XdlpXMnByak1naktpQk9LUWpvQWNYMGpxWHlmS29iYVkxUTBNQmlNZnBDdFdXU0JGREExXzhZeXpiY1c4OGNXb1VmbnBGcXRob0l2WXdy0gHKAUFVX3lxTE1rQmdWRUQxOHd4YkRLaUZPenZkMVZLVktjSDhleUppSTA1ZlNIT3V0MzkySkNpTXBJVVY0YV9KaEtWOENja016WmVmNjZwdWxsd0dWanlXREFTOExUaEZ6bUZvYVRRaE03R2J5M3BpZ2l5Rmx6bDQ1aEN3emZRN2lFSkQ2c3NNazA5ZnFfbzVrMnpiVFhaZHFweGlEd2pCU3pLalMtbW9rLXp4a0F1ZDljbHNCWlRIWVN2ZF96MkJZaHRTUEZZcGJZY0E?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNMFFsNEpqYzJzM2V1c3ZjSFBoZjVNSW10eHVBTG5waHZTeDRxMXRRREpUamtEeGdKSlJfUHQ4ZUx6TlRoc0xReEZhSi1rTXg1YkVWcUJlakN0SlVZbUFtd2FhUGQ3dDMtclgwbkZ1TTdPYVVzTE1XdlpXMnByak1naktpQk9LUWpvQWNYMGpxWHlmS29iYVkxUTBNQmlNZnBDdFdXU0JGREExXz",
-   "source": "Tribuna.com",
-   "date": "2026-12-03T10:12:00.000Z",
-   "tags": [
-    "Leihe",
-    "Personal"
-   ]
-  },
-  {
-   "title": "Lukas Nmecha vor Leihe zum 1. FC Köln? Klausel bei Leeds hilft",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTNJZGN6YzByNXdCY3Z5T2l0ekYyY3RoMTZmVFMwWEJKaGR6cDJSU3Zadm9BUi1Jekw2N2Y0ZE9Ga1RGd21oQWNIaU9KWExWd3hlX0dGT3pJa0ZDMTJZTzliYlp6aVFkejNYQnJVR1ZfZjVUdEpOZ3V0RjNFb3FJWjEwSWFTMjEyMXgya081d01QQjRvOUlTRzBTUnZBdUFvZFBtbHBwcGtYdnc5UHBB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTNJZGN6YzByNXdCY3Z5T2l0ekYyY3RoMTZmVFMwWEJKaGR6cDJSU3Zadm9BUi1Jekw2N2Y0ZE9Ga1RGd21oQWNIaU9KWExWd3hlX0dGT3pJa0ZDMTJZTzliYlp6aVFkejNYQnJVR1ZfZjVUdEpOZ3V0RjNFb3FJWjEwSWFTMjEyMXgya081d01QQjRvOUlTRzBTUnZBdUFvZFBtbHBwcGtYdn",
-   "source": "Tu Futbolero",
-   "date": "2026-12-02T15:43:26.000Z",
-   "tags": [
-    "Gerücht",
-    "Leihe",
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Vertrag läuft aus: Zieler kündigt FC-Gespräche an",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb3dOZ3RtMWpYNGhlUTkzdlpaVGhQVmdIa3BNSER3bW1ZdnVyd05NVnFGR1BvaklmSWxwcFJXdjk1eV9pZnM2V05RNUNXdUVIeW85QmJqNDVGZnNyQlp0ZlQ3M0d2MVFzWDJTbWljdG5NTTVwQkN3WkwtQWJLNDB3OUJ3V0h2THJFdl9Jbjg2cFQzYWFRb1ZHRjI1a2d4d21XbmJWNXNXRzNlSHFGWFR1NzBSajc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQb3dOZ3RtMWpYNGhlUTkzdlpaVGhQVmdIa3BNSER3bW1ZdnVyd05NVnFGR1BvaklmSWxwcFJXdjk1eV9pZnM2V05RNUNXdUVIeW85QmJqNDVGZnNyQlp0ZlQ3M0d2MVFzWDJTbWljdG5NTTVwQkN3WkwtQWJLNDB3OUJ3V0h2THJFdl9Jbjg2cFQzYWFRb1ZHRjI1a2d4d21XbmJWNXNXRzNlSH",
-   "source": "Express",
-   "date": "2026-12-02T13:39:40.000Z",
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Kommentar: Endlich hat der 1. FC Köln wieder eine Trainerdebatte - Sport - SZ.de",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSldUcnNTZTB1bFlwYlFlT19GYXhJRm96TFFVdGFzSEw5TUFsbDJSMmZqWFJ5RzJxUGhHaXZRTXFVdVEyaGtDcVF6M1FMTTB6TGtUanVGbVZlZTM1SS13QjJmQU9ZeDRkcGI2VE1CclkzNFNGUHY3VjBmRUtzenlTdHdVVkV4amtQbDJ5M2kzY0JYSjBIWlpQaUEzUFZsTmtMN0JpNA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQSldUcnNTZTB1bFlwYlFlT19GYXhJRm96TFFVdGFzSEw5TUFsbDJSMmZqWFJ5RzJxUGhHaXZRTXFVdVEyaGtDcVF6M1FMTTB6TGtUanVGbVZlZTM1SS13QjJmQU9ZeDRkcGI2VE1CclkzNFNGUHY3VjBmRUtzenlTdHdVVkV4amtQbDJ5M2kzY0JYSjBIWlpQaUEzUFZsTmtMN0JpNA?oc=5\" t",
-   "source": "SZ.de",
-   "date": "2026-12-02T13:35:09.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Ewige DFB-Pokal-Tabelle: Überholt der BVB heute die Eintracht?",
-   "link": "https://www.kicker.de/ewige-dfb-pokal-tabelle-ueberholt-der-bvb-heute-die-eintracht-1277153/artikel#omrss",
-   "summary": "In den Top 10 der ewigen DFB-Pokal-Tabelle könnte es heute Abend in Frankfurt einen Wechsel geben. Auch der 1. FC Kaiserslautern kann seine starke Platzierung als bester Zweitligist untermauern.",
-   "source": "kicker",
-   "date": "2026-12-02T13:21:11.000Z",
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
