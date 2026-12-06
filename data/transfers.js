@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-05T22:57:31.004Z",
+ "updated": "2026-12-06T01:27:56.224Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -139,20 +139,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Unions Top-Talent Güther vor Wechsel zum FC Bayern? Eberl klärt auf",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkpkdkN2RV9FRUhvY1pWdk1DU25VNTIyQzJ1U0dhVWFwczNPdVc5UWxHYS0ydGRmM1A4aFpNZjdTYl9mTVdBODRtUlZZSjJpZVA4N1BNcWR0YndrUkczTk9ZNDRjS0U2Y29UV3o2clZPeEg3UWtyYTJGbHhKVF9HZHNMNlQ2NnRsUjR3dUM0aFpSYmNVNDVBR2h5V2dMcnVPQ05xWlJvNWtua2tNZ3ZPY3E4ZXB6aklBNmJFVnhNN1Q?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkpkdkN2RV9FRUhvY1pWdk1DU25VNTIyQzJ1U0dhVWFwczNPdVc5UWxHYS0ydGRmM1A4aFpNZjdTYl9mTVdBODRtUlZZSjJpZVA4N1BNcWR0YndrUkczTk9ZNDRjS0U2Y29UV3o2clZPeEg3UWtyYTJGbHhKVF9HZHNMNlQ2NnRsUjR3dUM0aFpSYmNVNDVBR2h5V2dMcnVPQ05xWlJvNWtua2",
-   "source": "SPORT1",
-   "date": "2026-12-05T10:35:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -377,6 +363,21 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Ex-Bayern-Transferziel sagt öffentlich „Ja“ zu Real Madrid",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5\" target=\"_blank\">Ex-Bayer",
+   "source": "fussballdaten.de",
+   "date": "2026-12-04T11:13:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Real Madrid"
    ],
    "tags": [
     "Transfer"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:57:31.615Z",
+ "updated": "2026-12-06T01:27:56.915Z",
  "fc": [
   {
    "start": "2025-12-06T14:30:00.000Z",
@@ -1667,12 +1667,48 @@
   },
   {
    "start": "2026-12-05T14:30:00.000Z",
-   "title": "FC Augsburg 2:0 1. FC Köln",
-   "result": null,
+   "title": "FC Augsburg 2:0 (0:0) KOE",
+   "result": "FC Augsburg 2:0 (0:0) 1. FC Köln",
    "stadium": "WWK ARENA",
    "city": "Augsburg",
-   "lineups": [],
-   "goals": []
+   "lineups": [
+    {
+     "team": "FC Augsburg",
+     "players": [
+      "Wolf",
+      "Fellhauer",
+      "Dahmen",
+      "Keitel",
+      "Claude-Maurice (88. Kömür)",
+      "Rieder",
+      "Kade (71. Ogundu)",
+      "Rodrigo Ribeiro (71. Gregoritsch)",
+      "Brackelmann (78. Schnitzer)",
+      "Behrens (71. Seol)",
+      "Bah"
+     ]
+    },
+    {
+     "team": "1. FC Köln",
+     "players": [
+      "Schwäbe",
+      "Sosa",
+      "Thielmann (76. Krauß)",
+      "Bülter (67. Ache)",
+      "Lochoshvili",
+      "Jóhannesson",
+      "Moore (67. Maina)",
+      "Sebulonsen (84. Waldschmidt)",
+      "Simpson-Pusey",
+      "El Mala",
+      "Okon-Engstler (84. El Mala)"
+     ]
+    }
+   ],
+   "goals": [
+    "1:0 Sosa (75.)",
+    "2:0 Kömür (90.)"
+   ]
   },
   {
    "start": "2026-12-12T14:30:00.000Z",
