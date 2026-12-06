@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-06T09:05:31.591Z",
+ "updated": "2026-12-06T11:03:43.840Z",
  "items": [
+  {
+   "title": "Erst „Wagner raus“, dann Vengaboys: So reagiert der FC-Trainer auf die Fan-Wut",
+   "link": "https://geissblog.koeln/2026/12/bei-uns-bleiben-wagners-reaktion-auf-die-erneuten-raus-rufe/",
+   "summary": "Der 1. FC Köln ist zurück im Frust-Modus. Nach einer Woche mit zwei langen Auswärtsreisen ohne Erfolgserlebnis fordern die Fans zum zweiten Mal in dieser... Der Beitrag Erst „Wagner raus“, dann Vengaboys: So reagiert der FC-Trainer auf die Fan-Wut erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-06T10:30:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Wo Kessler recht hat – und wo er es eigentlich besser wissen müsste",
    "link": "https://geissblog.koeln/2026/12/wo-kessler-recht-hat-und-wo-er-es-eigentlich-besser-wissen-muesste/",
@@ -75,8 +85,8 @@ window.FUPPES_DATA["news-fc"] = {
   },
   {
    "title": "Schmied fällt aus: Rav van den Berg erhält beim 1. FC Köln eine neue Chance",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT1hqakV2NEtqYVZDd0V1OXl6QWk1Sk9hWWpSMUpfSXhPVDVqUWl0cGhPamtFZU85VnBjNjM3OEgzVHRiazQ5Y3RWZkcyMjFMb3UxaTJqUUhNa1NLUXp1TlQ4QkpMeFcyTEViOWdyT0lyX1hIN2tOSWdnVDRVajdLa1ZZcWNILUdHX19tR040Sk9pa244bzc2WXBjWFRlRXVReGpzRVRYNVg4MEhwYW9aa29KRdIBuAFBVV95cUxOMGRvcmt3NWQ2ME5wX0ZEQ3pSN0tPY1RIN1RoWmdaQUV4anBTQnNqMkoxQmk1NnFQUV9SVHZPZnZGeTJBSWs4eEp2bnJhX25qUDg3YTMwMGw3X0x5LWJpdzkzd1UyNW4yZ2RjbG5KNTlkY2dPTVdCMEdxVS1pQm1ER3Z1aDcyYU01RV85c1U2TGRRenBQcUtPbW05Z00wZVVfa09jcTQ4Rm1mLW41QkFDY1RRclR1YnpS?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPT1hqakV2NEtqYVZDd0V1OXl6QWk1Sk9hWWpSMUpfSXhPVDVqUWl0cGhPamtFZU85VnBjNjM3OEgzVHRiazQ5Y3RWZkcyMjFMb3UxaTJqUUhNa1NLUXp1TlQ4QkpMeFcyTEViOWdyT0lyX1hIN2tOSWdnVDRVajdLa1ZZcWNILUdHX19tR040Sk9pa244bzc2WXBjWFRlRXVReGpzRVRYNVg4ME",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMGRvcmt3NWQ2ME5wX0ZEQ3pSN0tPY1RIN1RoWmdaQUV4anBTQnNqMkoxQmk1NnFQUV9SVHZPZnZGeTJBSWs4eEp2bnJhX25qUDg3YTMwMGw3X0x5LWJpdzkzd1UyNW4yZ2RjbG5KNTlkY2dPTVdCMEdxVS1pQm1ER3Z1aDcyYU01RV85c1U2TGRRenBQcUtPbW05Z00wZVVfa09jcTQ4Rm1mLW41QkFDY1RRclR1YnpS0gG4AUFVX3lxTE4wZG9ya3c1ZDYwTnBfRkRDelI3S09jVEg3VGhaZ1pBRXhqcFNCc2oySjFCaTU2cVBRX1JUdk9mdkZ5MkFJazh4SnZucmFfbmpQODdhMzAwbDdfTHktYml3OTN3VTI1bjJnZGNsbko1OWRjZ09NV0IwR3FVLWlCbURHdnVoNzJhTTVFXzlzVTZMZFF6cFBxS09tbTlnTTBlVV9rT2NxNDhGbWYtbjVCQUNjVFFyVHVielI?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMGRvcmt3NWQ2ME5wX0ZEQ3pSN0tPY1RIN1RoWmdaQUV4anBTQnNqMkoxQmk1NnFQUV9SVHZPZnZGeTJBSWs4eEp2bnJhX25qUDg3YTMwMGw3X0x5LWJpdzkzd1UyNW4yZ2RjbG5KNTlkY2dPTVdCMEdxVS1pQm1ER3Z1aDcyYU01RV85c1U2TGRRenBQcUtPbW05Z00wZVVfa09jcTQ4Rm1mLW",
    "source": "Tribuna.com",
    "date": "2026-12-05T13:59:51.000Z",
    "tags": [
@@ -121,16 +131,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-05T05:57:00.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "Transferpläne: Diese Spieler könnten den 1. FC Köln im Winter verlassen",
-   "link": "https://geissblog.koeln/2026/12/transferplaene-diese-spieler-koennten-den-1-fc-koeln-im-winter-verlassen/",
-   "summary": "Der 1. FC Köln muss finanziell aufpassen. Daher könnten im Winter-Transferfenster mehrere Spieler die Geißböcke verlassen. Der FC muss Spielräume schaffen für Neuzugänge. Welchen Weg... Der Beitrag Transferpläne: Diese Spieler könnten den 1. FC Köln im Winter verlassen erschien z",
-   "source": "GEISSBLOG",
-   "date": "2026-12-04T23:01:00.000Z",
-   "tags": [
-    "Transfer"
    ]
   },
   {

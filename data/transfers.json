@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:05:33.095Z",
+ "updated": "2026-12-06T11:03:45.487Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,25 +43,55 @@
  },
  "items": [
   {
-   "title": "Der Sport-Tag: Wilde Gerüchte um möglichen Super-Transfer des FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWZHS1VjWWJrNGtoX0hVZkJ3OGtDeVQwVkdHNE92WUIwZUZMVktHNTQ4a08tMXpZenNMcU12TjhLU2d5Mmx1dUxUV21TREpaVjlzcUpFdFlCWWFIWVVHX1BIRXV4c25BZVFQb1h2N29UMXh0ZU9EVEFVTXFZNkNWUE1jLVhlUjF6aC1Ha1V4Q0JnMVZCZHNXWXhiQ08zR01obmk1MnZpUHViWm9Lb09DbGotSlk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWZHS1VjWWJrNGtoX0hVZkJ3OGtDeVQwVkdHNE92WUIwZUZMVktHNTQ4a08tMXpZenNMcU12TjhLU2d5Mmx1dUxUV21TREpaVjlzcUpFdFlCWWFIWVVHX1BIRXV4c25BZVFQb1h2N29UMXh0ZU9EVEFVTXFZNkNWUE1jLVhlUjF6aC1Ha1V4Q0JnMVZCZHNXWXhiQ08zR01obmk1MnZpUHViWm",
-   "source": "n-tv.de",
-   "date": "2026-12-06T08:49:12.000Z",
+   "title": "Fußball-Transfergerüchte heute: BVB-Abschied von Bellingham? FC Bayern im Rennen um Chelsea-Juwel",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbEM4TFJ5NnBaUWFJMWUxS0VhQWJ6UmxEU2s4RjNzdnQtMlZBS01pa3VzVU1EMjcyQk9Xc0FYM0xnZTljdEtmNHY3VUp2Z2xVeWZ1Q0dfMHNZTUFwaFNaMmR4SXNZNkdEZEVTTmhjaUo?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbEM4TFJ5NnBaUWFJMWUxS0VhQWJ6UmxEU2s4RjNzdnQtMlZBS01pa3VzVU1EMjcyQk9Xc0FYM0xnZTljdEtmNHY3VUp2Z2xVeWZ1Q0dfMHNZTUFwaFNaMmR4SXNZNkdEZEVTTmhjaUo?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: BVB-Abschied von Belling",
+   "source": "90min.de",
+   "date": "2026-12-06T10:40:40.000Z",
    "fee": null,
    "clubs": [
-    "Bayern"
+    "Bayern",
+    "BVB",
+    "Chelsea"
    ],
    "tags": [
     "Gerücht"
    ]
   },
   {
-   "title": "09:49 Wilde Gerüchte um möglichen Super-Transfer des FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ202dUp2V3UyLTJoM3pZQzdXX2ppSmJCREhZa3NsaEI1UzgwSzJRMXpyaEdocTZBdTFNbXUyZWJ5ai1palBYT1F6U2FtZFBwUWxyOWN6MnFBSnhtRVB1YXFxT1djY0NKMnY5VGRfb25aYy1SdkpDSmlUMVBRdkRBS2NUQXFMRFp5UzlQc1dXWF9sNGVHWDliNXdUc29TNHliUFE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ202dUp2V3UyLTJoM3pZQzdXX2ppSmJCREhZa3NsaEI1UzgwSzJRMXpyaEdocTZBdTFNbXUyZWJ5ai1palBYT1F6U2FtZFBwUWxyOWN6MnFBSnhtRVB1YXFxT1djY0NKMnY5VGRfb25aYy1SdkpDSmlUMVBRdkRBS2NUQXFMRFp5UzlQc1dXWF9sNGVHWDliNXdUc29TNHliUFE?oc=5\" targ",
+   "title": "Transfer-Ticker: Adeyemi-Knall beim FC Barcelona? Insider reagiert",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUWVWck5YbWY4X0ZfN3IxS2VZODNBQkFnLWtvX2pDMTFpYXRWdUtnMUtsM2ZubWY0bi10bFhJM2V4eFpYWi03OXZDUkhnNC1OYi1DWXFQcklMcFpCYS11Y3QtZE1UTlMtM0lsdmc1WTlJbmlqSU83UzhBZldVUGlyUWFkMEpUbUZQLTNncERFc2Q1WjlJYjVXLUEtRVJQUWN3RXlpbQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUWVWck5YbWY4X0ZfN3IxS2VZODNBQkFnLWtvX2pDMTFpYXRWdUtnMUtsM2ZubWY0bi10bFhJM2V4eFpYWi03OXZDUkhnNC1OYi1DWXFQcklMcFpCYS11Y3QtZE1UTlMtM0lsdmc1WTlJbmlqSU83UzhBZldVUGlyUWFkMEpUbUZQLTNncERFc2Q1WjlJYjVXLUEtRVJQUWN3RXlpbQ?oc=5\" t",
+   "source": "sport.de",
+   "date": "2026-12-06T09:11:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Sturm-Transfer: „Jetzt ist der FC Bayern an der Reihe“",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRjF0NzNlVUhhQ0dhWlUwMkZkZjlnRlZDQjJnWW5jVkZoSWo1aFl3LXR4d1p4THZwckVDSXVfN045T01CNXdMRmc1RWtBWmdremNPdHJ3Q1M4RVpnZWY0QVdJTWpCVVdnQndUWFhHaUFROVllaG1yVVN6bTNwQms3WkVmRVFGbkowRTFPSWQzWGlEaWxXb3JEdTBrUE54aEp0cC1EQUdnZWtGdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRjF0NzNlVUhhQ0dhWlUwMkZkZjlnRlZDQjJnWW5jVkZoSWo1aFl3LXR4d1p4THZwckVDSXVfN045T01CNXdMRmc1RWtBWmdremNPdHJ3Q1M4RVpnZWY0QVdJTWpCVVdnQndUWFhHaUFROVllaG1yVVN6bTNwQms3WkVmRVFGbkowRTFPSWQzWGlEaWxXb3JEdTBrUE54aEp0cC1EQUdnZWtGdw",
+   "source": "Fussball Transfers",
+   "date": "2026-12-06T09:03:33.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Der Sport-Tag: Wilde Gerüchte um möglichen Super-Transfer des FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWZHS1VjWWJrNGtoX0hVZkJ3OGtDeVQwVkdHNE92WUIwZUZMVktHNTQ4a08tMXpZenNMcU12TjhLU2d5Mmx1dUxUV21TREpaVjlzcUpFdFlCWWFIWVVHX1BIRXV4c25BZVFQb1h2N29UMXh0ZU9EVEFVTXFZNkNWUE1jLVhlUjF6aC1Ha1V4Q0JnMVZCZHNXWXhiQ08zR01obmk1MnZpUHViWm9Lb09DbGotSlk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWZHS1VjWWJrNGtoX0hVZkJ3OGtDeVQwVkdHNE92WUIwZUZMVktHNTQ4a08tMXpZenNMcU12TjhLU2d5Mmx1dUxUV21TREpaVjlzcUpFdFlCWWFIWVVHX1BIRXV4c25BZVFQb1h2N29UMXh0ZU9EVEFVTXFZNkNWUE1jLVhlUjF6aC1Ha1V4Q0JnMVZCZHNXWXhiQ08zR01obmk1MnZpUHViWm",
    "source": "n-tv.de",
-   "date": "2026-12-06T08:49:00.000Z",
+   "date": "2026-12-06T08:49:12.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -99,14 +129,15 @@
    ]
   },
   {
-   "title": "Transfer-Ticker: Adeyemi-Knall beim FC Barcelona? Insider reagiert",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUWVWck5YbWY4X0ZfN3IxS2VZODNBQkFnLWtvX2pDMTFpYXRWdUtnMUtsM2ZubWY0bi10bFhJM2V4eFpYWi03OXZDUkhnNC1OYi1DWXFQcklMcFpCYS11Y3QtZE1UTlMtM0lsdmc1WTlJbmlqSU83UzhBZldVUGlyUWFkMEpUbUZQLTNncERFc2Q1WjlJYjVXLUEtRVJQUWN3RXlpbQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUWVWck5YbWY4X0ZfN3IxS2VZODNBQkFnLWtvX2pDMTFpYXRWdUtnMUtsM2ZubWY0bi10bFhJM2V4eFpYWi03OXZDUkhnNC1OYi1DWXFQcklMcFpCYS11Y3QtZE1UTlMtM0lsdmc1WTlJbmlqSU83UzhBZldVUGlyUWFkMEpUbUZQLTNncERFc2Q1WjlJYjVXLUEtRVJQUWN3RXlpbQ?oc=5\" t",
-   "source": "sport.de",
-   "date": "2026-12-06T06:28:00.000Z",
+   "title": "BVB, News und Gerüchte - \"Er ist mit dem Kopf hier\": Muss sich Borussia Dortmund einen Megatransfer abschminken?",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR0E1QlRNT3UxTVR5WDVzeDlISldid2JDdkZ2LTlNN0s1MFF1THdwTHp0ZzRaRDdLZnJBRmd3Q1hwQk1NM1o5b0FBN1J1SmplOVBReTNCNlN2ZS1OWkxrbHdibVljN183TmlkMlVSNENfSEh5c3V3d0RLcGozZGhWNmFVNjJFTGIyQmZra0s2TXh0RGVvWnI0WFNzaWhwQVM0Q1Q5bC1CVGxZRDk4dmJUbjNHQl9HNjdJa09NNGlHSDVTeldzMEhnMC1oUzB6MmwtV0E1Q2JZMHItOFM5UVlIZDFpUzRrcWs3QUdrZkZpUl81OEU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR0E1QlRNT3UxTVR5WDVzeDlISldid2JDdkZ2LTlNN0s1MFF1THdwTHp0ZzRaRDdLZnJBRmd3Q1hwQk1NM1o5b0FBN1J1SmplOVBReTNCNlN2ZS1OWkxrbHdibVljN183TmlkMlVSNENfSEh5c3V3d0RLcGozZGhWNmFVNjJFTGIyQmZra0s2TXh0RGVvWnI0WFNzaWhwQVM0Q1Q5bC1CVGxZRD",
+   "source": "SPOX",
+   "date": "2026-12-06T06:05:28.000Z",
    "fee": null,
    "clubs": [
-    "Barcelona"
+    "Dortmund",
+    "BVB"
    ],
    "tags": [
     "Gerücht"
@@ -124,20 +155,6 @@
    ],
    "tags": [
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Transfer? Sonderlob für Codjo-Evora | FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGxNaEF2dm13ZFMxWlprWGNQRUx0LXB1OFhmLS1nMlEtVVVuN1QzSy0xY0hLSEVNTmQyNGVzNm9BZ0YyR1JGcGxPanRXaGhsNkxmV0dtNkkydjVWanFOZ0pJY3dzMFhPR2UtM1dFTmRMQlBjX1dQZzR1dFAwMU1KaUFFUGN2M0FEenZrQ0xZb0FGTlpkUVYzbnQ3akJBNUk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGxNaEF2dm13ZFMxWlprWGNQRUx0LXB1OFhmLS1nMlEtVVVuN1QzSy0xY0hLSEVNTmQyNGVzNm9BZ0YyR1JGcGxPanRXaGhsNkxmV0dtNkkydjVWanFOZ0pJY3dzMFhPR2UtM1dFTmRMQlBjX1dQZzR1dFAwMU1KaUFFUGN2M0FEenZrQ0xZb0FGTlpkUVYzbnQ3akJBNUk?oc=5\" target=\"",
-   "source": "Fussball Transfers",
-   "date": "2026-12-05T16:51:05.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -365,20 +382,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Offiziell: FC Bayern verlängert mit Torhüter",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDlsZEJrbmMyZDJ5RzFUYnlyUFkxUGlzcm5KNWczOEctZ1VBY0pSME10LXQ4UHNfZVFNN3F3T3hMRThQeDIxRDdRRkVEelZPM2VhX2tLb0JETTBaaEZudVRIbTZSZ2s4Q0phM2F0Z25zNF9vZW5xT1oya0EyYW5jMUxkZGRpdkk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDlsZEJrbmMyZDJ5RzFUYnlyUFkxUGlzcm5KNWczOEctZ1VBY0pSME10LXQ4UHNfZVFNN3F3T3hMRThQeDIxRDdRRkVEelZPM2VhX2tLb0JETTBaaEZudVRIbTZSZ2s4Q0phM2F0Z25zNF9vZW5xT1oya0EyYW5jMUxkZGRpdkk?oc=5\" target=\"_blank\">Offiziell: FC Bayern ver",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T14:48:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   }
  ]
