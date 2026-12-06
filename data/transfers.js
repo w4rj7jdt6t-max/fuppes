@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-06T13:15:05.570Z",
+ "updated": "2026-12-06T15:00:06.093Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,49 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "LIVE! Verlängert Chemie die Talfahrt des BFC Dynamo? - Jena kämpft gegen die Krise",
+   "link": "https://www.kicker.de/live-verlaengert-chemie-die-talfahrt-des-bfc-dynamo-jena-kaempft-gegen-die-krise-1238720/artikel#omrss",
+   "summary": "Der BFC Dynamo ist zuletzt im Aufstiegsrennen der Regionalliga Nordost zurückgefallen. Am Sonntag geht es zu Chemie Leipzig. Parallel messen sich die formschwachen Jenaer und Babelsberger, während Chemnitz seinen Dreier schon eingetütet hat.",
+   "source": "kicker",
+   "date": "2026-12-06T13:59:13.000Z",
+   "fee": null,
+   "clubs": [
+    "Leipzig"
+   ],
+   "tags": [
+    "Gerücht",
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Katalanisches Transfer-Fiasko im Januar? Barça-Boss findet deutliche Worte",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbVJPOXFWX3BST1gyZnlpUjBkREo2R2szbTI0RmhlM1gtdWJwYlphUlZVNHRGa3U4WldDbGkyellRQW1uM2FYLVR5ZjBQVEViZEJ4ajJKNHhzM3Q2NUZqOTBVVC1PbnlCWFBwRUIxQzhHYUN5aHhCc01yU2RpNkVLZEp0eGJuWnFQazBWZnFldm91NU1oTkdFaXZB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbVJPOXFWX3BST1gyZnlpUjBkREo2R2szbTI0RmhlM1gtdWJwYlphUlZVNHRGa3U4WldDbGkyellRQW1uM2FYLVR5ZjBQVEViZEJ4ajJKNHhzM3Q2NUZqOTBVVC1PbnlCWFBwRUIxQzhHYUN5aHhCc01yU2RpNkVLZEp0eGJuWnFQazBWZnFldm91NU1oTkdFaXZB?oc=5\" target=\"_blank\"",
+   "source": "90min.de",
+   "date": "2026-12-06T13:53:44.000Z",
+   "fee": null,
+   "clubs": [
+    "Barça"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Real Madrid will Sohn von Cristiano Ronaldo verpflichten",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHpSLUJoM2VuVDVPODJ0UTBPZEFKd096Q2x1MnQ4VG5paGhhVXBoeWdqSDlOU3BkT05LU3NkV1JIMlRPMmFibDFTUjQ0M0tkUW5VZEUxeGMzT0NTbWx5Nk5MQ3ZoLUdNUG5UbTViaXdSc2tDMEJpU1E4bVZEd0VwSzhUMW5ic1phWUVtaG45UFU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHpSLUJoM2VuVDVPODJ0UTBPZEFKd096Q2x1MnQ4VG5paGhhVXBoeWdqSDlOU3BkT05LU3NkV1JIMlRPMmFibDFTUjQ0M0tkUW5VZEUxeGMzT0NTbWx5Nk5MQ3ZoLUdNUG5UbTViaXdSc2tDMEJpU1E4bVZEd0VwSzhUMW5ic1phWUVtaG45UFU?oc=5\" target=\"_blank\">Real Madrid ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-06T11:54:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Real Madrid"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
   {
    "title": "Borussia Mönchengladbach: Blessin wütet, Mohya auf Wirtz’ Spuren, Transfer-Update",
    "link": "https://www.transfermarkt.de/gladbachs-blessin-wutet-gegen-var-mohya-auf-wirtz-spuren-schroders-transfer-puzzle/view/news/491829",
@@ -131,6 +174,34 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Bestätigter Transfer: Liverpool FC unterschreibt Trey Nyoni.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qLWNEeUlFaGJmckJLN3ppbkVta2RMTks0b1c1V0xOeTJLQVdWRnM4anBUNG9ncmpKb2ZxMW1mOTdLaXBYSC12bUtBMWRrTHRVajZIaDB3X2s?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qLWNEeUlFaGJmckJLN3ppbkVta2RMTks0b1c1V0xOeTJLQVdWRnM4anBUNG9ncmpKb2ZxMW1mOTdLaXBYSC12bUtBMWRrTHRVajZIaDB3X2s?oc=5\" target=\"_blank\">Bestätigter Transfer: Liverpool FC unterschreibt Trey Nyoni.</a>&nbsp;&nbsp;<font color=",
+   "source": "OneFootball",
+   "date": "2026-12-05T22:07:31.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "60-Millionen-Gerücht um Ruben van Bommel: Was hinter dem Bayern-Interesse an PSV-Star steckt",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWXUzbzVNdnMwNTc2MlBKVEpPTXB5TWxqX0pPTTNPdm9YZFNyZlpMWGFWLVZZdDIyMzZHZEYyLUNyM1ROaXM5N01rSVk3ZkRMQ21zUW1RTlp5T3Zub21zdWhPaXN1cGRKWExmQmM5TVRCT25tc19qR0tJM2VPU2Y4MW9rZjlRRWo0MU1pd1phMFJ4akY0dW9obm8xcmRLZUVTYVUtSC11RElxNzRoS3JnWUc0bFR3d1FQS05aY1FVY2hyMTNGVUJqeFROR1R5Ym8?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQWXUzbzVNdnMwNTc2MlBKVEpPTXB5TWxqX0pPTTNPdm9YZFNyZlpMWGFWLVZZdDIyMzZHZEYyLUNyM1ROaXM5N01rSVk3ZkRMQ21zUW1RTlp5T3Zub21zdWhPaXN1cGRKWExmQmM5TVRCT25tc19qR0tJM2VPU2Y4MW9rZjlRRWo0MU1pd1phMFJ4akY0dW9obm8xcmRLZUVTYVUtSC11RElxNz",
+   "source": "Absolut Fussball",
+   "date": "2026-12-05T17:52:31.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "BVB-Star Bellingham trifft Transfer-Entscheidung",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdktVOTJXRUduZUtQbDdCdm5La3hrUmtFaXdmc0ozc1hjM19VdG9pUHQtVkUzaWN0UUttTU05QXB0WGYyU2ttVlJjWXZNeDV2ald3OEVOLXM1VC1RQ21mVGtzU3ZDZDNiZ1B1cFRLR25wTHF6aC1yR3JNTlZ4ejJUWHc0VnpvdldTVUhWRC01VQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNdktVOTJXRUduZUtQbDdCdm5La3hrUmtFaXdmc0ozc1hjM19VdG9pUHQtVkUzaWN0UUttTU05QXB0WGYyU2ttVlJjWXZNeDV2ald3OEVOLXM1VC1RQ21mVGtzU3ZDZDNiZ1B1cFRLR25wTHF6aC1yR3JNTlZ4ejJUWHc0VnpvdldTVUhWRC01VQ?oc=5\" target=\"_blank\">BVB-Star Bell",
@@ -159,20 +230,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "BVB-Star trifft Wechsel-Entscheidung",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iT2dWWkVndUNTWVU4ZnlnQy1ySmMzaDFtVFY4NjBVWWtYNElfb1dVSE5fVGxYSWJfLVo2N2ljZVFSdVJIOHVKODRvT0lmWlFjQTAxdzNsZU1qRlBSUFQxc0V4RFBLUGI5WWdCUi1reGw4X0YzMllQTDRoaw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9iT2dWWkVndUNTWVU4ZnlnQy1ySmMzaDFtVFY4NjBVWWtYNElfb1dVSE5fVGxYSWJfLVo2N2ljZVFSdVJIOHVKODRvT0lmWlFjQTAxdzNsZU1qRlBSUFQxc0V4RFBLUGI5WWdCUi1reGw4X0YzMllQTDRoaw?oc=5\" target=\"_blank\">BVB-Star trifft Wechsel-Entscheidung</a>&",
-   "source": "fussballdaten.de",
-   "date": "2026-12-05T13:33:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Transfer zu Real Madrid noch nicht in trockenen Tüchern: FIFA hat bei JJ Gabriel offenbar das letzte Wort",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaHhQbGhvQ2hPSFpONmJGMVdsRUttOExGcF9pU2NRQTlmMWVBU0lZWkJOc1hJMWJyQkZQV3l2eGl4Rkk2NW1oemlUZEpDNm5sOTY3UzFtRTJBaUpyeWV6THpRNTdFd09YYmZsV0xIWTZvSkg0dlpVQWNpLW1UODFHdm1lb0NmeXNIbzFhdER6QVF5bk5KZWxBeFNUdHZVanBwLXdQQmZIM1hJMlJxWXhqc3NoWkJpN0w0SGo0bk1yY3YyVjZ4TVdaOTZNWVVMR2ZQWm1WY2I1Mko2RHV1MWs4R3U0Z3VhSG9Hc3hKVmY2dXNvUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaHhQbGhvQ2hPSFpONmJGMVdsRUttOExGcF9pU2NRQTlmMWVBU0lZWkJOc1hJMWJyQkZQV3l2eGl4Rkk2NW1oemlUZEpDNm5sOTY3UzFtRTJBaUpyeWV6THpRNTdFd09YYmZsV0xIWTZvSkg0dlpVQWNpLW1UODFHdm1lb0NmeXNIbzFhdER6QVF5bk5KZWxBeFNUdHZVanBwLXdQQmZIM1hJMl",
@@ -198,20 +255,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Unions Top-Talent Güther vor Wechsel zum FC Bayern? Eberl klärt auf",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkpkdkN2RV9FRUhvY1pWdk1DU25VNTIyQzJ1U0dhVWFwczNPdVc5UWxHYS0ydGRmM1A4aFpNZjdTYl9mTVdBODRtUlZZSjJpZVA4N1BNcWR0YndrUkczTk9ZNDRjS0U2Y29UV3o2clZPeEg3UWtyYTJGbHhKVF9HZHNMNlQ2NnRsUjR3dUM0aFpSYmNVNDVBR2h5V2dMcnVPQ05xWlJvNWtua2tNZ3ZPY3E4ZXB6aklBNmJFVnhNN1Q?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkpkdkN2RV9FRUhvY1pWdk1DU25VNTIyQzJ1U0dhVWFwczNPdVc5UWxHYS0ydGRmM1A4aFpNZjdTYl9mTVdBODRtUlZZSjJpZVA4N1BNcWR0YndrUkczTk9ZNDRjS0U2Y29UV3o2clZPeEg3UWtyYTJGbHhKVF9HZHNMNlQ2NnRsUjR3dUM0aFpSYmNVNDVBR2h5V2dMcnVPQ05xWlJvNWtua2",
-   "source": "SPORT1",
-   "date": "2026-12-05T10:35:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -273,17 +316,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "\"Mit dem Präsidenten gesprochen\": Sturmkandidat darf im Winter nicht zum FC Bayern wechseln",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZUI3Wktsd0oySmdrWHBjZXdvMXpsMnFUN0l3VFZjajJSM2pQTFdaYVFlaGhWRkM1QktZc01LbTRqeU5kY1NhU1JJOGNFcjlWS0NnQ3NRTHBXck9kSFVqdWc4Um9OVnVDbWJVWTVfQ2J3ZmYtR2dpV0huQkxXN19DUEZxVklrQU9yNHdoN09MMmlzSlRqdGhRN2c3cTVrTWNBUlJsR0lsR3E1RjRDYXV4MHBXR0t1aDJBRExBTWFlOW5Hd0NHbjNjemkxZmJnblVoZ1V0dHNMS0I0TGktME8yMDFkcTctVWxvbVFTNnVldF9ldlMzd0RXTTYya055RzdQdWl0NmFhVjMxVUNXR2c?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxOZUI3Wktsd0oySmdrWHBjZXdvMXpsMnFUN0l3VFZjajJSM2pQTFdaYVFlaGhWRkM1QktZc01LbTRqeU5kY1NhU1JJOGNFcjlWS0NnQ3NRTHBXck9kSFVqdWc4Um9OVnVDbWJVWTVfQ2J3ZmYtR2dpV0huQkxXN19DUEZxVklrQU9yNHdoN09MMmlzSlRqdGhRN2c3cTVrTWNBUlJsR0lsR3E1Rj",
-   "source": "SPOX",
-   "date": "2026-12-05T06:39:59.000Z",
+   "title": "LIVERPOOL TO MAKE DOUBLE MONACO RAID? + QUANSAH DECISION SOON! Liverpool FC Latest Transfer News",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmdIZnhRWTNhLXpLRG1YOE1ubE1OeU0xUllTekR4cUxOdTctS0tsVWQ1RF9kWUJZUktFeFhQWmFIODZMZG5rN010U1JDSmJUWUxmRmc3c2c4R0dCSkhHMDJobktqX25WdVhVVjJ3REttQTdGSi1ERF9Ga0JHcmtuRUc4VGk2ZzdtNURVaVJTbXhDejJZRUZoUGlacGdFVHNuZE4yWEtvUTh0Z1dpRGRqMFNadjc2QU9XVC1qUHUyWkJGQlBkNk1CVW9xQlRJV2M?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmdIZnhRWTNhLXpLRG1YOE1ubE1OeU0xUllTekR4cUxOdTctS0tsVWQ1RF9kWUJZUktFeFhQWmFIODZMZG5rN010U1JDSmJUWUxmRmc3c2c4R0dCSkhHMDJobktqX25WdVhVVjJ3REttQTdGSi1ERF9Ga0JHcmtuRUc4VGk2ZzdtNURVaVJTbXhDejJZRUZoUGlacGdFVHNuZE4yWEtvUTh0Z1",
+   "source": "OneFootball",
+   "date": "2026-12-05T06:23:45.000Z",
    "fee": null,
    "clubs": [
-    "Bayern"
+    "Liverpool"
    ],
    "tags": [
-    "Transfer"
+    "Gerücht"
    ]
   },
   {
@@ -338,48 +381,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Ausgerechnet der BVB: Schalke-Held enthüllt geplatzten Transfer",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWZ4NXdzWmlkcFN4V3RnUmhLMlkyYXVuRFgxQ1RyXzhzbTdkcU1lNUVsMWFCVEphTWpiTFV5LTVZT2VFRHVYRFExc0lQQkZnamtOblRPRG5RaDgyVXZ1YmtrMF9RU0xlcEFYR1Q2Wkt2RXJyc3ZabzBESWZwWVp1bXVDLXZiY25lc0wyd3pNTWRsVHVMN3l1X0tR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWZ4NXdzWmlkcFN4V3RnUmhLMlkyYXVuRFgxQ1RyXzhzbTdkcU1lNUVsMWFCVEphTWpiTFV5LTVZT2VFRHVYRFExc0lQQkZnamtOblRPRG5RaDgyVXZ1YmtrMF9RU0xlcEFYR1Q2Wkt2RXJyc3ZabzBESWZwWVp1bXVDLXZiY25lc0wyd3pNTWRsVHVMN3l1X0tR?oc=5\" target=\"_blank\"",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T17:30:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Offiziell: FC Bayern verlängert mit Torhüter",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDlsZEJrbmMyZDJ5RzFUYnlyUFkxUGlzcm5KNWczOEctZ1VBY0pSME10LXQ4UHNfZVFNN3F3T3hMRThQeDIxRDdRRkVEelZPM2VhX2tLb0JETTBaaEZudVRIbTZSZ2s4Q0phM2F0Z25zNF9vZW5xT1oya0EyYW5jMUxkZGRpdkk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDlsZEJrbmMyZDJ5RzFUYnlyUFkxUGlzcm5KNWczOEctZ1VBY0pSME10LXQ4UHNfZVFNN3F3T3hMRThQeDIxRDdRRkVEelZPM2VhX2tLb0JETTBaaEZudVRIbTZSZ2s4Q0phM2F0Z25zNF9vZW5xT1oya0EyYW5jMUxkZGRpdkk?oc=5\" target=\"_blank\">Offiziell: FC Bayern ver",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T14:48:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Offiziell: FC Liverpool tütet wichtigen Deal ein",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkU0c2djVEtBUFRkQkRicDVwamJxWE1zUE5ST3BJWjZmdVpndDBkZ3k1UngzM3pJTC1EOVV3ekh3a3R5cWdSaGFHb2loVXFHNU1EaEFVVjVMTnlHU1N3VHBCRDZ2MUdfWU05RnZmVUttOExZNk1oSHlGaEpiTjhwU1BBVWs4MUdLMW43QzR2aVU1SGdT?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkU0c2djVEtBUFRkQkRicDVwamJxWE1zUE5ST3BJWjZmdVpndDBkZ3k1UngzM3pJTC1EOVV3ekh3a3R5cWdSaGFHb2loVXFHNU1EaEFVVjVMTnlHU1N3VHBCRDZ2MUdfWU05RnZmVUttOExZNk1oSHlGaEpiTjhwU1BBVWs4MUdLMW43QzR2aVU1SGdT?oc=5\" target=\"_blank\">Offizie",
-   "source": "Fussball Transfers",
-   "date": "2026-12-04T14:08:19.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
    ],
    "tags": [
     "Transfer"
