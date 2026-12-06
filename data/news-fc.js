@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-06T05:18:39.705Z",
+ "updated": "2026-12-06T07:27:57.122Z",
  "items": [
   {
    "title": "Kessler schießt zurück: Köln-Fans brüllen Trainer Wagner ihren Frust lautstark entgegen",
@@ -13,21 +13,21 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Köln-Boss spricht Machtwort zur Trainerdebatte",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaERRZ2xEU2JSZ3UwNlp0X2lFWlJtVnNJQmQya2s2T1NKQkZqQUdhY0dXWjRzZVZrQ2YtQ3RlOS1rZVlDOUY5RkI2QUdJYVEwaFV3Z1NtcnFqVV9BZllBeXdMT2tYcWpUZlRkeVhWQmxkUHdMV0ZrMmZLdVpERGkxemhlVG9RMi1aM3BGM25scVNjNDNWVDhhOQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOaERRZ2xEU2JSZ3UwNlp0X2lFWlJtVnNJQmQya2s2T1NKQkZqQUdhY0dXWjRzZVZrQ2YtQ3RlOS1rZVlDOUY5RkI2QUdJYVEwaFV3Z1NtcnFqVV9BZllBeXdMT2tYcWpUZlRkeVhWQmxkUHdMV0ZrMmZLdVpERGkxemhlVG9RMi1aM3BGM25scVNjNDNWVDhhOQ?oc=5\" target=\"_blank\">K",
-   "source": "sport.de",
-   "date": "2026-12-05T18:45:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "„Ob es an ihm liegt, kann man schwer sagen“: Schwäbe spricht über Wagner",
    "link": "https://geissblog.koeln/2026/12/ob-es-an-ihm-liegt-kann-man-schwer-sagen-schwaebe-spricht-ueber-wagner/",
    "summary": "Der 1. FC Köln verliert beim FC Augsburg mit 0:2 (0:0). Hinterher sprechen Spieler und Trainer über die Partie, FC-Kapitän Marvin Schwäbe zudem über die... Der Beitrag „Ob es an ihm liegt, kann man schwer sagen“: Schwäbe spricht über Wagner erschien zuerst auf GEISSBLOG .",
    "source": "GEISSBLOG",
    "date": "2026-12-05T18:13:17.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Pfiffe aus dem Kölner Block: Geschäftsführer stützt Trainer",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sREt1WDZXcUdKdTl4aGVDbWJR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sRE",
+   "source": "Vodafone live",
+   "date": "2026-12-05T18:06:00.000Z",
    "tags": [
     "Verein"
    ]
