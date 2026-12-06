@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:00:34.759Z",
+ "updated": "2026-12-06T19:08:48.349Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,19 +43,17 @@
  },
  "items": [
   {
-   "title": "LIVE! VfB hinten desolat: Al-Dakhil verstolpert gegen Futkeu",
-   "link": "https://www.kicker.de/live-vfb-hinten-desolat-al-dakhil-verstolpert-gegen-futkeu-1277227/artikel#omrss",
-   "summary": "Nach drei Niederlagen in Folge will die SVE um Trainer Vincent Wagner Zählbares ins Saarland holen. Stuttgart holte aus den letzten beiden Bundesliga-Partien ebenfalls nur zwei Punkte. Kann der diesjährige Champions-League-Teilnehmer trotz Dreifachbelastung Punkten?",
-   "source": "kicker",
-   "date": "2026-12-06T16:45:40.000Z",
+   "title": "Erste Gespräche geführt: BVB mit Interesse an Algerien-Wunderkind",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkdTbFlYUHllcmtiTFl0UjdmNzY3V0JGUFIzNjVsRmhrWWtJLVpPMzg1aGVGTTl3Ql9PUUl4d0FVNEhsWTNBNEJ6azlocENOTkltUDgtYlR2WkduM1Njci1LcEtfRXNIemJzZDV0eHVha282WGdTMjMzRTNkeUxia0hfQmNIOWNuTi12MXpkZEk4OFVNTG5PSElR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkdTbFlYUHllcmtiTFl0UjdmNzY3V0JGUFIzNjVsRmhrWWtJLVpPMzg1aGVGTTl3Ql9PUUl4d0FVNEhsWTNBNEJ6azlocENOTkltUDgtYlR2WkduM1Njci1LcEtfRXNIemJzZDV0eHVha282WGdTMjMzRTNkeUxia0hfQmNIOWNuTi12MXpkZEk4OFVNTG5PSElR?oc=5\" target=\"_blank\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-06T18:10:00.000Z",
    "fee": null,
    "clubs": [
-    "Stuttgart",
-    "VfB"
+    "BVB"
    ],
    "tags": [
-    "Fix",
-    "Verein"
+    "Gerücht"
    ]
   },
   {
@@ -70,20 +68,6 @@
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Real Madrid will Sohn von Cristiano Ronaldo verpflichten",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHpSLUJoM2VuVDVPODJ0UTBPZEFKd096Q2x1MnQ4VG5paGhhVXBoeWdqSDlOU3BkT05LU3NkV1JIMlRPMmFibDFTUjQ0M0tkUW5VZEUxeGMzT0NTbWx5Nk5MQ3ZoLUdNUG5UbTViaXdSc2tDMEJpU1E4bVZEd0VwSzhUMW5ic1phWUVtaG45UFU?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHpSLUJoM2VuVDVPODJ0UTBPZEFKd096Q2x1MnQ4VG5paGhhVXBoeWdqSDlOU3BkT05LU3NkV1JIMlRPMmFibDFTUjQ0M0tkUW5VZEUxeGMzT0NTbWx5Nk5MQ3ZoLUdNUG5UbTViaXdSc2tDMEJpU1E4bVZEd0VwSzhUMW5ic1phWUVtaG45UFU?oc=5\" target=\"_blank\">Real Madrid ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-06T11:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Fix"
    ]
   },
   {
@@ -381,6 +365,20 @@
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Ausgerechnet der BVB: Schalke-Held enthüllt geplatzten Transfer",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWZ4NXdzWmlkcFN4V3RnUmhLMlkyYXVuRFgxQ1RyXzhzbTdkcU1lNUVsMWFCVEphTWpiTFV5LTVZT2VFRHVYRFExc0lQQkZnamtOblRPRG5RaDgyVXZ1YmtrMF9RU0xlcEFYR1Q2Wkt2RXJyc3ZabzBESWZwWVp1bXVDLXZiY25lc0wyd3pNTWRsVHVMN3l1X0tR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWZ4NXdzWmlkcFN4V3RnUmhLMlkyYXVuRFgxQ1RyXzhzbTdkcU1lNUVsMWFCVEphTWpiTFV5LTVZT2VFRHVYRFExc0lQQkZnamtOblRPRG5RaDgyVXZ1YmtrMF9RU0xlcEFYR1Q2Wkt2RXJyc3ZabzBESWZwWVp1bXVDLXZiY25lc0wyd3pNTWRsVHVMN3l1X0tR?oc=5\" target=\"_blank\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-04T17:30:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
    ],
    "tags": [
     "Transfer"
