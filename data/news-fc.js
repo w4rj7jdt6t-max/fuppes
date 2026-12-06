@@ -1,7 +1,47 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-06T11:03:43.840Z",
+ "updated": "2026-12-06T13:15:03.803Z",
  "items": [
+  {
+   "title": "„Könnte für René eng werden“: Für Helmes ist Leipzig ein Wagner-Endspiel",
+   "link": "https://geissblog.koeln/2026/12/koennte-fuer-rene-eng-werden-fuer-helmes-ist-leipzig-ein-wagner-endspiel/",
+   "summary": "Die Fans des 1. FC Köln wenden sich von René Wagner ab. Die Verantwortlichen stehen unter Druck. Ex-FC-Stürmer Patrick Helmes sieht den Trainer schon gegen... Der Beitrag „Könnte für René eng werden“: Für Helmes ist Leipzig ein Wagner-Endspiel erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-06T13:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "„Es kann nicht sein“: Sportchef des 1. FC Köln stellt sich hinter Trainer Wagner",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXBabV9zQ05aSFZtZm1EUENwWDJPbmREZVMtZExmdlFXaFJFWjVWTHZNT1c1bTBRcFdhMzdSWVQ3dkdVX1BUeXB5UTMyX3RxQXdxUVp3WWE4OXhqNTg3a3laRXhfbUJkeFMtMkNGaGZwemxMRFRQSzRvYmszc3V5UGx3bzlTU2FEMGluNW9lZkxFSmY5cUxQdXlaU2s3Vlkzb3JNWFF3OW50dWM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXBabV9zQ05aSFZtZm1EUENwWDJPbmREZVMtZExmdlFXaFJFWjVWTHZNT1c1bTBRcFdhMzdSWVQ3dkdVX1BUeXB5UTMyX3RxQXdxUVp3WWE4OXhqNTg3a3laRXhfbUJkeFMtMkNGaGZwemxMRFRQSzRvYmszc3V5UGx3bzlTU2FEMGluNW9lZkxFSmY5cUxQdXlaU2s3Vlkzb3JNWFF3OW50dW",
+   "source": "General-Anzeiger Bonn",
+   "date": "2026-12-06T12:53:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Friedhelm Funkel erneuert im Doppelpass seine Köln-Bereitschaft. Was das für Trainer René Wagner heißt",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRExOM1VGaWFyVGZEYi1xMnlYMi0ydm5pZ3dxa3FINnI2Y3dzbWtVdG9xWDRjV2R0Nkx3cm9fUkxwanBzTHNnWmFuTFRDQUh4YVNpeDJaa1V3Nmg2T2htaDRKR0NBQWVwSHhHZ3E5NEczelpvbUhtZC12QU5xZEc4ZmtHNTVYZkZOb2U3cmJVNmVfMnR2MXc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQRExOM1VGaWFyVGZEYi1xMnlYMi0ydm5pZ3dxa3FINnI2Y3dzbWtVdG9xWDRjV2R0Nkx3cm9fUkxwanBzTHNnWmFuTFRDQUh4YVNpeDJaa1V3Nmg2T2htaDRKR0NBQWVwSHhHZ3E5NEczelpvbUhtZC12QU5xZEc4ZmtHNTVYZkZOb2U3cmJVNmVfMnR2MXc?oc=5\" target=\"_blank\">Frie",
+   "source": "News zur deutschen Nationalmannschaft",
+   "date": "2026-12-06T12:07:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Im „Doppelpass“: Funkel über FC-Rückkehr und mit Botschaft in die Kamera",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1RNaWZZV21KQktHdVFGTUZIZDJzTDR0eVBBaC1PNXYtSFF1Z3lsaUpNX0dVYnluNVhjLVFrQl9aNVBOT3VpcUhEdHN3ZWt2LXBWYzFoNkZHSjhsM3FYSU82VllmYTFYdk9tV1JRMUFFSllSTlBOaE9Qd3piN1ZfNUxibktpaDVCSkpTUDl1ZE1LX0oxTHFJV3ZibHJ5TllLNzl6Q18xNUNiT25naVlvN1p3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1RNaWZZV21KQktHdVFGTUZIZDJzTDR0eVBBaC1PNXYtSFF1Z3lsaUpNX0dVYnluNVhjLVFrQl9aNVBOT3VpcUhEdHN3ZWt2LXBWYzFoNkZHSjhsM3FYSU82VllmYTFYdk9tV1JRMUFFSllSTlBOaE9Qd3piN1ZfNUxibktpaDVCSkpTUDl1ZE1LX0oxTHFJV3ZibHJ5TllLNzl6Q18xNUNiT2",
+   "source": "Express",
+   "date": "2026-12-06T10:46:43.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
   {
    "title": "Erst „Wagner raus“, dann Vengaboys: So reagiert der FC-Trainer auf die Fan-Wut",
    "link": "https://geissblog.koeln/2026/12/bei-uns-bleiben-wagners-reaktion-auf-die-erneuten-raus-rufe/",
@@ -114,16 +154,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Nach „geschlossener Nicht-Leistung“: Keine Bestrafung, aber einige Wechsel beim FC",
-   "link": "https://geissblog.koeln/2026/12/nach-geschlossener-nicht-leistung-keine-bestrafung-doch-wagner-baut-fc-elf-um/",
-   "summary": "Gegen Holstein Kiel haben sich einige Profis des 1. FC Köln für einen Bankplatz empfohlen. René Wagner will niemanden für das Pokal-Aus bestrafen, wird seine... Der Beitrag Nach „geschlossener Nicht-Leistung“: Keine Bestrafung, aber einige Wechsel beim FC erschien zuerst auf GEIS",
-   "source": "GEISSBLOG",
-   "date": "2026-12-05T08:30:00.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Augsburg-Trainer lobt FC: Baum über FC-Schwankungen: „Da ist Köln auf eins“",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0ZrbUtwQWdwZGRqY3Job3MxNkVIbDV5eFNnYVNBaHpBak0zTmhDM1lIQVE0WlI3SVVNSkVLQU9xU19iejF3VjEzZWpudVhXYmxQeGRqNVRKbi13bWtrVXVmNEdvcUs4T25LOHZTaExxdV9tRlJ4QnlJbTZSSHFoOGo1T0k4R2JsYnpSQi1Ta1hRMHRlNkxLRmZjbUYyZ2NzbXlZR0xjTDZ4OVk3bEc3SzV3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0ZrbUtwQWdwZGRqY3Job3MxNkVIbDV5eFNnYVNBaHpBak0zTmhDM1lIQVE0WlI3SVVNSkVLQU9xU19iejF3VjEzZWpudVhXYmxQeGRqNVRKbi13bWtrVXVmNEdvcUs4T25LOHZTaExxdV9tRlJ4QnlJbTZSSHFoOGo1T0k4R2JsYnpSQi1Ta1hRMHRlNkxLRmZjbUYyZ2NzbXlZR0xjTDZ4OV",
@@ -169,36 +199,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNkxaSk8xRkIteS1nejBtaGdNZjVwSTYxdU1xWjlTUFhLcWRySVpZbHp1ZnZXRUhFdG5QZGdiSHA5S1had211bHFIYzBxTUtpeHVJMWdNYXVaNHJWY1B5dEEwMVE2RF9pVzRaXzgwa0wxUVZoQnZwZkVGWER4WnRTUFJuQm1pWjFpT1JGR3UwZWk5REdnMDE3YU9qQmlHcWdZLTYxd3VzTU1sM2",
    "source": "STERN.de",
    "date": "2026-12-04T13:04:29.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Sieben Profis verletzt: FC-Lazarett: Rückkehr bahnt sich an",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLVNmOW5HQU5PNHBpcU5veThmdlJsczIwSU9QczdPTjlIQTFXUDRmWlp1S19SM3J2S0NiM2p3Y2dSVDdEQ0ZHUmRMZlVPTnhKUTQ0TnNWYVNnaVFuOHg4YUZhSU1GMWd3T1Bmak90NXFPRWxNSzNJcjVmbjZwOXNNT181c1FJNTd0RTczQm1NSDhPUmF4ZW1wNmNYNWlPM1dPTW5oYmg2Y21ILVd0YzlSRUNCVHE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNLVNmOW5HQU5PNHBpcU5veThmdlJsczIwSU9QczdPTjlIQTFXUDRmWlp1S19SM3J2S0NiM2p3Y2dSVDdEQ0ZHUmRMZlVPTnhKUTQ0TnNWYVNnaVFuOHg4YUZhSU1GMWd3T1Bmak90NXFPRWxNSzNJcjVmbjZwOXNNT181c1FJNTd0RTczQm1NSDhPUmF4ZW1wNmNYNWlPM1dPTW5oYmg2Y21ILV",
-   "source": "Express",
-   "date": "2026-12-04T06:00:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "1. FC Köln nach Pokal-Aus in Kiel: Kritik an Trainer Wagner wächst",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGJUNGpaOXV1aXV1LVZENXNsWFBuUzdobUZBNl9ybjlLSjAwM09QMjZBTmU4ZnR3SWc5R0NvWUt4V25RN2hoc2FETW9VR21IYVoyYWtscEV6Q3lRc0E5elpENTVtbTk5dHk0T0NlQkMtRlQ2S3RBZTNHeVF4VjFmeVVocE5sNXlINjlvdjVkem9EV1BhOTlDZWxwSUM4NkpmbGZHMnFjVm5tN2twNmc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGJUNGpaOXV1aXV1LVZENXNsWFBuUzdobUZBNl9ybjlLSjAwM09QMjZBTmU4ZnR3SWc5R0NvWUt4V25RN2hoc2FETW9VR21IYVoyYWtscEV6Q3lRc0E5elpENTVtbTk5dHk0T0NlQkMtRlQ2S3RBZTNHeVF4VjFmeVVocE5sNXlINjlvdjVkem9EV1BhOTlDZWxwSUM4NkpmbGZHMnFjVm5tN2",
-   "source": "Dosya Haber",
-   "date": "2026-12-03T17:03:27.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Nach Pokal-Blamage: FC-Sorgen vor Augsburg-Reise: Profi fehlt weiter",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09zRVFCM2NPY0hNcjhTMnlkTEhYUWtYc0pHYW0xaFVkM0YyVHRqT3FHM3J6XzE2ZkZvV3hkY2VPbDFGRzlHdGZ4RFo4Y1RpLXZycXozSDRYb2FfMFZhOWdUWTlYVUZicjNVWFdrc0xIYXJnRDdDSlpMcml4ekEtOWVuUl9MeXNrU2xqXzFqc0puYW14Y2pXVldxWDZqdk1jOGtqMTAxczBTdElmVUhMdFdBQUVkQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09zRVFCM2NPY0hNcjhTMnlkTEhYUWtYc0pHYW0xaFVkM0YyVHRqT3FHM3J6XzE2ZkZvV3hkY2VPbDFGRzlHdGZ4RFo4Y1RpLXZycXozSDRYb2FfMFZhOWdUWTlYVUZicjNVWFdrc0xIYXJnRDdDSlpMcml4ekEtOWVuUl9MeXNrU2xqXzFqc0puYW14Y2pXVldxWDZqdk1jOGtqMTAxczBTdE",
-   "source": "Express",
-   "date": "2026-12-03T10:53:16.000Z",
    "tags": [
     "Personal"
    ]
