@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-06T19:08:49.577Z",
+ "updated": "2026-12-06T21:02:04.209Z",
  "matches": [
   {
    "matchID": 83260,
@@ -76,16 +76,8 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-09T20:00:00Z",
    "team1": "VfB Stuttgart",
    "team2": "Lille OSC",
-   "channels": [
-    "DAZN"
-   ],
-   "evidence": [
-    {
-     "title": "VfB Stuttgart - OSC Lille live ► Die Übertragung der Champions League auf DAZN ✅",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUnQxd0J4bFN6YURqWU1xTmxDbWdsd21KWnNXdmE1RkkwTjRDbm5GMmZvRnRXMTZXS05QQk1EWExXNThKZS1HVXJGVFJFWEJMRy1WXzJQZkpXUWVnaDNsWnpzazlWb1liZUVHaUtPWmZWR1NNVndMaGxjVHNhWFdpSnRIbDRxaEY5bE92eldhUjh0dXVkVUp2R290TGUySXZ3Wkc4R3Jvbm5RWnZTcWIwQVlTM2Q3VEJuMFFPbmdkakF0NUlzdHNzVXIwekxndlpaNC1OVWpTc2l3NEU?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": null
   },
   {
