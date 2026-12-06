@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-06T15:00:05.121Z",
+ "updated": "2026-12-06T17:00:33.266Z",
  "items": [
+  {
+   "title": "„Es kann nicht sein“: Sportchef des 1. FC Köln stellt sich hinter Trainer Wagner",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXBabV9zQ05aSFZtZm1EUENwWDJPbmREZVMtZExmdlFXaFJFWjVWTHZNT1c1bTBRcFdhMzdSWVQ3dkdVX1BUeXB5UTMyX3RxQXdxUVp3WWE4OXhqNTg3a3laRXhfbUJkeFMtMkNGaGZwemxMRFRQSzRvYmszc3V5UGx3bzlTU2FEMGluNW9lZkxFSmY5cUxQdXlaU2s3Vlkzb3JNWFF3OW50dWM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXBabV9zQ05aSFZtZm1EUENwWDJPbmREZVMtZExmdlFXaFJFWjVWTHZNT1c1bTBRcFdhMzdSWVQ3dkdVX1BUeXB5UTMyX3RxQXdxUVp3WWE4OXhqNTg3a3laRXhfbUJkeFMtMkNGaGZwemxMRFRQSzRvYmszc3V5UGx3bzlTU2FEMGluNW9lZkxFSmY5cUxQdXlaU2s3Vlkzb3JNWFF3OW50dW",
+   "source": "General-Anzeiger Bonn",
+   "date": "2026-12-06T15:56:37.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Trainerlegende hält flammende Rede für Köln-Coach Wagner",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRndaZnd4RExyN1dvcE9ic253VVB6bFhCbmdwekg0QUxTTjJfWV9QX0lxUTR0YTA1WHpocVhMMDNzUnU1UXViQ0o1V0hQNnJmVFcwNXpkMmJGbVZJN1ZZX0NJTXN5alhOa2xCZnhsbUtkY0xWbDZybG4yQ0o1OExTeDZtVQ?oc=5",
@@ -18,16 +28,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "Die Fans des 1. FC Köln wenden sich von René Wagner ab. Die Verantwortlichen stehen unter Druck. Ex-FC-Stürmer Patrick Helmes sieht den Trainer schon gegen... Der Beitrag „Könnte für René eng werden“: Für Helmes ist Leipzig ein Wagner-Endspiel erschien zuerst auf GEISSBLOG .",
    "source": "GEISSBLOG",
    "date": "2026-12-06T13:00:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "„Es kann nicht sein“: Sportchef des 1. FC Köln stellt sich hinter Trainer Wagner",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXBabV9zQ05aSFZtZm1EUENwWDJPbmREZVMtZExmdlFXaFJFWjVWTHZNT1c1bTBRcFdhMzdSWVQ3dkdVX1BUeXB5UTMyX3RxQXdxUVp3WWE4OXhqNTg3a3laRXhfbUJkeFMtMkNGaGZwemxMRFRQSzRvYmszc3V5UGx3bzlTU2FEMGluNW9lZkxFSmY5cUxQdXlaU2s3Vlkzb3JNWFF3OW50dWM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXBabV9zQ05aSFZtZm1EUENwWDJPbmREZVMtZExmdlFXaFJFWjVWTHZNT1c1bTBRcFdhMzdSWVQ3dkdVX1BUeXB5UTMyX3RxQXdxUVp3WWE4OXhqNTg3a3laRXhfbUJkeFMtMkNGaGZwemxMRFRQSzRvYmszc3V5UGx3bzlTU2FEMGluNW9lZkxFSmY5cUxQdXlaU2s3Vlkzb3JNWFF3OW50dW",
-   "source": "General-Anzeiger Bonn",
-   "date": "2026-12-06T12:53:00.000Z",
    "tags": [
     "Verein"
    ]
@@ -144,16 +144,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Wieder am Ball: Erhält Transfer-Kandidat doch noch eine Chance?",
-   "link": "https://geissblog.koeln/2026/12/wieder-am-ball-erhaelt-transfer-kandidat-doch-noch-eine-chance/",
-   "summary": "Während der eine Innenverteidiger für den Rest des Jahres ausfällt, ist der andere wieder am Ball: Rav van den Berg nähert sich dem Mannschaftstraining an.... Der Beitrag Wieder am Ball: Erhält Transfer-Kandidat doch noch eine Chance? erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-05T11:00:00.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Köln vor Augsburg-Spiel: Wagner plant Wechsel nach Pokal-Blamage gegen Kiel",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3U2NWpiamRCMTF5cnJqSFZGRFFKOVktbHQ2VnJjNXk0SHAwaWFFQjBJY0N1eHlzWkdiY3FLOTFWdTNsTmVWbWN6bDNFbkpnLUhkc3p5MzBnYlBjNVp0ZWZfV1FsbkxkZ3dkaDk0MzFuMEZNOTYzZWJsN1Z1V0duZjBPRWRnSXZwSkk1THhIci12MG1Xajd6aEYxWUp0dGpteG0wcGVIWUJtbU1kYVVEWFBR0gG3AUFVX3lxTE5DOHg1RmtQbTNzWXRpOFBuTEU3OHZyT1FEdUxNejVlYkhRODFuVUNBT2ZIU0hPNFFqN1p3Rk15S0w4WlM4MEx3Rkk3X3lPUmt0MFdKNzVid0ZFbk15Qi1TZUtVZGJIMnB1Zm5wWDRwWi0wRDRQdG9TXzJJZFdCeTFzQU1Zc2J1M0sxWjQ0amhzQVF6SW5NdEhlbmdSeWhZWXU0Q3VQTEd3b1A0VXUwWmFCUUxEYTNJMA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3U2NWpiamRCMTF5cnJqSFZGRFFKOVktbHQ2VnJjNXk0SHAwaWFFQjBJY0N1eHlzWkdiY3FLOTFWdTNsTmVWbWN6bDNFbkpnLUhkc3p5MzBnYlBjNVp0ZWZfV1FsbkxkZ3dkaDk0MzFuMEZNOTYzZWJsN1Z1V0duZjBPRWRnSXZwSkk1THhIci12MG1Xajd6aEYxWUp0dGpteG0wcGVIWUJtbU",
@@ -199,6 +189,16 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "Der 1. FC Köln will beim FC Augsburg die 2:5-Pokalklatsche in Kiel vergessen machen. Dafür nicht mit von der Partie sein wird Joel Schmied, der mit einer Muskelverletzung länger fehlen wird. Marvin Schwäbe kehrt hingegen zurück.",
    "source": "kicker",
    "date": "2026-12-04T13:57:31.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Heimspiel gegen Köln: Gouweleeuw und Massengo vor Comeback beim FC Augsburg",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNkxaSk8xRkIteS1nejBtaGdNZjVwSTYxdU1xWjlTUFhLcWRySVpZbHp1ZnZXRUhFdG5QZGdiSHA5S1had211bHFIYzBxTUtpeHVJMWdNYXVaNHJWY1B5dEEwMVE2RF9pVzRaXzgwa0wxUVZoQnZwZkVGWER4WnRTUFJuQm1pWjFpT1JGR3UwZWk5REdnMDE3YU9qQmlHcWdZLTYxd3VzTU1sM2JNY3BVWjZLZkhtUWRTeVBKQy1yb25fZ3AxcTBvdUd3ZGctam5hdWszWDhvSQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNkxaSk8xRkIteS1nejBtaGdNZjVwSTYxdU1xWjlTUFhLcWRySVpZbHp1ZnZXRUhFdG5QZGdiSHA5S1had211bHFIYzBxTUtpeHVJMWdNYXVaNHJWY1B5dEEwMVE2RF9pVzRaXzgwa0wxUVZoQnZwZkVGWER4WnRTUFJuQm1pWjFpT1JGR3UwZWk5REdnMDE3YU9qQmlHcWdZLTYxd3VzTU1sM2",
+   "source": "STERN.de",
+   "date": "2026-12-04T13:04:29.000Z",
    "tags": [
     "Personal"
    ]

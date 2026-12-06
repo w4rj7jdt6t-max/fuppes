@@ -1,52 +1,7 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-06T15:00:06.713Z",
+ "updated": "2026-12-06T17:00:35.507Z",
  "fc": [
-  {
-   "start": "2025-12-06T14:30:00.000Z",
-   "title": "KOE 1:1 (0:0) FC St. Pauli",
-   "result": "1. FC Köln 1:1 (0:0) FC St. Pauli",
-   "stadium": "RheinEnergieStadion",
-   "city": "Köln",
-   "lineups": [
-    {
-     "team": "1. FC Köln",
-     "players": [
-      "Schwäbe",
-      "Krauß (82. Kainz)",
-      "Martel",
-      "Waldschmidt (88. Lund)",
-      "Huseinbašić (74. Jóhannesson)",
-      "El Mala (82. Maina)",
-      "Kamiński",
-      "Sebulonsen",
-      "Thielmann",
-      "Bülter (74. Ache)",
-      "van den Berg"
-     ]
-    },
-    {
-     "team": "FC St. Pauli",
-     "players": [
-      "Vasilj",
-      "Mets (86. Ceesay)",
-      "Wahl (46. Dźwigała)",
-      "Sands (73. Sinani)",
-      "Irvine",
-      "Smith",
-      "Pyrka",
-      "Fujita",
-      "Kaars (68. Jade-Jones)",
-      "Oppie",
-      "Pereira Lage (68. Metcalfe)"
-     ]
-    }
-   ],
-   "goals": [
-    "1:0 El Mala (51.)",
-    "1:1 Jade-Jones (90.)"
-   ]
-  },
   {
    "start": "2025-12-13T17:30:00.000Z",
    "title": "Bayer Leverkusen 2:0 (0:0) KOE",

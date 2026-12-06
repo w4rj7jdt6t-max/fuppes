@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-06T15:00:06.093Z",
+ "updated": "2026-12-06T17:00:34.759Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,18 +44,19 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "LIVE! Verlängert Chemie die Talfahrt des BFC Dynamo? - Jena kämpft gegen die Krise",
-   "link": "https://www.kicker.de/live-verlaengert-chemie-die-talfahrt-des-bfc-dynamo-jena-kaempft-gegen-die-krise-1238720/artikel#omrss",
-   "summary": "Der BFC Dynamo ist zuletzt im Aufstiegsrennen der Regionalliga Nordost zurückgefallen. Am Sonntag geht es zu Chemie Leipzig. Parallel messen sich die formschwachen Jenaer und Babelsberger, während Chemnitz seinen Dreier schon eingetütet hat.",
+   "title": "LIVE! VfB hinten desolat: Al-Dakhil verstolpert gegen Futkeu",
+   "link": "https://www.kicker.de/live-vfb-hinten-desolat-al-dakhil-verstolpert-gegen-futkeu-1277227/artikel#omrss",
+   "summary": "Nach drei Niederlagen in Folge will die SVE um Trainer Vincent Wagner Zählbares ins Saarland holen. Stuttgart holte aus den letzten beiden Bundesliga-Partien ebenfalls nur zwei Punkte. Kann der diesjährige Champions-League-Teilnehmer trotz Dreifachbelastung Punkten?",
    "source": "kicker",
-   "date": "2026-12-06T13:59:13.000Z",
+   "date": "2026-12-06T16:45:40.000Z",
    "fee": null,
    "clubs": [
-    "Leipzig"
+    "Stuttgart",
+    "VfB"
    ],
    "tags": [
-    "Gerücht",
-    "Vertrag"
+    "Fix",
+    "Verein"
    ]
   },
   {
@@ -320,7 +321,7 @@ window.FUPPES_DATA["transfers"] = {
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmdIZnhRWTNhLXpLRG1YOE1ubE1OeU0xUllTekR4cUxOdTctS0tsVWQ1RF9kWUJZUktFeFhQWmFIODZMZG5rN010U1JDSmJUWUxmRmc3c2c4R0dCSkhHMDJobktqX25WdVhVVjJ3REttQTdGSi1ERF9Ga0JHcmtuRUc4VGk2ZzdtNURVaVJTbXhDejJZRUZoUGlacGdFVHNuZE4yWEtvUTh0Z1dpRGRqMFNadjc2QU9XVC1qUHUyWkJGQlBkNk1CVW9xQlRJV2M?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmdIZnhRWTNhLXpLRG1YOE1ubE1OeU0xUllTekR4cUxOdTctS0tsVWQ1RF9kWUJZUktFeFhQWmFIODZMZG5rN010U1JDSmJUWUxmRmc3c2c4R0dCSkhHMDJobktqX25WdVhVVjJ3REttQTdGSi1ERF9Ga0JHcmtuRUc4VGk2ZzdtNURVaVJTbXhDejJZRUZoUGlacGdFVHNuZE4yWEtvUTh0Z1",
    "source": "OneFootball",
-   "date": "2026-12-05T06:23:45.000Z",
+   "date": "2026-12-05T06:28:58.000Z",
    "fee": null,
    "clubs": [
     "Liverpool"
