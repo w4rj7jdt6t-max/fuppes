@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-06T03:04:46.721Z",
+ "updated": "2026-12-06T05:18:41.047Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,20 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Transfer? Sonderlob für Codjo-Evora | FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGxNaEF2dm13ZFMxWlprWGNQRUx0LXB1OFhmLS1nMlEtVVVuN1QzSy0xY0hLSEVNTmQyNGVzNm9BZ0YyR1JGcGxPanRXaGhsNkxmV0dtNkkydjVWanFOZ0pJY3dzMFhPR2UtM1dFTmRMQlBjX1dQZzR1dFAwMU1KaUFFUGN2M0FEenZrQ0xZb0FGTlpkUVYzbnQ3akJBNUk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNRGxNaEF2dm13ZFMxWlprWGNQRUx0LXB1OFhmLS1nMlEtVVVuN1QzSy0xY0hLSEVNTmQyNGVzNm9BZ0YyR1JGcGxPanRXaGhsNkxmV0dtNkkydjVWanFOZ0pJY3dzMFhPR2UtM1dFTmRMQlBjX1dQZzR1dFAwMU1KaUFFUGN2M0FEenZrQ0xZb0FGTlpkUVYzbnQ3akJBNUk?oc=5\" target=\"",
+   "source": "Fussball Transfers",
+   "date": "2026-12-05T16:51:05.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "BVB: Jobe Bellingham trifft offenbar Transfer-Entscheidung",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXp3T010UVpnWkhDeUpHLVR1dnA2US1kWHFobExwaXg0aEVsNnQ4eThHcVJFQkY1SVE1cEZub1ZtY1A5Y2xkOUxsdGd6U0hnM2V3WjZuMHRya0UzM1l5Ul9LVHhMVElkb2lsWm1UeHpjdnJNZUNpMDRWZW85SEhiSk1EMS1uU0V0bU1BQ3VscEtnLXJzSk4zLUtmaw?oc=5",
@@ -228,6 +242,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "LIVERPOOL TO MAKE DOUBLE MONACO RAID? + QUANSAH DECISION SOON! Liverpool FC Latest Transfer News",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmdIZnhRWTNhLXpLRG1YOE1ubE1OeU0xUllTekR4cUxOdTctS0tsVWQ1RF9kWUJZUktFeFhQWmFIODZMZG5rN010U1JDSmJUWUxmRmc3c2c4R0dCSkhHMDJobktqX25WdVhVVjJ3REttQTdGSi1ERF9Ga0JHcmtuRUc4VGk2ZzdtNURVaVJTbXhDejJZRUZoUGlacGdFVHNuZE4yWEtvUTh0Z1dpRGRqMFNadjc2QU9XVC1qUHUyWkJGQlBkNk1CVW9xQlRJV2M?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmdIZnhRWTNhLXpLRG1YOE1ubE1OeU0xUllTekR4cUxOdTctS0tsVWQ1RF9kWUJZUktFeFhQWmFIODZMZG5rN010U1JDSmJUWUxmRmc3c2c4R0dCSkhHMDJobktqX25WdVhVVjJ3REttQTdGSi1ERF9Ga0JHcmtuRUc4VGk2ZzdtNURVaVJTbXhDejJZRUZoUGlacGdFVHNuZE4yWEtvUTh0Z1",
+   "source": "OneFootball",
+   "date": "2026-12-05T06:23:45.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "„Transfer-Rambazamba“ im Winter -Wer kommt, wer geht bei Eintracht Frankfurt?",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83OHNTcjIwdU5GbGxGbUxybm8td0xGRUVzQUFsNmZaSlB2UnBGcVBfTG9iMFQtNGxHUG02MUo3OXpCVk95OVBiQ0VWb1NaYnFUQWxMWXh6ZjgzcWFqWUNCZDlXR2I3RW5KemJ0OU1yeFk1aXh0Y1pOVWwtaw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE83OHNTcjIwdU5GbGxGbUxybm8td0xGRUVzQUFsNmZaSlB2UnBGcVBfTG9iMFQtNGxHUG02MUo3OXpCVk95OVBiQ0VWb1NaYnFUQWxMWXh6ZjgzcWFqWUNCZDlXR2I3RW5KemJ0OU1yeFk1aXh0Y1pOVWwtaw?oc=5\" target=\"_blank\">„Transfer-Rambazamba“ im Winter -Wer komm",
@@ -349,35 +377,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Ex-Bayern-Transferziel sagt öffentlich „Ja“ zu Real Madrid",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5\" target=\"_blank\">Ex-Bayer",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T11:13:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Real Madrid"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Keine Rettung für ManCity | Liverpool plant 70-Millionen-Transfer",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzVJMUtLbGJ6QkJfWklNWE9SdWdpRlY3ZEwxVzQ5d2p6LXpwR2hxMFAzZDN1ZE1lc0c2OU9NWm5LeEdEcnhiaExYUDZMTXIzT21Pb2UzY1RUX1BpN0VFU0Njckp0TTFNY04yelA3am5JNjJtWVF5SVR6TWduejE5am93bEdNVS1kU3FkME16OUUxbERKX3Nmc1cxNW5TeWJyaThyVEVxeVhrdDg1ZHRucFg5aV9aSktUNVE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzVJMUtLbGJ6QkJfWklNWE9SdWdpRlY3ZEwxVzQ5d2p6LXpwR2hxMFAzZDN1ZE1lc0c2OU9NWm5LeEdEcnhiaExYUDZMTXIzT21Pb2UzY1RUX1BpN0VFU0Njckp0TTFNY04yelA3am5JNjJtWVF5SVR6TWduejE5am93bEdNVS1kU3FkME16OUUxbERKX3Nmc1cxNW5TeWJyaThyVEVxeVhrdD",
-   "source": "Fussball Transfers",
-   "date": "2026-12-04T11:07:06.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
    ],
    "tags": [
     "Transfer"

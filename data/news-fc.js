@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-06T03:04:44.967Z",
+ "updated": "2026-12-06T05:18:39.705Z",
  "items": [
   {
    "title": "Kessler schießt zurück: Köln-Fans brüllen Trainer Wagner ihren Frust lautstark entgegen",
@@ -28,16 +28,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "Der 1. FC Köln verliert beim FC Augsburg mit 0:2 (0:0). Hinterher sprechen Spieler und Trainer über die Partie, FC-Kapitän Marvin Schwäbe zudem über die... Der Beitrag „Ob es an ihm liegt, kann man schwer sagen“: Schwäbe spricht über Wagner erschien zuerst auf GEISSBLOG .",
    "source": "GEISSBLOG",
    "date": "2026-12-05T18:13:17.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Pfiffe aus dem Kölner Block: Geschäftsführer stützt Trainer",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sREt1WDZXcUdKdTl4aGVDbWJR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sRE",
-   "source": "Vodafone live",
-   "date": "2026-12-05T18:06:00.000Z",
    "tags": [
     "Verein"
    ]
@@ -71,6 +61,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-05T17:34:36.000Z",
    "tags": [
     "Verein"
+   ]
+  },
+  {
+   "title": "Schmied fällt aus: Rav van den Berg erhält beim 1. FC Köln eine neue Chance",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT1hqakV2NEtqYVZDd0V1OXl6QWk1Sk9hWWpSMUpfSXhPVDVqUWl0cGhPamtFZU85VnBjNjM3OEgzVHRiazQ5Y3RWZkcyMjFMb3UxaTJqUUhNa1NLUXp1TlQ4QkpMeFcyTEViOWdyT0lyX1hIN2tOSWdnVDRVajdLa1ZZcWNILUdHX19tR040Sk9pa244bzc2WXBjWFRlRXVReGpzRVRYNVg4MEhwYW9aa29KRdIBuAFBVV95cUxOMGRvcmt3NWQ2ME5wX0ZEQ3pSN0tPY1RIN1RoWmdaQUV4anBTQnNqMkoxQmk1NnFQUV9SVHZPZnZGeTJBSWs4eEp2bnJhX25qUDg3YTMwMGw3X0x5LWJpdzkzd1UyNW4yZ2RjbG5KNTlkY2dPTVdCMEdxVS1pQm1ER3Z1aDcyYU01RV85c1U2TGRRenBQcUtPbW05Z00wZVVfa09jcTQ4Rm1mLW41QkFDY1RRclR1YnpS?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPT1hqakV2NEtqYVZDd0V1OXl6QWk1Sk9hWWpSMUpfSXhPVDVqUWl0cGhPamtFZU85VnBjNjM3OEgzVHRiazQ5Y3RWZkcyMjFMb3UxaTJqUUhNa1NLUXp1TlQ4QkpMeFcyTEViOWdyT0lyX1hIN2tOSWdnVDRVajdLa1ZZcWNILUdHX19tR040Sk9pa244bzc2WXBjWFRlRXVReGpzRVRYNVg4ME",
+   "source": "Tribuna.com",
+   "date": "2026-12-05T13:59:51.000Z",
+   "tags": [
+    "Personal"
    ]
   },
   {
