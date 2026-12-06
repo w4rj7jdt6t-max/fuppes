@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-06T07:27:58.680Z",
+ "updated": "2026-12-06T09:05:33.095Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,62 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Der Sport-Tag: Wilde Gerüchte um möglichen Super-Transfer des FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWZHS1VjWWJrNGtoX0hVZkJ3OGtDeVQwVkdHNE92WUIwZUZMVktHNTQ4a08tMXpZenNMcU12TjhLU2d5Mmx1dUxUV21TREpaVjlzcUpFdFlCWWFIWVVHX1BIRXV4c25BZVFQb1h2N29UMXh0ZU9EVEFVTXFZNkNWUE1jLVhlUjF6aC1Ha1V4Q0JnMVZCZHNXWXhiQ08zR01obmk1MnZpUHViWm9Lb09DbGotSlk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWZHS1VjWWJrNGtoX0hVZkJ3OGtDeVQwVkdHNE92WUIwZUZMVktHNTQ4a08tMXpZenNMcU12TjhLU2d5Mmx1dUxUV21TREpaVjlzcUpFdFlCWWFIWVVHX1BIRXV4c25BZVFQb1h2N29UMXh0ZU9EVEFVTXFZNkNWUE1jLVhlUjF6aC1Ha1V4Q0JnMVZCZHNXWXhiQ08zR01obmk1MnZpUHViWm",
+   "source": "n-tv.de",
+   "date": "2026-12-06T08:49:12.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "09:49 Wilde Gerüchte um möglichen Super-Transfer des FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ202dUp2V3UyLTJoM3pZQzdXX2ppSmJCREhZa3NsaEI1UzgwSzJRMXpyaEdocTZBdTFNbXUyZWJ5ai1palBYT1F6U2FtZFBwUWxyOWN6MnFBSnhtRVB1YXFxT1djY0NKMnY5VGRfb25aYy1SdkpDSmlUMVBRdkRBS2NUQXFMRFp5UzlQc1dXWF9sNGVHWDliNXdUc29TNHliUFE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ202dUp2V3UyLTJoM3pZQzdXX2ppSmJCREhZa3NsaEI1UzgwSzJRMXpyaEdocTZBdTFNbXUyZWJ5ai1palBYT1F6U2FtZFBwUWxyOWN6MnFBSnhtRVB1YXFxT1djY0NKMnY5VGRfb25aYy1SdkpDSmlUMVBRdkRBS2NUQXFMRFp5UzlQc1dXWF9sNGVHWDliNXdUc29TNHliUFE?oc=5\" targ",
+   "source": "n-tv.de",
+   "date": "2026-12-06T08:49:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "FC Bayern nimmt Sohn von Klub-Ikone ins Visier: 60 Millionen Euro Ablöse?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXpuaFlCRG5Gb1lZY0JQMjc0Y0xzM3E1MFUtTUpxS2RBSVV2bmZzcERXcHdwdWxJS01BSks0UFZvUzdrOURmUV9fczNtTWxNODJiaVlvb0hrRDJnbnZRR0NsbmZRdEpCMXB0eFprV3d5TWFyQXZMaTRQV3RLdk9Bd25BRnlDcEd3OVhiMkhYc0pFemRaVlpycU9hVGU5dnZVeDlkck9R?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXpuaFlCRG5Gb1lZY0JQMjc0Y0xzM3E1MFUtTUpxS2RBSVV2bmZzcERXcHdwdWxJS01BSks0UFZvUzdrOURmUV9fczNtTWxNODJiaVlvb0hrRDJnbnZRR0NsbmZRdEpCMXB0eFprV3d5TWFyQXZMaTRQV3RLdk9Bd25BRnlDcEd3OVhiMkhYc0pFemRaVlpycU9hVGU5dnZVeDlkck9R?oc=5\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-06T07:45:00.000Z",
+   "fee": 60,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Der Sport-Tag: Wilde Gerüchte um Adeyemi beim FC Barcelona",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzh2M1ZYWjdCbFRESVZNRTg0cDVJcHdEMzRhOTlfZDZUNnN1MHhHckhwWHBnVHFWdDZlMzdHV09lUlB6Q212T196TmVfSDEtUmNsX1RBelZxZVFFS3VvLUlfQnJpei1DNlQxRzl4akZIVkJzY181ekRNd1F3Z1ctWDB0V2FNVkdvSXhoN1dzOERuS2JRcmNaLUczTkZNT0lUQUE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzh2M1ZYWjdCbFRESVZNRTg0cDVJcHdEMzRhOTlfZDZUNnN1MHhHckhwWHBnVHFWdDZlMzdHV09lUlB6Q212T196TmVfSDEtUmNsX1RBelZxZVFFS3VvLUlfQnJpei1DNlQxRzl4akZIVkJzY181ekRNd1F3Z1ctWDB0V2FNVkdvSXhoN1dzOERuS2JRcmNaLUczTkZNT0lUQUE?oc=5\" targ",
+   "source": "n-tv.de",
+   "date": "2026-12-06T07:31:38.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Transfer-Ticker: Adeyemi-Knall beim FC Barcelona? Insider reagiert",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUWVWck5YbWY4X0ZfN3IxS2VZODNBQkFnLWtvX2pDMTFpYXRWdUtnMUtsM2ZubWY0bi10bFhJM2V4eFpYWi03OXZDUkhnNC1OYi1DWXFQcklMcFpCYS11Y3QtZE1UTlMtM0lsdmc1WTlJbmlqSU83UzhBZldVUGlyUWFkMEpUbUZQLTNncERFc2Q1WjlJYjVXLUEtRVJQUWN3RXlpbQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUWVWck5YbWY4X0ZfN3IxS2VZODNBQkFnLWtvX2pDMTFpYXRWdUtnMUtsM2ZubWY0bi10bFhJM2V4eFpYWi03OXZDUkhnNC1OYi1DWXFQcklMcFpCYS11Y3QtZE1UTlMtM0lsdmc1WTlJbmlqSU83UzhBZldVUGlyUWFkMEpUbUZQLTNncERFc2Q1WjlJYjVXLUEtRVJQUWN3RXlpbQ?oc=5\" t",
@@ -55,6 +111,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Bestätigter Transfer: Liverpool FC unterschreibt Trey Nyoni.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qLWNEeUlFaGJmckJLN3ppbkVta2RMTks0b1c1V0xOeTJLQVdWRnM4anBUNG9ncmpKb2ZxMW1mOTdLaXBYSC12bUtBMWRrTHRVajZIaDB3X2s?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qLWNEeUlFaGJmckJLN3ppbkVta2RMTks0b1c1V0xOeTJLQVdWRnM4anBUNG9ncmpKb2ZxMW1mOTdLaXBYSC12bUtBMWRrTHRVajZIaDB3X2s?oc=5\" target=\"_blank\">Bestätigter Transfer: Liverpool FC unterschreibt Trey Nyoni.</a>&nbsp;&nbsp;<font color=",
+   "source": "OneFootball",
+   "date": "2026-12-05T22:07:31.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Vertrag"
    ]
   },
   {
@@ -72,9 +142,9 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "BVB: Jobe Bellingham trifft offenbar Transfer-Entscheidung",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXp3T010UVpnWkhDeUpHLVR1dnA2US1kWHFobExwaXg0aEVsNnQ4eThHcVJFQkY1SVE1cEZub1ZtY1A5Y2xkOUxsdGd6U0hnM2V3WjZuMHRya0UzM1l5Ul9LVHhMVElkb2lsWm1UeHpjdnJNZUNpMDRWZW85SEhiSk1EMS1uU0V0bU1BQ3VscEtnLXJzSk4zLUtmaw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXp3T010UVpnWkhDeUpHLVR1dnA2US1kWHFobExwaXg0aEVsNnQ4eThHcVJFQkY1SVE1cEZub1ZtY1A5Y2xkOUxsdGd6U0hnM2V3WjZuMHRya0UzM1l5Ul9LVHhMVElkb2lsWm1UeHpjdnJNZUNpMDRWZW85SEhiSk1EMS1uU0V0bU1BQ3VscEtnLXJzSk4zLUtmaw?oc=5\" target=\"_blan",
+   "title": "BVB-Star Bellingham trifft Transfer-Entscheidung",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdktVOTJXRUduZUtQbDdCdm5La3hrUmtFaXdmc0ozc1hjM19VdG9pUHQtVkUzaWN0UUttTU05QXB0WGYyU2ttVlJjWXZNeDV2ald3OEVOLXM1VC1RQ21mVGtzU3ZDZDNiZ1B1cFRLR25wTHF6aC1yR3JNTlZ4ejJUWHc0VnpvdldTVUhWRC01VQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNdktVOTJXRUduZUtQbDdCdm5La3hrUmtFaXdmc0ozc1hjM19VdG9pUHQtVkUzaWN0UUttTU05QXB0WGYyU2ttVlJjWXZNeDV2ald3OEVOLXM1VC1RQ21mVGtzU3ZDZDNiZ1B1cFRLR25wTHF6aC1yR3JNTlZ4ejJUWHc0VnpvdldTVUhWRC01VQ?oc=5\" target=\"_blank\">BVB-Star Bell",
    "source": "sport.de",
    "date": "2026-12-05T14:21:00.000Z",
    "fee": null,
@@ -82,7 +152,7 @@ window.FUPPES_DATA["transfers"] = {
     "BVB"
    ],
    "tags": [
-    "Gerücht"
+    "Transfer"
    ]
   },
   {
@@ -111,20 +181,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Newcastle United verlängert mit Kapitän Burn – Auch unter Jaissle gesetzt",
-   "link": "https://www.transfermarkt.de/newcastle-united-verlangert-mit-kapitan-burn-auch-unter-jaissle-gesetzt/view/news/491809",
-   "summary": "Dan Burn hat seinen auslaufenden Vertrag bei Newcastle United bis 2028 verl&auml;ngert. Die Magpies best&auml;tigten die Unterschrift ihres Kapit&auml;ns unter das neue Arbeitspapier am Samstag....",
-   "source": "Transfermarkt",
-   "date": "2026-12-05T11:04:45.000Z",
-   "fee": null,
-   "clubs": [
-    "Newcastle"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   },
   {
@@ -185,20 +241,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern: Van Bommel für Ablöserekord zum Rekordmeister?",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFpWOVFFNXh6clJwQkZ0Rjd4eUNZemgwUWx4QW80Ui1jX1Rpb2dwTVQyM0dfZk9vQUZVT2psYUxZVzhfTHk4T29WZWdjMXNCRW12TDBRSmtIVzVZS25xWFlpTFN2YXI0M2psRUZGX19pVUtWZnllZmtZYXRuMmdiX05qNUJITE5xYzFUaTJGQWFfY3FJSWNINjJJOA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFpWOVFFNXh6clJwQkZ0Rjd4eUNZemgwUWx4QW80Ui1jX1Rpb2dwTVQyM0dfZk9vQUZVT2psYUxZVzhfTHk4T29WZWdjMXNCRW12TDBRSmtIVzVZS25xWFlpTFN2YXI0M2psRUZGX19pVUtWZnllZmtZYXRuMmdiX05qNUJITE5xYzFUaTJGQWFfY3FJSWNINjJJOA?oc=5\" target=\"_blan",
-   "source": "sport.de",
-   "date": "2026-12-05T08:27:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Karim Adeyemi: Barça reagiert auf Transferwunsch von PSG",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTnZCOGhHdS1LVWlpYXNyV2JZdkJKRHFGV3BVX1E1TUJxWno3azBQRnVFeHFXdUVzZXJQNXNpdHI5ajkyNWFUNzFkS1prUEFfN2RwVVdYMk16dHFkMzN5a1hMSlM4WlBnaWgzSkVlTlNYbFptRXl5RTNnRjJMcjBlcmlHSG5tZldDQXRDX1lVWm9QUTc4ZmEwVktMOVc4WENBV2NhZ19EZjFDa3VPUEM3OHllQ2xVMXYxajh0N2NQZkwybmhjenNHSHo1cy00dVgyVl9CSE5Pdw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTnZCOGhHdS1LVWlpYXNyV2JZdkJKRHFGV3BVX1E1TUJxWno3azBQRnVFeHFXdUVzZXJQNXNpdHI5ajkyNWFUNzFkS1prUEFfN2RwVVdYMk16dHFkMzN5a1hMSlM4WlBnaWgzSkVlTlNYbFptRXl5RTNnRjJMcjBlcmlHSG5tZldDQXRDX1lVWm9QUTc4ZmEwVktMOVc4WENBV2NhZ19EZjFDa3",
@@ -239,6 +281,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "LIVERPOOL TO MAKE DOUBLE MONACO RAID? + QUANSAH DECISION SOON! Liverpool FC Latest Transfer News",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmdIZnhRWTNhLXpLRG1YOE1ubE1OeU0xUllTekR4cUxOdTctS0tsVWQ1RF9kWUJZUktFeFhQWmFIODZMZG5rN010U1JDSmJUWUxmRmc3c2c4R0dCSkhHMDJobktqX25WdVhVVjJ3REttQTdGSi1ERF9Ga0JHcmtuRUc4VGk2ZzdtNURVaVJTbXhDejJZRUZoUGlacGdFVHNuZE4yWEtvUTh0Z1dpRGRqMFNadjc2QU9XVC1qUHUyWkJGQlBkNk1CVW9xQlRJV2M?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmdIZnhRWTNhLXpLRG1YOE1ubE1OeU0xUllTekR4cUxOdTctS0tsVWQ1RF9kWUJZUktFeFhQWmFIODZMZG5rN010U1JDSmJUWUxmRmc3c2c4R0dCSkhHMDJobktqX25WdVhVVjJ3REttQTdGSi1ERF9Ga0JHcmtuRUc4VGk2ZzdtNURVaVJTbXhDejJZRUZoUGlacGdFVHNuZE4yWEtvUTh0Z1",
+   "source": "OneFootball",
+   "date": "2026-12-05T06:23:45.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -324,63 +380,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Offiziell: FC Liverpool tütet wichtigen Deal ein",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkU0c2djVEtBUFRkQkRicDVwamJxWE1zUE5ST3BJWjZmdVpndDBkZ3k1UngzM3pJTC1EOVV3ekh3a3R5cWdSaGFHb2loVXFHNU1EaEFVVjVMTnlHU1N3VHBCRDZ2MUdfWU05RnZmVUttOExZNk1oSHlGaEpiTjhwU1BBVWs4MUdLMW43QzR2aVU1SGdT?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkU0c2djVEtBUFRkQkRicDVwamJxWE1zUE5ST3BJWjZmdVpndDBkZ3k1UngzM3pJTC1EOVV3ekh3a3R5cWdSaGFHb2loVXFHNU1EaEFVVjVMTnlHU1N3VHBCRDZ2MUdfWU05RnZmVUttOExZNk1oSHlGaEpiTjhwU1BBVWs4MUdLMW43QzR2aVU1SGdT?oc=5\" target=\"_blank\">Offizie",
-   "source": "Fussball Transfers",
-   "date": "2026-12-04T14:08:19.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Überraschendes Transfer-Gerücht beim FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUU3SHd0SlV0WnJfdmZqN0tfaU1HS0xPcGcwUGpSRmRHMjFkR25lcGtUX3lxLTNWMUlnVFg4ZXBvZGk0SURvOHZ3cnZYeDdaNjN0czNtenB1T2RuQWpGNEtEbmxKcHFXbnRyMXI5U2p2TEE4RTVoRXJGQmgta21WZDJ2cXZWYkJZSEZwZEFKYw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUU3SHd0SlV0WnJfdmZqN0tfaU1HS0xPcGcwUGpSRmRHMjFkR25lcGtUX3lxLTNWMUlnVFg4ZXBvZGk0SURvOHZ3cnZYeDdaNjN0czNtenB1T2RuQWpGNEtEbmxKcHFXbnRyMXI5U2p2TEE4RTVoRXJGQmgta21WZDJ2cXZWYkJZSEZwZEFKYw?oc=5\" target=\"_blank\">Überraschende",
-   "source": "sport.de",
-   "date": "2026-12-04T13:04:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "„Wird passieren“ – Bayern-Kandidat kündigt Transfer an",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGxJQzBXWUFvVzVhNDJ2Um5zUTFHMmVXdHE3UkhvRXpTR0c3YXkxbEJLWDA5UnhmSElwenRoV2ZMU1R4aS1zVy1fX1NlbE1kSEdsUURpRVh1LUVZS3FZZDdxV2FSQVJ3bS1nck92STVSdHdnYmlNQU1adGFlbnQ4ZGhNYXBkVnVUemNr?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGxJQzBXWUFvVzVhNDJ2Um5zUTFHMmVXdHE3UkhvRXpTR0c3YXkxbEJLWDA5UnhmSElwenRoV2ZMU1R4aS1zVy1fX1NlbE1kSEdsUURpRVh1LUVZS3FZZDdxV2FSQVJ3bS1nck92STVSdHdnYmlNQU1adGFlbnQ4ZGhNYXBkVnVUemNr?oc=5\" target=\"_blank\">„Wird passieren“ – ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T12:54:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Ex-Bayern-Transferziel sagt öffentlich „Ja“ zu Real Madrid",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUE2eWh5NDRWRVM5NTd5ay1zem1MVzdGRkg5UlJOUHNabXhFMUhPWTVHRHhlbVVIREhzaVc5TEpHY0tubFlLRWlMdGhiUEJhbzVySEJ0R1UwWlM0RWM5UFIwVmpLLWxSVDZwMmRwcWg5ZVNMLW1sUUNmU2JUejhFQlpNeU0yTXFNbUZ6ME82UmpmZU0?oc=5\" target=\"_blank\">Ex-Bayer",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T11:13:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Real Madrid"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]

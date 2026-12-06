@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-06T07:27:57.122Z",
+ "updated": "2026-12-06T09:05:31.591Z",
  "items": [
+  {
+   "title": "Wo Kessler recht hat – und wo er es eigentlich besser wissen müsste",
+   "link": "https://geissblog.koeln/2026/12/wo-kessler-recht-hat-und-wo-er-es-eigentlich-besser-wissen-muesste/",
+   "summary": "Thomas Kessler fordert beim 1. FC Köln und seinen Fans Zusammenhalt. Damit hat der Sportchef recht. Dennoch dürfen die Verantwortlichen nicht einfach nur darauf hoffen,... Der Beitrag Wo Kessler recht hat – und wo er es eigentlich besser wissen müsste erschien zuerst auf GEISSBLO",
+   "source": "GEISSBLOG",
+   "date": "2026-12-06T08:30:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Kessler schießt zurück: Köln-Fans brüllen Trainer Wagner ihren Frust lautstark entgegen",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2pDYWNMS0czN1RFSzdBbTQwcEVzNGxLaUNvS2hhNC1saXhBdTVzaFBibFpKdEl6WmNiQTZoNl92VS1Td3VXY05nV2p1VVNybHlSR0VDM0k5bmg1UFM1QzNoYkNZRlEyZGVmeE50aHlDaGNMMnNZa0tleFhaWVoxRVB5Zm9SdXFjcXRUaFJpVkhXSVg4bXdvclJhcGQ2bndwUGRqZnpHYUxIQ09KM2lNOTJpdkhENEU?oc=5",
@@ -190,17 +200,6 @@ window.FUPPES_DATA["news-fc"] = {
    "source": "Express",
    "date": "2026-12-03T10:53:16.000Z",
    "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Nach Dallinga-Verletzung: Köln prüft Bundesliga-Leihen und hat auch Nmecha auf dem Zettel",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMFFsNEpqYzJzM2V1c3ZjSFBoZjVNSW10eHVBTG5waHZTeDRxMXRRREpUamtEeGdKSlJfUHQ4ZUx6TlRoc0xReEZhSi1rTXg1YkVWcUJlakN0SlVZbUFtd2FhUGQ3dDMtclgwbkZ1TTdPYVVzTE1XdlpXMnByak1naktpQk9LUWpvQWNYMGpxWHlmS29iYVkxUTBNQmlNZnBDdFdXU0JGREExXzhZeXpiY1c4OGNXb1VmbnBGcXRob0l2WXdy0gHKAUFVX3lxTE1rQmdWRUQxOHd4YkRLaUZPenZkMVZLVktjSDhleUppSTA1ZlNIT3V0MzkySkNpTXBJVVY0YV9KaEtWOENja016WmVmNjZwdWxsd0dWanlXREFTOExUaEZ6bUZvYVRRaE03R2J5M3BpZ2l5Rmx6bDQ1aEN3emZRN2lFSkQ2c3NNazA5ZnFfbzVrMnpiVFhaZHFweGlEd2pCU3pLalMtbW9rLXp4a0F1ZDljbHNCWlRIWVN2ZF96MkJZaHRTUEZZcGJZY0E?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNMFFsNEpqYzJzM2V1c3ZjSFBoZjVNSW10eHVBTG5waHZTeDRxMXRRREpUamtEeGdKSlJfUHQ4ZUx6TlRoc0xReEZhSi1rTXg1YkVWcUJlakN0SlVZbUFtd2FhUGQ3dDMtclgwbkZ1TTdPYVVzTE1XdlpXMnByak1naktpQk9LUWpvQWNYMGpxWHlmS29iYVkxUTBNQmlNZnBDdFdXU0JGREExXz",
-   "source": "Tribuna.com",
-   "date": "2026-12-03T10:12:00.000Z",
-   "tags": [
-    "Leihe",
     "Personal"
    ]
   }
