@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-06T01:27:54.637Z",
+ "updated": "2026-12-06T03:04:44.967Z",
  "items": [
   {
    "title": "Kessler schießt zurück: Köln-Fans brüllen Trainer Wagner ihren Frust lautstark entgegen",
