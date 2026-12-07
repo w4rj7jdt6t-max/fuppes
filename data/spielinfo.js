@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-07T09:41:16.630Z",
+ "updated": "2026-12-07T11:21:20.138Z",
  "fc": [
   {
    "start": "2025-12-13T17:30:00.000Z",
@@ -1868,6 +1868,15 @@ window.FUPPES_DATA["spielinfo"] = {
  "press": [
   {
    "who": "fc",
+   "id": "2IRnxbW5liY",
+   "title": "Pressekonferenz vor Leipzig | 1. FC Köln",
+   "date": "2026-12-07T09:41:30+00:00",
+   "url": "https://www.youtube.com/watch?v=2IRnxbW5liY",
+   "summary": "Der 1. FC Köln trifft am 13. Spieltag der Bundesliga-Saison 2026/27 auf RB Leipzig. Das Spiel findet am Samstag, 12. Dezember 2026, um 15.30 Uhr im RheinEnergieSTADION statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Freitag, 11. Dezember 2026, um 13.30 Uhr die Fragen der Press",
+   "quotes": []
+  },
+  {
+   "who": "fc",
    "id": "QuFbzjts3X8",
    "title": "„Wir belohnen uns nicht mit unseren Chancen“ - PK nach Augsburg | FC Augsburg – 1. FC Köln | 0:2",
    "date": "2026-12-05T18:02:43+00:00",
@@ -1907,15 +1916,6 @@ window.FUPPES_DATA["spielinfo"] = {
    "quotes": [
     "Im richtigen Moment Tore geschossen"
    ]
-  },
-  {
-   "who": "fc",
-   "id": "wYtdB3friYA",
-   "title": "Pressekonferenz vor Elversberg | 1. FC Köln",
-   "date": "2026-11-26T12:53:30+00:00",
-   "url": "https://www.youtube.com/watch?v=wYtdB3friYA",
-   "summary": "Der 1. FC Köln trifft am 11. Spieltag der Bundesliga-Saison 2026/27 auf die SV 07 Elversberg. Das Spiel findet am Samstag, 28. November 2026, um 15.30 Uhr im RheinEnergieSTADION statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Donnerstag, 26. November 2026, um 13.30 Uhr die Fra",
-   "quotes": []
   }
  ],
  "referees": [

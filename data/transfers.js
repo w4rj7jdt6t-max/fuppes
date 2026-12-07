@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-07T09:41:15.972Z",
+ "updated": "2026-12-07T11:21:19.470Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,20 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "TM-Tipprunde: Costly mit 4 richtigen Tendenzen – Glaubte an Elversbergs Sieg gegen Stuttgart",
+   "link": "https://www.transfermarkt.de/tm-tipprunde-costly-mit-4-richtigen-tendenzen-glaubte-an-elversbergs-sieg-gegen-stuttgart/view/news/491871",
+   "summary": "Marcel Costly vom 1. FC Heidenheim hat am 12. Bundesliga-Spieltag 26 Punkte in der Transfermarkt-Tipprunde gesammelt und sich damit auf den hinteren Pl&auml;tzen im Experten-Ranking einsortiert....",
+   "source": "Transfermarkt",
+   "date": "2026-12-07T08:54:23.000Z",
+   "fee": null,
+   "clubs": [
+    "Stuttgart"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "Fußball-Transfergerüchte heute: Lockt Bayern einen City-Star? Eintracht-Keeper vor Hertha-Wechsel",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KaEduUVdacVBPV0J2a1hfY2Zhd3ZicHM0bnYyN2MzTEdFbHo0RHhCczE2QzgyRkVYOUwwblQzY3FVTVh2VmFPRk5tcmJwVFM0M3c0cTNZaWFDR1lKb3VZM0Yya0l1VXgwWE55cFRsdw?oc=5",
@@ -331,6 +345,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "BVB-Star trifft Wechsel-Entscheidung",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iT2dWWkVndUNTWVU4ZnlnQy1ySmMzaDFtVFY4NjBVWWtYNElfb1dVSE5fVGxYSWJfLVo2N2ljZVFSdVJIOHVKODRvT0lmWlFjQTAxdzNsZU1qRlBSUFQxc0V4RFBLUGI5WWdCUi1reGw4X0YzMllQTDRoaw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9iT2dWWkVndUNTWVU4ZnlnQy1ySmMzaDFtVFY4NjBVWWtYNElfb1dVSE5fVGxYSWJfLVo2N2ljZVFSdVJIOHVKODRvT0lmWlFjQTAxdzNsZU1qRlBSUFQxc0V4RFBLUGI5WWdCUi1reGw4X0YzMllQTDRoaw?oc=5\" target=\"_blank\">BVB-Star trifft Wechsel-Entscheidung</a>&",
+   "source": "fussballdaten.de",
+   "date": "2026-12-05T13:33:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Transfer zu Real Madrid noch nicht in trockenen Tüchern: FIFA hat bei JJ Gabriel offenbar das letzte Wort",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaHhQbGhvQ2hPSFpONmJGMVdsRUttOExGcF9pU2NRQTlmMWVBU0lZWkJOc1hJMWJyQkZQV3l2eGl4Rkk2NW1oemlUZEpDNm5sOTY3UzFtRTJBaUpyeWV6THpRNTdFd09YYmZsV0xIWTZvSkg0dlpVQWNpLW1UODFHdm1lb0NmeXNIbzFhdER6QVF5bk5KZWxBeFNUdHZVanBwLXdQQmZIM1hJMlJxWXhqc3NoWkJpN0w0SGo0bk1yY3YyVjZ4TVdaOTZNWVVMR2ZQWm1WY2I1Mko2RHV1MWs4R3U0Z3VhSG9Hc3hKVmY2dXNvUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaHhQbGhvQ2hPSFpONmJGMVdsRUttOExGcF9pU2NRQTlmMWVBU0lZWkJOc1hJMWJyQkZQV3l2eGl4Rkk2NW1oemlUZEpDNm5sOTY3UzFtRTJBaUpyeWV6THpRNTdFd09YYmZsV0xIWTZvSkg0dlpVQWNpLW1UODFHdm1lb0NmeXNIbzFhdER6QVF5bk5KZWxBeFNUdHZVanBwLXdQQmZIM1hJMl",
@@ -356,35 +384,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Borussia Dortmund: Joane Gadou – der BVB macht seinen Wunsch-Transfer perfekt",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdjdCdWxiQjk3RXFFYmgtNUU1dy1ocEJLaDhxZmJqV1BrSkRaWDBjQmE0NkJIRThvYUwtbUtrZmw3MHhoZFdkMU0wRFJtYVRsX0xON211b3NKR1lIclZXSGF5cVVLRUJDRzhYREdDVXA4TEtYbnpreDlfMzZaM1dvdldFODB2eVczZTZJTFJhS3ZDX3dGNzBkRnhGbFYxZ08yV1BvTFg5R01xdW00VGQzVDZkNlFGTmpNMVBITGRJX254YkZ4SmE0Yll4Tko0bzhVSmx3bmdKaGIxT1c4WnN4NjJKazFzQ3JPS0E5UklVNFl0VWJWZkFicXc5S1ZIcXNIN09zYU9R?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxPdjdCdWxiQjk3RXFFYmgtNUU1dy1ocEJLaDhxZmJqV1BrSkRaWDBjQmE0NkJIRThvYUwtbUtrZmw3MHhoZFdkMU0wRFJtYVRsX0xON211b3NKR1lIclZXSGF5cVVLRUJDRzhYREdDVXA4TEtYbnpreDlfMzZaM1dvdldFODB2eVczZTZJTFJhS3ZDX3dGNzBkRnhGbFYxZ08yV1BvTFg5R01xdW",
-   "source": "WELT",
-   "date": "2026-12-05T09:43:28.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Fußball-Transfergerüchte heute: Dreikampf um Donnarumma – Bayern-Ziel Kroupi legt sich auf neuen Klub fest",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMFRMY3djaWVlU2c1cGY4RDVrdjItVjBoOUV5WjQxSGVRbE5rN1pENU5CWkJhTy1QOHNNbTdreHJPRFVxbUF0XzFPVEozTC1PNmZibjFsbWRkaHJrRXBFTFgzVU53c3lUYl9HNV9MenBTSzg3VEdZV0hOMUhvNEpnRkJiLW1FTlFlY01xRl9NOGNMRUlmTno3SS0zemw3cXdLc3FCMnRzTEF2SjRkcWVmWnlvV3huV2dqcnU3MlJKeVBwOUk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMFRMY3djaWVlU2c1cGY4RDVrdjItVjBoOUV5WjQxSGVRbE5rN1pENU5CWkJhTy1QOHNNbTdreHJPRFVxbUF0XzFPVEozTC1PNmZibjFsbWRkaHJrRXBFTFgzVU53c3lUYl9HNV9MenBTSzg3VEdZV0hOMUhvNEpnRkJiLW1FTlFlY01xRl9NOGNMRUlmTno3SS0zemw3cXdLc3FCMnRzTEF2Sj",
-   "source": "90min.de",
-   "date": "2026-12-05T09:17:15.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
