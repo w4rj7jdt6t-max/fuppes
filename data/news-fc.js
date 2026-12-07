@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-07T19:39:36.034Z",
+ "updated": "2026-12-07T21:12:36.530Z",
  "items": [
   {
    "title": "„Dinge, die mich beeindruckt haben“: FC-Legende wundert sich über Trainer-Debatte",

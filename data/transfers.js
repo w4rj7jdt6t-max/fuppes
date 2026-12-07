@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-07T19:39:37.678Z",
+ "updated": "2026-12-07T21:12:38.574Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,91 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "FC Bayern: Gemischte Gefühle zu Güther-Transfer",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUlhMEI5eEZlQkZZOGRQbXF5TXB3Yzh1WkR0clVWY3Fla1ZfMl8xQ2lKSlZjWjdxMUF0czYxWEZGY29NZ29NbDFUUy02QjVlOTRIb2duQ1pEeUR5bUE5eFNOT0JSU3B6c3hEREoxd0xFT3hDSG1aakhNX0lKUXBEOGtqQmVHU1pQeTdZQ0s3bGd2Q1VLZ2h0N2ZsSGtGSXo4WDZ5S1dn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUlhMEI5eEZlQkZZOGRQbXF5TXB3Yzh1WkR0clVWY3Fla1ZfMl8xQ2lKSlZjWjdxMUF0czYxWEZGY29NZ29NbDFUUy02QjVlOTRIb2duQ1pEeUR5bUE5eFNOT0JSU3B6c3hEREoxd0xFT3hDSG1aakhNX0lKUXBEOGtqQmVHU1pQeTdZQ0s3bGd2Q1VLZ2h0N2ZsSGtGSXo4WDZ5S1dn?oc=5\"",
+   "source": "Fussball Transfers",
+   "date": "2026-12-07T21:07:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Verlängert Ulreich beim FC Bayern? Neue Details enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaDU5NzhUajR6SzVxSmtkemR2aXAyQXRvSnNDczRBdm9oeVhiQ3FuWEhxamdBdWpPX2prWUhYbTY1dF9mcUwtNTdrUXpmWWpGcmp0MFk4c181TExJUzZWbGF4Q2Q5MG1kcVNXblJCOWUzcGJFVm1qZjRLUkZCSTQ0MW1sX25kbzBaMTFCaUZGVnk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOaDU5NzhUajR6SzVxSmtkemR2aXAyQXRvSnNDczRBdm9oeVhiQ3FuWEhxamdBdWpPX2prWUhYbTY1dF9mcUwtNTdrUXpmWWpGcmp0MFk4c181TExJUzZWbGF4Q2Q5MG1kcVNXblJCOWUzcGJFVm1qZjRLUkZCSTQ0MW1sX25kbzBaMTFCaUZGVnk?oc=5\" target=\"_blank\">Verlängert U",
+   "source": "fussballdaten.de",
+   "date": "2026-12-07T20:50:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht",
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Bayer Leverkusen: Transfer-Spur bei Lucas Vázquez",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0tTckh1QmtHSklkZllndjlnWGpMSktnNHpEUElvN2drSFN0UFNlM2wzWlI3NFNDcmY1MmdMWXlqcTNGdU5nR2V0MEIwbC13QkFMNFEweDlDd3FHY1U2TVhwWFZCVlNtSjZVVXBYMjFfa01palYxNFo1MVJGUXRGUHdHa0FQTXpndzhqd0dSclNybEE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0tTckh1QmtHSklkZllndjlnWGpMSktnNHpEUElvN2drSFN0UFNlM2wzWlI3NFNDcmY1MmdMWXlqcTNGdU5nR2V0MEIwbC13QkFMNFEweDlDd3FHY1U2TVhwWFZCVlNtSjZVVXBYMjFfa01palYxNFo1MVJGUXRGUHdHa0FQTXpndzhqd0dSclNybEE?oc=5\" target=\"_blank\">Bayer Le",
+   "source": "Fussball Transfers",
+   "date": "2026-12-07T20:03:03.000Z",
+   "fee": null,
+   "clubs": [
+    "Leverkusen"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "FC Bayern jagt Bundesliga-Juwel: Besonderer Transferplan enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1M2ZTNrRTRGaGYwVDlvX2dQMGxBdUZMcjVSdlJvdWFmb002UGJhSmdLbWNZN0RxTVFiM2M0TzVacE05TTE0ZDd0SjZldTFNMldtMkRmcWI0RDd0MFFWenpTV0l2T3o2cjlwLTMzcWIxa2VqN0VHeXBRamJ6aERmYWpqRTJ3c2d2VUJVUV9GeFp6WUtlZXAxN2dKS3pzRDRPbWc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1M2ZTNrRTRGaGYwVDlvX2dQMGxBdUZMcjVSdlJvdWFmb002UGJhSmdLbWNZN0RxTVFiM2M0TzVacE05TTE0ZDd0SjZldTFNMldtMkRmcWI0RDd0MFFWenpTV0l2T3o2cjlwLTMzcWIxa2VqN0VHeXBRamJ6aERmYWpqRTJ3c2d2VUJVUV9GeFp6WUtlZXAxN2dKS3pzRDRPbWc?oc=5\" targ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-07T19:50:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Ulreich will weitermachen – BVB-Plan mit Kobel | Transfer Update XXL",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xMklyRDZUZlJrekdlYS1nUHd6Q2p3a1l0NWwzM05jVnNrYmVMYVhmNVpZc2hHYmlpcDQ4OGdkSi10Skd6b1E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xMklyRDZUZlJrekdlYS1nUHd6Q2p3a1l0NWwzM05jVnNrYmVMYVhmNVpZc2hHYmlpcDQ4OGdkSi10Skd6b1E?oc=5\" target=\"_blank\">Ulreich will weitermachen – BVB-Plan mit Kobel | Transfer Update XXL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sky.de",
+   "source": "Sky.de",
+   "date": "2026-12-07T19:49:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern vor spektakulärem Coup? Das ist dran am Gerücht",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcGRGYnpQM1hBM2NDaXJleTNjODBhNEZkRXZOdzh5RmFxWFE5TTBPcEhhZ01ZS016dHpqUFVJeGtNbTBJbXBqbm5wUE1KTGk4RC1yaWtza29BUHVMZGpYblNQQkd6aUxRT2FLMTVBU2doUlZrLXZJQy1LVkNjX0ZEMllPcWRObGVab2psRVFRd3FBTjdrdmVrYXdZeFg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNcGRGYnpQM1hBM2NDaXJleTNjODBhNEZkRXZOdzh5RmFxWFE5TTBPcEhhZ01ZS016dHpqUFVJeGtNbTBJbXBqbm5wUE1KTGk4RC1yaWtza29BUHVMZGpYblNQQkd6aUxRT2FLMTVBU2doUlZrLXZJQy1LVkNjX0ZEMllPcWRObGVab2psRVFRd3FBTjdrdmVrYXdZeFg?oc=5\" target=\"_bla",
+   "source": "sport.de",
+   "date": "2026-12-07T19:20:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "BVB will mit Kobel verlängern: Dieser Star ist zuerst dran",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFBGM2hGVndjRnJXMEFVVDdmWm9YcHJ6RDVhdUI3emZZaDl2V3FZNjNNUVBXelJvNGhYY3VvVEZKOXZ3RXlNTXVtS3BkSkxWbm1vZzlvTmdBWUpyTXk4UWtVYlRKNEk2aWs3SW8tdjd1UUlKSDZXM3VZM0JBWml3TnpRbVp5UVhMa0FKeS1n?oc=5",
@@ -98,21 +183,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Gerät der BVB-Plan ins Wanken? Reggiani-Ausfall beeinflusst Winter-Transferpläne",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSzNXVnBuNTNXX1VJalpUYVVNTUxEazBDWVpPYU9rTFVDZnpkZDJVR20xaElSaTRxS0hManE3WUJvQi0tYm9WRWhWRzM5QXgxXzdrcWhFb2lRaVJwWlhYd2FCZFpwUDg0TFFyNGNNd0NzSDVrMGVFbVJtSkh1aDlpbFBZQm15NnhSOGR3VjVhMU9US2hMWTVVQy1mRHJOM21yZWNxNEFsUHYyWVRXaThFMkhfSnFqWWc2Ym1Wa3lPcXA1SnJyN2poVU9Nb3I1b3c?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOSzNXVnBuNTNXX1VJalpUYVVNTUxEazBDWVpPYU9rTFVDZnpkZDJVR20xaElSaTRxS0hManE3WUJvQi0tYm9WRWhWRzM5QXgxXzdrcWhFb2lRaVJwWlhYd2FCZFpwUDg0TFFyNGNNd0NzSDVrMGVFbVJtSkh1aDlpbFBZQm15NnhSOGR3VjVhMU9US2hMWTVVQy1mRHJOM21yZWNxNEFsUHYyWV",
-   "source": "Sky.de",
-   "date": "2026-12-07T17:19:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht",
-    "Personal"
    ]
   },
   {
@@ -312,79 +382,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Bayern-Kandidat Gouiri bricht sein Schweigen: Marseille-Torjäger kündigt Sommer-Transfer an",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmN2ZXNMZDNmVENKRFBKVWNwckpOTG5fSHJZR1pYUjVxX1ljLTUycy0zNHR1UFlhdFpNald1MldjcWNwZmtSMlZTQjExZ2JrNGN1WDMzU3F5T1A0Q1RYb2JtVjdIUUlVOWxJU0VERGQyWFpObG1JT0l0TEJuM2RJYXlscUlFcXBWenp3QlYybWM1WlZCakgtM1RRM1o3clR6LWdZ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmN2ZXNMZDNmVENKRFBKVWNwckpOTG5fSHJZR1pYUjVxX1ljLTUycy0zNHR1UFlhdFpNald1MldjcWNwZmtSMlZTQjExZ2JrNGN1WDMzU3F5T1A0Q1RYb2JtVjdIUUlVOWxJU0VERGQyWFpObG1JT0l0TEJuM2RJYXlscUlFcXBWenp3QlYybWM1WlZCakgtM1RRM1o3clR6LWdZ?oc=5\" tar",
-   "source": "TZ",
-   "date": "2026-12-06T21:58:05.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Borussia Dortmund: Offensiv-Transfer in Arbeit | BVB",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUJxNFc2VktFQ0RFLUxqb2dRWm9pNm8xcF9xWTk4SEFHX0l4eGIxWVVMYS0xOUJzU3BLajVkNXVIdV84VERHWi1HZjVNSDZ0dTltR240amt6eXdFZkVCWmNRbHlJcDlOaktXTVFIYjFqWkZoUlY1OEhCVGxpdkc3TVBNUXE4ZF92QmZvbVFR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUJxNFc2VktFQ0RFLUxqb2dRWm9pNm8xcF9xWTk4SEFHX0l4eGIxWVVMYS0xOUJzU3BLajVkNXVIdV84VERHWi1HZjVNSDZ0dTltR240amt6eXdFZkVCWmNRbHlJcDlOaktXTVFIYjFqWkZoUlY1OEhCVGxpdkc3TVBNUXE4ZF92QmZvbVFR?oc=5\" target=\"_blank\">Borussia Dortmu",
-   "source": "Fussball Transfers",
-   "date": "2026-12-06T19:54:46.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Katalanisches Transfer-Fiasko im Januar? Barça-Boss findet deutliche Worte",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbVJPOXFWX3BST1gyZnlpUjBkREo2R2szbTI0RmhlM1gtdWJwYlphUlZVNHRGa3U4WldDbGkyellRQW1uM2FYLVR5ZjBQVEViZEJ4ajJKNHhzM3Q2NUZqOTBVVC1PbnlCWFBwRUIxQzhHYUN5aHhCc01yU2RpNkVLZEp0eGJuWnFQazBWZnFldm91NU1oTkdFaXZB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbVJPOXFWX3BST1gyZnlpUjBkREo2R2szbTI0RmhlM1gtdWJwYlphUlZVNHRGa3U4WldDbGkyellRQW1uM2FYLVR5ZjBQVEViZEJ4ajJKNHhzM3Q2NUZqOTBVVC1PbnlCWFBwRUIxQzhHYUN5aHhCc01yU2RpNkVLZEp0eGJuWnFQazBWZnFldm91NU1oTkdFaXZB?oc=5\" target=\"_blank\"",
-   "source": "90min.de",
-   "date": "2026-12-06T13:53:44.000Z",
-   "fee": null,
-   "clubs": [
-    "Barça"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Fußball: Barça hat ein Transfer-Problem! Klub-Boss wird deutlich",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTDN4R2NTbGFndDJuWlljRF9iOGJoUnRlYTZULTk1QzMtRVNpcXoyQVFLbEpCbzZPTG1NOXIwOVJfY25mNTcxbGVlRnJXQTFCbkZlc1NyUnpkQ2hGQXp0M3FHZ0NfVmZQN2g2eGxCaVpIQ0M5X2psVG1TejdfQXRzRzNpRG42YjNLR3lHRzJXMEgya1RONmJQY2VIdkpPVkxDQ2lHZWdvRGlBT3Vmb0w2RmE0WTlWTmxFX0FISEhadmFDY1ZibVpLR1RRVVFZLUFtMy1VZmFnZW1oWjBvakUwUnhn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTDN4R2NTbGFndDJuWlljRF9iOGJoUnRlYTZULTk1QzMtRVNpcXoyQVFLbEpCbzZPTG1NOXIwOVJfY25mNTcxbGVlRnJXQTFCbkZlc1NyUnpkQ2hGQXp0M3FHZ0NfVmZQN2g2eGxCaVpIQ0M5X2psVG1TejdfQXRzRzNpRG42YjNLR3lHRzJXMEgya1RONmJQY2VIdkpPVkxDQ2lHZWdvRGlBT3",
-   "source": "Sport Bild",
-   "date": "2026-12-06T11:12:34.000Z",
-   "fee": null,
-   "clubs": [
-    "Barça"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Fußball-Transfergerüchte heute: BVB-Abschied von Bellingham? FC Bayern im Rennen um Chelsea-Juwel",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbEM4TFJ5NnBaUWFJMWUxS0VhQWJ6UmxEU2s4RjNzdnQtMlZBS01pa3VzVU1EMjcyQk9Xc0FYM0xnZTljdEtmNHY3VUp2Z2xVeWZ1Q0dfMHNZTUFwaFNaMmR4SXNZNkdEZEVTTmhjaUo?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbEM4TFJ5NnBaUWFJMWUxS0VhQWJ6UmxEU2s4RjNzdnQtMlZBS01pa3VzVU1EMjcyQk9Xc0FYM0xnZTljdEtmNHY3VUp2Z2xVeWZ1Q0dfMHNZTUFwaFNaMmR4SXNZNkdEZEVTTmhjaUo?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: BVB-Abschied von Belling",
-   "source": "90min.de",
-   "date": "2026-12-06T10:40:40.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB",
-    "Chelsea"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
