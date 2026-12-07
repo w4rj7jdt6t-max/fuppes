@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-06T22:58:23.552Z",
+ "updated": "2026-12-07T01:32:19.211Z",
  "items": [
+  {
+   "title": "El Mala gleichauf mit Kane, aber: „Da fehlt ihm ein bisschen der Instinkt“",
+   "link": "https://geissblog.koeln/2026/12/el-mala-gleichauf-mit-kane-aber-da-fehlt-ihm-ein-bisschen-der-instinkt/",
+   "summary": "Said El Mala hätte den 1. FC Köln beim FC Augsburg früh in Führung bringen müssen. Doch der FC-Star zeigt, was ihm noch fehlt. Ein... Der Beitrag El Mala gleichauf mit Kane, aber: „Da fehlt ihm ein bisschen der Instinkt“ erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-06T23:01:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
   {
    "title": "Fan-Gegenwind für FC-Trainer: Funkel fühlt mit Wagner: „Fällt ihm schwer“",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX3B0c3k4WEtwOFR2ejU0LTdSdFhLRTRuUlNpV1VVcmd2bTE5V1hiNUk3OUJUNUdUQnR6UFJEQWR5Mm1pZmZmX19meE5ETWdYWDRVQlJvakRTNldRenJ6ZWFtYW8zTTNlNk5kQjFpMUt3Y0I5dTh2LTN0Q29zVjlDUjVrY0FyX0JsM1Z4d242N0lNX2JHdTlGTWtfQTZXRy03SU1wT2dnU3cyTFlXYlV3NlRDVGZkd3BMTjRJQw?oc=5",
@@ -189,16 +199,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "Der 1. FC Köln will beim FC Augsburg die 2:5-Pokalklatsche in Kiel vergessen machen. Dafür nicht mit von der Partie sein wird Joel Schmied, der mit einer Muskelverletzung länger fehlen wird. Marvin Schwäbe kehrt hingegen zurück.",
    "source": "kicker",
    "date": "2026-12-04T13:57:31.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Heimspiel gegen Köln: Gouweleeuw und Massengo vor Comeback beim FC Augsburg",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNkxaSk8xRkIteS1nejBtaGdNZjVwSTYxdU1xWjlTUFhLcWRySVpZbHp1ZnZXRUhFdG5QZGdiSHA5S1had211bHFIYzBxTUtpeHVJMWdNYXVaNHJWY1B5dEEwMVE2RF9pVzRaXzgwa0wxUVZoQnZwZkVGWER4WnRTUFJuQm1pWjFpT1JGR3UwZWk5REdnMDE3YU9qQmlHcWdZLTYxd3VzTU1sM2JNY3BVWjZLZkhtUWRTeVBKQy1yb25fZ3AxcTBvdUd3ZGctam5hdWszWDhvSQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNkxaSk8xRkIteS1nejBtaGdNZjVwSTYxdU1xWjlTUFhLcWRySVpZbHp1ZnZXRUhFdG5QZGdiSHA5S1had211bHFIYzBxTUtpeHVJMWdNYXVaNHJWY1B5dEEwMVE2RF9pVzRaXzgwa0wxUVZoQnZwZkVGWER4WnRTUFJuQm1pWjFpT1JGR3UwZWk5REdnMDE3YU9qQmlHcWdZLTYxd3VzTU1sM2",
-   "source": "STERN.de",
-   "date": "2026-12-04T13:04:29.000Z",
    "tags": [
     "Personal"
    ]

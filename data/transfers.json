@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:58:25.025Z",
+ "updated": "2026-12-07T01:32:20.759Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -42,6 +42,21 @@
   ]
  },
  "items": [
+  {
+   "title": "Frankfurt macht Kasse: Rekord-Ablöse: Wechsel von Brown zum FC Bayern rückt näher",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYURPeGh2eXNtS2hHZ0w4Wm00d2s0WlNJYWxsY0N5S3VoT0NyWjBvazBzYVY1cC1OclhBN3NJYTlKRnhqX3FidjJJUVFyUUtuSENReTM1djVaUldlVTV4VmdSX05HVk8wdFZtVmJuamFSdkZaS0lwVEgteVFkTTBwdHJTZ2YyUGllN2dpQVc0eGJ6TVl6eUV4VTh1alBXS0tXdU5BRlNsNEFKZUdUQTZ3WHJuRUl6OTFNME92YWY2THU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYURPeGh2eXNtS2hHZ0w4Wm00d2s0WlNJYWxsY0N5S3VoT0NyWjBvazBzYVY1cC1OclhBN3NJYTlKRnhqX3FidjJJUVFyUUtuSENReTM1djVaUldlVTV4VmdSX05HVk8wdFZtVmJuamFSdkZaS0lwVEgteVFkTTBwdHJTZ2YyUGllN2dpQVc0eGJ6TVl6eUV4VTh1alBXS0tXdU5BRlNsNEFKZU",
+   "source": "n-tv.de",
+   "date": "2026-12-06T23:40:37.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Frankfurt"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "Bayern-Kandidat Gouiri bricht sein Schweigen: Marseille-Torjäger kündigt Sommer-Transfer an",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmN2ZXNMZDNmVENKRFBKVWNwckpOTG5fSHJZR1pYUjVxX1ljLTUycy0zNHR1UFlhdFpNald1MldjcWNwZmtSMlZTQjExZ2JrNGN1WDMzU3F5T1A0Q1RYb2JtVjdIUUlVOWxJU0VERGQyWFpObG1JT0l0TEJuM2RJYXlscUlFcXBWenp3QlYybWM1WlZCakgtM1RRM1o3clR6LWdZ?oc=5",
@@ -111,6 +126,20 @@
    ],
    "tags": [
     "Verein"
+   ]
+  },
+  {
+   "title": "Fußball: Barça hat ein Transfer-Problem! Klub-Boss wird deutlich",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTDN4R2NTbGFndDJuWlljRF9iOGJoUnRlYTZULTk1QzMtRVNpcXoyQVFLbEpCbzZPTG1NOXIwOVJfY25mNTcxbGVlRnJXQTFCbkZlc1NyUnpkQ2hGQXp0M3FHZ0NfVmZQN2g2eGxCaVpIQ0M5X2psVG1TejdfQXRzRzNpRG42YjNLR3lHRzJXMEgya1RONmJQY2VIdkpPVkxDQ2lHZWdvRGlBT3Vmb0w2RmE0WTlWTmxFX0FISEhadmFDY1ZibVpLR1RRVVFZLUFtMy1VZmFnZW1oWjBvakUwUnhn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTDN4R2NTbGFndDJuWlljRF9iOGJoUnRlYTZULTk1QzMtRVNpcXoyQVFLbEpCbzZPTG1NOXIwOVJfY25mNTcxbGVlRnJXQTFCbkZlc1NyUnpkQ2hGQXp0M3FHZ0NfVmZQN2g2eGxCaVpIQ0M5X2psVG1TejdfQXRzRzNpRG42YjNLR3lHRzJXMEgya1RONmJQY2VIdkpPVkxDQ2lHZWdvRGlBT3",
+   "source": "Sport Bild",
+   "date": "2026-12-06T11:12:34.000Z",
+   "fee": null,
+   "clubs": [
+    "Barça"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -354,35 +383,6 @@
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "„Transfer-Rambazamba“ im Winter -Wer kommt, wer geht bei Eintracht Frankfurt?",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83OHNTcjIwdU5GbGxGbUxybm8td0xGRUVzQUFsNmZaSlB2UnBGcVBfTG9iMFQtNGxHUG02MUo3OXpCVk95OVBiQ0VWb1NaYnFUQWxMWXh6ZjgzcWFqWUNCZDlXR2I3RW5KemJ0OU1yeFk1aXh0Y1pOVWwtaw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE83OHNTcjIwdU5GbGxGbUxybm8td0xGRUVzQUFsNmZaSlB2UnBGcVBfTG9iMFQtNGxHUG02MUo3OXpCVk95OVBiQ0VWb1NaYnFUQWxMWXh6ZjgzcWFqWUNCZDlXR2I3RW5KemJ0OU1yeFk1aXh0Y1pOVWwtaw?oc=5\" target=\"_blank\">„Transfer-Rambazamba“ im Winter -Wer komm",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T21:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Eintracht Frankfurt",
-    "Frankfurt"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Trotz Verletzungsmisere: Eberl überrascht mit Aussagen zu Bayern-Transfers",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa2FIamhyOE5ZNkk4Rld4YVFieGg2Y2s2alZTS1ZlV2NUNGdzOVNyMDZVeTdiMmQzRFEtTXVRWjVtMmZBNEN3aVVwZkZWS3JVMkNDUzB6MUgwb25LZmszZlZLUkY3Xy1rOXhKbW40Sm82LWdCMGZPbmt6d2hWdWlQbmIzLVhfRzhQV1NnMlNtMTFNTU1yREZKeEd2b3R2N0UxUzU5WA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNa2FIamhyOE5ZNkk4Rld4YVFieGg2Y2s2alZTS1ZlV2NUNGdzOVNyMDZVeTdiMmQzRFEtTXVRWjVtMmZBNEN3aVVwZkZWS3JVMkNDUzB6MUgwb25LZmszZlZLUkY3Xy1rOXhKbW40Sm82LWdCMGZPbmt6d2hWdWlQbmIzLVhfRzhQV1NnMlNtMTFNTU1yREZKeEd2b3R2N0UxUzU5WA?oc=5\" t",
-   "source": "fussballdaten.de",
-   "date": "2026-12-04T20:50:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Personal"
    ]
   }
  ]
