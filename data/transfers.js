@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-07T11:21:19.470Z",
+ "updated": "2026-12-07T13:37:38.064Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,48 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Real Madrid | Transfer-Hammer um Superstar Vinicius Junior? - Rekordsumme im Gespräch",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPempBM3Y2VHlZSWU3d1czeXEwR0tfaU1lQkxnYXlDcVdWTEFocjdGLWJLc1lieDhjd2NGVUtuRjV2ZVZyV3oyTTl5bnhjeDBrb05XRHR6VXpxZ0g3WXNSa1BJbUFzR1FpWnA5NHJpN1Fyb1g2bEN4LXlkbG0tdnVwWlJNT1dQclJqTFFFR2hxYTdzc3Y3X0IyR1oxMi1nQUh5R25lWXBiaTB1SWxwU3kxdmpfempyT1JSNmFBVngwTQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPempBM3Y2VHlZSWU3d1czeXEwR0tfaU1lQkxnYXlDcVdWTEFocjdGLWJLc1lieDhjd2NGVUtuRjV2ZVZyV3oyTTl5bnhjeDBrb05XRHR6VXpxZ0g3WXNSa1BJbUFzR1FpWnA5NHJpN1Fyb1g2bEN4LXlkbG0tdnVwWlJNT1dQclJqTFFFR2hxYTdzc3Y3X0IyR1oxMi1nQUh5R25lWXBiaTB1SW",
+   "source": "sport.de",
+   "date": "2026-12-07T13:15:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Real Madrid"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Kurt über Eberls harte Kritik, Guardiola und einen Helikopterflug",
+   "link": "https://www.kicker.de/kurt-ueber-eberls-harte-kritik-guardiola-und-einen-helikopterflug-1277809/video#omrss",
+   "summary": "Sinan Kurt galt einst als eines der größten Talente Deutschlands, doch nach seinem frühen Wechsel zum FC Bayern ging es für den heute 30-Jährigen schnell wieder bergab. Heute leitet er eine Fußball-Schule, wo ihn der kicker zum Interview besucht hat.",
+   "source": "kicker",
+   "date": "2026-12-07T11:23:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Bayern-Transferziel Pietuszewski – 60-Millionen-Angebot enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDVtM2RXUlVOU0JSNk1acU8xdHRDak10UzdJQy1yTDlKY0dyeFp2X3duakhTRWswSWJzUXZlSlZneFJWWXNvc0xPTjFPYlZjMFNhUE8wdWdfWU15ek5ReDhmQ1F0OXpJNnpsdmhidDdPeFNPY0VyNkhIMmliYnRTSWdGMUVWd1BRM1cxbHlDS0FkMVpSZTJRQkhqVTI4YnM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDVtM2RXUlVOU0JSNk1acU8xdHRDak10UzdJQy1yTDlKY0dyeFp2X3duakhTRWswSWJzUXZlSlZneFJWWXNvc0xPTjFPYlZjMFNhUE8wdWdfWU15ek5ReDhmQ1F0OXpJNnpsdmhidDdPeFNPY0VyNkhIMmliYnRTSWdGMUVWd1BRM1cxbHlDS0FkMVpSZTJRQkhqVTI4YnM?oc=5\" target=\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-07T11:16:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "TM-Tipprunde: Costly mit 4 richtigen Tendenzen – Glaubte an Elversbergs Sieg gegen Stuttgart",
    "link": "https://www.transfermarkt.de/tm-tipprunde-costly-mit-4-richtigen-tendenzen-glaubte-an-elversbergs-sieg-gegen-stuttgart/view/news/491871",
    "summary": "Marcel Costly vom 1. FC Heidenheim hat am 12. Bundesliga-Spieltag 26 Punkte in der Transfermarkt-Tipprunde gesammelt und sich damit auf den hinteren Pl&auml;tzen im Experten-Ranking einsortiert....",
@@ -86,17 +128,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Dieser Transfer von Borussia Dortmund dürfte jetzt geplatzt sein",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTB5dktyQ2FGTWpuUHh4RE1ocFFXdlgwSmlSbXo0R1lTemJCOEduU1lVUDZ4b0E5eFhaM25UNzlNaVhPSjFaTzJmdER5R2RORHQ4NmZPT011aDRXdHBrb2JWNk9xRk1xRlB4bTRIOGdYM3NxUEh0S1d6aXF4amg5UVpyeUNnS0VHVzRyampCaVZoSURoTlVaZ2tXTXVSS1hMQ0k4ZU9CWkI0M19melMwbHdtTGtBejQtSDNkRjh3SWxycTRfOHJBRldyek02YVdoN1N2ZXZ5QWI?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTB5dktyQ2FGTWpuUHh4RE1ocFFXdlgwSmlSbXo0R1lTemJCOEduU1lVUDZ4b0E5eFhaM25UNzlNaVhPSjFaTzJmdER5R2RORHQ4NmZPT011aDRXdHBrb2JWNk9xRk1xRlB4bTRIOGdYM3NxUEh0S1d6aXF4amg5UVpyeUNnS0VHVzRyampCaVZoSURoTlVaZ2tXTXVSS1hMQ0k4ZU9CWkI0M1",
-   "source": "Absolut Fussball",
-   "date": "2026-12-07T07:53:35.000Z",
+   "title": "FC Bayern: Entscheidet ein Spiel über Winter-Transfers?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObngwZS12SGtkYlhhVXUzeVZERzE0NEVDNHdFQWhkektFVzl3NWppaFloRTd0WHBlSnVTaFl2bTRfeU96MDNROHFzUEhDdmVLUy16SnBsQmFKMlhVdDVMZzdXeUloRVE1SW5fWF9Kb2ozaW1aVjRacmR6M2JWNjNXcWxSSXlSZkZqX2QtOHBpNVFWWTV5XzdXaQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxObngwZS12SGtkYlhhVXUzeVZERzE0NEVDNHdFQWhkektFVzl3NWppaFloRTd0WHBlSnVTaFl2bTRfeU96MDNROHFzUEhDdmVLUy16SnBsQmFKMlhVdDVMZzdXeUloRVE1SW5fWF9Kb2ozaW1aVjRacmR6M2JWNjNXcWxSSXlSZkZqX2QtOHBpNVFWWTV5XzdXaQ?oc=5\" target=\"_blank\">F",
+   "source": "Fussball Europa",
+   "date": "2026-12-07T07:11:01.000Z",
    "fee": null,
    "clubs": [
-    "Dortmund"
+    "Bayern"
    ],
    "tags": [
-    "Transfer"
+    "Gerücht"
    ]
   },
   {
@@ -342,48 +384,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "BVB-Star trifft Wechsel-Entscheidung",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iT2dWWkVndUNTWVU4ZnlnQy1ySmMzaDFtVFY4NjBVWWtYNElfb1dVSE5fVGxYSWJfLVo2N2ljZVFSdVJIOHVKODRvT0lmWlFjQTAxdzNsZU1qRlBSUFQxc0V4RFBLUGI5WWdCUi1reGw4X0YzMllQTDRoaw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9iT2dWWkVndUNTWVU4ZnlnQy1ySmMzaDFtVFY4NjBVWWtYNElfb1dVSE5fVGxYSWJfLVo2N2ljZVFSdVJIOHVKODRvT0lmWlFjQTAxdzNsZU1qRlBSUFQxc0V4RFBLUGI5WWdCUi1reGw4X0YzMllQTDRoaw?oc=5\" target=\"_blank\">BVB-Star trifft Wechsel-Entscheidung</a>&",
-   "source": "fussballdaten.de",
-   "date": "2026-12-05T13:33:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer zu Real Madrid noch nicht in trockenen Tüchern: FIFA hat bei JJ Gabriel offenbar das letzte Wort",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaHhQbGhvQ2hPSFpONmJGMVdsRUttOExGcF9pU2NRQTlmMWVBU0lZWkJOc1hJMWJyQkZQV3l2eGl4Rkk2NW1oemlUZEpDNm5sOTY3UzFtRTJBaUpyeWV6THpRNTdFd09YYmZsV0xIWTZvSkg0dlpVQWNpLW1UODFHdm1lb0NmeXNIbzFhdER6QVF5bk5KZWxBeFNUdHZVanBwLXdQQmZIM1hJMlJxWXhqc3NoWkJpN0w0SGo0bk1yY3YyVjZ4TVdaOTZNWVVMR2ZQWm1WY2I1Mko2RHV1MWs4R3U0Z3VhSG9Hc3hKVmY2dXNvUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaHhQbGhvQ2hPSFpONmJGMVdsRUttOExGcF9pU2NRQTlmMWVBU0lZWkJOc1hJMWJyQkZQV3l2eGl4Rkk2NW1oemlUZEpDNm5sOTY3UzFtRTJBaUpyeWV6THpRNTdFd09YYmZsV0xIWTZvSkg0dlpVQWNpLW1UODFHdm1lb0NmeXNIbzFhdER6QVF5bk5KZWxBeFNUdHZVanBwLXdQQmZIM1hJMl",
-   "source": "SPOX",
-   "date": "2026-12-05T11:02:28.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "BVB schon vor Ort – Transfer wird heißer",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBneGZtZUowcndYV1dzLWxqOWViUkpDVlVSVDVzb2VmUEZmMklzX2x1dEZsMkU4cFQ2c2dQU1NRM2RLSUQtQVNVMTRRaFRNVk1WbGY4VWNGU2dCaTFpVzVodEJkR3JmYTJTemhYVEsyYzRpcjY1cDZ0djJZb3pDZE0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBneGZtZUowcndYV1dzLWxqOWViUkpDVlVSVDVzb2VmUEZmMklzX2x1dEZsMkU4cFQ2c2dQU1NRM2RLSUQtQVNVMTRRaFRNVk1WbGY4VWNGU2dCaTFpVzVodEJkR3JmYTJTemhYVEsyYzRpcjY1cDZ0djJZb3pDZE0?oc=5\" target=\"_blank\">BVB schon vor Ort – Transfer wird he",
-   "source": "fussballdaten.de",
-   "date": "2026-12-05T10:37:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]
