@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-07T17:17:28.294Z",
+ "updated": "2026-12-07T19:39:36.034Z",
  "items": [
+  {
+   "title": "„Dinge, die mich beeindruckt haben“: FC-Legende wundert sich über Trainer-Debatte",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlZmUUc2a1NJWVN5dXdZcXVEX3NuUV8yUTM3WVVZeFBCSE44TVVEaE1ubEpoTkQ2ZXJ4M2Q3VjdtV2pFRXJ2WEdMWW5RZFUwdlZ1d3E4dnlzbk9lTm1kWDY3SzBWTWNnZGIzYlFNallmNGZ2SkZIOXMtVE5oYUZGSjZqUlpkM2xOQ2FjYXlHb0hwSTZibU5fc095Q1QyVGM5NEJ6Tk5Uemk1MFI0RHBENFpma1ZxR0E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlZmUUc2a1NJWVN5dXdZcXVEX3NuUV8yUTM3WVVZeFBCSE44TVVEaE1ubEpoTkQ2ZXJ4M2Q3VjdtV2pFRXJ2WEdMWW5RZFUwdlZ1d3E4dnlzbk9lTm1kWDY3SzBWTWNnZGIzYlFNallmNGZ2SkZIOXMtVE5oYUZGSjZqUlpkM2xOQ2FjYXlHb0hwSTZibU5fc095Q1QyVGM5NEJ6Tk5Uemk1MF",
+   "source": "Express",
+   "date": "2026-12-07T17:38:21.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Funkel fühlt mit Wagner: „Hinter jedem Trainer steckt ein Mensch“",
    "link": "https://geissblog.koeln/2026/12/funkel-fuehlt-mit-wagner-hinter-jedem-trainer-steckt-ein-mensch/",
@@ -50,6 +60,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-06T18:48:00.000Z",
    "tags": [
     "Personal"
+   ]
+  },
+  {
+   "title": "Eine Pleite zu viel: Trainerentlassung in Köln offiziell",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlg0UDhVUXRwZVJYZUIzMnk3NTEyNmt1ZUxVX1ppUEh0RnF4QnNYNHlnekpNcnowWDQ4YzNINF9lNUl3bnA1NnNJbkZiMmplU1NzY0xtOXNYU25oNThGZm0tckNGRGdiMjhWdzczREZpaGYtWm5XQnBpQndHR0N4dFRKSjhNb3c?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlg0UDhVUXRwZVJYZUIzMnk3NTEyNmt1ZUxVX1ppUEh0RnF4QnNYNHlnekpNcnowWDQ4YzNINF9lNUl3bnA1NnNJbkZiMmplU1NzY0xtOXNYU25oNThGZm0tckNGRGdiMjhWdzczREZpaGYtWm5XQnBpQndHR0N4dFRKSjhNb3c?oc=5\" target=\"_blank\">Eine Pleite zu viel: Tra",
+   "source": "fussballdaten.de",
+   "date": "2026-12-06T14:08:00.000Z",
+   "tags": [
+    "Verein"
    ]
   },
   {
@@ -103,21 +123,21 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Erst „Wagner raus“, dann Vengaboys: So reagiert der FC-Trainer auf die Fan-Wut",
-   "link": "https://geissblog.koeln/2026/12/bei-uns-bleiben-wagners-reaktion-auf-die-erneuten-raus-rufe/",
-   "summary": "Der 1. FC Köln ist zurück im Frust-Modus. Nach einer Woche mit zwei langen Auswärtsreisen ohne Erfolgserlebnis fordern die Fans zum zweiten Mal in dieser... Der Beitrag Erst „Wagner raus“, dann Vengaboys: So reagiert der FC-Trainer auf die Fan-Wut erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-06T10:30:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "Kessler schießt zurück: Köln-Fans brüllen Trainer Wagner ihren Frust lautstark entgegen",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2pDYWNMS0czN1RFSzdBbTQwcEVzNGxLaUNvS2hhNC1saXhBdTVzaFBibFpKdEl6WmNiQTZoNl92VS1Td3VXY05nV2p1VVNybHlSR0VDM0k5bmg1UFM1QzNoYkNZRlEyZGVmeE50aHlDaGNMMnNZa0tleFhaWVoxRVB5Zm9SdXFjcXRUaFJpVkhXSVg4bXdvclJhcGQ2bndwUGRqZnpHYUxIQ09KM2lNOTJpdkhENEU?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2pDYWNMS0czN1RFSzdBbTQwcEVzNGxLaUNvS2hhNC1saXhBdTVzaFBibFpKdEl6WmNiQTZoNl92VS1Td3VXY05nV2p1VVNybHlSR0VDM0k5bmg1UFM1QzNoYkNZRlEyZGVmeE50aHlDaGNMMnNZa0tleFhaWVoxRVB5Zm9SdXFjcXRUaFJpVkhXSVg4bXdvclJhcGQ2bndwUGRqZnpHYUxIQ0",
    "source": "n-tv.de",
    "date": "2026-12-05T18:58:07.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Pfiffe aus dem Kölner Block: Geschäftsführer stützt Trainer",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sREt1WDZXcUdKdTl4aGVDbWJR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sRE",
+   "source": "Vodafone live",
+   "date": "2026-12-05T18:06:00.000Z",
    "tags": [
     "Verein"
    ]
@@ -181,26 +201,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-04T21:55:03.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "Fußball-Bundesliga: Verteidiger Schmied fehlt dem 1. FC Köln bis Jahresende",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbVRnSEZEUV9xRVo0c01WR1p5MzlKZ1JVVUZQMEVmdGczRXEzT19aT2ZyM2J0dUIySTQ3MDV6YTRMUzN0TDBLalE0SVVjVmNXeHpvUi1xTW5US1dsU0VETzRpTkpNbURHTU9KRUhqcXNLZVRDQUxMZTZ4dGdJQi1ZSzdwMEtuemNqN1RYc2FVNk5yYzZ5Q1ZIU0hFLTdpSGNQUGdzalhlMUozUWVxZ1ROMGhqYTh0Sm9sZHRUWVZUVkFOdjltRzliSm5pcUVVWWdZYnhvM0tBdk4?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbVRnSEZEUV9xRVo0c01WR1p5MzlKZ1JVVUZQMEVmdGczRXEzT19aT2ZyM2J0dUIySTQ3MDV6YTRMUzN0TDBLalE0SVVjVmNXeHpvUi1xTW5US1dsU0VETzRpTkpNbURHTU9KRUhqcXNLZVRDQUxMZTZ4dGdJQi1ZSzdwMEtuemNqN1RYc2FVNk5yYzZ5Q1ZIU0hFLTdpSGNQUGdzalhlMUozUW",
-   "source": "STERN.de",
-   "date": "2026-12-04T14:09:18.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Schmied fehlt Köln bis Jahresende - Schwäbe zurück zwischen den Pfosten",
-   "link": "https://www.kicker.de/schmied-fehlt-koeln-bis-jahresende-schwaebe-zurueck-zwischen-den-pfosten-1277781/artikel#omrss",
-   "summary": "Der 1. FC Köln will beim FC Augsburg die 2:5-Pokalklatsche in Kiel vergessen machen. Dafür nicht mit von der Partie sein wird Joel Schmied, der mit einer Muskelverletzung länger fehlen wird. Marvin Schwäbe kehrt hingegen zurück.",
-   "source": "kicker",
-   "date": "2026-12-04T13:57:31.000Z",
-   "tags": [
-    "Personal"
    ]
   }
  ]
