@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-07T07:51:55.486Z",
+ "updated": "2026-12-07T09:41:14.490Z",
  "items": [
+  {
+   "title": "Überraschendes Comeback: „Bin mit meiner Saison natürlich nicht zufrieden“",
+   "link": "https://geissblog.koeln/2026/12/unerwartetes-comeback-bin-mit-meiner-saison-natuerlich-nicht-zufrieden/",
+   "summary": "Jan Thielmann hat gegen den FC Augsburg überraschend sein Startelf-Comeback gefeiert. Das Eigengewächs des 1. FC Köln will nach Monaten im Formtief zurück in die... Der Beitrag Überraschendes Comeback: „Bin mit meiner Saison natürlich nicht zufrieden“ erschien zuerst auf GEISSBLO",
+   "source": "GEISSBLOG",
+   "date": "2026-12-07T09:00:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
   {
    "title": "Kommentar zur FC-Trainerdebatte: Kesslers Ruf nach Geduld ist riskant",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkdlRDh6cHBETXAySGtTUWhPS1hsVW1LQWpaOFlXMWhrQXAwdWE0YjhtWFYtSUplRHA2ZTByWTBTa1RZSUZ4WHp6dDBLWW45Nk5zOVFsYTd4bWlaS1ZlRk1BWDh2TVk1aUoxdmZNdzNKMEg3b2xfRTljTktReW1tTWdtbmVKNndqUGQ2UDJBTC1aWjkyYk5CaTZlZENyMDl6ZWtPM0l3dXY2aEhNUFVqdA?oc=5",
@@ -140,16 +150,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-05T17:55:08.000Z",
    "tags": [
     "Fix",
-    "Verein"
-   ]
-  },
-  {
-   "title": "„Es kann nicht sein!“ Kessler appelliert nach „Wagner raus“-Rufen an Fans",
-   "link": "https://geissblog.koeln/2026/12/es-kann-nicht-sein-kessler-appelliert-nach-wagner-raus-rufen-an-fans/",
-   "summary": "Der 1. FC Köln verliert in Augsburg, die Fans richten sich gegen René Wagner. Sportchef Thomas Kessler appelliert nach dem 0:2 in leidenschaftlichen Worten an... Der Beitrag „Es kann nicht sein!“ Kessler appelliert nach „Wagner raus“-Rufen an Fans erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-05T17:34:36.000Z",
-   "tags": [
     "Verein"
    ]
   },

@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-07T07:51:56.998Z",
+ "updated": "2026-12-07T09:41:15.972Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,17 +44,45 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "FC Bayern: Entscheidet ein Spiel über Winter-Transfers?",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObngwZS12SGtkYlhhVXUzeVZERzE0NEVDNHdFQWhkektFVzl3NWppaFloRTd0WHBlSnVTaFl2bTRfeU96MDNROHFzUEhDdmVLUy16SnBsQmFKMlhVdDVMZzdXeUloRVE1SW5fWF9Kb2ozaW1aVjRacmR6M2JWNjNXcWxSSXlSZkZqX2QtOHBpNVFWWTV5XzdXaQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxObngwZS12SGtkYlhhVXUzeVZERzE0NEVDNHdFQWhkektFVzl3NWppaFloRTd0WHBlSnVTaFl2bTRfeU96MDNROHFzUEhDdmVLUy16SnBsQmFKMlhVdDVMZzdXeUloRVE1SW5fWF9Kb2ozaW1aVjRacmR6M2JWNjNXcWxSSXlSZkZqX2QtOHBpNVFWWTV5XzdXaQ?oc=5\" target=\"_blank\">F",
-   "source": "Fussball Europa",
-   "date": "2026-12-07T07:11:01.000Z",
+   "title": "Fußball-Transfergerüchte heute: Lockt Bayern einen City-Star? Eintracht-Keeper vor Hertha-Wechsel",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KaEduUVdacVBPV0J2a1hfY2Zhd3ZicHM0bnYyN2MzTEdFbHo0RHhCczE2QzgyRkVYOUwwblQzY3FVTVh2VmFPRk5tcmJwVFM0M3c0cTNZaWFDR1lKb3VZM0Yya0l1VXgwWE55cFRsdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9KaEduUVdacVBPV0J2a1hfY2Zhd3ZicHM0bnYyN2MzTEdFbHo0RHhCczE2QzgyRkVYOUwwblQzY3FVTVh2VmFPRk5tcmJwVFM0M3c0cTNZaWFDR1lKb3VZM0Yya0l1VXgwWE55cFRsdw?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Lockt Bayern einen City-S",
+   "source": "90min.de",
+   "date": "2026-12-07T08:48:22.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Transfer-Ticker: Kompany wünscht sich City-Star bei Bayern",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV19uUjlVUHZiNW9rZTI1dUd5NHRBQXBjTUlnYVEwcW9ZR3d3cV9RdEl0VVJZSWlrUkJHVm90b0paX1lNcDhuWVlFT25KbzlTdUZkemFXOTU2X04zWHhtNGdLVzlCYlFUOW5kZFZQdGFJOTJ6a28yOU5PczRlQ3JaRmRZUmRab2hQZXhxNk1IVnJnejUzWk41UTVYWUlKTkM5OGc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPV19uUjlVUHZiNW9rZTI1dUd5NHRBQXBjTUlnYVEwcW9ZR3d3cV9RdEl0VVJZSWlrUkJHVm90b0paX1lNcDhuWVlFT25KbzlTdUZkemFXOTU2X04zWHhtNGdLVzlCYlFUOW5kZFZQdGFJOTJ6a28yOU5PczRlQ3JaRmRZUmRab2hQZXhxNk1IVnJnejUzWk41UTVYWUlKTkM5OGc?oc=5\" targ",
+   "source": "sport.de",
+   "date": "2026-12-07T08:20:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Dieser Transfer von Borussia Dortmund dürfte jetzt geplatzt sein",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTB5dktyQ2FGTWpuUHh4RE1ocFFXdlgwSmlSbXo0R1lTemJCOEduU1lVUDZ4b0E5eFhaM25UNzlNaVhPSjFaTzJmdER5R2RORHQ4NmZPT011aDRXdHBrb2JWNk9xRk1xRlB4bTRIOGdYM3NxUEh0S1d6aXF4amg5UVpyeUNnS0VHVzRyampCaVZoSURoTlVaZ2tXTXVSS1hMQ0k4ZU9CWkI0M19melMwbHdtTGtBejQtSDNkRjh3SWxycTRfOHJBRldyek02YVdoN1N2ZXZ5QWI?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTB5dktyQ2FGTWpuUHh4RE1ocFFXdlgwSmlSbXo0R1lTemJCOEduU1lVUDZ4b0E5eFhaM25UNzlNaVhPSjFaTzJmdER5R2RORHQ4NmZPT011aDRXdHBrb2JWNk9xRk1xRlB4bTRIOGdYM3NxUEh0S1d6aXF4amg5UVpyeUNnS0VHVzRyampCaVZoSURoTlVaZ2tXTXVSS1hMQ0k4ZU9CWkI0M1",
+   "source": "Absolut Fussball",
+   "date": "2026-12-07T07:53:35.000Z",
+   "fee": null,
+   "clubs": [
+    "Dortmund"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -87,20 +115,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Transfer-Ticker: Kompany wünscht sich City-Star bei Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV19uUjlVUHZiNW9rZTI1dUd5NHRBQXBjTUlnYVEwcW9ZR3d3cV9RdEl0VVJZSWlrUkJHVm90b0paX1lNcDhuWVlFT25KbzlTdUZkemFXOTU2X04zWHhtNGdLVzlCYlFUOW5kZFZQdGFJOTJ6a28yOU5PczRlQ3JaRmRZUmRab2hQZXhxNk1IVnJnejUzWk41UTVYWUlKTkM5OGc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPV19uUjlVUHZiNW9rZTI1dUd5NHRBQXBjTUlnYVEwcW9ZR3d3cV9RdEl0VVJZSWlrUkJHVm90b0paX1lNcDhuWVlFT25KbzlTdUZkemFXOTU2X04zWHhtNGdLVzlCYlFUOW5kZFZQdGFJOTJ6a28yOU5PczRlQ3JaRmRZUmRab2hQZXhxNk1IVnJnejUzWk41UTVYWUlKTkM5OGc?oc=5\" targ",
-   "source": "sport.de",
-   "date": "2026-12-07T05:51:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Frankfurt macht Kasse: Rekord-Ablöse: Wechsel von Brown zum FC Bayern rückt näher",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYURPeGh2eXNtS2hHZ0w4Wm00d2s0WlNJYWxsY0N5S3VoT0NyWjBvazBzYVY1cC1OclhBN3NJYTlKRnhqX3FidjJJUVFyUUtuSENReTM1djVaUldlVTV4VmdSX05HVk8wdFZtVmJuamFSdkZaS0lwVEgteVFkTTBwdHJTZ2YyUGllN2dpQVc0eGJ6TVl6eUV4VTh1alBXS0tXdU5BRlNsNEFKZUdUQTZ3WHJuRUl6OTFNME92YWY2THU?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYURPeGh2eXNtS2hHZ0w4Wm00d2s0WlNJYWxsY0N5S3VoT0NyWjBvazBzYVY1cC1OclhBN3NJYTlKRnhqX3FidjJJUVFyUUtuSENReTM1djVaUldlVTV4VmdSX05HVk8wdFZtVmJuamFSdkZaS0lwVEgteVFkTTBwdHJTZ2YyUGllN2dpQVc0eGJ6TVl6eUV4VTh1alBXS0tXdU5BRlNsNEFKZU",
@@ -124,6 +138,21 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Borussia Dortmund: Offensiv-Transfer in Arbeit | BVB",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUJxNFc2VktFQ0RFLUxqb2dRWm9pNm8xcF9xWTk4SEFHX0l4eGIxWVVMYS0xOUJzU3BLajVkNXVIdV84VERHWi1HZjVNSDZ0dTltR240amt6eXdFZkVCWmNRbHlJcDlOaktXTVFIYjFqWkZoUlY1OEhCVGxpdkc3TVBNUXE4ZF92QmZvbVFR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUJxNFc2VktFQ0RFLUxqb2dRWm9pNm8xcF9xWTk4SEFHX0l4eGIxWVVMYS0xOUJzU3BLajVkNXVIdV84VERHWi1HZjVNSDZ0dTltR240amt6eXdFZkVCWmNRbHlJcDlOaktXTVFIYjFqWkZoUlY1OEhCVGxpdkc3TVBNUXE4ZF92QmZvbVFR?oc=5\" target=\"_blank\">Borussia Dortmu",
+   "source": "Fussball Transfers",
+   "date": "2026-12-06T19:54:46.000Z",
+   "fee": null,
+   "clubs": [
+    "Dortmund",
+    "BVB"
    ],
    "tags": [
     "Transfer"
@@ -273,20 +302,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Barcelona hat angeblich Interesse an chinesischem Youngster aus der Highschool",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdVg1MGVrY3hzcXFSMHJjTkY0b3VmTFkwSllKcVlCSFhNMjJZOXVpeTRIeHFtTUg0WXA2YlU5THhCWDE2cHctTDhkV3pSQTlndWZUWVVtOVNONGk5U19tZVNYSVp6S2R5R0RUaVNGemxFUXNPVnBlTzd3THhkYmlWSE8xSi1ITG5wQW1OYjFOd0JxR251MU5na0lDQ1FieWUzNTkwR0RaMEJTaDhRRFJNVzlfekRWaXJhUXRjUTRyY29WYkZEUE9EdlVYTDJkdncyX0dxd2tjVXZIdWdSRlFyNHB4RzJ2SVo5YTBZRURkVGw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdVg1MGVrY3hzcXFSMHJjTkY0b3VmTFkwSllKcVlCSFhNMjJZOXVpeTRIeHFtTUg0WXA2YlU5THhCWDE2cHctTDhkV3pSQTlndWZUWVVtOVNONGk5U19tZVNYSVp6S2R5R0RUaVNGemxFUXNPVnBlTzd3THhkYmlWSE8xSi1ITG5wQW1OYjFOd0JxR251MU5na0lDQ1FieWUzNTkwR0RaMEJTaD",
-   "source": "SPOX",
-   "date": "2026-12-05T16:03:32.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Gerüchte um England-Rückkehr: Transfer-Entscheidung bei BVB-Star Bellingham schon gefallen?",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbDcwS0czSmpvSG0tdnhydFo3UnlqZllnRDVyTVRXaFB1LV95Mm5xck43QnRqN000eUNma0VkcmhxYkxGWVA2YTVUZUdxT1ZRSmh0aFdmeWx2b1JSd1JVcnhCaEZoamtNNWhuUWN4ZXhmX1ZiaEliTEU4R1YzNTZDQVFsSEowa1hNbkM1TklzOTRoQW1OS2ZSUFhsRVA5XzhRLWhuRWhweWE3SkE3cHhEc092MHladHgyZVkxSEx5WDk0UE10emZHTw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbDcwS0czSmpvSG0tdnhydFo3UnlqZllnRDVyTVRXaFB1LV95Mm5xck43QnRqN000eUNma0VkcmhxYkxGWVA2YTVUZUdxT1ZRSmh0aFdmeWx2b1JSd1JVcnhCaEZoamtNNWhuUWN4ZXhmX1ZiaEliTEU4R1YzNTZDQVFsSEowa1hNbkM1TklzOTRoQW1OS2ZSUFhsRVA5XzhRLWhuRWhweWE3Sk",
@@ -313,20 +328,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "BVB-Star trifft Wechsel-Entscheidung",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iT2dWWkVndUNTWVU4ZnlnQy1ySmMzaDFtVFY4NjBVWWtYNElfb1dVSE5fVGxYSWJfLVo2N2ljZVFSdVJIOHVKODRvT0lmWlFjQTAxdzNsZU1qRlBSUFQxc0V4RFBLUGI5WWdCUi1reGw4X0YzMllQTDRoaw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9iT2dWWkVndUNTWVU4ZnlnQy1ySmMzaDFtVFY4NjBVWWtYNElfb1dVSE5fVGxYSWJfLVo2N2ljZVFSdVJIOHVKODRvT0lmWlFjQTAxdzNsZU1qRlBSUFQxc0V4RFBLUGI5WWdCUi1reGw4X0YzMllQTDRoaw?oc=5\" target=\"_blank\">BVB-Star trifft Wechsel-Entscheidung</a>&",
-   "source": "fussballdaten.de",
-   "date": "2026-12-05T13:33:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
