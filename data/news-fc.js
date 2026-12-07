@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-07T13:37:36.543Z",
+ "updated": "2026-12-07T15:22:49.649Z",
  "items": [
+  {
+   "title": "Funkel fühlt mit Wagner: „Hinter jedem Trainer steckt ein Mensch“",
+   "link": "https://geissblog.koeln/2026/12/funkel-fuehlt-mit-wagner-hinter-jedem-trainer-steckt-ein-mensch/",
+   "summary": "René Wagner erlebt die nächste schwere Phase beim 1. FC Köln. Ex-Trainer Friedhelm Funkel springt dem 38-Jährigen zur Seite und fühlt mit dem FC-Coach. Die... Der Beitrag Funkel fühlt mit Wagner: „Hinter jedem Trainer steckt ein Mensch“ erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-07T14:43:50.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Überraschendes Comeback: „Bin mit meiner Saison natürlich nicht zufrieden“",
    "link": "https://geissblog.koeln/2026/12/unerwartetes-comeback-bin-mit-meiner-saison-natuerlich-nicht-zufrieden/",
@@ -118,16 +128,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2pDYWNMS0czN1RFSzdBbTQwcEVzNGxLaUNvS2hhNC1saXhBdTVzaFBibFpKdEl6WmNiQTZoNl92VS1Td3VXY05nV2p1VVNybHlSR0VDM0k5bmg1UFM1QzNoYkNZRlEyZGVmeE50aHlDaGNMMnNZa0tleFhaWVoxRVB5Zm9SdXFjcXRUaFJpVkhXSVg4bXdvclJhcGQ2bndwUGRqZnpHYUxIQ0",
    "source": "n-tv.de",
    "date": "2026-12-05T18:58:07.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Pfiffe aus dem Kölner Block: Geschäftsführer stützt Trainer",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sREt1WDZXcUdKdTl4aGVDbWJR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sRE",
-   "source": "Vodafone live",
-   "date": "2026-12-05T18:06:00.000Z",
    "tags": [
     "Verein"
    ]

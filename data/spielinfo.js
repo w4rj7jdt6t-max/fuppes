@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-07T13:37:38.981Z",
+ "updated": "2026-12-07T15:22:52.157Z",
  "fc": [
   {
    "start": "2025-12-13T17:30:00.000Z",
@@ -1923,7 +1923,7 @@ window.FUPPES_DATA["spielinfo"] = {
    "title": "Die Schiedsrichter-Ansetzungen am 12. Spieltag",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG1KVnAzSFJwVTdJTHFCbEFsUWZrQmtkZXh3UUJNWm1nNW81dXF1NGFrNWN0bkdMLVkxSHJaaHZDeFRPcG11M2xveGNzS2F3T3Z2UXI5cnBhWjBvU3RNcXlReHNrYjJYWkZXek1FVDVJb2pxRG1hQ2FzVTVMQTFGTktGUXFOdS1CbVRFZ3NoSzVObnNpcVhXRGVCNA?oc=5",
    "source": "Bundesliga | official website",
-   "date": "2018-12-22T14:42:03.000Z",
+   "date": "2026-12-05T08:00:00.000Z",
    "matchday": 12
   },
   {
