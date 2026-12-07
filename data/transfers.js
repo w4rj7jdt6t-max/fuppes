@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-07T15:22:51.429Z",
+ "updated": "2026-12-07T17:17:30.044Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,63 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Transfer zum FC Barcelona? Hansi Flick flirtet mit Manchester Citys Erling Haaland",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYnVBTEpnWFdfMjNPR090SWFUdDRXTTdLeDhDVmthLXBWSGhfVUZlSm40UDhzNU8yVzYtdVlfU29xVW1vZTZ1RkZTNVQ5c0F3VFUtRUR3aWd0TmNzR2ZTVW5XMy1nTUJkX3dKa0QzZ2NuTXhyTTFKQS1lVGJvZnVuMkV3M2JISDgzZDMwZFU2eEg3bFhPcUp5VjVTNnh4Nml5XzBUMW9nVTRiWHpiYkRGRVVSTWN3aFNlb2ltTGh6Z29ma25vTW40X3RBajRoUnBaNXc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYnVBTEpnWFdfMjNPR090SWFUdDRXTTdLeDhDVmthLXBWSGhfVUZlSm40UDhzNU8yVzYtdVlfU29xVW1vZTZ1RkZTNVQ5c0F3VFUtRUR3aWd0TmNzR2ZTVW5XMy1nTUJkX3dKa0QzZ2NuTXhyTTFKQS1lVGJvZnVuMkV3M2JISDgzZDMwZFU2eEg3bFhPcUp5VjVTNnh4Nml5XzBUMW9nVTRiWH",
+   "source": "SPOX",
+   "date": "2026-12-07T17:07:10.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB-Trainer Niko Kovac spricht über Gerüchte zu Marcel Regula",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWFUVnFzWklPcW5teDFJWHI2ZmpQSzd2U1Q2aThxeUVLd0tGTmVJVzlWcnhIMmFDRDQ5YnZnMVpRUmQyMTdzYmNxdWxqOUg1UWRORmtocmxYTHNoV0hIYkhlemlGR2pqY1hxNzhMSEpFcW1xQnlsZGQtNFRKTEJQdlhmSXBhUExSd0RfYkRfY2JRX3MwTElMX09Xaw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWFUVnFzWklPcW5teDFJWHI2ZmpQSzd2U1Q2aThxeUVLd0tGTmVJVzlWcnhIMmFDRDQ5YnZnMVpRUmQyMTdzYmNxdWxqOUg1UWRORmtocmxYTHNoV0hIYkhlemlGR2pqY1hxNzhMSEpFcW1xQnlsZGQtNFRKTEJQdlhmSXBhUExSd0RfYkRfY2JRX3MwTElMX09Xaw?oc=5\" target=\"_blan",
+   "source": "fussballdaten.de",
+   "date": "2026-12-07T16:40:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht",
+    "Verein"
+   ]
+  },
+  {
+   "title": "Flick flirtet mit Haaland-Transfer zum FC Barcelona",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHdLWUQ0QmtaTnFqMnY1WElTaHoyckU2MUhJZjNncVROUUw5c3B2REFQdDFxREZTcW5hMXhxVkV5N2JaMVNrUDJCYTBGX0pseTlCbC0yb3IxWmdQbmpULVgxcXkyTGxBcDFIdTA5aWRaNXFkdnU4Wm5hVzJiNFhsYVJSNnZsYlQ2MlRZRkpB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHdLWUQ0QmtaTnFqMnY1WElTaHoyckU2MUhJZjNncVROUUw5c3B2REFQdDFxREZTcW5hMXhxVkV5N2JaMVNrUDJCYTBGX0pseTlCbC0yb3IxWmdQbmpULVgxcXkyTGxBcDFIdTA5aWRaNXFkdnU4Wm5hVzJiNFhsYVJSNnZsYlQ2MlRZRkpB?oc=5\" target=\"_blank\">Flick flirtet m",
+   "source": "sport.de",
+   "date": "2026-12-07T16:26:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Historisches Transfer-Beben bei Real Madrid?",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFpWaEZvb0tPZnVLYms1VkhSdkVqbFJfSjU2VVRIMHFYREZkd3dLRG9IQ3llbnZjbmhEcWcwbkE3ZDNVUWpoUllUQkN3ZGVnbE15TWMzT0tYZEswUVV1dnNRRFpySlNXWTVrb2JSbTJkdjZaWGp1QTZ1VmNReU4xRDZ0c1ZDRjJv?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFpWaEZvb0tPZnVLYms1VkhSdkVqbFJfSjU2VVRIMHFYREZkd3dLRG9IQ3llbnZjbmhEcWcwbkE3ZDNVUWpoUllUQkN3ZGVnbE15TWMzT0tYZEswUVV1dnNRRFpySlNXWTVrb2JSbTJkdjZaWGp1QTZ1VmNReU4xRDZ0c1ZDRjJv?oc=5\" target=\"_blank\">Historisches Transfer-B",
+   "source": "sport.de",
+   "date": "2026-12-07T16:07:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Real Madrid"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "„Für längere Zeit nicht dabei“: BVB-Transfer dürfte geplatzt sein",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc2pCSDMyVFAwV0Z1NG5kWm5jZ0t6MzI0OGpJQjd3UmlEZlliZGNpQWhmUzBBV2NmLUNjWHJPdm12dkpEWmFTUUVxbkhKTEI4U1FPbTdUYWFsRjVBcUpxOFlxeThkZ2RSRU96YWctZ3ZidnhIc05EWW9jdjJOLUE5WnVtX2dOZXNOWnJETl9HZ2VuRi1DeUhZWFFuX2RIemhfb1JuZQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOc2pCSDMyVFAwV0Z1NG5kWm5jZ0t6MzI0OGpJQjd3UmlEZlliZGNpQWhmUzBBV2NmLUNjWHJPdm12dkpEWmFTUUVxbkhKTEI4U1FPbTdUYWFsRjVBcUpxOFlxeThkZ2RSRU96YWctZ3ZidnhIc05EWW9jdjJOLUE5WnVtX2dOZXNOWnJETl9HZ2VuRi1DeUhZWFFuX2RIemhfb1JuZQ?oc=5\" t",
@@ -55,34 +112,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Knall? Schick \"wäre perfekt\" für den FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnpMWFFhQVAzNTVzNWR1NmRIU2FsS0VyN0d1UXFiZGFvNUVpX01CSkFsVGVVSC00c3VvNUxMdFNGWWRjek9HVzBZUWNsUGwtLVQyN2huWENvT1o3VUI3STdRdy1rZVpKXzdkR01mV2gwZXRpc21TcXI1Z0lSQ2ZScF92OG1yOXZqTFAyZUV2VWJsX29pWVZR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnpMWFFhQVAzNTVzNWR1NmRIU2FsS0VyN0d1UXFiZGFvNUVpX01CSkFsVGVVSC00c3VvNUxMdFNGWWRjek9HVzBZUWNsUGwtLVQyN2huWENvT1o3VUI3STdRdy1rZVpKXzdkR01mV2gwZXRpc21TcXI1Z0lSQ2ZScF92OG1yOXZqTFAyZUV2VWJsX29pWVZR?oc=5\" target=\"_blank\">Tra",
-   "source": "sport.de",
-   "date": "2026-12-07T13:59:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Real Madrid | Transfer-Hammer um Superstar Vinicius Junior? - Rekordsumme im Gespräch",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPempBM3Y2VHlZSWU3d1czeXEwR0tfaU1lQkxnYXlDcVdWTEFocjdGLWJLc1lieDhjd2NGVUtuRjV2ZVZyV3oyTTl5bnhjeDBrb05XRHR6VXpxZ0g3WXNSa1BJbUFzR1FpWnA5NHJpN1Fyb1g2bEN4LXlkbG0tdnVwWlJNT1dQclJqTFFFR2hxYTdzc3Y3X0IyR1oxMi1nQUh5R25lWXBiaTB1SWxwU3kxdmpfempyT1JSNmFBVngwTQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPempBM3Y2VHlZSWU3d1czeXEwR0tfaU1lQkxnYXlDcVdWTEFocjdGLWJLc1lieDhjd2NGVUtuRjV2ZVZyV3oyTTl5bnhjeDBrb05XRHR6VXpxZ0g3WXNSa1BJbUFzR1FpWnA5NHJpN1Fyb1g2bEN4LXlkbG0tdnVwWlJNT1dQclJqTFFFR2hxYTdzc3Y3X0IyR1oxMi1nQUh5R25lWXBiaTB1SW",
-   "source": "sport.de",
-   "date": "2026-12-07T13:15:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -108,20 +137,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "TM-Tipprunde: Costly mit 4 richtigen Tendenzen – Glaubte an Elversbergs Sieg gegen Stuttgart",
-   "link": "https://www.transfermarkt.de/tm-tipprunde-costly-mit-4-richtigen-tendenzen-glaubte-an-elversbergs-sieg-gegen-stuttgart/view/news/491871",
-   "summary": "Marcel Costly vom 1. FC Heidenheim hat am 12. Bundesliga-Spieltag 26 Punkte in der Transfermarkt-Tipprunde gesammelt und sich damit auf den hinteren Pl&auml;tzen im Experten-Ranking einsortiert....",
-   "source": "Transfermarkt",
-   "date": "2026-12-07T08:54:23.000Z",
-   "fee": null,
-   "clubs": [
-    "Stuttgart"
    ],
    "tags": [
     "Transfer"
@@ -298,20 +313,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Sturm-Transfer: „Jetzt ist der FC Bayern an der Reihe“",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRjF0NzNlVUhhQ0dhWlUwMkZkZjlnRlZDQjJnWW5jVkZoSWo1aFl3LXR4d1p4THZwckVDSXVfN045T01CNXdMRmc1RWtBWmdremNPdHJ3Q1M4RVpnZWY0QVdJTWpCVVdnQndUWFhHaUFROVllaG1yVVN6bTNwQms3WkVmRVFGbkowRTFPSWQzWGlEaWxXb3JEdTBrUE54aEp0cC1EQUdnZWtGdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRjF0NzNlVUhhQ0dhWlUwMkZkZjlnRlZDQjJnWW5jVkZoSWo1aFl3LXR4d1p4THZwckVDSXVfN045T01CNXdMRmc1RWtBWmdremNPdHJ3Q1M4RVpnZWY0QVdJTWpCVVdnQndUWFhHaUFROVllaG1yVVN6bTNwQms3WkVmRVFGbkowRTFPSWQzWGlEaWxXb3JEdTBrUE54aEp0cC1EQUdnZWtGdw",
-   "source": "Fussball Transfers",
-   "date": "2026-12-06T09:03:33.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
