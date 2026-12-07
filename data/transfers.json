@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:14:07.496Z",
+ "updated": "2026-12-07T05:29:09.356Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -66,21 +66,6 @@
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Borussia Dortmund: Offensiv-Transfer in Arbeit | BVB",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUJxNFc2VktFQ0RFLUxqb2dRWm9pNm8xcF9xWTk4SEFHX0l4eGIxWVVMYS0xOUJzU3BLajVkNXVIdV84VERHWi1HZjVNSDZ0dTltR240amt6eXdFZkVCWmNRbHlJcDlOaktXTVFIYjFqWkZoUlY1OEhCVGxpdkc3TVBNUXE4ZF92QmZvbVFR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUJxNFc2VktFQ0RFLUxqb2dRWm9pNm8xcF9xWTk4SEFHX0l4eGIxWVVMYS0xOUJzU3BLajVkNXVIdV84VERHWi1HZjVNSDZ0dTltR240amt6eXdFZkVCWmNRbHlJcDlOaktXTVFIYjFqWkZoUlY1OEhCVGxpdkc3TVBNUXE4ZF92QmZvbVFR?oc=5\" target=\"_blank\">Borussia Dortmu",
-   "source": "Fussball Transfers",
-   "date": "2026-12-06T19:54:46.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
    ],
    "tags": [
     "Transfer"
@@ -380,6 +365,20 @@
    "fee": null,
    "clubs": [
     "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "LIVERPOOL TO MAKE DOUBLE MONACO RAID? + QUANSAH DECISION SOON! Liverpool FC Latest Transfer News",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmdIZnhRWTNhLXpLRG1YOE1ubE1OeU0xUllTekR4cUxOdTctS0tsVWQ1RF9kWUJZUktFeFhQWmFIODZMZG5rN010U1JDSmJUWUxmRmc3c2c4R0dCSkhHMDJobktqX25WdVhVVjJ3REttQTdGSi1ERF9Ga0JHcmtuRUc4VGk2ZzdtNURVaVJTbXhDejJZRUZoUGlacGdFVHNuZE4yWEtvUTh0Z1dpRGRqMFNadjc2QU9XVC1qUHUyWkJGQlBkNk1CVW9xQlRJV2M?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmdIZnhRWTNhLXpLRG1YOE1ubE1OeU0xUllTekR4cUxOdTctS0tsVWQ1RF9kWUJZUktFeFhQWmFIODZMZG5rN010U1JDSmJUWUxmRmc3c2c4R0dCSkhHMDJobktqX25WdVhVVjJ3REttQTdGSi1ERF9Ga0JHcmtuRUc4VGk2ZzdtNURVaVJTbXhDejJZRUZoUGlacGdFVHNuZE4yWEtvUTh0Z1",
+   "source": "OneFootball",
+   "date": "2026-12-05T06:28:58.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
    ],
    "tags": [
     "Gerücht"
