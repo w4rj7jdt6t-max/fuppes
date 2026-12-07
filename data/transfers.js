@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-07T21:12:38.574Z",
+ "updated": "2026-12-07T23:19:02.952Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -257,6 +257,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "2,4-Milliarden-Deal für den FC Liverpool",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1FUXzlsaWZvZHQ5a1pNN1JpWHV4Q3JKMGtyU2gzUXBSZExrLWthQnpoMUVXUnNVRTVkN3Fub2xHWktxMzVaM0pNNU4yNHVUSVQwQmRQVTdubkFLTFB4YlV5dUJYNHlvQUJ1dzBvaU4tTml2a3ZIRFNLSTdlNzZzWmJGdG45Ym9KME8zSm9PU3dpUnM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1FUXzlsaWZvZHQ5a1pNN1JpWHV4Q3JKMGtyU2gzUXBSZExrLWthQnpoMUVXUnNVRTVkN3Fub2xHWktxMzVaM0pNNU4yNHVUSVQwQmRQVTdubkFLTFB4YlV5dUJYNHlvQUJ1dzBvaU4tTml2a3ZIRFNLSTdlNzZzWmJGdG45Ym9KME8zSm9PU3dpUnM?oc=5\" target=\"_blank\">2,4-Mill",
+   "source": "Fussball Transfers",
+   "date": "2026-12-07T14:48:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Weg für Milliarden-Deal mit FC Liverpool frei: Jeff Bezos steigt bei den Reds ein",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcWd0V2JBbWtXb1lVVDd6WGpTcTJNTHkwNHh0TkRuWVJzSl95OUpJNHcycklZZUlTSTRNODZGOWFOTDhWWHVuUXJlN2QzTFdmb3VTc0hWWmI1UGxrZWxiMGgyc3diMVF4TVVGenpoVDhIN014dVFGcmtWanRaWVJkblY3c0kxTlJnZDZTblJKVE9zRGZXcnNQbHBYLUJvdjJQX1F2NjZGNURsTlYxemY1UnBVNmhtUi1aTFk4Xy13NA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNcWd0V2JBbWtXb1lVVDd6WGpTcTJNTHkwNHh0TkRuWVJzSl95OUpJNHcycklZZUlTSTRNODZGOWFOTDhWWHVuUXJlN2QzTFdmb3VTc0hWWmI1UGxrZWxiMGgyc3diMVF4TVVGenpoVDhIN014dVFGcmtWanRaWVJkblY3c0kxTlJnZDZTblJKVE9zRGZXcnNQbHBYLUJvdjJQX1F2NjZGNURsTl",
@@ -364,21 +378,6 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "Dortmund",
     "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Frankfurt macht Kasse: Rekord-Ablöse: Wechsel von Brown zum FC Bayern rückt näher",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYURPeGh2eXNtS2hHZ0w4Wm00d2s0WlNJYWxsY0N5S3VoT0NyWjBvazBzYVY1cC1OclhBN3NJYTlKRnhqX3FidjJJUVFyUUtuSENReTM1djVaUldlVTV4VmdSX05HVk8wdFZtVmJuamFSdkZaS0lwVEgteVFkTTBwdHJTZ2YyUGllN2dpQVc0eGJ6TVl6eUV4VTh1alBXS0tXdU5BRlNsNEFKZUdUQTZ3WHJuRUl6OTFNME92YWY2THU?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYURPeGh2eXNtS2hHZ0w4Wm00d2s0WlNJYWxsY0N5S3VoT0NyWjBvazBzYVY1cC1OclhBN3NJYTlKRnhqX3FidjJJUVFyUUtuSENReTM1djVaUldlVTV4VmdSX05HVk8wdFZtVmJuamFSdkZaS0lwVEgteVFkTTBwdHJTZ2YyUGllN2dpQVc0eGJ6TVl6eUV4VTh1alBXS0tXdU5BRlNsNEFKZU",
-   "source": "n-tv.de",
-   "date": "2026-12-06T23:40:37.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Frankfurt"
    ],
    "tags": [
     "Transfer"

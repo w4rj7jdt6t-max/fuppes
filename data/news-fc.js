@@ -1,7 +1,18 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-07T21:12:36.530Z",
+ "updated": "2026-12-07T23:19:01.604Z",
  "items": [
+  {
+   "title": "Zu ausrechenbar? Wagners verblüffend konstante Wechsel-Schablone",
+   "link": "https://geissblog.koeln/2026/12/zu-ausrechenbar-wagner-verblueffend-konstante-wechsel-schablone/",
+   "summary": "Beim 1. FC Köln kämpft Trainer René Wagner um seinen Job. Eine Kritik: die ausrechenbar wirkenden Wechsel während des Spiels. Ein Blick auf die Zahlen.... Der Beitrag Zu ausrechenbar? Wagners verblüffend konstante Wechsel-Schablone erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-07T23:01:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Verein"
+   ]
+  },
   {
    "title": "„Dinge, die mich beeindruckt haben“: FC-Legende wundert sich über Trainer-Debatte",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlZmUUc2a1NJWVN5dXdZcXVEX3NuUV8yUTM3WVVZeFBCSE44TVVEaE1ubEpoTkQ2ZXJ4M2Q3VjdtV2pFRXJ2WEdMWW5RZFUwdlZ1d3E4dnlzbk9lTm1kWDY3SzBWTWNnZGIzYlFNallmNGZ2SkZIOXMtVE5oYUZGSjZqUlpkM2xOQ2FjYXlHb0hwSTZibU5fc095Q1QyVGM5NEJ6Tk5Uemk1MFI0RHBENFpma1ZxR0E?oc=5",
@@ -78,16 +89,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPRndaZnd4RExyN1dvcE9ic253VVB6bFhCbmdwekg0QUxTTjJfWV9QX0lxUTR0YTA1WHpocVhMMDNzUnU1UXViQ0o1V0hQNnJmVFcwNXpkMmJGbVZJN1ZZX0NJTXN5alhOa2xCZnhsbUtkY0xWbDZybG4yQ0o1OExTeDZtVQ?oc=5\" target=\"_blank\">Trainerlegende hält flammende",
    "source": "90min.de",
    "date": "2026-12-06T13:17:07.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "„Könnte für René eng werden“: Für Helmes ist Leipzig ein Wagner-Endspiel",
-   "link": "https://geissblog.koeln/2026/12/koennte-fuer-rene-eng-werden-fuer-helmes-ist-leipzig-ein-wagner-endspiel/",
-   "summary": "Die Fans des 1. FC Köln wenden sich von René Wagner ab. Die Verantwortlichen stehen unter Druck. Ex-FC-Stürmer Patrick Helmes sieht den Trainer schon gegen... Der Beitrag „Könnte für René eng werden“: Für Helmes ist Leipzig ein Wagner-Endspiel erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-06T13:00:00.000Z",
    "tags": [
     "Verein"
    ]
