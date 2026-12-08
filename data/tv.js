@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-08T11:13:06.166Z",
+ "updated": "2026-12-08T13:33:58.568Z",
  "matches": [
   {
    "matchID": 83260,
@@ -42,16 +42,8 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-08T20:00:00Z",
    "team1": "FC Bayern München",
    "team2": "Slavia Prag",
-   "channels": [
-    "Prime Video"
-   ],
-   "evidence": [
-    {
-     "title": "Bayern gegen Slavia Prag nur bei Amazon Prime Video – auch gratis möglich",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fMGtKTE9XdDFsUWpZeGw2RG1EamJJbjM0ZFpUc3ltekxFeWlvVy01TFVieWVpNC1jRzNhcGxXY0xWRkFzZExfTFNiT0d5dHM?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-slavia-prag-heute-live-im-tv-stream-1278850/artikel"
   },
   {

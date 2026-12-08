@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:13:05.047Z",
+ "updated": "2026-12-08T13:33:57.443Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,48 @@
  },
  "items": [
   {
+   "title": "Kane-Ersatz: Patrik Schick \"perfekt\" für den FC Bayern?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1FSQ2ViNUtxakNpZm5EdGc1LTBWR0dIVVV0LVM2QnhqTlpxYWRBZ1FyRDhZZWk0aUk4UXdKckV3d194NWFhcmlJb3NuRnByUDU4OFR3ODlRdVJqMEY5eW5JWG03ajZNakotVXEwdFBEZDlQSEx6OTFDQ0FxcFcxa3hvUnZ1aTNobGdmTnIyakxFbVlTN3d6QQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1FSQ2ViNUtxakNpZm5EdGc1LTBWR0dIVVV0LVM2QnhqTlpxYWRBZ1FyRDhZZWk0aUk4UXdKckV3d194NWFhcmlJb3NuRnByUDU4OFR3ODlRdVJqMEY5eW5JWG03ajZNakotVXEwdFBEZDlQSEx6OTFDQ0FxcFcxa3hvUnZ1aTNobGdmTnIyakxFbVlTN3d6QQ?oc=5\" target=\"_blank\">K",
+   "source": "Fussball Europa",
+   "date": "2026-12-08T13:31:01.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Im Winter: Neuer Transfer-Angriff auf Guirassy | BVB",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZHFYVXJ5eUk3cDllSDJaMGFjb2YzRGgtcHJ5bjFsNmpuNC02cG9Ob2hNVXRsN0xDVTdPcFVNc2RNa08za25TT19ySFN0MDBGXzZwWGFtVERSZWNzTFA2QUl4Mi11QUVmNDM0bEwzb3ZKcjZkYnFWT2lOSjVsYVpYOHEwUTNKTXplTVRCakhkNG95SVRiZUh6eUd0NllrclAzQU5faU5KQkhhUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZHFYVXJ5eUk3cDllSDJaMGFjb2YzRGgtcHJ5bjFsNmpuNC02cG9Ob2hNVXRsN0xDVTdPcFVNc2RNa08za25TT19ySFN0MDBGXzZwWGFtVERSZWNzTFA2QUl4Mi11QUVmNDM0bEwzb3ZKcjZkYnFWT2lOSjVsYVpYOHEwUTNKTXplTVRCakhkNG95SVRiZUh6eUd0NllrclAzQU5faU5KQkhhUQ",
+   "source": "Fussball Transfers",
+   "date": "2026-12-08T12:21:35.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Bericht: Bayern bastelt an dicker Transfer-Überraschung",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON0JUY2t2a3dPUHoxcUItWmVxYWdiTzc1alo5bFNGcm02bGUtTTctaVZUc0w5c05lb21NQThDNTBmQUxDRjR1SVIzUGJudEo2bEU4eExIclFNb3NHakQ5dl9LY2RyX0hBWm8tdm9nZEplcWZyb3ZqUl9GWGpyNWN4djlncVRRLWk1Tm5nMW9FU3h3VnBoVXJ4TUxDN3pPRFRDdjBTcFln?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxON0JUY2t2a3dPUHoxcUItWmVxYWdiTzc1alo5bFNGcm02bGUtTTctaVZUc0w5c05lb21NQThDNTBmQUxDRjR1SVIzUGJudEo2bEU4eExIclFNb3NHakQ5dl9LY2RyX0hBWm8tdm9nZEplcWZyb3ZqUl9GWGpyNWN4djlncVRRLWk1Tm5nMW9FU3h3VnBoVXJ4TUxDN3pPRFRDdjBTcFln?oc=5\"",
+   "source": "sport.de",
+   "date": "2026-12-08T11:43:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "FC Bayern: Transfer-Beben um Michael Olise? Insider meldet sich zu Wort",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3lOMi01c2xnWDJGVl9sUXZaU29vVWs5aWlyQW5kZW9pWWROaXRNbU9qMGk5bEFleHZpcjlPUm9Kc1BsTENVWV9Za2E5cFlBbFF1ZUQ5Zk9mejZwSy1WV0ZOWWk5WWxHN09WRTR0amVFLUNKQktqd0lTamx5eW5wWEJEU0xxQjFlRlFYOHh5MGRvYXc4MENiNGFmSTJEbGwwNzM0VHYza21jU0U?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3lOMi01c2xnWDJGVl9sUXZaU29vVWs5aWlyQW5kZW9pWWROaXRNbU9qMGk5bEFleHZpcjlPUm9Kc1BsTENVWV9Za2E5cFlBbFF1ZUQ5Zk9mejZwSy1WV0ZOWWk5WWxHN09WRTR0amVFLUNKQktqd0lTamx5eW5wWEJEU0xxQjFlRlFYOHh5MGRvYXc4MENiNGFmSTJEbGwwNzM0VHYza21jU0",
@@ -68,6 +110,20 @@
    ],
    "tags": [
     "Vertrag"
+   ]
+  },
+  {
+   "title": "Mega-Ablöse für Ebnoutalib: BVB muss bei Transfer tief in die Tasche greifen",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXB1ZENXWXdnTE9SWnR2UXZjT3YtN2RJc3RkZlc2SnhtRmtFalROY3YwY1U5V3JDQS11ZXZVWkxVWXdhTUpBbmZzblBTZ19XVFJhSWpfaW1kaThjaTVPMGk2ZEZ3MnZLTm5nc3lNQXd1bUJlcFAzSk82Q045d0JPcmRSMlhvbEEtTGoxY2ZmcVNZQQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXB1ZENXWXdnTE9SWnR2UXZjT3YtN2RJc3RkZlc2SnhtRmtFalROY3YwY1U5V3JDQS11ZXZVWkxVWXdhTUpBbmZzblBTZ19XVFJhSWpfaW1kaThjaTVPMGk2ZEZ3MnZLTm5nc3lNQXd1bUJlcFAzSk82Q045d0JPcmRSMlhvbEEtTGoxY2ZmcVNZQQ?oc=5\" target=\"_blank\">Mega-Ablö",
+   "source": "Yahoo Nachrichten",
+   "date": "2026-12-08T10:41:38.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -170,20 +226,6 @@
    ]
   },
   {
-   "title": "Matthäus rät dem FC Bayern zu Torwart-Transfer",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWG5ONGFydlR6MEs2Zmdvb04yc3JzT0ZOX0p1bVo1RVVneUZoWEdJSjlWLTY1cVN2UUc1WlkwUlJKYTJNbmZQWklVM3RhWVFoX281cWJHUVI0cDBzbmhlOFYzOTlmV0ZHc1hBNE5LdHczeUl1eEYzd3FDRzg5T0VrOVdwQllXSUZNY3N3RHYyUlk3Z29rLVpGTkJ0RGptNENTVVMyZkJR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNWG5ONGFydlR6MEs2Zmdvb04yc3JzT0ZOX0p1bVo1RVVneUZoWEdJSjlWLTY1cVN2UUc1WlkwUlJKYTJNbmZQWklVM3RhWVFoX281cWJHUVI0cDBzbmhlOFYzOTlmV0ZHc1hBNE5LdHczeUl1eEYzd3FDRzg5T0VrOVdwQllXSUZNY3N3RHYyUlk3Z29rLVpGTkJ0RGptNENTVVMyZkJR?oc=5\"",
-   "source": "SPORT1",
-   "date": "2026-12-08T07:29:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "BVB erleidet Rückschlag auf dem Winter-Transfermarkt",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzJBZi1XcXgyTVAyT3FOaXpDMzJHcEVkNFBONzFGaVNuZWYwa2NqUDhRNC1qM09aczV4ZHZRTFZaN05UNV9zQzZBcU84V3pfaHIyVWozQ2o3R194a3VGMnN1NkhYZ0tXT2VRb1dTY1drOXRJUV8xZ0JJSEdWNVQ3LU9fMTcyNHAzSEFEQlpmR1dxT1c4X0Q0ZkZCNTE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzJBZi1XcXgyTVAyT3FOaXpDMzJHcEVkNFBONzFGaVNuZWYwa2NqUDhRNC1qM09aczV4ZHZRTFZaN05UNV9zQzZBcU84V3pfaHIyVWozQ2o3R194a3VGMnN1NkhYZ0tXT2VRb1dTY1drOXRJUV8xZ0JJSEdWNVQ3LU9fMTcyNHAzSEFEQlpmR1dxT1c4X0Q0ZkZCNTE?oc=5\" target=\"_bla",
@@ -192,6 +234,21 @@
    "fee": null,
    "clubs": [
     "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "MAN CITY DETAILS REVEALED! + IRAOLA'S TOUGH TASK! Liverpool FC Latest Transfer News",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1lTX1YzVVlnMXY4TEdRYXUyLVRtSzdJeWcteXlNUUUwQXNhR0dFNHdVUG5jcnBvOE9SSG54elZDRkhWenMzM055aTRXQ1NxSDdjUGdRa0o3ZDJzVm9TZnZkOTBNdVJJeVN5QWNPU1RjVTU0TkEzU213NURoc0xzaGtoRjJxUTRvb1RCWVZtNV9CXy1acjEzSzBJUzJzR0JqMEJ1UzNaM0JoUmdqZk84RHYyQnNGYmhvR3ZFbA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1lTX1YzVVlnMXY4TEdRYXUyLVRtSzdJeWcteXlNUUUwQXNhR0dFNHdVUG5jcnBvOE9SSG54elZDRkhWenMzM055aTRXQ1NxSDdjUGdRa0o3ZDJzVm9TZnZkOTBNdVJJeVN5QWNPU1RjVTU0TkEzU213NURoc0xzaGtoRjJxUTRvb1RCWVZtNV9CXy1acjEzSzBJUzJzR0JqMEJ1UzNaM0JoUm",
+   "source": "OneFootball",
+   "date": "2026-12-08T00:06:24.000Z",
+   "fee": null,
+   "clubs": [
+    "Man City",
+    "Liverpool"
    ],
    "tags": [
     "Transfer"
@@ -271,8 +328,8 @@
   },
   {
    "title": "Ulreich will weitermachen – BVB-Plan mit Kobel | Transfer Update XXL",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xMklyRDZUZlJrekdlYS1nUHd6Q2p3a1l0NWwzM05jVnNrYmVMYVhmNVpZc2hHYmlpcDQ4OGdkSi10Skd6b1E?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xMklyRDZUZlJrekdlYS1nUHd6Q2p3a1l0NWwzM05jVnNrYmVMYVhmNVpZc2hHYmlpcDQ4OGdkSi10Skd6b1E?oc=5\" target=\"_blank\">Ulreich will weitermachen – BVB-Plan mit Kobel | Transfer Update XXL</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sky.de",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZE5Rb1JkUWpwYmxIazFzV29pUVVtM1M0S1VacjRfcGJkX2xzdVdudWpXTS04d0lKSC1rNHJvcTBOYW9XWnNadmtNb0lxVmVsRVF2SS1LRnFObkN6QlkzU1JxcDNwM01taFI1a1k3X2RlVG5qVkN6d2hVV2dIT0x6cWtjbGZJblhMdS1odUtENWY0Z1pNYXVyMmhObFhrcTdrNDZ0b1p4QTl5NjYwUzMzbTV4OHJzTEtX?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZE5Rb1JkUWpwYmxIazFzV29pUVVtM1M0S1VacjRfcGJkX2xzdVdudWpXTS04d0lKSC1rNHJvcTBOYW9XWnNadmtNb0lxVmVsRVF2SS1LRnFObkN6QlkzU1JxcDNwM01taFI1a1k3X2RlVG5qVkN6d2hVV2dIT0x6cWtjbGZJblhMdS1odUtENWY0Z1pNYXVyMmhObFhrcTdrNDZ0b1p4QTl5Nj",
    "source": "Sky.de",
    "date": "2026-12-07T19:49:00.000Z",
    "fee": null,
@@ -324,64 +381,6 @@
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "VfB Stuttgart: Heiße Transfer-Option für Seimen",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkxDZmtoTGgtck5sVVNHNkYxRkxGVHNqWE50dHR6b2tuUlNmYnFZeVhfZDVMZ2hnVjI4dzU2U2FfOS1sclRNNG1aa24zbGUwLXR4anV5Wjk1WG5EcG9jV2wtZGswVnY1LW1WTnFxV3pCWEs1T01iTUZocXFFb2RobGNOVFJFVzB6UHFCb0tTWlhoZmVqLTFzTWgtUVFYOVU?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkxDZmtoTGgtck5sVVNHNkYxRkxGVHNqWE50dHR6b2tuUlNmYnFZeVhfZDVMZ2hnVjI4dzU2U2FfOS1sclRNNG1aa24zbGUwLXR4anV5Wjk1WG5EcG9jV2wtZGswVnY1LW1WTnFxV3pCWEs1T01iTUZocXFFb2RobGNOVFJFVzB6UHFCb0tTWlhoZmVqLTFzTWgtUVFYOVU?oc=5\" target=\"",
-   "source": "Fussball Transfers",
-   "date": "2026-12-07T17:36:57.000Z",
-   "fee": null,
-   "clubs": [
-    "Stuttgart",
-    "VfB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Schalke 04 will mehrere Transfers im Winter machen - Reaktion auf Pleite im Revierderby gegen BVB",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOczBfSnEtMHNiXzVBSjhaemczSDRBRmtVQnAtaHZlRTgxcTgwbzJlLVZiQUFfQVFjZUJYOEJVRVNOSGJUei0xQkFJakx1czd4LTh0cTFNRTVEQkFEOHZ2R2NrQXJxNkk5dnlGQkVQYWtHT1RaUG5ac3ZxU2pwQl84T1Z0VkZxeDRYZ2RYTFFHMDhFM3VJRXFsWWNjdFpwbDRCU3R0eGJzX2FjWDUwQ0I4UWh6aG54ZExFNzU1dU56cmFVMEVReEx5TVRRR1ZMWS1ZX2J6eFdnUFp3MEJDcGc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOczBfSnEtMHNiXzVBSjhaemczSDRBRmtVQnAtaHZlRTgxcTgwbzJlLVZiQUFfQVFjZUJYOEJVRVNOSGJUei0xQkFJakx1czd4LTh0cTFNRTVEQkFEOHZ2R2NrQXJxNkk5dnlGQkVQYWtHT1RaUG5ac3ZxU2pwQl84T1Z0VkZxeDRYZ2RYTFFHMDhFM3VJRXFsWWNjdFpwbDRCU3R0eGJzX2FjWD",
-   "source": "Sky.de",
-   "date": "2026-12-07T17:14:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer zum FC Barcelona? Hansi Flick flirtet mit Manchester Citys Erling Haaland",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYnVBTEpnWFdfMjNPR090SWFUdDRXTTdLeDhDVmthLXBWSGhfVUZlSm40UDhzNU8yVzYtdVlfU29xVW1vZTZ1RkZTNVQ5c0F3VFUtRUR3aWd0TmNzR2ZTVW5XMy1nTUJkX3dKa0QzZ2NuTXhyTTFKQS1lVGJvZnVuMkV3M2JISDgzZDMwZFU2eEg3bFhPcUp5VjVTNnh4Nml5XzBUMW9nVTRiWHpiYkRGRVVSTWN3aFNlb2ltTGh6Z29ma25vTW40X3RBajRoUnBaNXc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYnVBTEpnWFdfMjNPR090SWFUdDRXTTdLeDhDVmthLXBWSGhfVUZlSm40UDhzNU8yVzYtdVlfU29xVW1vZTZ1RkZTNVQ5c0F3VFUtRUR3aWd0TmNzR2ZTVW5XMy1nTUJkX3dKa0QzZ2NuTXhyTTFKQS1lVGJvZnVuMkV3M2JISDgzZDMwZFU2eEg3bFhPcUp5VjVTNnh4Nml5XzBUMW9nVTRiWH",
-   "source": "SPOX",
-   "date": "2026-12-07T17:07:10.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "BVB-Trainer Niko Kovac spricht über Gerüchte zu Marcel Regula",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWFUVnFzWklPcW5teDFJWHI2ZmpQSzd2U1Q2aThxeUVLd0tGTmVJVzlWcnhIMmFDRDQ5YnZnMVpRUmQyMTdzYmNxdWxqOUg1UWRORmtocmxYTHNoV0hIYkhlemlGR2pqY1hxNzhMSEpFcW1xQnlsZGQtNFRKTEJQdlhmSXBhUExSd0RfYkRfY2JRX3MwTElMX09Xaw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWFUVnFzWklPcW5teDFJWHI2ZmpQSzd2U1Q2aThxeUVLd0tGTmVJVzlWcnhIMmFDRDQ5YnZnMVpRUmQyMTdzYmNxdWxqOUg1UWRORmtocmxYTHNoV0hIYkhlemlGR2pqY1hxNzhMSEpFcW1xQnlsZGQtNFRKTEJQdlhmSXBhUExSd0RfYkRfY2JRX3MwTElMX09Xaw?oc=5\" target=\"_blan",
-   "source": "fussballdaten.de",
-   "date": "2026-12-07T16:40:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht",
-    "Verein"
    ]
   }
  ]
