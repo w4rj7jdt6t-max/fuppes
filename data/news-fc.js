@@ -1,7 +1,39 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-08T15:20:27.850Z",
+ "updated": "2026-12-08T17:22:32.227Z",
  "items": [
+  {
+   "title": "Einer für den FC? Mehrere Bundesligisten hoffen auf den nächsten Füllkrug",
+   "link": "https://geissblog.koeln/2026/12/einer-fuer-den-fc-mehrere-bundesligisten-hoffen-auf-den-naechsten-fuellkrug/",
+   "summary": "Niclas Füllkrugs Fabel-Comeback ist eine der Geschichten dieser Bundesliga-Saison. Sein ehemaliger Sturmpartner will es ihm gleichtun: Marvin Ducksch könnte im Winter ebenfalls nach Deutschland zurückkehren.... Der Beitrag Einer für den FC? Mehrere Bundesligisten hoffen auf den n",
+   "source": "GEISSBLOG",
+   "date": "2026-12-08T17:00:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Personal"
+   ]
+  },
+  {
+   "title": "Trainer-Beben in Köln? Effzeh-Legende zweifelt an Wagner",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOEhQRmxkbkN2VjBfSHBpTVZPb2RMQnhjY1c1RE45UUVQQmJfeGxaM3FvZkYyNElacTh4Q2dqbm5GMmJsc3hoRUJralRiaWlpblVERi1jNHFhZ0h2NFBnRXUwVFFpT3I0NmhieGIydnJfZ01IQWhqQ0JDaGFHNkNZZE5UZ2FPRDVDUWVuaFE1UklEYl9CdXlsb1FfVEFRZUxydWZz?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOOEhQRmxkbkN2VjBfSHBpTVZPb2RMQnhjY1c1RE45UUVQQmJfeGxaM3FvZkYyNElacTh4Q2dqbm5GMmJsc3hoRUJralRiaWlpblVERi1jNHFhZ0h2NFBnRXUwVFFpT3I0NmhieGIydnJfZ01IQWhqQ0JDaGFHNkNZZE5UZ2FPRDVDUWVuaFE1UklEYl9CdXlsb1FfVEFRZUxydWZz?oc=5\" tar",
+   "source": "sport.de",
+   "date": "2026-12-08T16:11:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Verein"
+   ]
+  },
+  {
+   "title": "Littbarski zweifelt an FC-Entwicklung: \"Der Sportdirektor hat Kopfschmerzen“",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzRTbTktOW9RcDBIUUlud2YtVUJDVDZoMzhBakNNOUpINFpob3pkWGtzVTk0YktGUnJ6ZjJrMDJaYzBCc3R4YjNZN0dCdGJYZUo1X3YxMEo1Ym45MFlhNlBTekstdmNxR3JnNDcwdXpzYnBKWDJWSktXdll1blRRNng0R2lnM3IwODZvSFItb0tuajBrUU5YSHZDU2cxNjNsU3l4enQ0MVBRWU8zVGxISDdLSUd4M2JnUXF2cWJxQ0hpMVI4?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzRTbTktOW9RcDBIUUlud2YtVUJDVDZoMzhBakNNOUpINFpob3pkWGtzVTk0YktGUnJ6ZjJrMDJaYzBCc3R4YjNZN0dCdGJYZUo1X3YxMEo1Ym45MFlhNlBTekstdmNxR3JnNDcwdXpzYnBKWDJWSktXdll1blRRNng0R2lnM3IwODZvSFItb0tuajBrUU5YSHZDU2cxNjNsU3l4enQ0MVBRWU",
+   "source": "Sky.de",
+   "date": "2026-12-08T15:18:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Doppeltes Comeback: Neue Optionen – oder Vorbereitung auf Winter-Transfer?",
    "link": "https://geissblog.koeln/2026/12/doppeltes-comeback-neue-optionen-oder-vorbereitung-auf-winter-transfer/",
@@ -95,16 +127,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Überraschendes Comeback: „Bin mit meiner Saison natürlich nicht zufrieden“",
-   "link": "https://geissblog.koeln/2026/12/unerwartetes-comeback-bin-mit-meiner-saison-natuerlich-nicht-zufrieden/",
-   "summary": "Jan Thielmann hat gegen den FC Augsburg überraschend sein Startelf-Comeback gefeiert. Das Eigengewächs des 1. FC Köln will nach Monaten im Formtief zurück in die... Der Beitrag Überraschendes Comeback: „Bin mit meiner Saison natürlich nicht zufrieden“ erschien zuerst auf GEISSBLO",
-   "source": "GEISSBLOG",
-   "date": "2026-12-07T09:00:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
    "title": "Kommentar zur FC-Trainerdebatte: Kesslers Ruf nach Geduld ist riskant",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkdlRDh6cHBETXAySGtTUWhPS1hsVW1LQWpaOFlXMWhrQXAwdWE0YjhtWFYtSUplRHA2ZTByWTBTa1RZSUZ4WHp6dDBLWW45Nk5zOVFsYTd4bWlaS1ZlRk1BWDh2TVk1aUoxdmZNdzNKMEg3b2xfRTljTktReW1tTWdtbmVKNndqUGQ2UDJBTC1aWjkyYk5CaTZlZENyMDl6ZWtPM0l3dXY2aEhNUFVqdA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkdlRDh6cHBETXAySGtTUWhPS1hsVW1LQWpaOFlXMWhrQXAwdWE0YjhtWFYtSUplRHA2ZTByWTBTa1RZSUZ4WHp6dDBLWW45Nk5zOVFsYTd4bWlaS1ZlRk1BWDh2TVk1aUoxdmZNdzNKMEg3b2xfRTljTktReW1tTWdtbmVKNndqUGQ2UDJBTC1aWjkyYk5CaTZlZENyMDl6ZWtPM0l3dXY2aE",
@@ -181,27 +203,6 @@ window.FUPPES_DATA["news-fc"] = {
    "source": "Tagesspiegel",
    "date": "2026-12-05T18:03:47.000Z",
    "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Nach Wagner-Raus-Rufen: Flammender Trainer-Appell vom Köln-Boss!",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGNaTVVzTHhka2JROTFTWW5YQ0ZaNEgyeVY1MENNNW5LQUMyVjhGUUVuZm1ZV195TmJ1dWhQWGZORnNOS2RBQWlLU2xGMVNpeVhvQnVKT1dMTU5ncVJEU0dBYXBjVGlVckY1eGZBTjRwbElvU2JtN3NPMmVfeUh1SjR4aFppYUR2QXBuMWgxZEJobmMzalEyOGx4R3ZPTy1FOHlMVmZSZ1p4dlh4M3pySGc2NmIwZklDOVV5d1ZTZHp4dUNwUDVBbGo3cHFmLWM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGNaTVVzTHhka2JROTFTWW5YQ0ZaNEgyeVY1MENNNW5LQUMyVjhGUUVuZm1ZV195TmJ1dWhQWGZORnNOS2RBQWlLU2xGMVNpeVhvQnVKT1dMTU5ncVJEU0dBYXBjVGlVckY1eGZBTjRwbElvU2JtN3NPMmVfeUh1SjR4aFppYUR2QXBuMWgxZEJobmMzalEyOGx4R3ZPTy1FOHlMVmZSZ1p4dl",
-   "source": "BILD",
-   "date": "2026-12-05T17:58:18.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Kessler stärkt Wagner den Rücken: \"Es kann nicht sein ...\"",
-   "link": "https://www.kicker.de/kessler-staerkt-wagner-den-ruecken-es-kann-nicht-sein-1278146/artikel#omrss",
-   "summary": "Nach dem Pokal-Aus in Kiel wollte der 1. FC Köln an diesem Samstag in Augsburg eine Reaktion zeigen, verlor aber 0:2. Das veranlasste einige Fans zum wiederholten Male zu \"Wagner-raus\"-Rufen. Forderungen, die Geschäftsführer Thomas Kessler in den Katakomben der WWK-Arena einordne",
-   "source": "kicker",
-   "date": "2026-12-05T17:55:08.000Z",
-   "tags": [
-    "Fix",
     "Verein"
    ]
   }

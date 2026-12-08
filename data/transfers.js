@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-08T15:20:29.329Z",
+ "updated": "2026-12-08T17:22:33.752Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,77 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "HSV-Idol vor Transfer zu Manchester United – So wurde er verhindert",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5\" target=\"_blank\">HSV-Idol vor Transfer zu Manchester United ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T17:05:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Manchester United"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern: Transfer-Pläne enthüllt!",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUVVTC1jQl9LSWkyb2YtN2ppcDljcUs0RWkzaTQyNE12Q1hUem5hbDlHM2FhZWcyNElRbW9NbzBqMjByUGxxSWs2ampISmNKeXdQNElQTE1fSXd4MmNjWDZVQTFEY01PelN0WFN5TXFUeFJVajUxMVZSM1NuTFBkM24yTERRWWwwR0RSX3JUdGtGYkk0eWZYU3hJQQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUVVTC1jQl9LSWkyb2YtN2ppcDljcUs0RWkzaTQyNE12Q1hUem5hbDlHM2FhZWcyNElRbW9NbzBqMjByUGxxSWs2ampISmNKeXdQNElQTE1fSXd4MmNjWDZVQTFEY01PelN0WFN5TXFUeFJVajUxMVZSM1NuTFBkM24yTERRWWwwR0RSX3JUdGtGYkk0eWZYU3hJQQ?oc=5\" target=\"_blan",
+   "source": "BILD",
+   "date": "2026-12-08T16:55:18.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Antwerpen trennt sich von Compper - Bleibt Alisson in Liverpool?",
+   "link": "https://www.kicker.de/transferticker-953155/artikel#omrss",
+   "summary": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "source": "kicker",
+   "date": "2026-12-08T16:26:02.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht",
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Matthäus mit klarem Vorschlag: Diesen Spieler soll der FC Bayern verpflichten",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGVUem5vNDlSMGRkVzhSeFlHbWozZl9VMkRXNkhMa0c2X0xGTlhXMUtEMkN6d0d0b2Q5cHp4ZFNWcVFyd2NzQWZOdmtTT0t1YVdWZExQbGtzdFEwYXRKdG1ZOE1YeHg0MGhFX0Mwc1U5U3dZdFctc0ZrbVhnNDJRZjdvU2RGdDA5U0o3MHVudjVGN1lhUUh5Si1nT0dOc3V2Y3ZoZzczNA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGVUem5vNDlSMGRkVzhSeFlHbWozZl9VMkRXNkhMa0c2X0xGTlhXMUtEMkN6d0d0b2Q5cHp4ZFNWcVFyd2NzQWZOdmtTT0t1YVdWZExQbGtzdFEwYXRKdG1ZOE1YeHg0MGhFX0Mwc1U5U3dZdFctc0ZrbVhnNDJRZjdvU2RGdDA5U0o3MHVudjVGN1lhUUh5Si1nT0dOc3V2Y3ZoZzczNA?oc=",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T15:55:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Neue Transfer-Option des BVB enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdV9pSy15N0xLeWxfQ2pTSzRpcmZJbXlQRmJzSklENGpfX2RlSFMtaXlxX2cyMkpRa1dvVks0TUp4NTVoNXk0aVFCUEs0Y2tEQlJpTHZLeklBQmk2M05Lc0Qxbm5VUFRVX0t1SDJXMDlHSmkyNWppRzZQdHVPcmJFYmFR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPdV9pSy15N0xLeWxfQ2pTSzRpcmZJbXlQRmJzSklENGpfX2RlSFMtaXlxX2cyMkpRa1dvVks0TUp4NTVoNXk0aVFCUEs0Y2tEQlJpTHZLeklBQmk2M05Lc0Qxbm5VUFRVX0t1SDJXMDlHSmkyNWppRzZQdHVPcmJFYmFR?oc=5\" target=\"_blank\">Neue Transfer-Option des BVB en",
+   "source": "sport.de",
+   "date": "2026-12-08T15:49:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "Vertrag läuft aus: Alisson will in Liverpool bleiben",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnhkYVU3VGoxa2x2UWZKemRHeHNJZWpRU05ZcS0tQ3RIcG9ZaGpQTUpGZkFsd3o1TjhFWlpCOFEzWUdEN2tTU2tPYXQ5RlFvVDY3Qk1uZWZuYTdJa3ctWXc0LTVhWUVSQVdheWxNNUtHaHhzbUhxNDVURTQ5WTNyRmc2cFNfN2cxRkR0TmFJdzMyX1pjcHl0dU9IeHM2Wi1UaWZqYzdWcw?oc=5",
@@ -128,20 +199,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Rice verlängert bei Arsenal und steigt zum Top-Verdiener auf",
-   "link": "https://www.kicker.de/rice-verlaengert-bei-arsenal-und-steigt-zum-top-verdiener-auf-1279137/artikel#omrss",
-   "summary": "Declan Rice hat seinen Vertrag beim FC Arsenal vorzeitig verlängert. Durch das neue Arbeitspapier wird der Mittelfeldspieler zum Top-Verdiener bei den Gunners.",
-   "source": "kicker",
-   "date": "2026-12-08T10:58:09.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
    "title": "Mega-Ablöse für Younes Ebnoutalib: Eintracht Frankfurt lässt BVB bei Stürmer-Transfer zittern",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjNQT2tCU1BVTzV4N3FaU0pZRTRXRThnZUFKNWgwekFmSUFkZy13N3cyd2hsZWVHbVcwalhPNzd4NWJKbURuLXR5dWxKYkc0R204aDg0RTFwclJFbWpLUjduYlNFYXdHRVNTYm5ZQmtUalVfUXRtTlBPTElzSmhJQUVOZ0x0ci13OFh3aVNGd3I3NEdQeEJZX3JRaEgxSHlvSVNLdXNjSkJIdFFueUZLTS1SNUdDdi13aU54ZmZB?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjNQT2tCU1BVTzV4N3FaU0pZRTRXRThnZUFKNWgwekFmSUFkZy13N3cyd2hsZWVHbVcwalhPNzd4NWJKbURuLXR5dWxKYkc0R204aDg0RTFwclJFbWpLUjduYlNFYXdHRVNTYm5ZQmtUalVfUXRtTlBPTElzSmhJQUVOZ0x0ci13OFh3aVNGd3I3NEdQeEJZX3JRaEgxSHlvSVNLdXNjSkJIdF",
@@ -172,20 +229,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Neuer Torwart: Transfer-Ratschlag an FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5\" target=\"_",
-   "source": "Fussball Transfers",
-   "date": "2026-12-08T10:25:07.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "FC Arsenal verlängert mit Rice – Steigt als Wertvollster zum Top-Verdiener auf",
    "link": "https://www.transfermarkt.de/arsenal-verlangert-mit-rice-steigt-als-wertvollster-zum-top-verdiener-auf/view/news/491954",
    "summary": "Der FC Arsenal hat mit Mittelfeldstratege Declan Rice verl&auml;ngert. Der 27-J&auml;hrige unterzeichnete einen neuen langfristigen Vertrag, dem Vernehmen nach bis 2031 mit der Option f&uuml;r ein...",
@@ -200,14 +243,15 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Bayern-Wechsel? Nicolò Tresoldi lässt Hintertür offen",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5\" target=\"_blank\">Bayern-W",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T10:10:00.000Z",
+   "title": "\"Der FC Bayern liebt diesen Spieler\": Transfercoup des FCB im Winter kommt wohl trotzdem nicht zustande",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRjN1ZzRXTVRNX0tNajZMeFVwdFd1eGZIMDFNbFh0WUVzR3B5QmdTZENaUlVKaktWcXRPQ3B2SDhyd05tTkZKLW5kaXRoVXUtZ1EySTBJSWppOElkanI4QWZ3U0JZN3Fobl9BdncxXzY1Zm1ZakMwTjFfZ3d1NE1JbXJDcWZDNnhFRHU1WlZBSFpPZ1dGVjFxczItNlg4YUI0SVhOMVMtcHRLQlZoS3FvMUhzeUE5bGcwWTNCQkpTaFpGcnUzcDRIcVhsbjU3VUNOR19XdVBBMkR5RXVLREpKUFlWUlhEaVlsME5iRzh3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRjN1ZzRXTVRNX0tNajZMeFVwdFd1eGZIMDFNbFh0WUVzR3B5QmdTZENaUlVKaktWcXRPQ3B2SDhyd05tTkZKLW5kaXRoVXUtZ1EySTBJSWppOElkanI4QWZ3U0JZN3Fobl9BdncxXzY1Zm1ZakMwTjFfZ3d1NE1JbXJDcWZDNnhFRHU1WlZBSFpPZ1dGVjFxczItNlg4YUI0SVhOMVMtcHRLQl",
+   "source": "SPOX",
+   "date": "2026-12-08T10:14:22.000Z",
    "fee": null,
    "clubs": [
-    "Bayern"
+    "Bayern",
+    "FCB"
    ],
    "tags": [
     "Gerücht"
@@ -340,49 +384,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern jagt Bundesliga-Juwel: Besonderer Transferplan enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1M2ZTNrRTRGaGYwVDlvX2dQMGxBdUZMcjVSdlJvdWFmb002UGJhSmdLbWNZN0RxTVFiM2M0TzVacE05TTE0ZDd0SjZldTFNMldtMkRmcWI0RDd0MFFWenpTV0l2T3o2cjlwLTMzcWIxa2VqN0VHeXBRamJ6aERmYWpqRTJ3c2d2VUJVUV9GeFp6WUtlZXAxN2dKS3pzRDRPbWc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1M2ZTNrRTRGaGYwVDlvX2dQMGxBdUZMcjVSdlJvdWFmb002UGJhSmdLbWNZN0RxTVFiM2M0TzVacE05TTE0ZDd0SjZldTFNMldtMkRmcWI0RDd0MFFWenpTV0l2T3o2cjlwLTMzcWIxa2VqN0VHeXBRamJ6aERmYWpqRTJ3c2d2VUJVUV9GeFp6WUtlZXAxN2dKS3pzRDRPbWc?oc=5\" targ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-07T19:50:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Ulreich will weitermachen – BVB-Plan mit Kobel | Transfer Update XXL",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZE5Rb1JkUWpwYmxIazFzV29pUVVtM1M0S1VacjRfcGJkX2xzdVdudWpXTS04d0lKSC1rNHJvcTBOYW9XWnNadmtNb0lxVmVsRVF2SS1LRnFObkN6QlkzU1JxcDNwM01taFI1a1k3X2RlVG5qVkN6d2hVV2dIT0x6cWtjbGZJblhMdS1odUtENWY0Z1pNYXVyMmhObFhrcTdrNDZ0b1p4QTl5NjYwUzMzbTV4OHJzTEtX?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZE5Rb1JkUWpwYmxIazFzV29pUVVtM1M0S1VacjRfcGJkX2xzdVdudWpXTS04d0lKSC1rNHJvcTBOYW9XWnNadmtNb0lxVmVsRVF2SS1LRnFObkN6QlkzU1JxcDNwM01taFI1a1k3X2RlVG5qVkN6d2hVV2dIT0x6cWtjbGZJblhMdS1odUtENWY0Z1pNYXVyMmhObFhrcTdrNDZ0b1p4QTl5Nj",
-   "source": "Sky.de",
-   "date": "2026-12-07T19:49:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Neuer Vertrag für Kobel? BVB droht Millionen-Poker",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFBGM2hGVndjRnJXMEFVVDdmWm9YcHJ6RDVhdUI3emZZaDl2V3FZNjNNUVBXelJvNGhYY3VvVEZKOXZ3RXlNTXVtS3BkSkxWbm1vZzlvTmdBWUpyTXk4UWtVYlRKNEk2aWs3SW8tdjd1UUlKSDZXM3VZM0JBWml3TnpRbVp5UVhMa0FKeS1n?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFBGM2hGVndjRnJXMEFVVDdmWm9YcHJ6RDVhdUI3emZZaDl2V3FZNjNNUVBXelJvNGhYY3VvVEZKOXZ3RXlNTXVtS3BkSkxWbm1vZzlvTmdBWUpyTXk4UWtVYlRKNEk2aWs3SW8tdjd1UUlKSDZXM3VZM0JBWml3TnpRbVp5UVhMa0FKeS1n?oc=5\" target=\"_blank\">Neuer Vertrag f",
-   "source": "fussballdaten.de",
-   "date": "2026-12-07T18:31:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht",
-    "Vertrag"
    ]
   }
  ]
