@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-08T07:37:03.636Z",
+ "updated": "2026-12-08T09:26:06.741Z",
  "items": [
+  {
+   "title": "1. FC Köln: Es hat auch mit Angst zu tun: Die 3 größten Köln-Probleme von Trainer Wagner",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWxTTGZFN0RhN1VybDEzYlFKVWhHZFVGWE84bDdrbUxsOUlaN1p4UlJoWktnM1ctZjdhWHJaSGRIYXJOalp2TndSOWRQZHYzOVFyMVFscG5CUkV0aGZTYjdDelp6bXJrV1BFdVE0dk02WS1EX0thc1pob1VtSnNJUHJpN2JBcmlnWDVoZGpkZDlJamJrZmdmZkIwWUZQZGF3RXdVajY0dGJxQ29sNVpRMXdtTnE2bDNFOXBxdHhmaE5aUVQ2Z1Jwd3BDcVM2Z18xc3M0NDBtX2JVVkFCVWJidGJpUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWxTTGZFN0RhN1VybDEzYlFKVWhHZFVGWE84bDdrbUxsOUlaN1p4UlJoWktnM1ctZjdhWHJaSGRIYXJOalp2TndSOWRQZHYzOVFyMVFscG5CUkV0aGZTYjdDelp6bXJrV1BFdVE0dk02WS1EX0thc1pob1VtSnNJUHJpN2JBcmlnWDVoZGpkZDlJamJrZmdmZkIwWUZQZGF3RXdVajY0dGJxQ2",
+   "source": "BILD",
+   "date": "2026-12-08T09:01:33.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Er ist zurück in Köln: Ex-FC-Profi forciert seine Trainer-Karriere",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVBIdnFCYlNzVEVBZ0hLTk40WU5ia2FoU1lWQk01dUlGZEVBWHpsaFc3ZzZETl9JTnJiaHdiTXRkMl9SNFVNemt4bklKUjJSUGYwdHZFU3FoVzh2X3JEb1VjcVZYdU9VT3VUeTBrdlZYTE92Ty02WmdsQlRfV0hDZEluZHpGdFZuSktzQ1FlNUJmZkFLTGZKYUtCc1lZY2RjYXU2VTFGdlFPYTFYQ3BZTEI5enNsOXRsWlhKNlEwTko?oc=5",
@@ -91,16 +101,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-06T18:48:00.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "Trainerlegende hält flammende Rede für Köln-Coach Wagner",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRndaZnd4RExyN1dvcE9ic253VVB6bFhCbmdwekg0QUxTTjJfWV9QX0lxUTR0YTA1WHpocVhMMDNzUnU1UXViQ0o1V0hQNnJmVFcwNXpkMmJGbVZJN1ZZX0NJTXN5alhOa2xCZnhsbUtkY0xWbDZybG4yQ0o1OExTeDZtVQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPRndaZnd4RExyN1dvcE9ic253VVB6bFhCbmdwekg0QUxTTjJfWV9QX0lxUTR0YTA1WHpocVhMMDNzUnU1UXViQ0o1V0hQNnJmVFcwNXpkMmJGbVZJN1ZZX0NJTXN5alhOa2xCZnhsbUtkY0xWbDZybG4yQ0o1OExTeDZtVQ?oc=5\" target=\"_blank\">Trainerlegende hält flammende",
-   "source": "90min.de",
-   "date": "2026-12-06T13:17:07.000Z",
-   "tags": [
-    "Verein"
    ]
   },
   {

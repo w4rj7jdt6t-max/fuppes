@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-08T07:37:05.257Z",
+ "updated": "2026-12-08T09:26:08.373Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,63 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Fußball-Transfergerüchte heute: Bayern & Liverpool beobachten \"neuen Busquets\" – Vini Jr. vor Real-Abflug?",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90N1dwRHM1M1NDREZ3LVFId1dCZEd0NWlYQldfLTlQVlFrcy1hZy1Ceml1SFdLa1lmNFVQOXp2MVVVNVQzRllQUjh4T0JjM05feUJGeFpjWl9UMDBPeUVWXzZqSkJJckdkeXZ6R3RoZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE90N1dwRHM1M1NDREZ3LVFId1dCZEd0NWlYQldfLTlQVlFrcy1hZy1Ceml1SFdLa1lmNFVQOXp2MVVVNVQzRllQUjh4T0JjM05feUJGeFpjWl9UMDBPeUVWXzZqSkJJckdkeXZ6R3RoZw?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Bayern & Liverpool beobac",
+   "source": "90min.de",
+   "date": "2026-12-08T08:58:10.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Olise-Transfer zu Real Madrid: Neue Strategie enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY052MnRPWWo2clIwYmQ4OTNyQWlpeEp5R2ZyRmIyelcyXzBqVTNsV3owVzFKckpGa1U4YlI2ZWdQU2tyVklEbmotaVM1bHNXU2luZC1wSzFObVdlcGl2dDFiMTBRNnpWVHBFamRQb04zVWpDWXhyNmdkNmxqeFVJQkI2UlZ5TlZJakhoTDNIVUxhanNEX09taU1Xa0ZOb2d1RE1udGswUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOY052MnRPWWo2clIwYmQ4OTNyQWlpeEp5R2ZyRmIyelcyXzBqVTNsV3owVzFKckpGa1U4YlI2ZWdQU2tyVklEbmotaVM1bHNXU2luZC1wSzFObVdlcGl2dDFiMTBRNnpWVHBFamRQb04zVWpDWXhyNmdkNmxqeFVJQkI2UlZ5TlZJakhoTDNIVUxhanNEX09taU1Xa0ZOb2d1RE1udGswUQ?oc=",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T08:29:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Real Madrid"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Regula-Wechsel vor dem Aus? Bittere BVB Transfer-Wende droht",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWhDaml5bUU2UlF1RXJwUnlVaTY1QnpDT1JHLWthenZlS3lIcm9RSGVwVDM2SnlkeDlkaXlXenkyT0d4NHppUjBxaG1jVkFBbGtLbFpPWkFZYm5HY1JJV1l0ekVmOWNNT0g1MFE3TGpOd2VBS0UtTlR4U2RSSDhocV9Ga09TYXl4c3VhX1lzdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWhDaml5bUU2UlF1RXJwUnlVaTY1QnpDT1JHLWthenZlS3lIcm9RSGVwVDM2SnlkeDlkaXlXenkyT0d4NHppUjBxaG1jVkFBbGtLbFpPWkFZYm5HY1JJV1l0ekVmOWNNT0g1MFE3TGpOd2VBS0UtTlR4U2RSSDhocV9Ga09TYXl4c3VhX1lzdw?oc=5\" target=\"_blank\">Regula-Wechse",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T08:10:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Transfer-Plan des FC Bayern wohl gescheitert",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmZaRU9md0pQY1cwM1Z6dUhjLUU5b2h5NVpLcjBRdHR1R3o3VDdYcEtoZ1lITkhuenpQcExiQndXNG0yMUNPaDdtd2xBNnNGb1ZJdllVUTJjWUNpZEN4T1daT1lqSU0wbFdSYzMxTG9mMlJUbDF1NXdzREk0UHIwTjJmNlV6dHJ3U1E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmZaRU9md0pQY1cwM1Z6dUhjLUU5b2h5NVpLcjBRdHR1R3o3VDdYcEtoZ1lITkhuenpQcExiQndXNG0yMUNPaDdtd2xBNnNGb1ZJdllVUTJjWUNpZEN4T1daT1lqSU0wbFdSYzMxTG9mMlJUbDF1NXdzREk0UHIwTjJmNlV6dHJ3U1E?oc=5\" target=\"_blank\">Transfer-Plan des FC",
+   "source": "sport.de",
+   "date": "2026-12-08T07:36:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "Matthäus rät dem FC Bayern zu Torwart-Transfer",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWG5ONGFydlR6MEs2Zmdvb04yc3JzT0ZOX0p1bVo1RVVneUZoWEdJSjlWLTY1cVN2UUc1WlkwUlJKYTJNbmZQWklVM3RhWVFoX281cWJHUVI0cDBzbmhlOFYzOTlmV0ZHc1hBNE5LdHczeUl1eEYzd3FDRzg5T0VrOVdwQllXSUZNY3N3RHYyUlk3Z29rLVpGTkJ0RGptNENTVVMyZkJR?oc=5",
@@ -216,21 +273,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "VfB Stuttgart: Heiße Transfer-Option für Seimen",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkxDZmtoTGgtck5sVVNHNkYxRkxGVHNqWE50dHR6b2tuUlNmYnFZeVhfZDVMZ2hnVjI4dzU2U2FfOS1sclRNNG1aa24zbGUwLXR4anV5Wjk1WG5EcG9jV2wtZGswVnY1LW1WTnFxV3pCWEs1T01iTUZocXFFb2RobGNOVFJFVzB6UHFCb0tTWlhoZmVqLTFzTWgtUVFYOVU?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkxDZmtoTGgtck5sVVNHNkYxRkxGVHNqWE50dHR6b2tuUlNmYnFZeVhfZDVMZ2hnVjI4dzU2U2FfOS1sclRNNG1aa24zbGUwLXR4anV5Wjk1WG5EcG9jV2wtZGswVnY1LW1WTnFxV3pCWEs1T01iTUZocXFFb2RobGNOVFJFVzB6UHFCb0tTWlhoZmVqLTFzTWgtUVFYOVU?oc=5\" target=\"",
-   "source": "Fussball Transfers",
-   "date": "2026-12-07T17:36:57.000Z",
-   "fee": null,
-   "clubs": [
-    "Stuttgart",
-    "VfB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Schalke 04 will mehrere Transfers im Winter machen - Reaktion auf Pleite im Revierderby gegen BVB",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOczBfSnEtMHNiXzVBSjhaemczSDRBRmtVQnAtaHZlRTgxcTgwbzJlLVZiQUFfQVFjZUJYOEJVRVNOSGJUei0xQkFJakx1czd4LTh0cTFNRTVEQkFEOHZ2R2NrQXJxNkk5dnlGQkVQYWtHT1RaUG5ac3ZxU2pwQl84T1Z0VkZxeDRYZ2RYTFFHMDhFM3VJRXFsWWNjdFpwbDRCU3R0eGJzX2FjWDUwQ0I4UWh6aG54ZExFNzU1dU56cmFVMEVReEx5TVRRR1ZMWS1ZX2J6eFdnUFp3MEJDcGc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOczBfSnEtMHNiXzVBSjhaemczSDRBRmtVQnAtaHZlRTgxcTgwbzJlLVZiQUFfQVFjZUJYOEJVRVNOSGJUei0xQkFJakx1czd4LTh0cTFNRTVEQkFEOHZ2R2NrQXJxNkk5dnlGQkVQYWtHT1RaUG5ac3ZxU2pwQl84T1Z0VkZxeDRYZ2RYTFFHMDhFM3VJRXFsWWNjdFpwbDRCU3R0eGJzX2FjWD",
@@ -316,67 +358,25 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Bittere Transferprognose für den FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVVoejRNUk04N2VVYURzQkFjbWFDbm93UmRSdEJOSzVUMXNOaUprVk10SVpBY2xqd2d4QXlnSjZtU1VnS193NjBGR04wWWliVkhJakl6OUs5aTNKMGtGcGtBTkRvbUF1N1V0VTN3RHZzaFdhYkhDNTF1bk1kQ2d6WE8wN1prZDFo?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVVoejRNUk04N2VVYURzQkFjbWFDbm93UmRSdEJOSzVUMXNOaUprVk10SVpBY2xqd2d4QXlnSjZtU1VnS193NjBGR04wWWliVkhJakl6OUs5aTNKMGtGcGtBTkRvbUF1N1V0VTN3RHZzaFdhYkhDNTF1bk1kQ2d6WE8wN1prZDFo?oc=5\" target=\"_blank\">Bittere Transferprognos",
+   "source": "sport.de",
+   "date": "2026-12-07T11:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Kurt über Eberls harte Kritik, Guardiola und einen Helikopterflug",
    "link": "https://www.kicker.de/kurt-ueber-eberls-harte-kritik-guardiola-und-einen-helikopterflug-1277809/video#omrss",
    "summary": "Sinan Kurt galt einst als eines der größten Talente Deutschlands, doch nach seinem frühen Wechsel zum FC Bayern ging es für den heute 30-Jährigen schnell wieder bergab. Heute leitet er eine Fußball-Schule, wo ihn der kicker zum Interview besucht hat.",
    "source": "kicker",
    "date": "2026-12-07T11:23:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Bayern-Transferziel Pietuszewski – 60-Millionen-Angebot enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDVtM2RXUlVOU0JSNk1acU8xdHRDak10UzdJQy1yTDlKY0dyeFp2X3duakhTRWswSWJzUXZlSlZneFJWWXNvc0xPTjFPYlZjMFNhUE8wdWdfWU15ek5ReDhmQ1F0OXpJNnpsdmhidDdPeFNPY0VyNkhIMmliYnRTSWdGMUVWd1BRM1cxbHlDS0FkMVpSZTJRQkhqVTI4YnM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDVtM2RXUlVOU0JSNk1acU8xdHRDak10UzdJQy1yTDlKY0dyeFp2X3duakhTRWswSWJzUXZlSlZneFJWWXNvc0xPTjFPYlZjMFNhUE8wdWdfWU15ek5ReDhmQ1F0OXpJNnpsdmhidDdPeFNPY0VyNkhIMmliYnRTSWdGMUVWd1BRM1cxbHlDS0FkMVpSZTJRQkhqVTI4YnM?oc=5\" target=\"",
-   "source": "fussballdaten.de",
-   "date": "2026-12-07T11:16:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "BVB-Transfer eines Juwels dürfte jetzt geplatzt sein",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3ZYcjFEdkROTGk1a1NvaWN5VklScW1vSmJqeF9ER3JTejBaNk96SjBRUWo5LXhOVnpCc1VaR1Rja1YtTkhMVW1pY3FCYmcyNzkxSGdnX2xTYWc3RVZORGx2dUh3Tm5LaWd5b3R5bXNBX003cTNMN1VTYjMzLWFoX0ptSDd6SGVMb2hGWA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3ZYcjFEdkROTGk1a1NvaWN5VklScW1vSmJqeF9ER3JTejBaNk96SjBRUWo5LXhOVnpCc1VaR1Rja1YtTkhMVW1pY3FCYmcyNzkxSGdnX2xTYWc3RVZORGx2dUh3Tm5LaWd5b3R5bXNBX003cTNMN1VTYjMzLWFoX0ptSDd6SGVMb2hGWA?oc=5\" target=\"_blank\">BVB-Transfer eine",
-   "source": "AOL.com",
-   "date": "2026-12-07T10:08:21.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Fußball-Transfergerüchte heute: Lockt Bayern einen City-Star? Eintracht-Keeper vor Hertha-Wechsel",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KaEduUVdacVBPV0J2a1hfY2Zhd3ZicHM0bnYyN2MzTEdFbHo0RHhCczE2QzgyRkVYOUwwblQzY3FVTVh2VmFPRk5tcmJwVFM0M3c0cTNZaWFDR1lKb3VZM0Yya0l1VXgwWE55cFRsdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9KaEduUVdacVBPV0J2a1hfY2Zhd3ZicHM0bnYyN2MzTEdFbHo0RHhCczE2QzgyRkVYOUwwblQzY3FVTVh2VmFPRk5tcmJwVFM0M3c0cTNZaWFDR1lKb3VZM0Yya0l1VXgwWE55cFRsdw?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Lockt Bayern einen City-S",
-   "source": "90min.de",
-   "date": "2026-12-07T08:48:22.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Transfer-Ticker: Kompany wünscht sich City-Star bei Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV19uUjlVUHZiNW9rZTI1dUd5NHRBQXBjTUlnYVEwcW9ZR3d3cV9RdEl0VVJZSWlrUkJHVm90b0paX1lNcDhuWVlFT25KbzlTdUZkemFXOTU2X04zWHhtNGdLVzlCYlFUOW5kZFZQdGFJOTJ6a28yOU5PczRlQ3JaRmRZUmRab2hQZXhxNk1IVnJnejUzWk41UTVYWUlKTkM5OGc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPV19uUjlVUHZiNW9rZTI1dUd5NHRBQXBjTUlnYVEwcW9ZR3d3cV9RdEl0VVJZSWlrUkJHVm90b0paX1lNcDhuWVlFT25KbzlTdUZkemFXOTU2X04zWHhtNGdLVzlCYlFUOW5kZFZQdGFJOTJ6a28yOU5PczRlQ3JaRmRZUmRab2hQZXhxNk1IVnJnejUzWk41UTVYWUlKTkM5OGc?oc=5\" targ",
-   "source": "sport.de",
-   "date": "2026-12-07T08:20:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
