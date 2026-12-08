@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-07T23:19:01.604Z",
+ "updated": "2026-12-08T01:33:13.870Z",
  "items": [
   {
    "title": "Zu ausrechenbar? Wagners verblüffend konstante Wechsel-Schablone",
@@ -71,16 +71,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-06T18:48:00.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "Eine Pleite zu viel: Trainerentlassung in Köln offiziell",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlg0UDhVUXRwZVJYZUIzMnk3NTEyNmt1ZUxVX1ppUEh0RnF4QnNYNHlnekpNcnowWDQ4YzNINF9lNUl3bnA1NnNJbkZiMmplU1NzY0xtOXNYU25oNThGZm0tckNGRGdiMjhWdzczREZpaGYtWm5XQnBpQndHR0N4dFRKSjhNb3c?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlg0UDhVUXRwZVJYZUIzMnk3NTEyNmt1ZUxVX1ppUEh0RnF4QnNYNHlnekpNcnowWDQ4YzNINF9lNUl3bnA1NnNJbkZiMmplU1NzY0xtOXNYU25oNThGZm0tckNGRGdiMjhWdzczREZpaGYtWm5XQnBpQndHR0N4dFRKSjhNb3c?oc=5\" target=\"_blank\">Eine Pleite zu viel: Tra",
-   "source": "fussballdaten.de",
-   "date": "2026-12-06T14:08:00.000Z",
-   "tags": [
-    "Verein"
    ]
   },
   {
@@ -202,6 +192,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-04T21:55:03.000Z",
    "tags": [
     "Verein"
+   ]
+  },
+  {
+   "title": "Fußball-Bundesliga: Verteidiger Schmied fehlt dem 1. FC Köln bis Jahresende",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbVRnSEZEUV9xRVo0c01WR1p5MzlKZ1JVVUZQMEVmdGczRXEzT19aT2ZyM2J0dUIySTQ3MDV6YTRMUzN0TDBLalE0SVVjVmNXeHpvUi1xTW5US1dsU0VETzRpTkpNbURHTU9KRUhqcXNLZVRDQUxMZTZ4dGdJQi1ZSzdwMEtuemNqN1RYc2FVNk5yYzZ5Q1ZIU0hFLTdpSGNQUGdzalhlMUozUWVxZ1ROMGhqYTh0Sm9sZHRUWVZUVkFOdjltRzliSm5pcUVVWWdZYnhvM0tBdk4?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbVRnSEZEUV9xRVo0c01WR1p5MzlKZ1JVVUZQMEVmdGczRXEzT19aT2ZyM2J0dUIySTQ3MDV6YTRMUzN0TDBLalE0SVVjVmNXeHpvUi1xTW5US1dsU0VETzRpTkpNbURHTU9KRUhqcXNLZVRDQUxMZTZ4dGdJQi1ZSzdwMEtuemNqN1RYc2FVNk5yYzZ5Q1ZIU0hFLTdpSGNQUGdzalhlMUozUW",
+   "source": "STERN.de",
+   "date": "2026-12-04T14:09:18.000Z",
+   "tags": [
+    "Personal"
    ]
   }
  ]
