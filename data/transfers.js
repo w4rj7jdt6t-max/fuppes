@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-08T01:33:15.576Z",
+ "updated": "2026-12-08T03:14:41.116Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
