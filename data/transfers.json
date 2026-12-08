@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:33:57.443Z",
+ "updated": "2026-12-08T15:20:29.329Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -42,6 +42,34 @@
   ]
  },
  "items": [
+  {
+   "title": "Vertrag läuft aus: Alisson will in Liverpool bleiben",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnhkYVU3VGoxa2x2UWZKemRHeHNJZWpRU05ZcS0tQ3RIcG9ZaGpQTUpGZkFsd3o1TjhFWlpCOFEzWUdEN2tTU2tPYXQ5RlFvVDY3Qk1uZWZuYTdJa3ctWXc0LTVhWUVSQVdheWxNNUtHaHhzbUhxNDVURTQ5WTNyRmc2cFNfN2cxRkR0TmFJdzMyX1pjcHl0dU9IeHM2Wi1UaWZqYzdWcw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnhkYVU3VGoxa2x2UWZKemRHeHNJZWpRU05ZcS0tQ3RIcG9ZaGpQTUpGZkFsd3o1TjhFWlpCOFEzWUdEN2tTU2tPYXQ5RlFvVDY3Qk1uZWZuYTdJa3ctWXc0LTVhWUVSQVdheWxNNUtHaHhzbUhxNDVURTQ5WTNyRmc2cFNfN2cxRkR0TmFJdzMyX1pjcHl0dU9IeHM2Wi1UaWZqYzdWcw?oc=",
+   "source": "Kicker",
+   "date": "2026-12-08T14:45:58.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Poker um Brügge-Stürmer Nicolo Tresoldi: Hohe Ablöse könnte FC Bayern abschrecken",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ1pLZVFXdGRrQnF0Mzl1VFZIZW9Hb2hRNGNjNDVBUGd2RElpQ1VMZTV1bXZFaDVnNWJDSlBfcWJBT3NnU0k4ODhqeUNxZjY5bkExdzhDa0tIU1pQQUYtUzUtc0hZV3MtSGl5TWJ3TUk1N2llWVBNUklMNTJUbEIweWttX3oyWUxXS1N3MkJyek5LeHB5bUdKb2NoS21BSHJHdGlQYzZGZXc0dmdwZ0dBT1dBRHZYX2dFWnUzSktPb0Zob2h1Ynh3bWhZZURmYURYanQ3MQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ1pLZVFXdGRrQnF0Mzl1VFZIZW9Hb2hRNGNjNDVBUGd2RElpQ1VMZTV1bXZFaDVnNWJDSlBfcWJBT3NnU0k4ODhqeUNxZjY5bkExdzhDa0tIU1pQQUYtUzUtc0hZV3MtSGl5TWJ3TUk1N2llWVBNUklMNTJUbEIweWttX3oyWUxXS1N3MkJyek5LeHB5bUdKb2NoS21BSHJHdGlQYzZGZXc0dm",
+   "source": "Absolut Fussball",
+   "date": "2026-12-08T14:04:17.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "Kane-Ersatz: Patrik Schick \"perfekt\" für den FC Bayern?",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1FSQ2ViNUtxakNpZm5EdGc1LTBWR0dIVVV0LVM2QnhqTlpxYWRBZ1FyRDhZZWk0aUk4UXdKckV3d194NWFhcmlJb3NuRnByUDU4OFR3ODlRdVJqMEY5eW5JWG03ajZNakotVXEwdFBEZDlQSEx6OTFDQ0FxcFcxa3hvUnZ1aTNobGdmTnIyakxFbVlTN3d6QQ?oc=5",
@@ -113,14 +141,16 @@
    ]
   },
   {
-   "title": "Mega-Ablöse für Ebnoutalib: BVB muss bei Transfer tief in die Tasche greifen",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXB1ZENXWXdnTE9SWnR2UXZjT3YtN2RJc3RkZlc2SnhtRmtFalROY3YwY1U5V3JDQS11ZXZVWkxVWXdhTUpBbmZzblBTZ19XVFJhSWpfaW1kaThjaTVPMGk2ZEZ3MnZLTm5nc3lNQXd1bUJlcFAzSk82Q045d0JPcmRSMlhvbEEtTGoxY2ZmcVNZQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXB1ZENXWXdnTE9SWnR2UXZjT3YtN2RJc3RkZlc2SnhtRmtFalROY3YwY1U5V3JDQS11ZXZVWkxVWXdhTUpBbmZzblBTZ19XVFJhSWpfaW1kaThjaTVPMGk2ZEZ3MnZLTm5nc3lNQXd1bUJlcFAzSk82Q045d0JPcmRSMlhvbEEtTGoxY2ZmcVNZQQ?oc=5\" target=\"_blank\">Mega-Ablö",
-   "source": "Yahoo Nachrichten",
+   "title": "Mega-Ablöse für Younes Ebnoutalib: Eintracht Frankfurt lässt BVB bei Stürmer-Transfer zittern",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjNQT2tCU1BVTzV4N3FaU0pZRTRXRThnZUFKNWgwekFmSUFkZy13N3cyd2hsZWVHbVcwalhPNzd4NWJKbURuLXR5dWxKYkc0R204aDg0RTFwclJFbWpLUjduYlNFYXdHRVNTYm5ZQmtUalVfUXRtTlBPTElzSmhJQUVOZ0x0ci13OFh3aVNGd3I3NEdQeEJZX3JRaEgxSHlvSVNLdXNjSkJIdFFueUZLTS1SNUdDdi13aU54ZmZB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjNQT2tCU1BVTzV4N3FaU0pZRTRXRThnZUFKNWgwekFmSUFkZy13N3cyd2hsZWVHbVcwalhPNzd4NWJKbURuLXR5dWxKYkc0R204aDg0RTFwclJFbWpLUjduYlNFYXdHRVNTYm5ZQmtUalVfUXRtTlBPTElzSmhJQUVOZ0x0ci13OFh3aVNGd3I3NEdQeEJZX3JRaEgxSHlvSVNLdXNjSkJIdF",
+   "source": "Frankfurter Rundschau",
    "date": "2026-12-08T10:41:38.000Z",
    "fee": null,
    "clubs": [
-    "BVB"
+    "BVB",
+    "Eintracht Frankfurt",
+    "Frankfurt"
    ],
    "tags": [
     "Transfer"
@@ -138,6 +168,20 @@
    ],
    "tags": [
     "Vertrag"
+   ]
+  },
+  {
+   "title": "Neuer Torwart: Transfer-Ratschlag an FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5\" target=\"_",
+   "source": "Fussball Transfers",
+   "date": "2026-12-08T10:25:07.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -234,21 +278,6 @@
    "fee": null,
    "clubs": [
     "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "MAN CITY DETAILS REVEALED! + IRAOLA'S TOUGH TASK! Liverpool FC Latest Transfer News",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1lTX1YzVVlnMXY4TEdRYXUyLVRtSzdJeWcteXlNUUUwQXNhR0dFNHdVUG5jcnBvOE9SSG54elZDRkhWenMzM055aTRXQ1NxSDdjUGdRa0o3ZDJzVm9TZnZkOTBNdVJJeVN5QWNPU1RjVTU0TkEzU213NURoc0xzaGtoRjJxUTRvb1RCWVZtNV9CXy1acjEzSzBJUzJzR0JqMEJ1UzNaM0JoUmdqZk84RHYyQnNGYmhvR3ZFbA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1lTX1YzVVlnMXY4TEdRYXUyLVRtSzdJeWcteXlNUUUwQXNhR0dFNHdVUG5jcnBvOE9SSG54elZDRkhWenMzM055aTRXQ1NxSDdjUGdRa0o3ZDJzVm9TZnZkOTBNdVJJeVN5QWNPU1RjVTU0TkEzU213NURoc0xzaGtoRjJxUTRvb1RCWVZtNV9CXy1acjEzSzBJUzJzR0JqMEJ1UzNaM0JoUm",
-   "source": "OneFootball",
-   "date": "2026-12-08T00:06:24.000Z",
-   "fee": null,
-   "clubs": [
-    "Man City",
-    "Liverpool"
    ],
    "tags": [
     "Transfer"
@@ -353,34 +382,6 @@
    "tags": [
     "Gerücht",
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Wechselt van Bommel zum FC Bayern? Jetzt gibt es neue Details",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGJHLVBMRG03aWdzX2kyRExyREFtbjlTcDlqX0xYd0Zfay1oaXVuWjVvdWxKUmo1aDZmc0s2S2hBcTM3UEczVGxBdlBkMFNKS2JuSGtxT29BM3FiZllweDRqWHdvNHhYOFh5TTJzbnU5cXBPQjFJSWh0LVFDOUpGSDRmQlpMTFpWTzVQUGhwRTZRUUlkSXc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGJHLVBMRG03aWdzX2kyRExyREFtbjlTcDlqX0xYd0Zfay1oaXVuWjVvdWxKUmo1aDZmc0s2S2hBcTM3UEczVGxBdlBkMFNKS2JuSGtxT29BM3FiZllweDRqWHdvNHhYOFh5TTJzbnU5cXBPQjFJSWh0LVFDOUpGSDRmQlpMTFpWTzVQUGhwRTZRUUlkSXc?oc=5\" target=\"_blank\">Wech",
-   "source": "fussballdaten.de",
-   "date": "2026-12-07T18:11:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Bayern beobachtet den Sohn eines Ex-Kapitäns - Das ist dran an den Bayern-Gerüchten",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT0FFVG96V1E1Z3djSHBRbGJaeEU5VkljT0VUODFnNUlxcmo3czRPaGQ3SnJjOTdtclBNeTlvcnFocGJ4Vm9LOTJLbGFJbVhieHVPalpWSy1xWmZQY3FSQmFBc0c4ZEFwRU53YVlUWUFzcmx3WXZxN2xUUTVlekNMT0dneUo3TEdHemdkcHFscVl3Y3lzX3N3ajkxQ1ZDTUQtMjVaRUg2MUc2Q2I5eXpnNXFSRTZfMzdCaXNmajJPSU16ZkxzOGhoUEgxYzc4Q2M?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOT0FFVG96V1E1Z3djSHBRbGJaeEU5VkljT0VUODFnNUlxcmo3czRPaGQ3SnJjOTdtclBNeTlvcnFocGJ4Vm9LOTJLbGFJbVhieHVPalpWSy1xWmZQY3FSQmFBc0c4ZEFwRU53YVlUWUFzcmx3WXZxN2xUUTVlekNMT0dneUo3TEdHemdkcHFscVl3Y3lzX3N3ajkxQ1ZDTUQtMjVaRUg2MUc2Q2",
-   "source": "n-tv.de",
-   "date": "2026-12-07T17:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]

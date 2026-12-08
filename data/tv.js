@@ -1,24 +1,7 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-08T13:33:58.568Z",
+ "updated": "2026-12-08T15:20:30.639Z",
  "matches": [
-  {
-   "matchID": 83260,
-   "kick": "2026-12-05T14:30:00Z",
-   "team1": "FC Augsburg",
-   "team2": "1. FC Köln",
-   "channels": [
-    "DAZN"
-   ],
-   "evidence": [
-    {
-     "title": "FC Augsburg - 1. FC Köln Live Stream | Jetzt Anmelden | DAZN DE",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlYxaGZfRldrOVl2SGV1cUJsNGUwTFJ3VTRsR0ctbUJVQ20ydWJvcFU2NVN4Z2ZhRWZXOVpKcExsazlvRUwzUzhLLWp0d3B2V2JmRzVyQ0tNb3ZjSGthYVJGZXV5a0t0TUN5VVVDYU4wcERUbWNKV2UyNWhsekJkemc2REhlLVd1ZVJYbg?oc=5"
-    }
-   ],
-   "kicker": null
-  },
   {
    "matchID": 83270,
    "kick": "2026-12-12T14:30:00Z",
@@ -42,8 +25,16 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-08T20:00:00Z",
    "team1": "FC Bayern München",
    "team2": "Slavia Prag",
-   "channels": [],
-   "evidence": [],
+   "channels": [
+    "Prime Video"
+   ],
+   "evidence": [
+    {
+     "title": "Bayern gegen Slavia Prag nur bei Amazon Prime Video – auch gratis möglich",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fMGtKTE9XdDFsUWpZeGw2RG1EamJJbjM0ZFpUc3ltekxFeWlvVy01TFVieWVpNC1jRzNhcGxXY0xWRkFzZExfTFNiT0d5dHM?oc=5"
+    }
+   ],
    "kicker": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-slavia-prag-heute-live-im-tv-stream-1278850/artikel"
   },
   {
