@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-08T21:04:11.570Z",
+ "updated": "2026-12-08T23:14:46.354Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,49 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Champions League: Slavia Prag gewinnt beim FC Bayern - Leipzig holt Punkt",
+   "link": "https://www.transfermarkt.de/slavia-prag-schenkt-fc-bayern-funferpack-ein-leipzig-verpasst-sieg-in-manchester/view/news/491998",
+   "summary": "Im leichten M&uuml;nchner Schneefall hat der FC Bayern eine krachende Bauchlandung in der Champions League erlebt. Nach dem 3:5 (1:3) in einem irren Heimspiel gegen Slavia Prag ist an das direkte...",
+   "source": "Transfermarkt",
+   "date": "2026-12-08T21:53:37.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Leipzig"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Historische Blamage perfekt: FC Bayern verliert Torfestival gegen Slavia Prag",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1FXUlFEX0ZkaFo1MGNlLUdjTGx0aGsxTmt3b1VGRHJ1b2pvQVQ5RDZ0Mm5zM0Rza3NGT2hESmFnbVBaamZoMlg4ZDNVLVN6ajF3T3IyZ1RzWG1DSWg4MXNQV2xFZGJCU1RNM3Z6RzVkQlpSdkxiRU83SkVwSFozaGItWktqSWMtRDVyNlpzWjVhbTZUNFd1V05iS05sWWIza0lfYjRwNA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1FXUlFEX0ZkaFo1MGNlLUdjTGx0aGsxTmt3b1VGRHJ1b2pvQVQ5RDZ0Mm5zM0Rza3NGT2hESmFnbVBaamZoMlg4ZDNVLVN6ajF3T3IyZ1RzWG1DSWg4MXNQV2xFZGJCU1RNM3Z6RzVkQlpSdkxiRU83SkVwSFozaGItWktqSWMtRDVyNlpzWjVhbTZUNFd1V05iS05sWWIza0lfYjRwNA?oc=",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T21:51:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Guirassy-Abgang beim BVB? Top-Klub will angeblich Ernst machen",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWxRU3RiZE05S2xMdU5GenpxSUxYZ19pYjdPclNZTGdLWWJ3VWthTkI3NFBkU2pWVk5rLWJ5dFdSUFVHcFNkQ3FrSGhXVDJ4UEg1dTlrbGF4OXU3ZVl6VGtJSGIzQWs2SXYwZXphYTd0VHlNNlRUblRvcHRTd3I0cTBtN2xSTzh5eGdWbGZuV3VGNFAtYnc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWxRU3RiZE05S2xMdU5GenpxSUxYZ19pYjdPclNZTGdLWWJ3VWthTkI3NFBkU2pWVk5rLWJ5dFdSUFVHcFNkQ3FrSGhXVDJ4UEg1dTlrbGF4OXU3ZVl6VGtJSGIzQWs2SXYwZXphYTd0VHlNNlRUblRvcHRTd3I0cTBtN2xSTzh5eGdWbGZuV3VGNFAtYnc?oc=5\" target=\"_blank\">Guir",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T21:05:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "Bayern-Ziel: Geheime Transfer-Absprache bei Jorge",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlVpRWktRkxsODE3VWFkSjRtUHJkaHpIQVIzQTlrUHBDQy1IVlNkQ2JCNlhGNXRMUnREYXJOSzZFMGFPZ1JGTFlSai1GX0dCeWxhMlM4alhWbG1Da3FnMTNzRVJISDBiVVBDNnM0OUp5WXktOVoxcUIyYldkMDBlMFlnNVJiNERaUXRLX2JCV0dFMGxjWmFWcjdpTEg4Um5oNVNkV2R3?oc=5",
@@ -202,11 +245,25 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Überraschendes Gerücht: Schlägt Gladbach bei einem Bayern-Star zu?",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGVDQzZabFRxSVVPbnhWbzBnZDV0d3RfZXBwOUM2YzJEWHItVkh3bXdHNG1lblo5LWlmYmpiVW9MZm81UlhHbWJFWUdkRF9HR2pVa2xNNjBUU3JfejJNWWMxQ2g1QmxwaklQd1ZvRG9yMVNNRkRTdEJ4NkkyNThXTHY2Vmk0bWxuRC1WSkh4WVNPZDQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGVDQzZabFRxSVVPbnhWbzBnZDV0d3RfZXBwOUM2YzJEWHItVkh3bXdHNG1lblo5LWlmYmpiVW9MZm81UlhHbWJFWUdkRF9HR2pVa2xNNjBUU3JfejJNWWMxQ2g1QmxwaklQd1ZvRG9yMVNNRkRTdEJ4NkkyNThXTHY2Vmk0bWxuRC1WSkh4WVNPZDQ?oc=5\" target=\"_blank\">Überrasc",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T15:15:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Vertrag läuft aus: Alisson will in Liverpool bleiben",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnhkYVU3VGoxa2x2UWZKemRHeHNJZWpRU05ZcS0tQ3RIcG9ZaGpQTUpGZkFsd3o1TjhFWlpCOFEzWUdEN2tTU2tPYXQ5RlFvVDY3Qk1uZWZuYTdJa3ctWXc0LTVhWUVSQVdheWxNNUtHaHhzbUhxNDVURTQ5WTNyRmc2cFNfN2cxRkR0TmFJdzMyX1pjcHl0dU9IeHM2Wi1UaWZqYzdWcw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnhkYVU3VGoxa2x2UWZKemRHeHNJZWpRU05ZcS0tQ3RIcG9ZaGpQTUpGZkFsd3o1TjhFWlpCOFEzWUdEN2tTU2tPYXQ5RlFvVDY3Qk1uZWZuYTdJa3ctWXc0LTVhWUVSQVdheWxNNUtHaHhzbUhxNDVURTQ5WTNyRmc2cFNfN2cxRkR0TmFJdzMyX1pjcHl0dU9IeHM2Wi1UaWZqYzdWcw?oc=",
    "source": "Kicker",
-   "date": "2026-12-08T14:51:17.000Z",
+   "date": "2026-12-08T14:51:23.000Z",
    "fee": null,
    "clubs": [
     "Liverpool"
@@ -302,29 +359,14 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Arsenal verlängert mit Rice – Steigt als Wertvollster zum Top-Verdiener auf",
-   "link": "https://www.transfermarkt.de/arsenal-verlangert-mit-rice-steigt-als-wertvollster-zum-top-verdiener-auf/view/news/491954",
-   "summary": "Der FC Arsenal hat mit Mittelfeldstratege Declan Rice verl&auml;ngert. Der 27-J&auml;hrige unterzeichnete einen neuen langfristigen Vertrag, dem Vernehmen nach bis 2031 mit der Option f&uuml;r ein...",
-   "source": "Transfermarkt",
-   "date": "2026-12-08T10:24:59.000Z",
+   "title": "Bayern-Wechsel? Nicolò Tresoldi lässt Hintertür offen",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5\" target=\"_blank\">Bayern-W",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T10:10:00.000Z",
    "fee": null,
    "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "\"Der FC Bayern liebt diesen Spieler\": Transfercoup des FCB im Winter kommt wohl trotzdem nicht zustande",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRjN1ZzRXTVRNX0tNajZMeFVwdFd1eGZIMDFNbFh0WUVzR3B5QmdTZENaUlVKaktWcXRPQ3B2SDhyd05tTkZKLW5kaXRoVXUtZ1EySTBJSWppOElkanI4QWZ3U0JZN3Fobl9BdncxXzY1Zm1ZakMwTjFfZ3d1NE1JbXJDcWZDNnhFRHU1WlZBSFpPZ1dGVjFxczItNlg4YUI0SVhOMVMtcHRLQlZoS3FvMUhzeUE5bGcwWTNCQkpTaFpGcnUzcDRIcVhsbjU3VUNOR19XdVBBMkR5RXVLREpKUFlWUlhEaVlsME5iRzh3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRjN1ZzRXTVRNX0tNajZMeFVwdFd1eGZIMDFNbFh0WUVzR3B5QmdTZENaUlVKaktWcXRPQ3B2SDhyd05tTkZKLW5kaXRoVXUtZ1EySTBJSWppOElkanI4QWZ3U0JZN3Fobl9BdncxXzY1Zm1ZakMwTjFfZ3d1NE1JbXJDcWZDNnhFRHU1WlZBSFpPZ1dGVjFxczItNlg4YUI0SVhOMVMtcHRLQl",
-   "source": "SPOX",
-   "date": "2026-12-08T10:14:22.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "FCB"
+    "Bayern"
    ],
    "tags": [
     "Gerücht"
@@ -340,48 +382,6 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "Bayern",
     "Liverpool"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Olise-Transfer zu Real Madrid: Neue Strategie enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY052MnRPWWo2clIwYmQ4OTNyQWlpeEp5R2ZyRmIyelcyXzBqVTNsV3owVzFKckpGa1U4YlI2ZWdQU2tyVklEbmotaVM1bHNXU2luZC1wSzFObVdlcGl2dDFiMTBRNnpWVHBFamRQb04zVWpDWXhyNmdkNmxqeFVJQkI2UlZ5TlZJakhoTDNIVUxhanNEX09taU1Xa0ZOb2d1RE1udGswUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOY052MnRPWWo2clIwYmQ4OTNyQWlpeEp5R2ZyRmIyelcyXzBqVTNsV3owVzFKckpGa1U4YlI2ZWdQU2tyVklEbmotaVM1bHNXU2luZC1wSzFObVdlcGl2dDFiMTBRNnpWVHBFamRQb04zVWpDWXhyNmdkNmxqeFVJQkI2UlZ5TlZJakhoTDNIVUxhanNEX09taU1Xa0ZOb2d1RE1udGswUQ?oc=",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T08:29:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Regula-Wechsel vor dem Aus? Bittere BVB Transfer-Wende droht",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWhDaml5bUU2UlF1RXJwUnlVaTY1QnpDT1JHLWthenZlS3lIcm9RSGVwVDM2SnlkeDlkaXlXenkyT0d4NHppUjBxaG1jVkFBbGtLbFpPWkFZYm5HY1JJV1l0ekVmOWNNT0g1MFE3TGpOd2VBS0UtTlR4U2RSSDhocV9Ga09TYXl4c3VhX1lzdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWhDaml5bUU2UlF1RXJwUnlVaTY1QnpDT1JHLWthenZlS3lIcm9RSGVwVDM2SnlkeDlkaXlXenkyT0d4NHppUjBxaG1jVkFBbGtLbFpPWkFZYm5HY1JJV1l0ekVmOWNNT0g1MFE3TGpOd2VBS0UtTlR4U2RSSDhocV9Ga09TYXl4c3VhX1lzdw?oc=5\" target=\"_blank\">Regula-Wechse",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T08:10:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Transfer-Plan des FC Bayern wohl gescheitert",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmZaRU9md0pQY1cwM1Z6dUhjLUU5b2h5NVpLcjBRdHR1R3o3VDdYcEtoZ1lITkhuenpQcExiQndXNG0yMUNPaDdtd2xBNnNGb1ZJdllVUTJjWUNpZEN4T1daT1lqSU0wbFdSYzMxTG9mMlJUbDF1NXdzREk0UHIwTjJmNlV6dHJ3U1E?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmZaRU9md0pQY1cwM1Z6dUhjLUU5b2h5NVpLcjBRdHR1R3o3VDdYcEtoZ1lITkhuenpQcExiQndXNG0yMUNPaDdtd2xBNnNGb1ZJdllVUTJjWUNpZEN4T1daT1lqSU0wbFdSYzMxTG9mMlJUbDF1NXdzREk0UHIwTjJmNlV6dHJ3U1E?oc=5\" target=\"_blank\">Transfer-Plan des FC",
-   "source": "sport.de",
-   "date": "2026-12-08T07:36:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Gerücht"

@@ -1,7 +1,28 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-08T21:04:09.945Z",
+ "updated": "2026-12-08T23:14:44.788Z",
  "items": [
+  {
+   "title": "Eigengewächs über FC-Rückkehr: „Habe Ja gesagt – danach kam nichts mehr“",
+   "link": "https://geissblog.koeln/2026/12/eigengewaechs-ueber-fc-rueckkehr-im-sommer-habe-ganz-klar-ja-gesagt/",
+   "summary": "Salih Özcan steht vor der Rückkehr ins Rheinland – aber nur als Gegner von Bayer Leverkusen. Am Donnerstag gastiert das Eigengewächs der Geißböcke mit Besiktas... Der Beitrag Eigengewächs über FC-Rückkehr: „Habe Ja gesagt – danach kam nichts mehr“ erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-08T23:01:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Trainer-Beben in Köln? Effzeh-Legende zweifelt an Wagner",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSGw4T1p3engwYW8zUUpoZmhpOG1ISzFwM3JJbGZtaWl6eENTVmQxZVpRNlo0TXQxb2NsU2pQNENla29JcFhiaXgzd0VGakdMelJXTnRuU05sbDdsY3Juc04yNWVaUFdQb19YVHRjMEMzWDM1VFNkVThnd2tRN3RhZFdTUmtpLTRoNlBGSTNuR1YwVWw3YlZ4WVdNV2pQSXNMRUlvRWhEYVhhUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSGw4T1p3engwYW8zUUpoZmhpOG1ISzFwM3JJbGZtaWl6eENTVmQxZVpRNlo0TXQxb2NsU2pQNENla29JcFhiaXgzd0VGakdMelJXTnRuU05sbDdsY3Juc04yNWVaUFdQb19YVHRjMEMzWDM1VFNkVThnd2tRN3RhZFdTUmtpLTRoNlBGSTNuR1YwVWw3YlZ4WVdNV2pQSXNMRUlvRWhEYVhhUQ",
+   "source": "sport.de",
+   "date": "2026-12-08T21:43:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Verein"
+   ]
+  },
   {
    "title": "Einer für den FC? Mehrere Bundesligisten hoffen auf den nächsten Füllkrug",
    "link": "https://geissblog.koeln/2026/12/einer-fuer-den-fc-mehrere-bundesligisten-hoffen-auf-den-naechsten-fuellkrug/",
@@ -11,17 +32,6 @@ window.FUPPES_DATA["news-fc"] = {
    "tags": [
     "Gerücht",
     "Personal"
-   ]
-  },
-  {
-   "title": "Trainer-Beben in Köln? Effzeh-Legende zweifelt an Wagner",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOEhQRmxkbkN2VjBfSHBpTVZPb2RMQnhjY1c1RE45UUVQQmJfeGxaM3FvZkYyNElacTh4Q2dqbm5GMmJsc3hoRUJralRiaWlpblVERi1jNHFhZ0h2NFBnRXUwVFFpT3I0NmhieGIydnJfZ01IQWhqQ0JDaGFHNkNZZE5UZ2FPRDVDUWVuaFE1UklEYl9CdXlsb1FfVEFRZUxydWZz?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOOEhQRmxkbkN2VjBfSHBpTVZPb2RMQnhjY1c1RE45UUVQQmJfeGxaM3FvZkYyNElacTh4Q2dqbm5GMmJsc3hoRUJralRiaWlpblVERi1jNHFhZ0h2NFBnRXUwVFFpT3I0NmhieGIydnJfZ01IQWhqQ0JDaGFHNkNZZE5UZ2FPRDVDUWVuaFE1UklEYl9CdXlsb1FfVEFRZUxydWZz?oc=5\" tar",
-   "source": "sport.de",
-   "date": "2026-12-08T16:11:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Verein"
    ]
   },
   {
@@ -192,16 +202,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanhhdWJ3eC1nMEJDZzA4WmlmTFB6M09NOUt3VDQzNHAwU2d0TGU2WkpWbnU0UVNaaFROMzR4U3NRTkZjVDJZb3piWkJ5ODFJOGlWaVUwb1hyNHhkNzFFcGlpbk00MGFKWnVKWjNRZElRc1JCN201NVk0R0Y2ZmoxZ1c4ZDJBVEwybVNyTTBGcVYwazAwSW9oaHQ4bjRGU0t5SDJ4aUpEbm1sRE",
    "source": "Vodafone live",
    "date": "2026-12-05T18:06:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Nach Wagner-Raus-Rufen: Flammender Trainer-Appell vom Köln-Boss!",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGNaTVVzTHhka2JROTFTWW5YQ0ZaNEgyeVY1MENNNW5LQUMyVjhGUUVuZm1ZV195TmJ1dWhQWGZORnNOS2RBQWlLU2xGMVNpeVhvQnVKT1dMTU5ncVJEU0dBYXBjVGlVckY1eGZBTjRwbElvU2JtN3NPMmVfeUh1SjR4aFppYUR2QXBuMWgxZEJobmMzalEyOGx4R3ZPTy1FOHlMVmZSZ1p4dlh4M3pySGc2NmIwZklDOVV5d1ZTZHp4dUNwUDVBbGo3cHFmLWM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGNaTVVzTHhka2JROTFTWW5YQ0ZaNEgyeVY1MENNNW5LQUMyVjhGUUVuZm1ZV195TmJ1dWhQWGZORnNOS2RBQWlLU2xGMVNpeVhvQnVKT1dMTU5ncVJEU0dBYXBjVGlVckY1eGZBTjRwbElvU2JtN3NPMmVfeUh1SjR4aFppYUR2QXBuMWgxZEJobmMzalEyOGx4R3ZPTy1FOHlMVmZSZ1p4dl",
-   "source": "BILD",
-   "date": "2026-12-05T17:58:18.000Z",
    "tags": [
     "Verein"
    ]
