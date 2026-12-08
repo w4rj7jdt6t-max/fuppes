@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-08T19:16:29.793Z",
+ "updated": "2026-12-08T21:04:12.886Z",
  "matches": [
   {
    "matchID": 83270,
@@ -33,9 +33,14 @@ window.FUPPES_DATA["tv"] = {
      "title": "Bayern gegen Slavia Prag nur bei Amazon Prime Video – auch gratis möglich",
      "source": "懂球帝",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fMGtKTE9XdDFsUWpZeGw2RG1EamJJbjM0ZFpUc3ltekxFeWlvVy01TFVieWVpNC1jRzNhcGxXY0xWRkFzZExfTFNiT0d5dHM?oc=5"
+    },
+    {
+     "title": "Bayern Slavia Prag live streamen: Heute Champions League kostenlos live bei Amazon Prime",
+     "source": "dslweb",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm1qdUFoUXlyVFhBTGM5dnJGdGhSTVROUWR5Um9MeVdvS2VrN3lxOXRjcDRxdU9RUmFGMmlPTXRfM0dOcG5TcExYNEtsYXNmTjJ2aHVscW1WNEltOHF1eElVeXVUUFYycnNKOEhFeUhpQ2ROLU5aZTRHZ081bWh0ZVZfNXppVmZlX2Y2UldaZmgtQ0R4RFcxSnZhUndSQnJfell5WlJPRTZYb0laWVk3ZQ?oc=5"
     }
    ],
-   "kicker": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-slavia-prag-heute-live-im-tv-stream-1278850/artikel"
+   "kicker": null
   },
   {
    "matchID": 87485,
@@ -52,7 +57,7 @@ window.FUPPES_DATA["tv"] = {
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUHItbC1xUUtTaEJVRzVMSEdvUTM4WUFnVzdSU3NQNWhpdHVxOFNYNm5QTDRZd1dpNUM0eENqYVZqaEl3djRBdXJUR3ZJVVlIeUJwNGNGN1NuU0hNZDNOQllieTZBOUFaS0lsRWs1MmI1dzhDY3NUZFgzc2dNY0l3WWZzYTBqdHkyWUNLRUpld1Z6b0xtMTRwV0htb3BEb2JrN2J3SXJUTEU0QWRFMXdOLUFIM3V2X2JmNzEyeThnM2RWdnNKNTUzYTkzN3czcHdpell2Yi1xaWJTS2xvWUNVQ25n?oc=5"
     }
    ],
-   "kicker": "https://www.kicker.de/wer-uebertraegt-manchester-united-gegen-rb-leipzig-heute-live-im-tv-stream-1278961/artikel"
+   "kicker": null
   },
   {
    "matchID": 87490,

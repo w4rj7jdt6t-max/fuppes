@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-08T19:16:28.351Z",
+ "updated": "2026-12-08T21:04:11.570Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,35 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Bayern-Ziel: Geheime Transfer-Absprache bei Jorge",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlVpRWktRkxsODE3VWFkSjRtUHJkaHpIQVIzQTlrUHBDQy1IVlNkQ2JCNlhGNXRMUnREYXJOSzZFMGFPZ1JGTFlSai1GX0dCeWxhMlM4alhWbG1Da3FnMTNzRVJISDBiVVBDNnM0OUp5WXktOVoxcUIyYldkMDBlMFlnNVJiNERaUXRLX2JCV0dFMGxjWmFWcjdpTEg4Um5oNVNkV2R3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlVpRWktRkxsODE3VWFkSjRtUHJkaHpIQVIzQTlrUHBDQy1IVlNkQ2JCNlhGNXRMUnREYXJOSzZFMGFPZ1JGTFlSai1GX0dCeWxhMlM4alhWbG1Da3FnMTNzRVJISDBiVVBDNnM0OUp5WXktOVoxcUIyYldkMDBlMFlnNVJiNERaUXRLX2JCV0dFMGxjWmFWcjdpTEg4Um5oNVNkV2R3?oc=5\"",
+   "source": "Fussball Transfers",
+   "date": "2026-12-08T20:19:15.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Geht der BVB leer aus? Bundesliga-Juwel offen für Bayern-Wechsel",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NT2RSd25iZEh3UDU3VXdMYk9weF9QU2w3ZTdadDdiMV9DY0J3ZVV5Z2c1OWRjV1UwLTg0cDVYdDltSXZ0Y1g0eFJKZk43WEsxYzVuaTgtUEZHNWlfQVhCRFo4QUFoZVJnNTZNY0NqRm1ZZk03MlhlZ0dMVlpEb0V6X1d4S1p5WUhlWlVSeDU0Y3VU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NT2RSd25iZEh3UDU3VXdMYk9weF9QU2w3ZTdadDdiMV9DY0J3ZVV5Z2c1OWRjV1UwLTg0cDVYdDltSXZ0Y1g0eFJKZk43WEsxYzVuaTgtUEZHNWlfQVhCRFo4QUFoZVJnNTZNY0NqRm1ZZk03MlhlZ0dMVlpEb0V6X1d4S1p5WUhlWlVSeDU0Y3VU?oc=5\" target=\"_blank\">Geht de",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T20:05:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "60-Millionen-Transfer zum FC Bayern? Inter-Boss spricht Klartext",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHNzOExTZ3dWVF85eG1xNzFNSkdYZFlXZjBLWHhlbVBMUVVTSjdrZHJPZzhkeVRjYno5a2o5ZWMzSTdPaEpBMTNMbXBkUVI1Z0ZpcnljbDJVMWlhQ2Q1UTliZFJldjNrVjNpS1dfSVFmUVZRZU44cHhDTjI4QWxRRFJlWnpkSzk2eWcySEE0M2RwQ0VnWDVDVGxB?oc=5",
@@ -131,6 +160,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Finaler Transfer-Korb für den FC Bayern?",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2lQM1BnSERuQmpOa1FSRHV1VjE5VHVhQW83UnNSS213M2lXcTZJQmVsTlE5bHo1YUlpcHFqUndHVXVKeS00Z0JKdjR3a3dmOVFCMjFmZzd5NDJUM3dna085SmxBVVpNcnIzQlctV25jNzl2ZG1mVTBxRnZhUmsyZDExMHdOb1UxazBkcmE3U0EzWFVyeTdrYmx1aGQ1TmpkZXlwWg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2lQM1BnSERuQmpOa1FSRHV1VjE5VHVhQW83UnNSS213M2lXcTZJQmVsTlE5bHo1YUlpcHFqUndHVXVKeS00Z0JKdjR3a3dmOVFCMjFmZzd5NDJUM3dna085SmxBVVpNcnIzQlctV25jNzl2ZG1mVTBxRnZhUmsyZDExMHdOb1UxazBkcmE3U0EzWFVyeTdrYmx1aGQ1TmpkZXlwWg?oc=5\" t",
+   "source": "Fussball Transfers",
+   "date": "2026-12-08T16:06:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Matthäus mit klarem Vorschlag: Diesen Spieler soll der FC Bayern verpflichten",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGVUem5vNDlSMGRkVzhSeFlHbWozZl9VMkRXNkhMa0c2X0xGTlhXMUtEMkN6d0d0b2Q5cHp4ZFNWcVFyd2NzQWZOdmtTT0t1YVdWZExQbGtzdFEwYXRKdG1ZOE1YeHg0MGhFX0Mwc1U5U3dZdFctc0ZrbVhnNDJRZjdvU2RGdDA5U0o3MHVudjVGN1lhUUh5Si1nT0dOc3V2Y3ZoZzczNA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGVUem5vNDlSMGRkVzhSeFlHbWozZl9VMkRXNkhMa0c2X0xGTlhXMUtEMkN6d0d0b2Q5cHp4ZFNWcVFyd2NzQWZOdmtTT0t1YVdWZExQbGtzdFEwYXRKdG1ZOE1YeHg0MGhFX0Mwc1U5U3dZdFctc0ZrbVhnNDJRZjdvU2RGdDA5U0o3MHVudjVGN1lhUUh5Si1nT0dOc3V2Y3ZoZzczNA?oc=",
@@ -163,7 +206,7 @@ window.FUPPES_DATA["transfers"] = {
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnhkYVU3VGoxa2x2UWZKemRHeHNJZWpRU05ZcS0tQ3RIcG9ZaGpQTUpGZkFsd3o1TjhFWlpCOFEzWUdEN2tTU2tPYXQ5RlFvVDY3Qk1uZWZuYTdJa3ctWXc0LTVhWUVSQVdheWxNNUtHaHhzbUhxNDVURTQ5WTNyRmc2cFNfN2cxRkR0TmFJdzMyX1pjcHl0dU9IeHM2Wi1UaWZqYzdWcw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnhkYVU3VGoxa2x2UWZKemRHeHNJZWpRU05ZcS0tQ3RIcG9ZaGpQTUpGZkFsd3o1TjhFWlpCOFEzWUdEN2tTU2tPYXQ5RlFvVDY3Qk1uZWZuYTdJa3ctWXc0LTVhWUVSQVdheWxNNUtHaHhzbUhxNDVURTQ5WTNyRmc2cFNfN2cxRkR0TmFJdzMyX1pjcHl0dU9IeHM2Wi1UaWZqYzdWcw?oc=",
    "source": "Kicker",
-   "date": "2026-12-08T14:45:58.000Z",
+   "date": "2026-12-08T14:51:17.000Z",
    "fee": null,
    "clubs": [
     "Liverpool"
@@ -226,6 +269,22 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Mega-Ablöse für Younes Ebnoutalib: Eintracht Frankfurt lässt BVB bei Stürmer-Transfer zittern",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjNQT2tCU1BVTzV4N3FaU0pZRTRXRThnZUFKNWgwekFmSUFkZy13N3cyd2hsZWVHbVcwalhPNzd4NWJKbURuLXR5dWxKYkc0R204aDg0RTFwclJFbWpLUjduYlNFYXdHRVNTYm5ZQmtUalVfUXRtTlBPTElzSmhJQUVOZ0x0ci13OFh3aVNGd3I3NEdQeEJZX3JRaEgxSHlvSVNLdXNjSkJIdFFueUZLTS1SNUdDdi13aU54ZmZB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjNQT2tCU1BVTzV4N3FaU0pZRTRXRThnZUFKNWgwekFmSUFkZy13N3cyd2hsZWVHbVcwalhPNzd4NWJKbURuLXR5dWxKYkc0R204aDg0RTFwclJFbWpLUjduYlNFYXdHRVNTYm5ZQmtUalVfUXRtTlBPTElzSmhJQUVOZ0x0ci13OFh3aVNGd3I3NEdQeEJZX3JRaEgxSHlvSVNLdXNjSkJIdF",
+   "source": "Frankfurter Rundschau",
+   "date": "2026-12-08T10:41:38.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Eintracht Frankfurt",
+    "Frankfurt"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -326,64 +385,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "BVB erleidet Rückschlag auf dem Winter-Transfermarkt",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzJBZi1XcXgyTVAyT3FOaXpDMzJHcEVkNFBONzFGaVNuZWYwa2NqUDhRNC1qM09aczV4ZHZRTFZaN05UNV9zQzZBcU84V3pfaHIyVWozQ2o3R194a3VGMnN1NkhYZ0tXT2VRb1dTY1drOXRJUV8xZ0JJSEdWNVQ3LU9fMTcyNHAzSEFEQlpmR1dxT1c4X0Q0ZkZCNTE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzJBZi1XcXgyTVAyT3FOaXpDMzJHcEVkNFBONzFGaVNuZWYwa2NqUDhRNC1qM09aczV4ZHZRTFZaN05UNV9zQzZBcU84V3pfaHIyVWozQ2o3R194a3VGMnN1NkhYZ0tXT2VRb1dTY1drOXRJUV8xZ0JJSEdWNVQ3LU9fMTcyNHAzSEFEQlpmR1dxT1c4X0Q0ZkZCNTE?oc=5\" target=\"_bla",
-   "source": "Fussball Europa",
-   "date": "2026-12-08T07:22:02.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Winter-Transfers? Lewy-Rückkehr? So plant der FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW9TZmFWTG9CYnkxQnkwTllkM04tMVB4N2wyYktzTEJCMWtXeVlUSHVvbmlGMG91cEpkT2thRktBbnR5Qy1KRTc2a2RHaFFXLW5qOHQ2dDUwaXA4NGp0Y1pJWEF4dUlfODNZVHRiNGpZVnZUd29hU2VzRmk4aVQ3NGxRSTI3OW42elc0dGY3MFRNT2tQRnhuTjRNaWNDcTZE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW9TZmFWTG9CYnkxQnkwTllkM04tMVB4N2wyYktzTEJCMWtXeVlUSHVvbmlGMG91cEpkT2thRktBbnR5Qy1KRTc2a2RHaFFXLW5qOHQ2dDUwaXA4NGp0Y1pJWEF4dUlfODNZVHRiNGpZVnZUd29hU2VzRmk4aVQ3NGxRSTI3OW42elc0dGY3MFRNT2tQRnhuTjRNaWNDcTZE?oc=5\" target=",
-   "source": "sport.de",
-   "date": "2026-12-07T21:18:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht",
-    "Personal"
-   ]
-  },
-  {
-   "title": "FC Bayern: Gemischte Gefühle zu Güther-Transfer",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUlhMEI5eEZlQkZZOGRQbXF5TXB3Yzh1WkR0clVWY3Fla1ZfMl8xQ2lKSlZjWjdxMUF0czYxWEZGY29NZ29NbDFUUy02QjVlOTRIb2duQ1pEeUR5bUE5eFNOT0JSU3B6c3hEREoxd0xFT3hDSG1aakhNX0lKUXBEOGtqQmVHU1pQeTdZQ0s3bGd2Q1VLZ2h0N2ZsSGtGSXo4WDZ5S1dn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUlhMEI5eEZlQkZZOGRQbXF5TXB3Yzh1WkR0clVWY3Fla1ZfMl8xQ2lKSlZjWjdxMUF0czYxWEZGY29NZ29NbDFUUy02QjVlOTRIb2duQ1pEeUR5bUE5eFNOT0JSU3B6c3hEREoxd0xFT3hDSG1aakhNX0lKUXBEOGtqQmVHU1pQeTdZQ0s3bGd2Q1VLZ2h0N2ZsSGtGSXo4WDZ5S1dn?oc=5\"",
-   "source": "Fussball Transfers",
-   "date": "2026-12-07T21:07:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Verlängert Ulreich beim FC Bayern? Neue Details enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaDU5NzhUajR6SzVxSmtkemR2aXAyQXRvSnNDczRBdm9oeVhiQ3FuWEhxamdBdWpPX2prWUhYbTY1dF9mcUwtNTdrUXpmWWpGcmp0MFk4c181TExJUzZWbGF4Q2Q5MG1kcVNXblJCOWUzcGJFVm1qZjRLUkZCSTQ0MW1sX25kbzBaMTFCaUZGVnk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOaDU5NzhUajR6SzVxSmtkemR2aXAyQXRvSnNDczRBdm9oeVhiQ3FuWEhxamdBdWpPX2prWUhYbTY1dF9mcUwtNTdrUXpmWWpGcmp0MFk4c181TExJUzZWbGF4Q2Q5MG1kcVNXblJCOWUzcGJFVm1qZjRLUkZCSTQ0MW1sX25kbzBaMTFCaUZGVnk?oc=5\" target=\"_blank\">Verlängert U",
-   "source": "fussballdaten.de",
-   "date": "2026-12-07T20:50:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht",
-    "Vertrag"
    ]
   }
  ]
