@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-08T05:19:36.132Z",
+ "updated": "2026-12-08T07:37:06.707Z",
  "matches": [
   {
    "matchID": 83260,
@@ -42,16 +42,8 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-08T20:00:00Z",
    "team1": "FC Bayern München",
    "team2": "Slavia Prag",
-   "channels": [
-    "Prime Video"
-   ],
-   "evidence": [
-    {
-     "title": "Bayern gegen Slavia Prag nur bei Amazon Prime Video – auch gratis möglich",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fMGtKTE9XdDFsUWpZeGw2RG1EamJJbjM0ZFpUc3ltekxFeWlvVy01TFVieWVpNC1jRzNhcGxXY0xWRkFzZExfTFNiT0d5dHM?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-slavia-prag-heute-live-im-tv-stream-1278850/artikel"
   },
   {
@@ -69,7 +61,7 @@ window.FUPPES_DATA["tv"] = {
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUHItbC1xUUtTaEJVRzVMSEdvUTM4WUFnVzdSU3NQNWhpdHVxOFNYNm5QTDRZd1dpNUM0eENqYVZqaEl3djRBdXJUR3ZJVVlIeUJwNGNGN1NuU0hNZDNOQllieTZBOUFaS0lsRWs1MmI1dzhDY3NUZFgzc2dNY0l3WWZzYTBqdHkyWUNLRUpld1Z6b0xtMTRwV0htb3BEb2JrN2J3SXJUTEU0QWRFMXdOLUFIM3V2X2JmNzEyeThnM2RWdnNKNTUzYTkzN3czcHdpell2Yi1xaWJTS2xvWUNVQ25n?oc=5"
     }
    ],
-   "kicker": null
+   "kicker": "https://www.kicker.de/wer-uebertraegt-manchester-united-gegen-rb-leipzig-heute-live-im-tv-stream-1278961/artikel"
   },
   {
    "matchID": 87490,

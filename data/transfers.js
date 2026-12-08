@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-08T05:19:34.889Z",
+ "updated": "2026-12-08T07:37:05.257Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,34 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Matthäus rät dem FC Bayern zu Torwart-Transfer",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWG5ONGFydlR6MEs2Zmdvb04yc3JzT0ZOX0p1bVo1RVVneUZoWEdJSjlWLTY1cVN2UUc1WlkwUlJKYTJNbmZQWklVM3RhWVFoX281cWJHUVI0cDBzbmhlOFYzOTlmV0ZHc1hBNE5LdHczeUl1eEYzd3FDRzg5T0VrOVdwQllXSUZNY3N3RHYyUlk3Z29rLVpGTkJ0RGptNENTVVMyZkJR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNWG5ONGFydlR6MEs2Zmdvb04yc3JzT0ZOX0p1bVo1RVVneUZoWEdJSjlWLTY1cVN2UUc1WlkwUlJKYTJNbmZQWklVM3RhWVFoX281cWJHUVI0cDBzbmhlOFYzOTlmV0ZHc1hBNE5LdHczeUl1eEYzd3FDRzg5T0VrOVdwQllXSUZNY3N3RHYyUlk3Z29rLVpGTkJ0RGptNENTVVMyZkJR?oc=5\"",
+   "source": "SPORT1",
+   "date": "2026-12-08T07:29:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "BVB erleidet Rückschlag auf dem Winter-Transfermarkt",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzJBZi1XcXgyTVAyT3FOaXpDMzJHcEVkNFBONzFGaVNuZWYwa2NqUDhRNC1qM09aczV4ZHZRTFZaN05UNV9zQzZBcU84V3pfaHIyVWozQ2o3R194a3VGMnN1NkhYZ0tXT2VRb1dTY1drOXRJUV8xZ0JJSEdWNVQ3LU9fMTcyNHAzSEFEQlpmR1dxT1c4X0Q0ZkZCNTE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzJBZi1XcXgyTVAyT3FOaXpDMzJHcEVkNFBONzFGaVNuZWYwa2NqUDhRNC1qM09aczV4ZHZRTFZaN05UNV9zQzZBcU84V3pfaHIyVWozQ2o3R194a3VGMnN1NkhYZ0tXT2VRb1dTY1drOXRJUV8xZ0JJSEdWNVQ3LU9fMTcyNHAzSEFEQlpmR1dxT1c4X0Q0ZkZCNTE?oc=5\" target=\"_bla",
+   "source": "Fussball Europa",
+   "date": "2026-12-08T07:22:02.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "MAN CITY DETAILS REVEALED! + IRAOLA'S TOUGH TASK! Liverpool FC Latest Transfer News",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1lTX1YzVVlnMXY4TEdRYXUyLVRtSzdJeWcteXlNUUUwQXNhR0dFNHdVUG5jcnBvOE9SSG54elZDRkhWenMzM055aTRXQ1NxSDdjUGdRa0o3ZDJzVm9TZnZkOTBNdVJJeVN5QWNPU1RjVTU0TkEzU213NURoc0xzaGtoRjJxUTRvb1RCWVZtNV9CXy1acjEzSzBJUzJzR0JqMEJ1UzNaM0JoUmdqZk84RHYyQnNGYmhvR3ZFbA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1lTX1YzVVlnMXY4TEdRYXUyLVRtSzdJeWcteXlNUUUwQXNhR0dFNHdVUG5jcnBvOE9SSG54elZDRkhWenMzM055aTRXQ1NxSDdjUGdRa0o3ZDJzVm9TZnZkOTBNdVJJeVN5QWNPU1RjVTU0TkEzU213NURoc0xzaGtoRjJxUTRvb1RCWVZtNV9CXy1acjEzSzBJUzJzR0JqMEJ1UzNaM0JoUm",
@@ -56,6 +84,21 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Winter-Transfers? Lewy-Rückkehr? So plant der FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW9TZmFWTG9CYnkxQnkwTllkM04tMVB4N2wyYktzTEJCMWtXeVlUSHVvbmlGMG91cEpkT2thRktBbnR5Qy1KRTc2a2RHaFFXLW5qOHQ2dDUwaXA4NGp0Y1pJWEF4dUlfODNZVHRiNGpZVnZUd29hU2VzRmk4aVQ3NGxRSTI3OW42elc0dGY3MFRNT2tQRnhuTjRNaWNDcTZE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW9TZmFWTG9CYnkxQnkwTllkM04tMVB4N2wyYktzTEJCMWtXeVlUSHVvbmlGMG91cEpkT2thRktBbnR5Qy1KRTc2a2RHaFFXLW5qOHQ2dDUwaXA4NGp0Y1pJWEF4dUlfODNZVHRiNGpZVnZUd29hU2VzRmk4aVQ3NGxRSTI3OW42elc0dGY3MFRNT2tQRnhuTjRNaWNDcTZE?oc=5\" target=",
+   "source": "sport.de",
+   "date": "2026-12-07T21:18:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht",
+    "Personal"
    ]
   },
   {
@@ -337,49 +380,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern: Entscheidet ein Spiel über Winter-Transfers?",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObngwZS12SGtkYlhhVXUzeVZERzE0NEVDNHdFQWhkektFVzl3NWppaFloRTd0WHBlSnVTaFl2bTRfeU96MDNROHFzUEhDdmVLUy16SnBsQmFKMlhVdDVMZzdXeUloRVE1SW5fWF9Kb2ozaW1aVjRacmR6M2JWNjNXcWxSSXlSZkZqX2QtOHBpNVFWWTV5XzdXaQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxObngwZS12SGtkYlhhVXUzeVZERzE0NEVDNHdFQWhkektFVzl3NWppaFloRTd0WHBlSnVTaFl2bTRfeU96MDNROHFzUEhDdmVLUy16SnBsQmFKMlhVdDVMZzdXeUloRVE1SW5fWF9Kb2ozaW1aVjRacmR6M2JWNjNXcWxSSXlSZkZqX2QtOHBpNVFWWTV5XzdXaQ?oc=5\" target=\"_blank\">F",
-   "source": "Fussball Europa",
-   "date": "2026-12-07T07:11:01.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern: Winter-Transfer von DFB-Juwel wegen verhärteter Fronten unwahrscheinlich",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkVCdHAzb2pnWC1iSXpuZzhGc0JjNUZTU015NElLZEZwcTZqYU00Wl95dXhJNHNwMy01ME1hSGFmLUNXRks5ekt6V3NSdG9MZGRkOXl2SGwwTVBXWXFHRTJjbG90UHRrVDBLY2RxSzVoSkZGQkxvV2p1V0JrUGpXa0k3VjFlaDhoTHdGVkh5V2pfNkdqeFdadGhUZURNbFU3QWY5dTlHeUxlektTNGpV?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkVCdHAzb2pnWC1iSXpuZzhGc0JjNUZTU015NElLZEZwcTZqYU00Wl95dXhJNHNwMy01ME1hSGFmLUNXRks5ekt6V3NSdG9MZGRkOXl2SGwwTVBXWXFHRTJjbG90UHRrVDBLY2RxSzVoSkZGQkxvV2p1V0JrUGpXa0k3VjFlaDhoTHdGVkh5V2pfNkdqeFdadGhUZURNbFU3QWY5dTlHeUxlek",
-   "source": "TZ",
-   "date": "2026-12-07T06:35:35.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "BVB-Transfer jetzt geplatzt | Borussia Dortmund",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNlhHbk4zWUw5dVAzVVhCc0NaX1FXYl90NDZ5dG9DNDV4MWM2eG51d18yV0J3aWxnUWVKMXlUOTFLVm90aUhjaklzc09jRnkzZ3NUVk91eTF6U21INUpXUVAtd2dIdURNUThIdEoycU5DTlNEUVhIYmh4TTZPRkM1QVBR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQNlhHbk4zWUw5dVAzVVhCc0NaX1FXYl90NDZ5dG9DNDV4MWM2eG51d18yV0J3aWxnUWVKMXlUOTFLVm90aUhjaklzc09jRnkzZ3NUVk91eTF6U21INUpXUVAtd2dIdURNUThIdEoycU5DTlNEUVhIYmh4TTZPRkM1QVBR?oc=5\" target=\"_blank\">BVB-Transfer jetzt geplatzt | B",
-   "source": "Fussball Transfers",
-   "date": "2026-12-07T06:20:24.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
    ],
    "tags": [
     "Transfer"

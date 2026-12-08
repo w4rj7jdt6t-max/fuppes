@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-08T05:19:32.959Z",
+ "updated": "2026-12-08T07:37:03.636Z",
  "items": [
+  {
+   "title": "Er ist zurück in Köln: Ex-FC-Profi forciert seine Trainer-Karriere",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVBIdnFCYlNzVEVBZ0hLTk40WU5ia2FoU1lWQk01dUlGZEVBWHpsaFc3ZzZETl9JTnJiaHdiTXRkMl9SNFVNemt4bklKUjJSUGYwdHZFU3FoVzh2X3JEb1VjcVZYdU9VT3VUeTBrdlZYTE92Ty02WmdsQlRfV0hDZEluZHpGdFZuSktzQ1FlNUJmZkFLTGZKYUtCc1lZY2RjYXU2VTFGdlFPYTFYQ3BZTEI5enNsOXRsWlhKNlEwTko?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVBIdnFCYlNzVEVBZ0hLTk40WU5ia2FoU1lWQk01dUlGZEVBWHpsaFc3ZzZETl9JTnJiaHdiTXRkMl9SNFVNemt4bklKUjJSUGYwdHZFU3FoVzh2X3JEb1VjcVZYdU9VT3VUeTBrdlZYTE92Ty02WmdsQlRfV0hDZEluZHpGdFZuSktzQ1FlNUJmZkFLTGZKYUtCc1lZY2RjYXU2VTFGdlFPYT",
+   "source": "Express",
+   "date": "2026-12-08T06:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Zu ausrechenbar? Wagners verblüffend konstante Wechsel-Schablone",
    "link": "https://geissblog.koeln/2026/12/zu-ausrechenbar-wagner-verblueffend-konstante-wechsel-schablone/",
@@ -190,16 +200,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0ZrbUtwQWdwZGRqY3Job3MxNkVIbDV5eFNnYVNBaHpBak0zTmhDM1lIQVE0WlI3SVVNSkVLQU9xU19iejF3VjEzZWpudVhXYmxQeGRqNVRKbi13bWtrVXVmNEdvcUs4T25LOHZTaExxdV9tRlJ4QnlJbTZSSHFoOGo1T0k4R2JsYnpSQi1Ta1hRMHRlNkxLRmZjbUYyZ2NzbXlZR0xjTDZ4OV",
    "source": "Express",
    "date": "2026-12-05T05:57:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "„Gedanklich nicht abgeschlossen“: Pokal-Blamage lässt FC-Trainer Wagner nicht los",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmdkZnhyaXlvWGJBZDdlTnZfUFY2ZTY4UkhGMFFJbmJaSms3Ry1CZzQxVjlhZHR4TkVUZEJvSExWX0NXbHdZdmFhd2RQWjN5TGdYUGxpOWxCWEhqVWhjSUhISXdmR25oRXhLN0ZBQkNZenhuYkN1a3JJSGtCdVhKalRGb1lWWmNURUFSOG5rLU1naXRLOWJnV3MtMkhGeHNaYVVoOFJEa0R5QjdIVERDRTZQUXo1Y0pEczRGZkoxNEZyTVk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmdkZnhyaXlvWGJBZDdlTnZfUFY2ZTY4UkhGMFFJbmJaSms3Ry1CZzQxVjlhZHR4TkVUZEJvSExWX0NXbHdZdmFhd2RQWjN5TGdYUGxpOWxCWEhqVWhjSUhISXdmR25oRXhLN0ZBQkNZenhuYkN1a3JJSGtCdVhKalRGb1lWWmNURUFSOG5rLU1naXRLOWJnV3MtMkhGeHNaYVVoOFJEa0R5Qj",
-   "source": "Express",
-   "date": "2026-12-04T21:55:03.000Z",
    "tags": [
     "Verein"
    ]
