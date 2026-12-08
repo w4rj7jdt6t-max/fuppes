@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:26:05.377Z",
+ "updated": "2026-12-08T11:13:02.594Z",
  "source": "1. FC Köln · Vorverkaufsstarts (calovo)",
  "subscribe": "webcal://i.cal.to/ical/218/fckoeln/1-fc-koeln-vorverkaufsstarts/12345.12345-54321.ics",
  "shop": "https://www.ticket-onlineshop.com/ols/fckoeln/",
@@ -246,6 +246,40 @@
    "note": null,
    "location": "Home-Deluxe-Arena",
    "extraPhases": []
+  },
+  {
+   "id": "6b17e0c19b208@218.calovo",
+   "start": "2026-12-14T09:00:00.000Z",
+   "match": "Early-Bird-Tickets - 1. Phase",
+   "competition": "1. Bundesliga",
+   "round": "VfB Stuttgart, Hamburger SV, Eintracht Frankfurt und 1. FC Union Berlin",
+   "phase": "Early-Bird-Verkauf",
+   "limit": "Die Begegnungen sind auf jeweils zwei Sitzplatzkarten pro Mitglied begrenzt_._ Das Angebot gilt, solange der Vorrat reicht, und endet spätestens am 17.",
+   "note": "Der Vorverkauf 20+ startet am Freitag, 11. Dezember 2026, 10 Uhr.",
+   "location": "RheinEnergieSTADION",
+   "extraPhases": [
+    {
+     "group": "20+",
+     "start": "2026-12-11T09:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "6b17e271da5d4@218.calovo",
+   "start": "2026-12-15T09:00:00.000Z",
+   "match": "Early-Bird-Tickets - 2. Phase",
+   "competition": "1. Bundesliga",
+   "round": "Bayern München, FC Augsburg, 1. FSV Mainz 05 und SC Paderborn 07",
+   "phase": "Early-Bird-Verkauf",
+   "limit": "Die Begegnungen sind auf jeweils zwei Sitzplatzkarten pro Mitglied begrenzt_._ Das Angebot gilt, solange der Vorrat reicht, und endet spätestens am 17.",
+   "note": "Der Vorverkauf 20+ startet am Freitag, 11. Dezember 2026, 10 Uhr.",
+   "location": "RheinEnergieSTADION",
+   "extraPhases": [
+    {
+     "group": "20+",
+     "start": "2026-12-11T09:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "6b0ee0a2b5735@218.calovo",

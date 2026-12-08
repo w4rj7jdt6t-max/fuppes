@@ -1,15 +1,25 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-08T09:26:06.741Z",
+ "updated": "2026-12-08T11:13:03.481Z",
  "items": [
   {
-   "title": "1. FC Köln: Es hat auch mit Angst zu tun: Die 3 größten Köln-Probleme von Trainer Wagner",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWxTTGZFN0RhN1VybDEzYlFKVWhHZFVGWE84bDdrbUxsOUlaN1p4UlJoWktnM1ctZjdhWHJaSGRIYXJOalp2TndSOWRQZHYzOVFyMVFscG5CUkV0aGZTYjdDelp6bXJrV1BFdVE0dk02WS1EX0thc1pob1VtSnNJUHJpN2JBcmlnWDVoZGpkZDlJamJrZmdmZkIwWUZQZGF3RXdVajY0dGJxQ29sNVpRMXdtTnE2bDNFOXBxdHhmaE5aUVQ2Z1Jwd3BDcVM2Z18xc3M0NDBtX2JVVkFCVWJidGJpUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWxTTGZFN0RhN1VybDEzYlFKVWhHZFVGWE84bDdrbUxsOUlaN1p4UlJoWktnM1ctZjdhWHJaSGRIYXJOalp2TndSOWRQZHYzOVFyMVFscG5CUkV0aGZTYjdDelp6bXJrV1BFdVE0dk02WS1EX0thc1pob1VtSnNJUHJpN2JBcmlnWDVoZGpkZDlJamJrZmdmZkIwWUZQZGF3RXdVajY0dGJxQ2",
-   "source": "BILD",
-   "date": "2026-12-08T09:01:33.000Z",
+   "title": "Marvin Schwäbe trainiert wieder kürzer: zwei Rückkehrer in Köln",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzdVeThtR0tLa3hYMWZaNDNpSkV3QnhEQXJyTlkzM1AySU1BQk8tdS0wY2djWnFlZnY3VjFxMUozMWpJNmotYkJGZGppaUJQNTBwUUFlaGxZZDZaS2RjYlNPa243dUo4VHhfUFM2cE1zdFR4ZlQzM1dQN1plRl9HTW5HMXozMFpDZDRNUVhXaW1WRkwyRGtvZ3dEWjNXRGpJRTcyWTR0RVBoMDA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzdVeThtR0tLa3hYMWZaNDNpSkV3QnhEQXJyTlkzM1AySU1BQk8tdS0wY2djWnFlZnY3VjFxMUozMWpJNmotYkJGZGppaUJQNTBwUUFlaGxZZDZaS2RjYlNPa243dUo4VHhfUFM2cE1zdFR4ZlQzM1dQN1plRl9HTW5HMXozMFpDZDRNUVhXaW1WRkwyRGtvZ3dEWjNXRGpJRTcyWTR0RVBoMD",
+   "source": "Tu Futbolero",
+   "date": "2026-12-08T10:31:17.000Z",
    "tags": [
-    "Verein"
+    "Personal"
+   ]
+  },
+  {
+   "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
+   "link": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel#omrss",
+   "summary": "Zum Wochenstart meldet der 1. FC Köln zwei positive Nachrichten beim Personal. Doch Torhüter Marvin Schwäbe tritt wieder kürzer.",
+   "source": "kicker",
+   "date": "2026-12-08T09:48:34.000Z",
+   "tags": [
+    "Personal"
    ]
   },
   {
@@ -104,6 +114,16 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "Trainerlegende hält flammende Rede für Köln-Coach Wagner",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRndaZnd4RExyN1dvcE9ic253VVB6bFhCbmdwekg0QUxTTjJfWV9QX0lxUTR0YTA1WHpocVhMMDNzUnU1UXViQ0o1V0hQNnJmVFcwNXpkMmJGbVZJN1ZZX0NJTXN5alhOa2xCZnhsbUtkY0xWbDZybG4yQ0o1OExTeDZtVQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPRndaZnd4RExyN1dvcE9ic253VVB6bFhCbmdwekg0QUxTTjJfWV9QX0lxUTR0YTA1WHpocVhMMDNzUnU1UXViQ0o1V0hQNnJmVFcwNXpkMmJGbVZJN1ZZX0NJTXN5alhOa2xCZnhsbUtkY0xWbDZybG4yQ0o1OExTeDZtVQ?oc=5\" target=\"_blank\">Trainerlegende hält flammende",
+   "source": "90min.de",
+   "date": "2026-12-06T13:17:07.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
    "title": "„Es kann nicht sein“: Sportchef des 1. FC Köln stellt sich hinter Trainer Wagner",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXBabV9zQ05aSFZtZm1EUENwWDJPbmREZVMtZExmdlFXaFJFWjVWTHZNT1c1bTBRcFdhMzdSWVQ3dkdVX1BUeXB5UTMyX3RxQXdxUVp3WWE4OXhqNTg3a3laRXhfbUJkeFMtMkNGaGZwemxMRFRQSzRvYmszc3V5UGx3bzlTU2FEMGluNW9lZkxFSmY5cUxQdXlaU2s3Vlkzb3JNWFF3OW50dWM?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXBabV9zQ05aSFZtZm1EUENwWDJPbmREZVMtZExmdlFXaFJFWjVWTHZNT1c1bTBRcFdhMzdSWVQ3dkdVX1BUeXB5UTMyX3RxQXdxUVp3WWE4OXhqNTg3a3laRXhfbUJkeFMtMkNGaGZwemxMRFRQSzRvYmszc3V5UGx3bzlTU2FEMGluNW9lZkxFSmY5cUxQdXlaU2s3Vlkzb3JNWFF3OW50dW",
@@ -182,26 +202,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-05T13:59:51.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "Köln vor Augsburg-Spiel: Wagner plant Wechsel nach Pokal-Blamage gegen Kiel",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3U2NWpiamRCMTF5cnJqSFZGRFFKOVktbHQ2VnJjNXk0SHAwaWFFQjBJY0N1eHlzWkdiY3FLOTFWdTNsTmVWbWN6bDNFbkpnLUhkc3p5MzBnYlBjNVp0ZWZfV1FsbkxkZ3dkaDk0MzFuMEZNOTYzZWJsN1Z1V0duZjBPRWRnSXZwSkk1THhIci12MG1Xajd6aEYxWUp0dGpteG0wcGVIWUJtbU1kYVVEWFBR0gG3AUFVX3lxTE5DOHg1RmtQbTNzWXRpOFBuTEU3OHZyT1FEdUxNejVlYkhRODFuVUNBT2ZIU0hPNFFqN1p3Rk15S0w4WlM4MEx3Rkk3X3lPUmt0MFdKNzVid0ZFbk15Qi1TZUtVZGJIMnB1Zm5wWDRwWi0wRDRQdG9TXzJJZFdCeTFzQU1Zc2J1M0sxWjQ0amhzQVF6SW5NdEhlbmdSeWhZWXU0Q3VQTEd3b1A0VXUwWmFCUUxEYTNJMA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3U2NWpiamRCMTF5cnJqSFZGRFFKOVktbHQ2VnJjNXk0SHAwaWFFQjBJY0N1eHlzWkdiY3FLOTFWdTNsTmVWbWN6bDNFbkpnLUhkc3p5MzBnYlBjNVp0ZWZfV1FsbkxkZ3dkaDk0MzFuMEZNOTYzZWJsN1Z1V0duZjBPRWRnSXZwSkk1THhIci12MG1Xajd6aEYxWUp0dGpteG0wcGVIWUJtbU",
-   "source": "Tribuna.com",
-   "date": "2026-12-05T10:20:13.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Augsburg-Trainer lobt FC: Baum über FC-Schwankungen: „Da ist Köln auf eins“",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0ZrbUtwQWdwZGRqY3Job3MxNkVIbDV5eFNnYVNBaHpBak0zTmhDM1lIQVE0WlI3SVVNSkVLQU9xU19iejF3VjEzZWpudVhXYmxQeGRqNVRKbi13bWtrVXVmNEdvcUs4T25LOHZTaExxdV9tRlJ4QnlJbTZSSHFoOGo1T0k4R2JsYnpSQi1Ta1hRMHRlNkxLRmZjbUYyZ2NzbXlZR0xjTDZ4OVk3bEc3SzV3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0ZrbUtwQWdwZGRqY3Job3MxNkVIbDV5eFNnYVNBaHpBak0zTmhDM1lIQVE0WlI3SVVNSkVLQU9xU19iejF3VjEzZWpudVhXYmxQeGRqNVRKbi13bWtrVXVmNEdvcUs4T25LOHZTaExxdV9tRlJ4QnlJbTZSSHFoOGo1T0k4R2JsYnpSQi1Ta1hRMHRlNkxLRmZjbUYyZ2NzbXlZR0xjTDZ4OV",
-   "source": "Express",
-   "date": "2026-12-05T05:57:00.000Z",
-   "tags": [
-    "Verein"
    ]
   }
  ]

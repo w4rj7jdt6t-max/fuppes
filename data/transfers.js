@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-08T09:26:08.373Z",
+ "updated": "2026-12-08T11:13:05.047Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,76 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "FC Bayern: Transfer-Beben um Michael Olise? Insider meldet sich zu Wort",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3lOMi01c2xnWDJGVl9sUXZaU29vVWs5aWlyQW5kZW9pWWROaXRNbU9qMGk5bEFleHZpcjlPUm9Kc1BsTENVWV9Za2E5cFlBbFF1ZUQ5Zk9mejZwSy1WV0ZOWWk5WWxHN09WRTR0amVFLUNKQktqd0lTamx5eW5wWEJEU0xxQjFlRlFYOHh5MGRvYXc4MENiNGFmSTJEbGwwNzM0VHYza21jU0U?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3lOMi01c2xnWDJGVl9sUXZaU29vVWs5aWlyQW5kZW9pWWROaXRNbU9qMGk5bEFleHZpcjlPUm9Kc1BsTENVWV9Za2E5cFlBbFF1ZUQ5Zk9mejZwSy1WV0ZOWWk5WWxHN09WRTR0amVFLUNKQktqd0lTamx5eW5wWEJEU0xxQjFlRlFYOHh5MGRvYXc4MENiNGFmSTJEbGwwNzM0VHYza21jU0",
+   "source": "sport.de",
+   "date": "2026-12-08T11:07:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Rice verlängert bei Arsenal und steigt zum Top-Verdiener auf",
+   "link": "https://www.kicker.de/rice-verlaengert-bei-arsenal-und-steigt-zum-top-verdiener-auf-1279137/artikel#omrss",
+   "summary": "Declan Rice hat seinen Vertrag beim FC Arsenal vorzeitig verlängert. Durch das neue Arbeitspapier wird der Mittelfeldspieler zum Top-Verdiener bei den Gunners.",
+   "source": "kicker",
+   "date": "2026-12-08T10:58:09.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Declan Rice verlängert bei Arsenal bis 2031: England-Star unterschreibt neuen Mega-Vertrag",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3ZEcGdpU2taLXM1bWVhWi1McTgxRnYySmxRYnNfNWdpUzktOGNPRGhkd1pzVEhzM056ZFE5ZmhUNkQ0dDB1RVhFYTQ4bDI2ck14aHNZNWRRMFRfSzl2SktMVGRobk9tWmJodTNMamh6OHJwMW1HNTZVVnRXYURBX3ZZQ2V3OVVyMnd3WWMwemhjMjdMS252aUNPWExwcUx4Y21hUE5RRG9ld1RseGJsVXJWdTFUX1dLQm44eU5DRVA3NFMwMHJOZVJ0YmFLVGVOd3RXMThMcw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3ZEcGdpU2taLXM1bWVhWi1McTgxRnYySmxRYnNfNWdpUzktOGNPRGhkd1pzVEhzM056ZFE5ZmhUNkQ0dDB1RVhFYTQ4bDI2ck14aHNZNWRRMFRfSzl2SktMVGRobk9tWmJodTNMamh6OHJwMW1HNTZVVnRXYURBX3ZZQ2V3OVVyMnd3WWMwemhjMjdMS252aUNPWExwcUx4Y21hUE5RRG9ld1",
+   "source": "Sky.de",
+   "date": "2026-12-08T10:28:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "FC Arsenal verlängert mit Rice – Steigt als Wertvollster zum Top-Verdiener auf",
+   "link": "https://www.transfermarkt.de/arsenal-verlangert-mit-rice-steigt-als-wertvollster-zum-top-verdiener-auf/view/news/491954",
+   "summary": "Der FC Arsenal hat mit Mittelfeldstratege Declan Rice verl&auml;ngert. Der 27-J&auml;hrige unterzeichnete einen neuen langfristigen Vertrag, dem Vernehmen nach bis 2031 mit der Option f&uuml;r ein...",
+   "source": "Transfermarkt",
+   "date": "2026-12-08T10:24:59.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Bayern-Wechsel? Nicolò Tresoldi lässt Hintertür offen",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5\" target=\"_blank\">Bayern-W",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T10:10:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "Fußball-Transfergerüchte heute: Bayern & Liverpool beobachten \"neuen Busquets\" – Vini Jr. vor Real-Abflug?",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90N1dwRHM1M1NDREZ3LVFId1dCZEd0NWlYQldfLTlQVlFrcy1hZy1Ceml1SFdLa1lmNFVQOXp2MVVVNVQzRllQUjh4T0JjM05feUJGeFpjWl9UMDBPeUVWXzZqSkJJckdkeXZ6R3RoZw?oc=5",
@@ -123,21 +193,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "MAN CITY DETAILS REVEALED! + IRAOLA'S TOUGH TASK! Liverpool FC Latest Transfer News",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1lTX1YzVVlnMXY4TEdRYXUyLVRtSzdJeWcteXlNUUUwQXNhR0dFNHdVUG5jcnBvOE9SSG54elZDRkhWenMzM055aTRXQ1NxSDdjUGdRa0o3ZDJzVm9TZnZkOTBNdVJJeVN5QWNPU1RjVTU0TkEzU213NURoc0xzaGtoRjJxUTRvb1RCWVZtNV9CXy1acjEzSzBJUzJzR0JqMEJ1UzNaM0JoUmdqZk84RHYyQnNGYmhvR3ZFbA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1lTX1YzVVlnMXY4TEdRYXUyLVRtSzdJeWcteXlNUUUwQXNhR0dFNHdVUG5jcnBvOE9SSG54elZDRkhWenMzM055aTRXQ1NxSDdjUGdRa0o3ZDJzVm9TZnZkOTBNdVJJeVN5QWNPU1RjVTU0TkEzU213NURoc0xzaGtoRjJxUTRvb1RCWVZtNV9CXy1acjEzSzBJUzJzR0JqMEJ1UzNaM0JoUm",
-   "source": "OneFootball",
-   "date": "2026-12-08T00:06:24.000Z",
-   "fee": null,
-   "clubs": [
-    "Man City",
-    "Liverpool"
    ],
    "tags": [
     "Transfer"
@@ -273,6 +328,21 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "VfB Stuttgart: Heiße Transfer-Option für Seimen",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkxDZmtoTGgtck5sVVNHNkYxRkxGVHNqWE50dHR6b2tuUlNmYnFZeVhfZDVMZ2hnVjI4dzU2U2FfOS1sclRNNG1aa24zbGUwLXR4anV5Wjk1WG5EcG9jV2wtZGswVnY1LW1WTnFxV3pCWEs1T01iTUZocXFFb2RobGNOVFJFVzB6UHFCb0tTWlhoZmVqLTFzTWgtUVFYOVU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkxDZmtoTGgtck5sVVNHNkYxRkxGVHNqWE50dHR6b2tuUlNmYnFZeVhfZDVMZ2hnVjI4dzU2U2FfOS1sclRNNG1aa24zbGUwLXR4anV5Wjk1WG5EcG9jV2wtZGswVnY1LW1WTnFxV3pCWEs1T01iTUZocXFFb2RobGNOVFJFVzB6UHFCb0tTWlhoZmVqLTFzTWgtUVFYOVU?oc=5\" target=\"",
+   "source": "Fussball Transfers",
+   "date": "2026-12-07T17:36:57.000Z",
+   "fee": null,
+   "clubs": [
+    "Stuttgart",
+    "VfB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Schalke 04 will mehrere Transfers im Winter machen - Reaktion auf Pleite im Revierderby gegen BVB",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOczBfSnEtMHNiXzVBSjhaemczSDRBRmtVQnAtaHZlRTgxcTgwbzJlLVZiQUFfQVFjZUJYOEJVRVNOSGJUei0xQkFJakx1czd4LTh0cTFNRTVEQkFEOHZ2R2NrQXJxNkk5dnlGQkVQYWtHT1RaUG5ac3ZxU2pwQl84T1Z0VkZxeDRYZ2RYTFFHMDhFM3VJRXFsWWNjdFpwbDRCU3R0eGJzX2FjWDUwQ0I4UWh6aG54ZExFNzU1dU56cmFVMEVReEx5TVRRR1ZMWS1ZX2J6eFdnUFp3MEJDcGc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOczBfSnEtMHNiXzVBSjhaemczSDRBRmtVQnAtaHZlRTgxcTgwbzJlLVZiQUFfQVFjZUJYOEJVRVNOSGJUei0xQkFJakx1czd4LTh0cTFNRTVEQkFEOHZ2R2NrQXJxNkk5dnlGQkVQYWtHT1RaUG5ac3ZxU2pwQl84T1Z0VkZxeDRYZ2RYTFFHMDhFM3VJRXFsWWNjdFpwbDRCU3R0eGJzX2FjWD",
@@ -313,76 +383,6 @@ window.FUPPES_DATA["transfers"] = {
    "tags": [
     "Gerücht",
     "Verein"
-   ]
-  },
-  {
-   "title": "Flick flirtet mit Haaland-Transfer zum FC Barcelona",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHdLWUQ0QmtaTnFqMnY1WElTaHoyckU2MUhJZjNncVROUUw5c3B2REFQdDFxREZTcW5hMXhxVkV5N2JaMVNrUDJCYTBGX0pseTlCbC0yb3IxWmdQbmpULVgxcXkyTGxBcDFIdTA5aWRaNXFkdnU4Wm5hVzJiNFhsYVJSNnZsYlQ2MlRZRkpB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHdLWUQ0QmtaTnFqMnY1WElTaHoyckU2MUhJZjNncVROUUw5c3B2REFQdDFxREZTcW5hMXhxVkV5N2JaMVNrUDJCYTBGX0pseTlCbC0yb3IxWmdQbmpULVgxcXkyTGxBcDFIdTA5aWRaNXFkdnU4Wm5hVzJiNFhsYVJSNnZsYlQ2MlRZRkpB?oc=5\" target=\"_blank\">Flick flirtet m",
-   "source": "sport.de",
-   "date": "2026-12-07T16:26:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Historisches Transfer-Beben bei Real Madrid?",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFpWaEZvb0tPZnVLYms1VkhSdkVqbFJfSjU2VVRIMHFYREZkd3dLRG9IQ3llbnZjbmhEcWcwbkE3ZDNVUWpoUllUQkN3ZGVnbE15TWMzT0tYZEswUVV1dnNRRFpySlNXWTVrb2JSbTJkdjZaWGp1QTZ1VmNReU4xRDZ0c1ZDRjJv?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFpWaEZvb0tPZnVLYms1VkhSdkVqbFJfSjU2VVRIMHFYREZkd3dLRG9IQ3llbnZjbmhEcWcwbkE3ZDNVUWpoUllUQkN3ZGVnbE15TWMzT0tYZEswUVV1dnNRRFpySlNXWTVrb2JSbTJkdjZaWGp1QTZ1VmNReU4xRDZ0c1ZDRjJv?oc=5\" target=\"_blank\">Historisches Transfer-B",
-   "source": "sport.de",
-   "date": "2026-12-07T16:07:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "2,4-Milliarden-Deal für Liverpool",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1FUXzlsaWZvZHQ5a1pNN1JpWHV4Q3JKMGtyU2gzUXBSZExrLWthQnpoMUVXUnNVRTVkN3Fub2xHWktxMzVaM0pNNU4yNHVUSVQwQmRQVTdubkFLTFB4YlV5dUJYNHlvQUJ1dzBvaU4tTml2a3ZIRFNLSTdlNzZzWmJGdG45Ym9KME8zSm9PU3dpUnM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1FUXzlsaWZvZHQ5a1pNN1JpWHV4Q3JKMGtyU2gzUXBSZExrLWthQnpoMUVXUnNVRTVkN3Fub2xHWktxMzVaM0pNNU4yNHVUSVQwQmRQVTdubkFLTFB4YlV5dUJYNHlvQUJ1dzBvaU4tTml2a3ZIRFNLSTdlNzZzWmJGdG45Ym9KME8zSm9PU3dpUnM?oc=5\" target=\"_blank\">2,4-Mill",
-   "source": "Fussball Transfers",
-   "date": "2026-12-07T14:48:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Bittere Transferprognose für den FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVVoejRNUk04N2VVYURzQkFjbWFDbm93UmRSdEJOSzVUMXNOaUprVk10SVpBY2xqd2d4QXlnSjZtU1VnS193NjBGR04wWWliVkhJakl6OUs5aTNKMGtGcGtBTkRvbUF1N1V0VTN3RHZzaFdhYkhDNTF1bk1kQ2d6WE8wN1prZDFo?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVVoejRNUk04N2VVYURzQkFjbWFDbm93UmRSdEJOSzVUMXNOaUprVk10SVpBY2xqd2d4QXlnSjZtU1VnS193NjBGR04wWWliVkhJakl6OUs5aTNKMGtGcGtBTkRvbUF1N1V0VTN3RHZzaFdhYkhDNTF1bk1kQ2d6WE8wN1prZDFo?oc=5\" target=\"_blank\">Bittere Transferprognos",
-   "source": "sport.de",
-   "date": "2026-12-07T11:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Kurt über Eberls harte Kritik, Guardiola und einen Helikopterflug",
-   "link": "https://www.kicker.de/kurt-ueber-eberls-harte-kritik-guardiola-und-einen-helikopterflug-1277809/video#omrss",
-   "summary": "Sinan Kurt galt einst als eines der größten Talente Deutschlands, doch nach seinem frühen Wechsel zum FC Bayern ging es für den heute 30-Jährigen schnell wieder bergab. Heute leitet er eine Fußball-Schule, wo ihn der kicker zum Interview besucht hat.",
-   "source": "kicker",
-   "date": "2026-12-07T11:23:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]
