@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:14:41.116Z",
+ "updated": "2026-12-08T05:19:34.889Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -272,20 +272,6 @@
    ]
   },
   {
-   "title": "Weg für Milliarden-Deal mit FC Liverpool frei: Jeff Bezos steigt bei den Reds ein",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcWd0V2JBbWtXb1lVVDd6WGpTcTJNTHkwNHh0TkRuWVJzSl95OUpJNHcycklZZUlTSTRNODZGOWFOTDhWWHVuUXJlN2QzTFdmb3VTc0hWWmI1UGxrZWxiMGgyc3diMVF4TVVGenpoVDhIN014dVFGcmtWanRaWVJkblY3c0kxTlJnZDZTblJKVE9zRGZXcnNQbHBYLUJvdjJQX1F2NjZGNURsTlYxemY1UnBVNmhtUi1aTFk4Xy13NA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNcWd0V2JBbWtXb1lVVDd6WGpTcTJNTHkwNHh0TkRuWVJzSl95OUpJNHcycklZZUlTSTRNODZGOWFOTDhWWHVuUXJlN2QzTFdmb3VTc0hWWmI1UGxrZWxiMGgyc3diMVF4TVVGenpoVDhIN014dVFGcmtWanRaWVJkblY3c0kxTlJnZDZTblJKVE9zRGZXcnNQbHBYLUJvdjJQX1F2NjZGNURsTl",
-   "source": "SPORT1",
-   "date": "2026-12-07T13:23:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Kurt über Eberls harte Kritik, Guardiola und einen Helikopterflug",
    "link": "https://www.kicker.de/kurt-ueber-eberls-harte-kritik-guardiola-und-einen-helikopterflug-1277809/video#omrss",
    "summary": "Sinan Kurt galt einst als eines der größten Talente Deutschlands, doch nach seinem frühen Wechsel zum FC Bayern ging es für den heute 30-Jährigen schnell wieder bergab. Heute leitet er eine Fußball-Schule, wo ihn der kicker zum Interview besucht hat.",
@@ -308,6 +294,20 @@
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "BVB-Transfer eines Juwels dürfte jetzt geplatzt sein",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3ZYcjFEdkROTGk1a1NvaWN5VklScW1vSmJqeF9ER3JTejBaNk96SjBRUWo5LXhOVnpCc1VaR1Rja1YtTkhMVW1pY3FCYmcyNzkxSGdnX2xTYWc3RVZORGx2dUh3Tm5LaWd5b3R5bXNBX003cTNMN1VTYjMzLWFoX0ptSDd6SGVMb2hGWA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3ZYcjFEdkROTGk1a1NvaWN5VklScW1vSmJqeF9ER3JTejBaNk96SjBRUWo5LXhOVnpCc1VaR1Rja1YtTkhMVW1pY3FCYmcyNzkxSGdnX2xTYWc3RVZORGx2dUh3Tm5LaWd5b3R5bXNBX003cTNMN1VTYjMzLWFoX0ptSDd6SGVMb2hGWA?oc=5\" target=\"_blank\">BVB-Transfer eine",
+   "source": "AOL.com",
+   "date": "2026-12-07T10:08:21.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
    ],
    "tags": [
     "Transfer"
