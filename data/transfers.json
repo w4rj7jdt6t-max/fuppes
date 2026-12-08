@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:22:33.752Z",
+ "updated": "2026-12-08T19:16:28.351Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,64 @@
  },
  "items": [
   {
+   "title": "60-Millionen-Transfer zum FC Bayern? Inter-Boss spricht Klartext",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHNzOExTZ3dWVF85eG1xNzFNSkdYZFlXZjBLWHhlbVBMUVVTSjdrZHJPZzhkeVRjYno5a2o5ZWMzSTdPaEpBMTNMbXBkUVI1Z0ZpcnljbDJVMWlhQ2Q1UTliZFJldjNrVjNpS1dfSVFmUVZRZU44cHhDTjI4QWxRRFJlWnpkSzk2eWcySEE0M2RwQ0VnWDVDVGxB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHNzOExTZ3dWVF85eG1xNzFNSkdYZFlXZjBLWHhlbVBMUVVTSjdrZHJPZzhkeVRjYno5a2o5ZWMzSTdPaEpBMTNMbXBkUVI1Z0ZpcnljbDJVMWlhQ2Q1UTliZFJldjNrVjNpS1dfSVFmUVZRZU44cHhDTjI4QWxRRFJlWnpkSzk2eWcySEE0M2RwQ0VnWDVDVGxB?oc=5\" target=\"_blank\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T19:05:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Inter"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Transfer-Korb für den FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWSk9WOVJlWGt3Q0g3RGJZVGtiSGdvc3pPUDJIUExUdmQ0ZnU3TUpqXzhXM210bU5KZ1NPS1RyNVZCZUhVS0hIRkhjY1p2UmlKN3h0TURsOFhoZGVCUEhkT21mWi1xX0RRMndhcG9JUl9pZllkRGtQWE9B?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBWSk9WOVJlWGt3Q0g3RGJZVGtiSGdvc3pPUDJIUExUdmQ0ZnU3TUpqXzhXM210bU5KZ1NPS1RyNVZCZUhVS0hIRkhjY1p2UmlKN3h0TURsOFhoZGVCUEhkT21mWi1xX0RRMndhcG9JUl9pZllkRGtQWE9B?oc=5\" target=\"_blank\">Transfer-Korb für den FC Bayern</a>&nbsp;&n",
+   "source": "sport.de",
+   "date": "2026-12-08T17:44:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern: SPORT BILD enthüllt die Transfer-Pläne! Kommt Lewandowski?",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbUZNdHJGUUpQSEFVNzlIbjhXOXI3VlN4MThzZTAxTktZeE0yOHFVb3ZFeHVHSDltcEs1ZDB5eTUwSnFLQWRMWTllR2ZpMlhzNExhNTF3LTRReUhVUFhFbTlzdjZuY1QxWGpLUXB3OWxoYUZjbnpsS1NqNE5sOXlsZ0w1d1VtZ1JzRVF4TGFXaHZzSG9jTGdkaW5lVW5rNVo2cmZOLThJRFZtaVF2MTlZREROb1NxMnF0RkhldUt2aFNEb2RSXzhfV3BpNTFaRm5QV0ZucUZVMnFqNXBDSEdsTA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbUZNdHJGUUpQSEFVNzlIbjhXOXI3VlN4MThzZTAxTktZeE0yOHFVb3ZFeHVHSDltcEs1ZDB5eTUwSnFLQWRMWTllR2ZpMlhzNExhNTF3LTRReUhVUFhFbTlzdjZuY1QxWGpLUXB3OWxoYUZjbnpsS1NqNE5sOXlsZ0w1d1VtZ1JzRVF4TGFXaHZzSG9jTGdkaW5lVW5rNVo2cmZOLThJRFZtaV",
+   "source": "Sport Bild",
+   "date": "2026-12-08T17:34:53.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "FC Bayern und BVB jagen Brasilien-Torjäger: Transfer-Details enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlBVbzZuamgxZHJzWlo5NzZOMDJpT0xFdUVaT0dXN0I5ZjltY09QenpnS09MdTdpY21fbHpleVl3amZpeWtzQ1NGRlFCaVNLMWQ4SDZOR1llWVNEV05iZFFXbnRhS1UwbThRWHhKTkpiSzRRVDBjb0RQSnZSMlh5S2J6MDJaSEY2YjhTTHdHZmo1OG0tMThSZGxxejRDeGRBZUFR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlBVbzZuamgxZHJzWlo5NzZOMDJpT0xFdUVaT0dXN0I5ZjltY09QenpnS09MdTdpY21fbHpleVl3amZpeWtzQ1NGRlFCaVNLMWQ4SDZOR1llWVNEV05iZFFXbnRhS1UwbThRWHhKTkpiSzRRVDBjb0RQSnZSMlh5S2J6MDJaSEY2YjhTTHdHZmo1OG0tMThSZGxxejRDeGRBZUFR?oc=5\" tar",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T17:25:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "HSV-Idol vor Transfer zu Manchester United – So wurde er verhindert",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5\" target=\"_blank\">HSV-Idol vor Transfer zu Manchester United ",
@@ -51,20 +109,6 @@
    "fee": null,
    "clubs": [
     "Manchester United"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern: Transfer-Pläne enthüllt!",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUVVTC1jQl9LSWkyb2YtN2ppcDljcUs0RWkzaTQyNE12Q1hUem5hbDlHM2FhZWcyNElRbW9NbzBqMjByUGxxSWs2ampISmNKeXdQNElQTE1fSXd4MmNjWDZVQTFEY01PelN0WFN5TXFUeFJVajUxMVZSM1NuTFBkM24yTERRWWwwR0RSX3JUdGtGYkk0eWZYU3hJQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUVVTC1jQl9LSWkyb2YtN2ppcDljcUs0RWkzaTQyNE12Q1hUem5hbDlHM2FhZWcyNElRbW9NbzBqMjByUGxxSWs2ampISmNKeXdQNElQTE1fSXd4MmNjWDZVQTFEY01PelN0WFN5TXFUeFJVajUxMVZSM1NuTFBkM24yTERRWWwwR0RSX3JUdGtGYkk0eWZYU3hJQQ?oc=5\" target=\"_blan",
-   "source": "BILD",
-   "date": "2026-12-08T16:55:18.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Transfer"
@@ -156,20 +200,6 @@
    ]
   },
   {
-   "title": "Im Winter: Neuer Transfer-Angriff auf Guirassy | BVB",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZHFYVXJ5eUk3cDllSDJaMGFjb2YzRGgtcHJ5bjFsNmpuNC02cG9Ob2hNVXRsN0xDVTdPcFVNc2RNa08za25TT19ySFN0MDBGXzZwWGFtVERSZWNzTFA2QUl4Mi11QUVmNDM0bEwzb3ZKcjZkYnFWT2lOSjVsYVpYOHEwUTNKTXplTVRCakhkNG95SVRiZUh6eUd0NllrclAzQU5faU5KQkhhUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZHFYVXJ5eUk3cDllSDJaMGFjb2YzRGgtcHJ5bjFsNmpuNC02cG9Ob2hNVXRsN0xDVTdPcFVNc2RNa08za25TT19ySFN0MDBGXzZwWGFtVERSZWNzTFA2QUl4Mi11QUVmNDM0bEwzb3ZKcjZkYnFWT2lOSjVsYVpYOHEwUTNKTXplTVRCakhkNG95SVRiZUh6eUd0NllrclAzQU5faU5KQkhhUQ",
-   "source": "Fussball Transfers",
-   "date": "2026-12-08T12:21:35.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Bericht: Bayern bastelt an dicker Transfer-Überraschung",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON0JUY2t2a3dPUHoxcUItWmVxYWdiTzc1alo5bFNGcm02bGUtTTctaVZUc0w5c05lb21NQThDNTBmQUxDRjR1SVIzUGJudEo2bEU4eExIclFNb3NHakQ5dl9LY2RyX0hBWm8tdm9nZEplcWZyb3ZqUl9GWGpyNWN4djlncVRRLWk1Tm5nMW9FU3h3VnBoVXJ4TUxDN3pPRFRDdjBTcFln?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxON0JUY2t2a3dPUHoxcUItWmVxYWdiTzc1alo5bFNGcm02bGUtTTctaVZUc0w5c05lb21NQThDNTBmQUxDRjR1SVIzUGJudEo2bEU4eExIclFNb3NHakQ5dl9LY2RyX0hBWm8tdm9nZEplcWZyb3ZqUl9GWGpyNWN4djlncVRRLWk1Tm5nMW9FU3h3VnBoVXJ4TUxDN3pPRFRDdjBTcFln?oc=5\"",
@@ -195,22 +225,6 @@
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Mega-Ablöse für Younes Ebnoutalib: Eintracht Frankfurt lässt BVB bei Stürmer-Transfer zittern",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjNQT2tCU1BVTzV4N3FaU0pZRTRXRThnZUFKNWgwekFmSUFkZy13N3cyd2hsZWVHbVcwalhPNzd4NWJKbURuLXR5dWxKYkc0R204aDg0RTFwclJFbWpLUjduYlNFYXdHRVNTYm5ZQmtUalVfUXRtTlBPTElzSmhJQUVOZ0x0ci13OFh3aVNGd3I3NEdQeEJZX3JRaEgxSHlvSVNLdXNjSkJIdFFueUZLTS1SNUdDdi13aU54ZmZB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjNQT2tCU1BVTzV4N3FaU0pZRTRXRThnZUFKNWgwekFmSUFkZy13N3cyd2hsZWVHbVcwalhPNzd4NWJKbURuLXR5dWxKYkc0R204aDg0RTFwclJFbWpLUjduYlNFYXdHRVNTYm5ZQmtUalVfUXRtTlBPTElzSmhJQUVOZ0x0ci13OFh3aVNGd3I3NEdQeEJZX3JRaEgxSHlvSVNLdXNjSkJIdF",
-   "source": "Frankfurter Rundschau",
-   "date": "2026-12-08T10:41:38.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Eintracht Frankfurt",
-    "Frankfurt"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -369,20 +383,6 @@
    "tags": [
     "Gerücht",
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Bayer Leverkusen: Transfer-Spur bei Lucas Vázquez",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0tTckh1QmtHSklkZllndjlnWGpMSktnNHpEUElvN2drSFN0UFNlM2wzWlI3NFNDcmY1MmdMWXlqcTNGdU5nR2V0MEIwbC13QkFMNFEweDlDd3FHY1U2TVhwWFZCVlNtSjZVVXBYMjFfa01palYxNFo1MVJGUXRGUHdHa0FQTXpndzhqd0dSclNybEE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0tTckh1QmtHSklkZllndjlnWGpMSktnNHpEUElvN2drSFN0UFNlM2wzWlI3NFNDcmY1MmdMWXlqcTNGdU5nR2V0MEIwbC13QkFMNFEweDlDd3FHY1U2TVhwWFZCVlNtSjZVVXBYMjFfa01palYxNFo1MVJGUXRGUHdHa0FQTXpndzhqd0dSclNybEE?oc=5\" target=\"_blank\">Bayer Le",
-   "source": "Fussball Transfers",
-   "date": "2026-12-07T20:03:03.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
