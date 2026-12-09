@@ -1,15 +1,15 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-09T13:56:22.132Z",
+ "updated": "2026-12-09T15:55:05.162Z",
  "items": [
   {
-   "title": "1. FC Köln: Köln-Star Maina stellt sich vor Trainer René Wagner",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFBKdTRFeGVpbWNXR1QydHlsZ2ktVUxEOTZNNlBlVl9WSU5QN0tXd1BSNTg4a2hmbUpiaV9UNnNzRDM5dTJzcWFwWldNY25HSDhJRmk5ME9lMUI2dkFUYlduNkNiWW5pOHA4V2k5cDBHdTRaN0NRRURqajBKSV9GWEQydkI4UzJCUnJtSGtqUUFBRGc5NGtYYVhvZk5oc2dLYzUzMEhnaUNHMEhGYmU2SjBVVFVEQUFLMlNIU1lVUmc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFBKdTRFeGVpbWNXR1QydHlsZ2ktVUxEOTZNNlBlVl9WSU5QN0tXd1BSNTg4a2hmbUpiaV9UNnNzRDM5dTJzcWFwWldNY25HSDhJRmk5ME9lMUI2dkFUYlduNkNiWW5pOHA4V2k5cDBHdTRaN0NRRURqajBKSV9GWEQydkI4UzJCUnJtSGtqUUFBRGc5NGtYYVhvZk5oc2dLYzUzMEhnaUNHME",
-   "source": "BILD",
-   "date": "2026-12-09T13:48:27.000Z",
+   "title": "„Was im Sommer erzählt wurde“: Erst den Gerüchten getrotzt – jetzt dem dicken Zeh?",
+   "link": "https://geissblog.koeln/2026/12/was-im-sommer-erzaehlt-wurde-erst-den-geruechten-getrotzt-jetzt-dem-dicken-zeh/",
+   "summary": "Linton Maina ist neben Said El Mala bislang der erfolgreichste Scorer des 1. FC Köln. Dabei galt der 27-Jährige nach seiner schwachen Vorsaison schon als... Der Beitrag „Was im Sommer erzählt wurde“: Erst den Gerüchten getrotzt – jetzt dem dicken Zeh? erschien zuerst auf GEISSBLO",
+   "source": "GEISSBLOG",
+   "date": "2026-12-09T15:15:00.000Z",
    "tags": [
-    "Verein"
+    "Gerücht"
    ]
   },
   {
@@ -137,17 +137,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Zu ausrechenbar? Wagners verblüffend konstante Wechsel-Schablone",
-   "link": "https://geissblog.koeln/2026/12/zu-ausrechenbar-wagner-verblueffend-konstante-wechsel-schablone/",
-   "summary": "Beim 1. FC Köln kämpft Trainer René Wagner um seinen Job. Eine Kritik: die ausrechenbar wirkenden Wechsel während des Spiels. Ein Blick auf die Zahlen.... Der Beitrag Zu ausrechenbar? Wagners verblüffend konstante Wechsel-Schablone erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-07T23:01:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Verein"
-   ]
-  },
-  {
    "title": "„Dinge, die mich beeindruckt haben“: FC-Legende wundert sich über Trainer-Debatte",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlZmUUc2a1NJWVN5dXdZcXVEX3NuUV8yUTM3WVVZeFBCSE44TVVEaE1ubEpoTkQ2ZXJ4M2Q3VjdtV2pFRXJ2WEdMWW5RZFUwdlZ1d3E4dnlzbk9lTm1kWDY3SzBWTWNnZGIzYlFNallmNGZ2SkZIOXMtVE5oYUZGSjZqUlpkM2xOQ2FjYXlHb0hwSTZibU5fc095Q1QyVGM5NEJ6Tk5Uemk1MFI0RHBENFpma1ZxR0E?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlZmUUc2a1NJWVN5dXdZcXVEX3NuUV8yUTM3WVVZeFBCSE44TVVEaE1ubEpoTkQ2ZXJ4M2Q3VjdtV2pFRXJ2WEdMWW5RZFUwdlZ1d3E4dnlzbk9lTm1kWDY3SzBWTWNnZGIzYlFNallmNGZ2SkZIOXMtVE5oYUZGSjZqUlpkM2xOQ2FjYXlHb0hwSTZibU5fc095Q1QyVGM5NEJ6Tk5Uemk1MF",
@@ -203,6 +192,16 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXBabV9zQ05aSFZtZm1EUENwWDJPbmREZVMtZExmdlFXaFJFWjVWTHZNT1c1bTBRcFdhMzdSWVQ3dkdVX1BUeXB5UTMyX3RxQXdxUVp3WWE4OXhqNTg3a3laRXhfbUJkeFMtMkNGaGZwemxMRFRQSzRvYmszc3V5UGx3bzlTU2FEMGluNW9lZkxFSmY5cUxQdXlaU2s3Vlkzb3JNWFF3OW50dW",
    "source": "General-Anzeiger Bonn",
    "date": "2026-12-06T12:53:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Friedhelm Funkel erneuert im Doppelpass seine Köln-Bereitschaft. Was das für Trainer René Wagner heißt",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRExOM1VGaWFyVGZEYi1xMnlYMi0ydm5pZ3dxa3FINnI2Y3dzbWtVdG9xWDRjV2R0Nkx3cm9fUkxwanBzTHNnWmFuTFRDQUh4YVNpeDJaa1V3Nmg2T2htaDRKR0NBQWVwSHhHZ3E5NEczelpvbUhtZC12QU5xZEc4ZmtHNTVYZkZOb2U3cmJVNmVfMnR2MXc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQRExOM1VGaWFyVGZEYi1xMnlYMi0ydm5pZ3dxa3FINnI2Y3dzbWtVdG9xWDRjV2R0Nkx3cm9fUkxwanBzTHNnWmFuTFRDQUh4YVNpeDJaa1V3Nmg2T2htaDRKR0NBQWVwSHhHZ3E5NEczelpvbUhtZC12QU5xZEc4ZmtHNTVYZkZOb2U3cmJVNmVfMnR2MXc?oc=5\" target=\"_blank\">Frie",
+   "source": "News zur deutschen Nationalmannschaft",
+   "date": "2026-12-06T12:07:00.000Z",
    "tags": [
     "Verein"
    ]

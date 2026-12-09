@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-09T13:56:25.228Z",
+ "updated": "2026-12-09T15:55:08.278Z",
  "matches": [
   {
    "matchID": 83270,
