@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-09T08:05:05.049Z",
+ "updated": "2026-12-09T10:06:49.948Z",
  "items": [
+  {
+   "title": "Transfer-Poker um El Mala: Leipzig zeigte FC-Star schon im RB-Trikot!",
+   "link": "https://geissblog.koeln/2026/12/transfer-poker-um-el-mala-leipzig-zeigte-fc-star-schon-im-rb-trikot/",
+   "summary": "RB Leipzig hat in der vergangenen Saison intensiv um Said El Mala gepokert. Bei einer Präsentation auf ihrem Clubgelände zeigten die Sachsen den Star des... Der Beitrag Transfer-Poker um El Mala: Leipzig zeigte FC-Star schon im RB-Trikot! erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-09T08:30:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "Friedhelm Funkel signalisiert Rückkehr zum 1. FC Köln",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ET0xYSVJ0V3kycm9WekxvdHZRREJyZGh5VGI1dmtaZlFJd2FxREw3OHBBR0tnZDdoS1NtV19tS0M4Q2t0Rjd0Z2lkdjZFQVdRN3BTSmJsQy1JU0h1cnVmcmZROWJYUQ?oc=5",
@@ -127,16 +137,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Funkel fühlt mit Wagner: „Hinter jedem Trainer steckt ein Mensch“",
-   "link": "https://geissblog.koeln/2026/12/funkel-fuehlt-mit-wagner-hinter-jedem-trainer-steckt-ein-mensch/",
-   "summary": "René Wagner erlebt die nächste schwere Phase beim 1. FC Köln. Ex-Trainer Friedhelm Funkel springt dem 38-Jährigen zur Seite und fühlt mit dem FC-Coach. Die... Der Beitrag Funkel fühlt mit Wagner: „Hinter jedem Trainer steckt ein Mensch“ erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-07T14:43:50.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "„Zum Scheitern verurteilt“: Reif-Abrechnung nach Pfiffen gegen Köln-Trainer",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmY5SjJZdWxZQ1JscUhWa3BSU3A3a0ROMExYYWxvQ195VFBrVkh0WklNOWVSWlZ6bWdvX2p3ME1RWFlDc0NzWWVHdFctNGZzTnkzNVA1WHlIM1hvdzhLNnJjS25udzFtcnlzRURJaGQ3X1BJeTRTZkNNaWRGeEZLcHR4dzVsNk1NaW8yWGJQcWFndnYxTkxiWDdRMHEtX0t3cWdSWlhwWmhSZlBybThYWVpKNVBQbXZYX1g2Y01fNGpiWUF3a2JYUnVIRWg4UQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNVmY5SjJZdWxZQ1JscUhWa3BSU3A3a0ROMExYYWxvQ195VFBrVkh0WklNOWVSWlZ6bWdvX2p3ME1RWFlDc0NzWWVHdFctNGZzTnkzNVA1WHlIM1hvdzhLNnJjS25udzFtcnlzRURJaGQ3X1BJeTRTZkNNaWRGeEZLcHR4dzVsNk1NaW8yWGJQcWFndnYxTkxiWDdRMHEtX0t3cWdSWlhwWmhSZl",
@@ -152,6 +152,16 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkdlRDh6cHBETXAySGtTUWhPS1hsVW1LQWpaOFlXMWhrQXAwdWE0YjhtWFYtSUplRHA2ZTByWTBTa1RZSUZ4WHp6dDBLWW45Nk5zOVFsYTd4bWlaS1ZlRk1BWDh2TVk1aUoxdmZNdzNKMEg3b2xfRTljTktReW1tTWdtbmVKNndqUGQ2UDJBTC1aWjkyYk5CaTZlZENyMDl6ZWtPM0l3dXY2aE",
    "source": "Express",
    "date": "2026-12-07T06:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Fan-Gegenwind für FC-Trainer: Funkel fühlt mit Wagner: „Fällt ihm schwer“",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX3B0c3k4WEtwOFR2ejU0LTdSdFhLRTRuUlNpV1VVcmd2bTE5V1hiNUk3OUJUNUdUQnR6UFJEQWR5Mm1pZmZmX19meE5ETWdYWDRVQlJvakRTNldRenJ6ZWFtYW8zTTNlNk5kQjFpMUt3Y0I5dTh2LTN0Q29zVjlDUjVrY0FyX0JsM1Z4d242N0lNX2JHdTlGTWtfQTZXRy03SU1wT2dnU3cyTFlXYlV3NlRDVGZkd3BMTjRJQw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNX3B0c3k4WEtwOFR2ejU0LTdSdFhLRTRuUlNpV1VVcmd2bTE5V1hiNUk3OUJUNUdUQnR6UFJEQWR5Mm1pZmZmX19meE5ETWdYWDRVQlJvakRTNldRenJ6ZWFtYW8zTTNlNk5kQjFpMUt3Y0I5dTh2LTN0Q29zVjlDUjVrY0FyX0JsM1Z4d242N0lNX2JHdTlGTWtfQTZXRy03SU1wT2dnU3cyTF",
+   "source": "Express",
+   "date": "2026-12-06T21:21:22.000Z",
    "tags": [
     "Verein"
    ]
@@ -194,16 +204,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-06T10:46:43.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "Kessler schießt zurück: Köln-Fans brüllen Trainer Wagner ihren Frust lautstark entgegen",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2pDYWNMS0czN1RFSzdBbTQwcEVzNGxLaUNvS2hhNC1saXhBdTVzaFBibFpKdEl6WmNiQTZoNl92VS1Td3VXY05nV2p1VVNybHlSR0VDM0k5bmg1UFM1QzNoYkNZRlEyZGVmeE50aHlDaGNMMnNZa0tleFhaWVoxRVB5Zm9SdXFjcXRUaFJpVkhXSVg4bXdvclJhcGQ2bndwUGRqZnpHYUxIQ09KM2lNOTJpdkhENEU?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2pDYWNMS0czN1RFSzdBbTQwcEVzNGxLaUNvS2hhNC1saXhBdTVzaFBibFpKdEl6WmNiQTZoNl92VS1Td3VXY05nV2p1VVNybHlSR0VDM0k5bmg1UFM1QzNoYkNZRlEyZGVmeE50aHlDaGNMMnNZa0tleFhaWVoxRVB5Zm9SdXFjcXRUaFJpVkhXSVg4bXdvclJhcGQ2bndwUGRqZnpHYUxIQ0",
-   "source": "n-tv.de",
-   "date": "2026-12-05T18:58:07.000Z",
-   "tags": [
-    "Verein"
    ]
   }
  ]

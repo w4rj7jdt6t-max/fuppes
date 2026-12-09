@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:05:06.463Z",
+ "updated": "2026-12-09T10:06:51.540Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -203,21 +203,6 @@
    ]
   },
   {
-   "title": "Geht der BVB leer aus? Bundesliga-Juwel offen für Bayern-Wechsel",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NT2RSd25iZEh3UDU3VXdMYk9weF9QU2w3ZTdadDdiMV9DY0J3ZVV5Z2c1OWRjV1UwLTg0cDVYdDltSXZ0Y1g0eFJKZk43WEsxYzVuaTgtUEZHNWlfQVhCRFo4QUFoZVJnNTZNY0NqRm1ZZk03MlhlZ0dMVlpEb0V6X1d4S1p5WUhlWlVSeDU0Y3VU?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NT2RSd25iZEh3UDU3VXdMYk9weF9QU2w3ZTdadDdiMV9DY0J3ZVV5Z2c1OWRjV1UwLTg0cDVYdDltSXZ0Y1g0eFJKZk43WEsxYzVuaTgtUEZHNWlfQVhCRFo4QUFoZVJnNTZNY0NqRm1ZZk03MlhlZ0dMVlpEb0V6X1d4S1p5WUhlWlVSeDU0Y3VU?oc=5\" target=\"_blank\">Geht de",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T20:05:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "60-Millionen-Transfer zum FC Bayern? Inter-Boss spricht Klartext",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHNzOExTZ3dWVF85eG1xNzFNSkdYZFlXZjBLWHhlbVBMUVVTSjdrZHJPZzhkeVRjYno5a2o5ZWMzSTdPaEpBMTNMbXBkUVI1Z0ZpcnljbDJVMWlhQ2Q1UTliZFJldjNrVjNpS1dfSVFmUVZRZU44cHhDTjI4QWxRRFJlWnpkSzk2eWcySEE0M2RwQ0VnWDVDVGxB?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHNzOExTZ3dWVF85eG1xNzFNSkdYZFlXZjBLWHhlbVBMUVVTSjdrZHJPZzhkeVRjYno5a2o5ZWMzSTdPaEpBMTNMbXBkUVI1Z0ZpcnljbDJVMWlhQ2Q1UTliZFJldjNrVjNpS1dfSVFmUVZRZU44cHhDTjI4QWxRRFJlWnpkSzk2eWcySEE0M2RwQ0VnWDVDVGxB?oc=5\" target=\"_blank\"",
@@ -386,6 +371,20 @@
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern: Transfer-Beben um Michael Olise? Insider meldet sich zu Wort",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3lOMi01c2xnWDJGVl9sUXZaU29vVWs5aWlyQW5kZW9pWWROaXRNbU9qMGk5bEFleHZpcjlPUm9Kc1BsTENVWV9Za2E5cFlBbFF1ZUQ5Zk9mejZwSy1WV0ZOWWk5WWxHN09WRTR0amVFLUNKQktqd0lTamx5eW5wWEJEU0xxQjFlRlFYOHh5MGRvYXc4MENiNGFmSTJEbGwwNzM0VHYza21jU0U?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3lOMi01c2xnWDJGVl9sUXZaU29vVWs5aWlyQW5kZW9pWWROaXRNbU9qMGk5bEFleHZpcjlPUm9Kc1BsTENVWV9Za2E5cFlBbFF1ZUQ5Zk9mejZwSy1WV0ZOWWk5WWxHN09WRTR0amVFLUNKQktqd0lTamx5eW5wWEJEU0xxQjFlRlFYOHh5MGRvYXc4MENiNGFmSTJEbGwwNzM0VHYza21jU0",
+   "source": "sport.de",
+   "date": "2026-12-08T11:07:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   }
  ]
