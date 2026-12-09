@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-09T17:44:49.897Z",
+ "updated": "2026-12-09T19:20:57.994Z",
  "items": [
   {
    "title": "Karriere auf der Kippe: FC-Trainer warnte Jakobs mit Rollstuhl-Fotos",
@@ -197,11 +197,11 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Trainerlegende hält flammende Rede für Köln-Coach Wagner",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRndaZnd4RExyN1dvcE9ic253VVB6bFhCbmdwekg0QUxTTjJfWV9QX0lxUTR0YTA1WHpocVhMMDNzUnU1UXViQ0o1V0hQNnJmVFcwNXpkMmJGbVZJN1ZZX0NJTXN5alhOa2xCZnhsbUtkY0xWbDZybG4yQ0o1OExTeDZtVQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPRndaZnd4RExyN1dvcE9ic253VVB6bFhCbmdwekg0QUxTTjJfWV9QX0lxUTR0YTA1WHpocVhMMDNzUnU1UXViQ0o1V0hQNnJmVFcwNXpkMmJGbVZJN1ZZX0NJTXN5alhOa2xCZnhsbUtkY0xWbDZybG4yQ0o1OExTeDZtVQ?oc=5\" target=\"_blank\">Trainerlegende hält flammende",
-   "source": "90min.de",
-   "date": "2026-12-06T13:17:07.000Z",
+   "title": "Fan-Gegenwind für FC-Trainer: Funkel fühlt mit Wagner: „Fällt ihm schwer“",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX3B0c3k4WEtwOFR2ejU0LTdSdFhLRTRuUlNpV1VVcmd2bTE5V1hiNUk3OUJUNUdUQnR6UFJEQWR5Mm1pZmZmX19meE5ETWdYWDRVQlJvakRTNldRenJ6ZWFtYW8zTTNlNk5kQjFpMUt3Y0I5dTh2LTN0Q29zVjlDUjVrY0FyX0JsM1Z4d242N0lNX2JHdTlGTWtfQTZXRy03SU1wT2dnU3cyTFlXYlV3NlRDVGZkd3BMTjRJQw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNX3B0c3k4WEtwOFR2ejU0LTdSdFhLRTRuUlNpV1VVcmd2bTE5V1hiNUk3OUJUNUdUQnR6UFJEQWR5Mm1pZmZmX19meE5ETWdYWDRVQlJvakRTNldRenJ6ZWFtYW8zTTNlNk5kQjFpMUt3Y0I5dTh2LTN0Q29zVjlDUjVrY0FyX0JsM1Z4d242N0lNX2JHdTlGTWtfQTZXRy03SU1wT2dnU3cyTF",
+   "source": "Express",
+   "date": "2026-12-06T21:21:22.000Z",
    "tags": [
     "Verein"
    ]

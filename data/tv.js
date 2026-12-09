@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-09T17:44:52.597Z",
+ "updated": "2026-12-09T19:21:00.802Z",
  "matches": [
   {
    "matchID": 83270,
@@ -47,16 +47,8 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-08T20:00:00Z",
    "team1": "Manchester United FC",
    "team2": "RB Leipzig",
-   "channels": [
-    "DAZN"
-   ],
-   "evidence": [
-    {
-     "title": "Manchester United - RB Leipzig live ► Die Übertragung der Champions League auf DAZN ✅",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUHItbC1xUUtTaEJVRzVMSEdvUTM4WUFnVzdSU3NQNWhpdHVxOFNYNm5QTDRZd1dpNUM0eENqYVZqaEl3djRBdXJUR3ZJVVlIeUJwNGNGN1NuU0hNZDNOQllieTZBOUFaS0lsRWs1MmI1dzhDY3NUZFgzc2dNY0l3WWZzYTBqdHkyWUNLRUpld1Z6b0xtMTRwV0htb3BEb2JrN2J3SXJUTEU0QWRFMXdOLUFIM3V2X2JmNzEyeThnM2RWdnNKNTUzYTkzN3czcHdpell2Yi1xaWJTS2xvWUNVQ25n?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": null
   },
   {
@@ -81,16 +73,8 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-09T20:00:00Z",
    "team1": "VfB Stuttgart",
    "team2": "Lille OSC",
-   "channels": [
-    "DAZN"
-   ],
-   "evidence": [
-    {
-     "title": "VfB Stuttgart - OSC Lille live ► Die Übertragung der Champions League auf DAZN ✅",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUnQxd0J4bFN6YURqWU1xTmxDbWdsd21KWnNXdmE1RkkwTjRDbm5GMmZvRnRXMTZXS05QQk1EWExXNThKZS1HVXJGVFJFWEJMRy1WXzJQZkpXUWVnaDNsWnpzazlWb1liZUVHaUtPWmZWR1NNVndMaGxjVHNhWFdpSnRIbDRxaEY5bE92eldhUjh0dXVkVUp2R290TGUySXZ3Wkc4R3Jvbm5RWnZTcWIwQVlTM2Q3VEJuMFFPbmdkakF0NUlzdHNzVXIwekxndlpaNC1OVWpTc2l3NEU?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": "https://www.kicker.de/wer-uebertraegt-vfb-stuttgart-gegen-lille-osc-heute-live-im-tv-stream-1279112/artikel"
   },
   {

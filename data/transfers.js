@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-09T17:44:51.405Z",
+ "updated": "2026-12-09T19:20:59.497Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,62 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Der Sport-Tag: Hansi Flicks FC Barcelona befeuert Gerüchte über gigantischen Transfer",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSV90OEFHTi1WV0Y3S3FQRGFFQldla3RNV3hUakRqLTJCLUZSQkQzWlBsYjRWRUFSdlp5ZEFKVHpBS2pMTVgtNzJXUUcxSnhpRzY1akhHUWNqeFFGNTFWM19mNHZpSjhvczZhSlMwbU83X0Q2Tk0zdDlYUGJfcF9VeWxEWlRPQnRYUXFUZTgyak1vNXJfdW1XanhPSEhUSzdyb3BrcEVzd2VLOEVhNFhWekw1QlcyWkQ2dVNxYzlFV2x2eU1tLWV3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOSV90OEFHTi1WV0Y3S3FQRGFFQldla3RNV3hUakRqLTJCLUZSQkQzWlBsYjRWRUFSdlp5ZEFKVHpBS2pMTVgtNzJXUUcxSnhpRzY1akhHUWNqeFFGNTFWM19mNHZpSjhvczZhSlMwbU83X0Q2Tk0zdDlYUGJfcF9VeWxEWlRPQnRYUXFUZTgyak1vNXJfdW1XanhPSEhUSzdyb3BrcEVzd2VLOE",
+   "source": "n-tv.de",
+   "date": "2026-12-09T19:00:51.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Olise-Transfer zu Real Madrid: Klare Preisvorstellung",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0N1Znc1cGE5dlZYWE5UZk1HWEtrcTM4dG5JLTAzemdOMklMX05NelJ6TV9EUWxWUXJwVlgtallGeTJoblE2N1IzRWJVNFM5Sk13ZkVNTkZ0aUh4eHQzeGtKeWtvMm5NRGUwV0pNS0c0Uks1RldFbGRtLVh1LWZlOHF4WVR2SDJmTjczRQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0N1Znc1cGE5dlZYWE5UZk1HWEtrcTM4dG5JLTAzemdOMklMX05NelJ6TV9EUWxWUXJwVlgtallGeTJoblE2N1IzRWJVNFM5Sk13ZkVNTkZ0aUh4eHQzeGtKeWtvMm5NRGUwV0pNS0c0Uks1RldFbGRtLVh1LWZlOHF4WVR2SDJmTjczRQ?oc=5\" target=\"_blank\">Olise-Transfer zu",
+   "source": "fussballdaten.de",
+   "date": "2026-12-09T18:54:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Real Madrid"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Neue Details zu geplatztem Transfer von Vinicius Junior zum FC Arsenal enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU2ktczlMUUF0UjdEMmhQM09yckhHeHdhUjluaF9TS0F0dXBZeE9lTU9ES0NSTHpBcnBrSDhWMERNZXVRVGlRclhOaXBkUWFsWUdvU3ozMk84azZFUmFTeG4yY2VyMnQzZFNnTzBxbjZxX09nZnJoN2hoZkpFZmVuQnZRa3ZsWHNiakt6cldOUWo3SGVJUzI2S2luMzQzRTh6LVg5aWpUTkhqLWtYcHBBNlJNbFJJaldaWU1PdzJYZzN5Q3p2UUpYbWk3OGpMY0lFOTlidDdYYm5NMzdBS1RIQW1EZkVMbW9QSl8zRDhNUGVzdXY4Q1BmdW1Pa0lGQWl6NmF6aA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxPU2ktczlMUUF0UjdEMmhQM09yckhHeHdhUjluaF9TS0F0dXBZeE9lTU9ES0NSTHpBcnBrSDhWMERNZXVRVGlRclhOaXBkUWFsWUdvU3ozMk84azZFUmFTeG4yY2VyMnQzZFNnTzBxbjZxX09nZnJoN2hoZkpFZmVuQnZRa3ZsWHNiakt6cldOUWo3SGVJUzI2S2luMzQzRTh6LVg5aWpUTkhqLW",
+   "source": "SPOX",
+   "date": "2026-12-09T18:53:50.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Bayern-Boss Dreesen reagiert auf Prag-Klatsche: „Die Antwort ist nicht Winter-Transfers“",
+   "link": "https://www.transfermarkt.de/bayern-boss-dreesen-reagiert-auf-prag-klatsche-die-antwort-ist-nicht-winter-transfers-quot-/view/news/492075",
+   "summary": "Vorstandschef Jan-Christian Dreesen sieht auch nach der alarmierenden Niederlage des FC Bayern gegen Slavia Prag in der Champions League m&ouml;gliche Winter-Eink&auml;ufe nicht als Allheilmittel...",
+   "source": "Transfermarkt",
+   "date": "2026-12-09T18:05:16.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "FC Bayern: Transfer-Attacke? FCB-Bosse äußern sich",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9kbDM0V0Jra3QtNXNWT19jeGZHb3AzdHduVU1aQVdkMm52QTFyV3Z3ZlZkNzU2ZWFxUTU3QS1mSEhmZzg2NW9sV0x4QWl4WUNKal9oWk5LS2pDRzRvaUhJMFRpc3F6cjhBYV9nVC02MDJEemUxUDA5bXhBQkhPS0RPNk5lX0dpa053WG05ektWQQ?oc=5",
@@ -132,17 +188,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "22 Tore: BVB mit Interesse an Shootingstar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS0pvTGlpaklFbHNMdDRkQkxweU5QSmU5QTJXMGNablctX1BWN29yQlk5LWREU25FOFNNeWsxNGt1MG9hYUpLdUxvT1NoWUJUUDBEMW1oNS1iaFBIYXJneF9QNTc1cUJ0LTktUERnX0RRdk91NVctbFZoTEh6X254Q1VzMk1YelBCLVJpeFl3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQS0pvTGlpaklFbHNMdDRkQkxweU5QSmU5QTJXMGNablctX1BWN29yQlk5LWREU25FOFNNeWsxNGt1MG9hYUpLdUxvT1NoWUJUUDBEMW1oNS1iaFBIYXJneF9QNTc1cUJ0LTktUERnX0RRdk91NVctbFZoTEh6X254Q1VzMk1YelBCLVJpeFl3?oc=5\" target=\"_blank\">22 Tore: BVB mi",
-   "source": "Fussball Europa",
-   "date": "2026-12-09T14:38:01.000Z",
+   "title": "Ribérys Bayern-Transfer wäre fast gescheitert – „Dann ist Uli Hoeneß explodiert“",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlh5RFhPTVZDdHhIcFNQbmJDY1NaeDNhblkwNnhTLV9hUEdwa3huTjVoYXg5WUFPUW50NlcwMEM2dUdJc2k0NVNONDAxZlRndERkUk4tRWxaSEZ0MU55c3lweFNsM1I4RDFXUGxJRFJ6Wk5Zc1FmQkNVR2JCQ0dncUNfcGdudVNzbmZLQTlrSXZVa05BTVplajRUbWZGcnktSW5sVE9XMWlsYUdrRUlkeExQVzFSRlg1NDZWOHViYjZtSjk2QVQwbg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlh5RFhPTVZDdHhIcFNQbmJDY1NaeDNhblkwNnhTLV9hUEdwa3huTjVoYXg5WUFPUW50NlcwMEM2dUdJc2k0NVNONDAxZlRndERkUk4tRWxaSEZ0MU55c3lweFNsM1I4RDFXUGxJRFJ6Wk5Zc1FmQkNVR2JCQ0dncUNfcGdudVNzbmZLQTlrSXZVa05BTVplajRUbWZGcnktSW5sVE9XMWlsYU",
+   "source": "Transfermarkt",
+   "date": "2026-12-09T15:12:00.000Z",
    "fee": null,
    "clubs": [
-    "BVB"
+    "Bayern"
    ],
    "tags": [
-    "Gerücht"
+    "Transfer"
    ]
   },
   {
@@ -330,62 +386,6 @@ window.FUPPES_DATA["transfers"] = {
    "tags": [
     "Gerücht",
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Matthäus mit klarem Vorschlag: Diesen Spieler soll der FC Bayern verpflichten",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGVUem5vNDlSMGRkVzhSeFlHbWozZl9VMkRXNkhMa0c2X0xGTlhXMUtEMkN6d0d0b2Q5cHp4ZFNWcVFyd2NzQWZOdmtTT0t1YVdWZExQbGtzdFEwYXRKdG1ZOE1YeHg0MGhFX0Mwc1U5U3dZdFctc0ZrbVhnNDJRZjdvU2RGdDA5U0o3MHVudjVGN1lhUUh5Si1nT0dOc3V2Y3ZoZzczNA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGVUem5vNDlSMGRkVzhSeFlHbWozZl9VMkRXNkhMa0c2X0xGTlhXMUtEMkN6d0d0b2Q5cHp4ZFNWcVFyd2NzQWZOdmtTT0t1YVdWZExQbGtzdFEwYXRKdG1ZOE1YeHg0MGhFX0Mwc1U5U3dZdFctc0ZrbVhnNDJRZjdvU2RGdDA5U0o3MHVudjVGN1lhUUh5Si1nT0dOc3V2Y3ZoZzczNA?oc=",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T15:55:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Neue Transfer-Option des BVB enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdV9pSy15N0xLeWxfQ2pTSzRpcmZJbXlQRmJzSklENGpfX2RlSFMtaXlxX2cyMkpRa1dvVks0TUp4NTVoNXk0aVFCUEs0Y2tEQlJpTHZLeklBQmk2M05Lc0Qxbm5VUFRVX0t1SDJXMDlHSmkyNWppRzZQdHVPcmJFYmFR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPdV9pSy15N0xLeWxfQ2pTSzRpcmZJbXlQRmJzSklENGpfX2RlSFMtaXlxX2cyMkpRa1dvVks0TUp4NTVoNXk0aVFCUEs0Y2tEQlJpTHZLeklBQmk2M05Lc0Qxbm5VUFRVX0t1SDJXMDlHSmkyNWppRzZQdHVPcmJFYmFR?oc=5\" target=\"_blank\">Neue Transfer-Option des BVB en",
-   "source": "sport.de",
-   "date": "2026-12-08T15:49:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Vertrag läuft aus: Alisson will in Liverpool bleiben",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnhkYVU3VGoxa2x2UWZKemRHeHNJZWpRU05ZcS0tQ3RIcG9ZaGpQTUpGZkFsd3o1TjhFWlpCOFEzWUdEN2tTU2tPYXQ5RlFvVDY3Qk1uZWZuYTdJa3ctWXc0LTVhWUVSQVdheWxNNUtHaHhzbUhxNDVURTQ5WTNyRmc2cFNfN2cxRkR0TmFJdzMyX1pjcHl0dU9IeHM2Wi1UaWZqYzdWcw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnhkYVU3VGoxa2x2UWZKemRHeHNJZWpRU05ZcS0tQ3RIcG9ZaGpQTUpGZkFsd3o1TjhFWlpCOFEzWUdEN2tTU2tPYXQ5RlFvVDY3Qk1uZWZuYTdJa3ctWXc0LTVhWUVSQVdheWxNNUtHaHhzbUhxNDVURTQ5WTNyRmc2cFNfN2cxRkR0TmFJdzMyX1pjcHl0dU9IeHM2Wi1UaWZqYzdWcw?oc=",
-   "source": "Kicker",
-   "date": "2026-12-08T14:51:23.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Poker um Brügge-Stürmer Nicolo Tresoldi: Hohe Ablöse könnte FC Bayern abschrecken",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ1pLZVFXdGRrQnF0Mzl1VFZIZW9Hb2hRNGNjNDVBUGd2RElpQ1VMZTV1bXZFaDVnNWJDSlBfcWJBT3NnU0k4ODhqeUNxZjY5bkExdzhDa0tIU1pQQUYtUzUtc0hZV3MtSGl5TWJ3TUk1N2llWVBNUklMNTJUbEIweWttX3oyWUxXS1N3MkJyek5LeHB5bUdKb2NoS21BSHJHdGlQYzZGZXc0dmdwZ0dBT1dBRHZYX2dFWnUzSktPb0Zob2h1Ynh3bWhZZURmYURYanQ3MQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ1pLZVFXdGRrQnF0Mzl1VFZIZW9Hb2hRNGNjNDVBUGd2RElpQ1VMZTV1bXZFaDVnNWJDSlBfcWJBT3NnU0k4ODhqeUNxZjY5bkExdzhDa0tIU1pQQUYtUzUtc0hZV3MtSGl5TWJ3TUk1N2llWVBNUklMNTJUbEIweWttX3oyWUxXS1N3MkJyek5LeHB5bUdKb2NoS21BSHJHdGlQYzZGZXc0dm",
-   "source": "Absolut Fussball",
-   "date": "2026-12-08T14:04:17.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]
