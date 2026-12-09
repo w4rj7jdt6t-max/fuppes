@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:20:59.497Z",
+ "updated": "2026-12-09T21:21:10.453Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -42,6 +42,48 @@
   ]
  },
  "items": [
+  {
+   "title": "BVB-Transfer: Younes Ebnoutalib wäre „behämmert“",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaVZUejB6YmtEbG9pQy0tSGZOMXptY0Q3NUhndGJPUW4wa3NIeE9OZ0RfUG15WU5DWGYxaHFYeThRVXR0NjJKdVlfSlFfS293ZDk1bGliNk1vOGp2UTZQU01PdndzenNjeW9WWmxrWTUtN3hYYlNsM2FFWlFOd1gwODh3MWxTN3BFdV90elBqeHdqejBuZ2lUS1BZVQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOaVZUejB6YmtEbG9pQy0tSGZOMXptY0Q3NUhndGJPUW4wa3NIeE9OZ0RfUG15WU5DWGYxaHFYeThRVXR0NjJKdVlfSlFfS293ZDk1bGliNk1vOGp2UTZQU01PdndzenNjeW9WWmxrWTUtN3hYYlNsM2FFWlFOd1gwODh3MWxTN3BFdV90elBqeHdqejBuZ2lUS1BZVQ?oc=5\" target=\"_blan",
+   "source": "Fussball Transfers",
+   "date": "2026-12-09T21:15:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Guter Deal mit Karim Adeyemi | Barça",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNajFDUDlQZUNwdVRrN19hbmxFdXBqS1JTZE1vazdiaFhiUk1kVFpiOGdDa1pGYTZQRkdYTE5aVWJMVG0xQnFPVG5BbjVSVFJqX1AwSjEySEUtRlZWbmx1c1hTWmZjNVZiVzBST0tUYVdFTXRZVU1EandGemZxbm8tZi1SSQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNajFDUDlQZUNwdVRrN19hbmxFdXBqS1JTZE1vazdiaFhiUk1kVFpiOGdDa1pGYTZQRkdYTE5aVWJMVG0xQnFPVG5BbjVSVFJqX1AwSjEySEUtRlZWbmx1c1hTWmZjNVZiVzBST0tUYVdFTXRZVU1EandGemZxbm8tZi1SSQ?oc=5\" target=\"_blank\">Guter Deal mit Karim Adeyemi ",
+   "source": "Fussball Transfers",
+   "date": "2026-12-09T20:06:49.000Z",
+   "fee": null,
+   "clubs": [
+    "Barça"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "20:16 Hansi Flick und der FC Barcelona befeuern heiße Gerüchte über Mega-Transfer",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON2NJSUVaVjlVbjRTZVlEdy1haThEYmduSUxxWGFJaTMzQnFNRUFYZUU3Vk94RlQ5dDJDTEdXQ1RNcGpQR0xHVzZadW9udk1NR3ZTeGlhVzBCTnVjZ2tnRmxRMU9mb25NdWRkR0xfRGdsQW5ocktNNmVDWC10YWNveTk4TVFvQnNoSjZsZTVnTGpIWUl4SDdJcVNpY0syTGp1RXlEWjNLTjBsZ2JtRGRSVTdmb3lVOGlOTGJvOUREajNmTVZTSnVCQTk0anR4Wmx3MU1jTXB3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxON2NJSUVaVjlVbjRTZVlEdy1haThEYmduSUxxWGFJaTMzQnFNRUFYZUU3Vk94RlQ5dDJDTEdXQ1RNcGpQR0xHVzZadW9udk1NR3ZTeGlhVzBCTnVjZ2tnRmxRMU9mb25NdWRkR0xfRGdsQW5ocktNNmVDWC10YWNveTk4TVFvQnNoSjZsZTVnTGpIWUl4SDdJcVNpY0syTGp1RXlEWjNLTjBsZ2",
+   "source": "n-tv.de",
+   "date": "2026-12-09T19:46:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "Der Sport-Tag: Hansi Flicks FC Barcelona befeuert Gerüchte über gigantischen Transfer",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSV90OEFHTi1WV0Y3S3FQRGFFQldla3RNV3hUakRqLTJCLUZSQkQzWlBsYjRWRUFSdlp5ZEFKVHpBS2pMTVgtNzJXUUcxSnhpRzY1akhHUWNqeFFGNTFWM19mNHZpSjhvczZhSlMwbU83X0Q2Tk0zdDlYUGJfcF9VeWxEWlRPQnRYUXFUZTgyak1vNXJfdW1XanhPSEhUSzdyb3BrcEVzd2VLOEVhNFhWekw1QlcyWkQ2dVNxYzlFV2x2eU1tLWV3?oc=5",
@@ -99,15 +141,14 @@
    ]
   },
   {
-   "title": "FC Bayern: Transfer-Attacke? FCB-Bosse äußern sich",
+   "title": "Transfer-Attacke? Bayern-Bosse äußern sich",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9kbDM0V0Jra3QtNXNWT19jeGZHb3AzdHduVU1aQVdkMm52QTFyV3Z3ZlZkNzU2ZWFxUTU3QS1mSEhmZzg2NW9sV0x4QWl4WUNKal9oWk5LS2pDRzRvaUhJMFRpc3F6cjhBYV9nVC02MDJEemUxUDA5bXhBQkhPS0RPNk5lX0dpa053WG05ektWQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9kbDM0V0Jra3QtNXNWT19jeGZHb3AzdHduVU1aQVdkMm52QTFyV3Z3ZlZkNzU2ZWFxUTU3QS1mSEhmZzg2NW9sV0x4QWl4WUNKal9oWk5LS2pDRzRvaUhJMFRpc3F6cjhBYV9nVC02MDJEemUxUDA5bXhBQkhPS0RPNk5lX0dpa053WG05ektWQQ?oc=5\" target=\"_blank\">FC Bayern",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9kbDM0V0Jra3QtNXNWT19jeGZHb3AzdHduVU1aQVdkMm52QTFyV3Z3ZlZkNzU2ZWFxUTU3QS1mSEhmZzg2NW9sV0x4QWl4WUNKal9oWk5LS2pDRzRvaUhJMFRpc3F6cjhBYV9nVC02MDJEemUxUDA5bXhBQkhPS0RPNk5lX0dpa053WG05ektWQQ?oc=5\" target=\"_blank\">Transfer-",
    "source": "sport.de",
    "date": "2026-12-09T17:12:00.000Z",
    "fee": null,
    "clubs": [
-    "Bayern",
-    "FCB"
+    "Bayern"
    ],
    "tags": [
     "Gerücht"
@@ -341,50 +382,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern und BVB jagen Brasilien-Torjäger: Transfer-Details enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlBVbzZuamgxZHJzWlo5NzZOMDJpT0xFdUVaT0dXN0I5ZjltY09QenpnS09MdTdpY21fbHpleVl3amZpeWtzQ1NGRlFCaVNLMWQ4SDZOR1llWVNEV05iZFFXbnRhS1UwbThRWHhKTkpiSzRRVDBjb0RQSnZSMlh5S2J6MDJaSEY2YjhTTHdHZmo1OG0tMThSZGxxejRDeGRBZUFR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlBVbzZuamgxZHJzWlo5NzZOMDJpT0xFdUVaT0dXN0I5ZjltY09QenpnS09MdTdpY21fbHpleVl3amZpeWtzQ1NGRlFCaVNLMWQ4SDZOR1llWVNEV05iZFFXbnRhS1UwbThRWHhKTkpiSzRRVDBjb0RQSnZSMlh5S2J6MDJaSEY2YjhTTHdHZmo1OG0tMThSZGxxejRDeGRBZUFR?oc=5\" tar",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T17:25:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "HSV-Idol vor Transfer zu Manchester United – So wurde er verhindert",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5\" target=\"_blank\">HSV-Idol vor Transfer zu Manchester United ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T17:05:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Manchester United"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Antwerpen trennt sich von Compper - Bleibt Alisson in Liverpool?",
-   "link": "https://www.kicker.de/transferticker-953155/artikel#omrss",
-   "summary": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "source": "kicker",
-   "date": "2026-12-08T16:26:02.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
-   ],
-   "tags": [
-    "Gerücht",
-    "Vertrag"
    ]
   }
  ]
