@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-09T05:51:27.130Z",
+ "updated": "2026-12-09T08:05:06.463Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,62 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "BVB optimistisch: Guirassy winkt langfristiger Vertrag",
+   "link": "https://www.transfermarkt.de/guirassy-winkt-langfristiger-vertrag-bvb-optimistisch-hinsichtlich-verlangerung/view/news/492014",
+   "summary": "&bdquo;Es gab eine Phase, in der ich nicht gl&uuml;cklich war. Heute bin ich sehr gl&uuml;cklich. Und grunds&auml;tzlich kann ich es mir vorstellen&ldquo;, sagte Serhou Guirassy Ende November der...",
+   "source": "Transfermarkt",
+   "date": "2026-12-09T07:35:46.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "FC Bayern | Debakel als Transfer-Treiber? Eberl reagiert deutlich",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRU9mc3BfMGRSeEhpOXJIa3U5WC03YjlnTG5Iakt0Vi1pS29kYzd2YW9YbDhIMnhhSEZ3dWhaU1gtZFlpaGlTV2NXdjBmTExrbDBZeVB3bV94NjJjdlkwVWNTWG1BN3NmVGtfS1FLNW1fS0ExenhyN095WEhPbW1IVXpQNEI5WjZ6RmFEanJwcV9PN1lxeE5OMjdQQlJ6aEFzMXFv?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQRU9mc3BfMGRSeEhpOXJIa3U5WC03YjlnTG5Iakt0Vi1pS29kYzd2YW9YbDhIMnhhSEZ3dWhaU1gtZFlpaGlTV2NXdjBmTExrbDBZeVB3bV94NjJjdlkwVWNTWG1BN3NmVGtfS1FLNW1fS0ExenhyN095WEhPbW1IVXpQNEI5WjZ6RmFEanJwcV9PN1lxeE5OMjdQQlJ6aEFzMXFv?oc=5\" tar",
+   "source": "sport.de",
+   "date": "2026-12-09T07:31:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Transfer-Ticker: Tresoldi \"Top-Kandidat\" des FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkJ4VGVUZXQ1VXBsbzFmNF9DSlFWdElWSjA3czlLYjJfOFFMQXBfR2UxTGtzbjRDQklWNEQ1Wm1GcUV0S0ktTEJ5NWhVZVZ2V1plY21KX3lMc01fY3ZZS080WUt6b3pEQmxoLXZ5YUFzUHlIcHRJTWd4MFNacHV4dG1rU1lmLWYtSWtMdzlaVnI1dw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkJ4VGVUZXQ1VXBsbzFmNF9DSlFWdElWSjA3czlLYjJfOFFMQXBfR2UxTGtzbjRDQklWNEQ1Wm1GcUV0S0ktTEJ5NWhVZVZ2V1plY21KX3lMc01fY3ZZS080WUt6b3pEQmxoLXZ5YUFzUHlIcHRJTWd4MFNacHV4dG1rU1lmLWYtSWtMdzlaVnI1dw?oc=5\" target=\"_blank\">Transfer-",
+   "source": "sport.de",
+   "date": "2026-12-09T07:10:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Kobel-Abgang beim BVB? Book spricht Machtwort",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWZIM3JlYnFHS2FCdFRha2Y1WnJVbndFTmgzZEdwWWJvbWNjSzlGSXRkRHdFN3lFTlUyc2U3ZUlPaGpzWHQ1ZlY0ZE5nRU04c0FfS0JYZjJ2SUFvZElMUFA0cUUzQ2dqVEh0UmNubEFOTnNDRUlEaUVlZmRLUXNVaEdTWUFhUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWZIM3JlYnFHS2FCdFRha2Y1WnJVbndFTmgzZEdwWWJvbWNjSzlGSXRkRHdFN3lFTlUyc2U3ZUlPaGpzWHQ1ZlY0ZE5nRU04c0FfS0JYZjJ2SUFvZElMUFA0cUUzQ2dqVEh0UmNubEFOTnNDRUlEaUVlZmRLUXNVaEdTWUFhUQ?oc=5\" target=\"_blank\">Kobel-Abgang beim BVB? Bo",
+   "source": "fussballdaten.de",
+   "date": "2026-12-09T06:00:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "\"Klare Rote Karte\": Baumgartner nach umstrittener Hand-Szene fassungslos",
    "link": "https://www.kicker.de/klare-rote-karte-baumgartner-nach-umstrittener-hand-szene-fassungslos-1279359/artikel#omrss",
@@ -331,62 +387,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern: Transfer-Beben um Michael Olise? Insider meldet sich zu Wort",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3lOMi01c2xnWDJGVl9sUXZaU29vVWs5aWlyQW5kZW9pWWROaXRNbU9qMGk5bEFleHZpcjlPUm9Kc1BsTENVWV9Za2E5cFlBbFF1ZUQ5Zk9mejZwSy1WV0ZOWWk5WWxHN09WRTR0amVFLUNKQktqd0lTamx5eW5wWEJEU0xxQjFlRlFYOHh5MGRvYXc4MENiNGFmSTJEbGwwNzM0VHYza21jU0U?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3lOMi01c2xnWDJGVl9sUXZaU29vVWs5aWlyQW5kZW9pWWROaXRNbU9qMGk5bEFleHZpcjlPUm9Kc1BsTENVWV9Za2E5cFlBbFF1ZUQ5Zk9mejZwSy1WV0ZOWWk5WWxHN09WRTR0amVFLUNKQktqd0lTamx5eW5wWEJEU0xxQjFlRlFYOHh5MGRvYXc4MENiNGFmSTJEbGwwNzM0VHYza21jU0",
-   "source": "sport.de",
-   "date": "2026-12-08T11:07:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Declan Rice verlängert bei Arsenal bis 2031: England-Star unterschreibt neuen Mega-Vertrag",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3ZEcGdpU2taLXM1bWVhWi1McTgxRnYySmxRYnNfNWdpUzktOGNPRGhkd1pzVEhzM056ZFE5ZmhUNkQ0dDB1RVhFYTQ4bDI2ck14aHNZNWRRMFRfSzl2SktMVGRobk9tWmJodTNMamh6OHJwMW1HNTZVVnRXYURBX3ZZQ2V3OVVyMnd3WWMwemhjMjdMS252aUNPWExwcUx4Y21hUE5RRG9ld1RseGJsVXJWdTFUX1dLQm44eU5DRVA3NFMwMHJOZVJ0YmFLVGVOd3RXMThMcw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3ZEcGdpU2taLXM1bWVhWi1McTgxRnYySmxRYnNfNWdpUzktOGNPRGhkd1pzVEhzM056ZFE5ZmhUNkQ0dDB1RVhFYTQ4bDI2ck14aHNZNWRRMFRfSzl2SktMVGRobk9tWmJodTNMamh6OHJwMW1HNTZVVnRXYURBX3ZZQ2V3OVVyMnd3WWMwemhjMjdMS252aUNPWExwcUx4Y21hUE5RRG9ld1",
-   "source": "Sky.de",
-   "date": "2026-12-08T10:28:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Neuer Torwart: Transfer-Ratschlag an FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5\" target=\"_",
-   "source": "Fussball Transfers",
-   "date": "2026-12-08T10:25:07.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Bayern-Wechsel? Nicolò Tresoldi lässt Hintertür offen",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5\" target=\"_blank\">Bayern-W",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T10:10:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]

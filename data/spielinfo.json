@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:51:27.797Z",
+ "updated": "2026-12-09T08:05:07.176Z",
  "fc": [
   {
    "start": "2025-12-13T17:30:00.000Z",
@@ -1864,7 +1864,59 @@
    "goals": []
   }
  ],
- "press": [],
+ "press": [
+  {
+   "who": "fc",
+   "id": "2IRnxbW5liY",
+   "title": "Pressekonferenz vor Leipzig | 1. FC Köln",
+   "date": "2026-12-07T09:41:30+00:00",
+   "url": "https://www.youtube.com/watch?v=2IRnxbW5liY",
+   "summary": "Der 1. FC Köln trifft am 13. Spieltag der Bundesliga-Saison 2026/27 auf RB Leipzig. Das Spiel findet am Samstag, 12. Dezember 2026, um 15.30 Uhr im RheinEnergieSTADION statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Freitag, 11. Dezember 2026, um 13.30 Uhr die Fragen der Press",
+   "quotes": []
+  },
+  {
+   "who": "fc",
+   "id": "QuFbzjts3X8",
+   "title": "„Wir belohnen uns nicht mit unseren Chancen“ - PK nach Augsburg | FC Augsburg – 1. FC Köln | 0:2",
+   "date": "2026-12-05T18:02:43+00:00",
+   "url": "https://www.youtube.com/watch?v=QuFbzjts3X8",
+   "summary": "Nach dem Auswärtsspiel in Augsburg sprechen die beiden Cheftrainer Manuel Baum und René Wagner mit der Presse.",
+   "quotes": [
+    "Wir belohnen uns nicht mit unseren Chancen"
+   ]
+  },
+  {
+   "who": "fc",
+   "id": "JPyWIic2pVM",
+   "title": "„Uns hat die Griffigkeit gefehlt“ - Pressekonferenz nach Kiel | Holstein Kiel – 1. FC Köln | 5:2",
+   "date": "2026-12-01T20:57:32+00:00",
+   "url": "https://www.youtube.com/watch?v=JPyWIic2pVM",
+   "summary": "Nach dem DFB-Pokal Achtelfinale gegen Holstein Kiel sprechen die beiden Cheftrainer Mitch Kniat und René Wagner mit der Presse.",
+   "quotes": [
+    "Uns hat die Griffigkeit gefehlt"
+   ]
+  },
+  {
+   "who": "fc",
+   "id": "6KvmBNCVrPA",
+   "title": "Pressekonferenz vor Kiel | 1. FC Köln",
+   "date": "2026-11-30T09:19:24+00:00",
+   "url": "https://www.youtube.com/watch?v=6KvmBNCVrPA",
+   "summary": "Der 1. FC Köln trifft im DFB-Pokal-Achtelfinale auf Holstein Kiel. Das Spiel findet am Dienstag, 01. Dezember 2026, um 18.00 Uhr im Holstein Stadion statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Montag, 30. November 2026, um 10.00 Uhr die Fragen der Presse. Der PK-Livestream",
+   "quotes": []
+  },
+  {
+   "who": "fc",
+   "id": "8iIB_ULtq8g",
+   "title": "„Im richtigen Moment Tore geschossen“ - Pressekonferenz nach Elversberg | Köln - SV Elversberg 5:0",
+   "date": "2026-11-28T21:03:15+00:00",
+   "url": "https://www.youtube.com/watch?v=8iIB_ULtq8g",
+   "summary": "Nach dem 5:0 Sieg sprechen die beiden Cheftrainer Vincent Wagner und René Wagner mit der Presse. #KOEELV #effzeh",
+   "quotes": [
+    "Im richtigen Moment Tore geschossen"
+   ]
+  }
+ ],
  "referees": [
   {
    "title": "Die Schiedsrichter-Ansetzungen am 12. Spieltag",
