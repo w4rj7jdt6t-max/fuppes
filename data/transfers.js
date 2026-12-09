@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-09T11:52:32.843Z",
+ "updated": "2026-12-09T13:56:23.900Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,20 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "BVB-Transferziel Reguła hat seinen künftigen Klub gewählt",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWlnTVhoTm9JVHowUjI5ajJHU3ByTUhnckR0VGw2MU0zQklWNEdlaWI4TkZabGcyX2QxRXhZdlVPd2VZcmo1YWFpU2EydGdVNVhuYVNYMFFySFZKSXhFN2NHS05ocnB4dWtBVllfN0hqVXg5Q2ZUMFhScUdzZWp3c0VqT0o1MElFNGRxTnF5eC1GYTVi?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWlnTVhoTm9JVHowUjI5ajJHU3ByTUhnckR0VGw2MU0zQklWNEdlaWI4TkZabGcyX2QxRXhZdlVPd2VZcmo1YWFpU2EydGdVNVhuYVNYMFFySFZKSXhFN2NHS05ocnB4dWtBVllfN0hqVXg5Q2ZUMFhScUdzZWp3c0VqT0o1MElFNGRxTnF5eC1GYTVi?oc=5\" target=\"_blank\">BVB-Tra",
+   "source": "fussballdaten.de",
+   "date": "2026-12-09T13:02:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "BVB optimistisch: Guirassy winkt langfristiger Vertrag",
    "link": "https://www.transfermarkt.de/guirassy-winkt-langfristiger-vertrag-bvb-optimistisch-hinsichtlich-verlangerung/view/news/492014",
@@ -97,38 +111,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "\"Klare Rote Karte\": Baumgartner nach umstrittener Hand-Szene fassungslos",
-   "link": "https://www.kicker.de/klare-rote-karte-baumgartner-nach-umstrittener-hand-szene-fassungslos-1279359/artikel#omrss",
-   "summary": "Bei Manchester United legte RB Leipzig einen über weite Strecken ganz starken Auftritt an den Tag und holte einen mehr als verdienten ersten Auswärtspunkt in der Königsklasse. Dennoch hielt sich die Freude bei Christoph Baumgartner hinterher schwer in Grenzen - was vor allem an e",
-   "source": "kicker",
-   "date": "2026-12-08T23:59:16.000Z",
-   "fee": null,
-   "clubs": [
-    "RB Leipzig",
-    "Leipzig",
-    "Manchester United"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "\"Dieser Punkt könnte für RB am Ende Gold wert sein\"",
-   "link": "https://www.kicker.de/dieser-punkt-koennte-fuer-rb-am-ende-gold-wert-sein-1279383/video#omrss",
-   "summary": "RB Leipzig holt einen Punkt im Old Trafford gegen Manchester United und dieser könnte am Ende der Champions-League-Vorrunde noch extrem wichtig werden, wie kicker-Reporter Oliver Hartmann weiß.",
-   "source": "kicker",
-   "date": "2026-12-08T23:51:02.000Z",
-   "fee": null,
-   "clubs": [
-    "RB Leipzig",
-    "Leipzig",
-    "Manchester United"
-   ],
-   "tags": [
-    "Fix"
    ]
   },
   {
@@ -247,20 +229,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Finaler Transfer-Korb für den FC Bayern?",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2lQM1BnSERuQmpOa1FSRHV1VjE5VHVhQW83UnNSS213M2lXcTZJQmVsTlE5bHo1YUlpcHFqUndHVXVKeS00Z0JKdjR3a3dmOVFCMjFmZzd5NDJUM3dna085SmxBVVpNcnIzQlctV25jNzl2ZG1mVTBxRnZhUmsyZDExMHdOb1UxazBkcmE3U0EzWFVyeTdrYmx1aGQ1TmpkZXlwWg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2lQM1BnSERuQmpOa1FSRHV1VjE5VHVhQW83UnNSS213M2lXcTZJQmVsTlE5bHo1YUlpcHFqUndHVXVKeS00Z0JKdjR3a3dmOVFCMjFmZzd5NDJUM3dna085SmxBVVpNcnIzQlctV25jNzl2ZG1mVTBxRnZhUmsyZDExMHdOb1UxazBkcmE3U0EzWFVyeTdrYmx1aGQ1TmpkZXlwWg?oc=5\" t",
-   "source": "Fussball Transfers",
-   "date": "2026-12-08T16:06:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Matthäus mit klarem Vorschlag: Diesen Spieler soll der FC Bayern verpflichten",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGVUem5vNDlSMGRkVzhSeFlHbWozZl9VMkRXNkhMa0c2X0xGTlhXMUtEMkN6d0d0b2Q5cHp4ZFNWcVFyd2NzQWZOdmtTT0t1YVdWZExQbGtzdFEwYXRKdG1ZOE1YeHg0MGhFX0Mwc1U5U3dZdFctc0ZrbVhnNDJRZjdvU2RGdDA5U0o3MHVudjVGN1lhUUh5Si1nT0dOc3V2Y3ZoZzczNA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGVUem5vNDlSMGRkVzhSeFlHbWozZl9VMkRXNkhMa0c2X0xGTlhXMUtEMkN6d0d0b2Q5cHp4ZFNWcVFyd2NzQWZOdmtTT0t1YVdWZExQbGtzdFEwYXRKdG1ZOE1YeHg0MGhFX0Mwc1U5U3dZdFctc0ZrbVhnNDJRZjdvU2RGdDA5U0o3MHVudjVGN1lhUUh5Si1nT0dOc3V2Y3ZoZzczNA?oc=",
@@ -373,14 +341,43 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Neuer Torwart: Transfer-Ratschlag an FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5\" target=\"_",
-   "source": "Fussball Transfers",
-   "date": "2026-12-08T10:25:07.000Z",
+   "title": "Bayern-Wechsel? Nicolò Tresoldi lässt Hintertür offen",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5\" target=\"_blank\">Bayern-W",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T10:10:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: Bayern & Liverpool beobachten \"neuen Busquets\" – Vini Jr. vor Real-Abflug?",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90N1dwRHM1M1NDREZ3LVFId1dCZEd0NWlYQldfLTlQVlFrcy1hZy1Ceml1SFdLa1lmNFVQOXp2MVVVNVQzRllQUjh4T0JjM05feUJGeFpjWl9UMDBPeUVWXzZqSkJJckdkeXZ6R3RoZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE90N1dwRHM1M1NDREZ3LVFId1dCZEd0NWlYQldfLTlQVlFrcy1hZy1Ceml1SFdLa1lmNFVQOXp2MVVVNVQzRllQUjh4T0JjM05feUJGeFpjWl9UMDBPeUVWXzZqSkJJckdkeXZ6R3RoZw?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Bayern & Liverpool beobac",
+   "source": "90min.de",
+   "date": "2026-12-08T08:58:10.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Olise-Transfer zu Real Madrid: Neue Strategie enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY052MnRPWWo2clIwYmQ4OTNyQWlpeEp5R2ZyRmIyelcyXzBqVTNsV3owVzFKckpGa1U4YlI2ZWdQU2tyVklEbmotaVM1bHNXU2luZC1wSzFObVdlcGl2dDFiMTBRNnpWVHBFamRQb04zVWpDWXhyNmdkNmxqeFVJQkI2UlZ5TlZJakhoTDNIVUxhanNEX09taU1Xa0ZOb2d1RE1udGswUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOY052MnRPWWo2clIwYmQ4OTNyQWlpeEp5R2ZyRmIyelcyXzBqVTNsV3owVzFKckpGa1U4YlI2ZWdQU2tyVklEbmotaVM1bHNXU2luZC1wSzFObVdlcGl2dDFiMTBRNnpWVHBFamRQb04zVWpDWXhyNmdkNmxqeFVJQkI2UlZ5TlZJakhoTDNIVUxhanNEX09taU1Xa0ZOb2d1RE1udGswUQ?oc=",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T08:29:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Real Madrid"
    ],
    "tags": [
     "Transfer"
