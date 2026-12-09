@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-09T15:55:07.011Z",
+ "updated": "2026-12-09T17:44:51.405Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,11 +44,11 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "FC Bayern: Transfer-Beben im Winter? FCB-Bosse bremsen Erwartungen",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaU51MjVpS1JodUpCVmoxTmFSNU9aVVR3cksyNWNLX0VHWlpVVmtzZ3BEM0I3bnc5Rnhhdkc0MmcxRWtxUjg0NklCQlV0LTkyZHRUU0NsTHJQNWZFR2VPWFJ5bnZrRWtkUFF5V0h0RHlVRHVHUmF1dFk2ZnZueGZ1VFdRZUllY2VVOHBiZmdpZXAtalNpWWpRNkNqVXN4a25nZ2ZCNw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQaU51MjVpS1JodUpCVmoxTmFSNU9aVVR3cksyNWNLX0VHWlpVVmtzZ3BEM0I3bnc5Rnhhdkc0MmcxRWtxUjg0NklCQlV0LTkyZHRUU0NsTHJQNWZFR2VPWFJ5bnZrRWtkUFF5V0h0RHlVRHVHUmF1dFk2ZnZueGZ1VFdRZUllY2VVOHBiZmdpZXAtalNpWWpRNkNqVXN4a25nZ2ZCNw?oc=5\" t",
+   "title": "FC Bayern: Transfer-Attacke? FCB-Bosse äußern sich",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9kbDM0V0Jra3QtNXNWT19jeGZHb3AzdHduVU1aQVdkMm52QTFyV3Z3ZlZkNzU2ZWFxUTU3QS1mSEhmZzg2NW9sV0x4QWl4WUNKal9oWk5LS2pDRzRvaUhJMFRpc3F6cjhBYV9nVC02MDJEemUxUDA5bXhBQkhPS0RPNk5lX0dpa053WG05ektWQQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9kbDM0V0Jra3QtNXNWT19jeGZHb3AzdHduVU1aQVdkMm52QTFyV3Z3ZlZkNzU2ZWFxUTU3QS1mSEhmZzg2NW9sV0x4QWl4WUNKal9oWk5LS2pDRzRvaUhJMFRpc3F6cjhBYV9nVC02MDJEemUxUDA5bXhBQkhPS0RPNk5lX0dpa053WG05ektWQQ?oc=5\" target=\"_blank\">FC Bayern",
    "source": "sport.de",
-   "date": "2026-12-09T15:26:00.000Z",
+   "date": "2026-12-09T17:12:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern",
@@ -56,6 +56,65 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB und Bayer Leverkusen im Transfer-Duell um Stürmer",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHdMYVROMHBfSDk2Z3p5TXNISmZhREQybU4zZ2hrNWt2RDBzV2ZOUm9MZkhsSWcwaDFtNzlnREtIMXQwVXRERjdFRm1FRGN4N1dLSnRXMUppVERYVEUtclFlRnV1QzJBd2Vjb2ZGaDZxQkVBSUwxdkhDZnNfa2tHa1l6SlRldw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHdMYVROMHBfSDk2Z3p5TXNISmZhREQybU4zZ2hrNWt2RDBzV2ZOUm9MZkhsSWcwaDFtNzlnREtIMXQwVXRERjdFRm1FRGN4N1dLSnRXMUppVERYVEUtclFlRnV1QzJBd2Vjb2ZGaDZxQkVBSUwxdkhDZnNfa2tHa1l6SlRldw?oc=5\" target=\"_blank\">BVB und Bayer Leverkusen ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-09T17:10:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Leverkusen"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "\"Noch viel Potenzial\": VfB verlängert langfristig mit Spalt",
+   "link": "https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel#omrss",
+   "summary": "Der VfB Stuttgart hat den Vertrag mit Yanik Spalt vorzeitig bis 2031 verlängert. Für den 19-Jährigen ist es der krönende Abschluss eines besonderen Jahres.",
+   "source": "kicker",
+   "date": "2026-12-09T16:43:38.000Z",
+   "fee": null,
+   "clubs": [
+    "Stuttgart",
+    "VfB"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "VfB Stuttgart verlängert Vertrag mit Zukunftshoffnung Yanik Spalt",
+   "link": "https://www.transfermarkt.de/vfb-bindet-zukunftshoffnung-spalt-langste-vertragslaufzeit-in-stuttgart/view/news/492070",
+   "summary": "Beim VfB Stuttgart hat sich Yanik Spalt l&auml;ngst zur Zukunftshoffnung im Mittelfeld gemausert. Jetzt verl&auml;ngerten die Schwaben den bis 2028 laufenden Vertrag mit dem 19-j&auml;hrigen...",
+   "source": "Transfermarkt",
+   "date": "2026-12-09T16:41:26.000Z",
+   "fee": null,
+   "clubs": [
+    "Stuttgart",
+    "VfB"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Ribery-Anekdote von Rummenigge: \"Wäre ein neuer Transfer-Weltrekord gewesen\"",
+   "link": "https://www.kicker.de/ribery-anekdote-von-rummenigge-waere-ein-neuer-transfer-weltrekord-gewesen-1279591/video#omrss",
+   "summary": "Im Rahmen der Wiedereröffnung des Bayern-Museums wurden Franck Ribery und Arjen Robben in die Hall of Fame des Vereins aufgenommen. Während der Laudatio plauderte Karl-Heinz Rummenigge eine spannende Anekdote von damals aus.",
+   "source": "kicker",
+   "date": "2026-12-09T16:30:58.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -70,6 +129,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "22 Tore: BVB mit Interesse an Shootingstar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS0pvTGlpaklFbHNMdDRkQkxweU5QSmU5QTJXMGNablctX1BWN29yQlk5LWREU25FOFNNeWsxNGt1MG9hYUpLdUxvT1NoWUJUUDBEMW1oNS1iaFBIYXJneF9QNTc1cUJ0LTktUERnX0RRdk91NVctbFZoTEh6X254Q1VzMk1YelBCLVJpeFl3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQS0pvTGlpaklFbHNMdDRkQkxweU5QSmU5QTJXMGNablctX1BWN29yQlk5LWREU25FOFNNeWsxNGt1MG9hYUpLdUxvT1NoWUJUUDBEMW1oNS1iaFBIYXJneF9QNTc1cUJ0LTktUERnX0RRdk91NVctbFZoTEh6X254Q1VzMk1YelBCLVJpeFl3?oc=5\" target=\"_blank\">22 Tore: BVB mi",
+   "source": "Fussball Europa",
+   "date": "2026-12-09T14:38:01.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -169,6 +242,21 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Geht der BVB leer aus? Bundesliga-Juwel offen für Bayern-Wechsel",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NT2RSd25iZEh3UDU3VXdMYk9weF9QU2w3ZTdadDdiMV9DY0J3ZVV5Z2c1OWRjV1UwLTg0cDVYdDltSXZ0Y1g0eFJKZk43WEsxYzVuaTgtUEZHNWlfQVhCRFo4QUFoZVJnNTZNY0NqRm1ZZk03MlhlZ0dMVlpEb0V6X1d4S1p5WUhlWlVSeDU0Y3VU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NT2RSd25iZEh3UDU3VXdMYk9weF9QU2w3ZTdadDdiMV9DY0J3ZVV5Z2c1OWRjV1UwLTg0cDVYdDltSXZ0Y1g0eFJKZk43WEsxYzVuaTgtUEZHNWlfQVhCRFo4QUFoZVJnNTZNY0NqRm1ZZk03MlhlZ0dMVlpEb0V6X1d4S1p5WUhlWlVSeDU0Y3VU?oc=5\" target=\"_blank\">Geht de",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T20:05:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -295,91 +383,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Kane-Ersatz: Patrik Schick \"perfekt\" für den FC Bayern?",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1FSQ2ViNUtxakNpZm5EdGc1LTBWR0dIVVV0LVM2QnhqTlpxYWRBZ1FyRDhZZWk0aUk4UXdKckV3d194NWFhcmlJb3NuRnByUDU4OFR3ODlRdVJqMEY5eW5JWG03ajZNakotVXEwdFBEZDlQSEx6OTFDQ0FxcFcxa3hvUnZ1aTNobGdmTnIyakxFbVlTN3d6QQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1FSQ2ViNUtxakNpZm5EdGc1LTBWR0dIVVV0LVM2QnhqTlpxYWRBZ1FyRDhZZWk0aUk4UXdKckV3d194NWFhcmlJb3NuRnByUDU4OFR3ODlRdVJqMEY5eW5JWG03ajZNakotVXEwdFBEZDlQSEx6OTFDQ0FxcFcxa3hvUnZ1aTNobGdmTnIyakxFbVlTN3d6QQ?oc=5\" target=\"_blank\">K",
-   "source": "Fussball Europa",
-   "date": "2026-12-08T13:31:01.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Bericht: Bayern bastelt an dicker Transfer-Überraschung",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON0JUY2t2a3dPUHoxcUItWmVxYWdiTzc1alo5bFNGcm02bGUtTTctaVZUc0w5c05lb21NQThDNTBmQUxDRjR1SVIzUGJudEo2bEU4eExIclFNb3NHakQ5dl9LY2RyX0hBWm8tdm9nZEplcWZyb3ZqUl9GWGpyNWN4djlncVRRLWk1Tm5nMW9FU3h3VnBoVXJ4TUxDN3pPRFRDdjBTcFln?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxON0JUY2t2a3dPUHoxcUItWmVxYWdiTzc1alo5bFNGcm02bGUtTTctaVZUc0w5c05lb21NQThDNTBmQUxDRjR1SVIzUGJudEo2bEU4eExIclFNb3NHakQ5dl9LY2RyX0hBWm8tdm9nZEplcWZyb3ZqUl9GWGpyNWN4djlncVRRLWk1Tm5nMW9FU3h3VnBoVXJ4TUxDN3pPRFRDdjBTcFln?oc=5\"",
-   "source": "sport.de",
-   "date": "2026-12-08T11:43:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern: Transfer-Beben um Michael Olise? Insider meldet sich zu Wort",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3lOMi01c2xnWDJGVl9sUXZaU29vVWs5aWlyQW5kZW9pWWROaXRNbU9qMGk5bEFleHZpcjlPUm9Kc1BsTENVWV9Za2E5cFlBbFF1ZUQ5Zk9mejZwSy1WV0ZOWWk5WWxHN09WRTR0amVFLUNKQktqd0lTamx5eW5wWEJEU0xxQjFlRlFYOHh5MGRvYXc4MENiNGFmSTJEbGwwNzM0VHYza21jU0U?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3lOMi01c2xnWDJGVl9sUXZaU29vVWs5aWlyQW5kZW9pWWROaXRNbU9qMGk5bEFleHZpcjlPUm9Kc1BsTENVWV9Za2E5cFlBbFF1ZUQ5Zk9mejZwSy1WV0ZOWWk5WWxHN09WRTR0amVFLUNKQktqd0lTamx5eW5wWEJEU0xxQjFlRlFYOHh5MGRvYXc4MENiNGFmSTJEbGwwNzM0VHYza21jU0",
-   "source": "sport.de",
-   "date": "2026-12-08T11:07:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Declan Rice verlängert bei Arsenal bis 2031: England-Star unterschreibt neuen Mega-Vertrag",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3ZEcGdpU2taLXM1bWVhWi1McTgxRnYySmxRYnNfNWdpUzktOGNPRGhkd1pzVEhzM056ZFE5ZmhUNkQ0dDB1RVhFYTQ4bDI2ck14aHNZNWRRMFRfSzl2SktMVGRobk9tWmJodTNMamh6OHJwMW1HNTZVVnRXYURBX3ZZQ2V3OVVyMnd3WWMwemhjMjdMS252aUNPWExwcUx4Y21hUE5RRG9ld1RseGJsVXJWdTFUX1dLQm44eU5DRVA3NFMwMHJOZVJ0YmFLVGVOd3RXMThMcw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3ZEcGdpU2taLXM1bWVhWi1McTgxRnYySmxRYnNfNWdpUzktOGNPRGhkd1pzVEhzM056ZFE5ZmhUNkQ0dDB1RVhFYTQ4bDI2ck14aHNZNWRRMFRfSzl2SktMVGRobk9tWmJodTNMamh6OHJwMW1HNTZVVnRXYURBX3ZZQ2V3OVVyMnd3WWMwemhjMjdMS252aUNPWExwcUx4Y21hUE5RRG9ld1",
-   "source": "Sky.de",
-   "date": "2026-12-08T10:28:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Fußball-Transfergerüchte heute: Bayern & Liverpool beobachten \"neuen Busquets\" – Vini Jr. vor Real-Abflug?",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90N1dwRHM1M1NDREZ3LVFId1dCZEd0NWlYQldfLTlQVlFrcy1hZy1Ceml1SFdLa1lmNFVQOXp2MVVVNVQzRllQUjh4T0JjM05feUJGeFpjWl9UMDBPeUVWXzZqSkJJckdkeXZ6R3RoZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE90N1dwRHM1M1NDREZ3LVFId1dCZEd0NWlYQldfLTlQVlFrcy1hZy1Ceml1SFdLa1lmNFVQOXp2MVVVNVQzRllQUjh4T0JjM05feUJGeFpjWl9UMDBPeUVWXzZqSkJJckdkeXZ6R3RoZw?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Bayern & Liverpool beobac",
-   "source": "90min.de",
-   "date": "2026-12-08T08:58:10.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Liverpool"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Olise-Transfer zu Real Madrid: Neue Strategie enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY052MnRPWWo2clIwYmQ4OTNyQWlpeEp5R2ZyRmIyelcyXzBqVTNsV3owVzFKckpGa1U4YlI2ZWdQU2tyVklEbmotaVM1bHNXU2luZC1wSzFObVdlcGl2dDFiMTBRNnpWVHBFamRQb04zVWpDWXhyNmdkNmxqeFVJQkI2UlZ5TlZJakhoTDNIVUxhanNEX09taU1Xa0ZOb2d1RE1udGswUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOY052MnRPWWo2clIwYmQ4OTNyQWlpeEp5R2ZyRmIyelcyXzBqVTNsV3owVzFKckpGa1U4YlI2ZWdQU2tyVklEbmotaVM1bHNXU2luZC1wSzFObVdlcGl2dDFiMTBRNnpWVHBFamRQb04zVWpDWXhyNmdkNmxqeFVJQkI2UlZ5TlZJakhoTDNIVUxhanNEX09taU1Xa0ZOb2d1RE1udGswUQ?oc=",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T08:29:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
    ],
    "tags": [
     "Transfer"
