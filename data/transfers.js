@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-09T21:21:10.453Z",
+ "updated": "2026-12-09T23:21:39.743Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,34 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "BVB-Noten: Kovacs Edeljoker bringen die spektakuläre Wende - ein Not-Transfer wird immer mehr zum Mega-Flop",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQRU1nOHltUHZhdXNGRjExajhLV085Q1NUdGI2ZzNWdjk1czlhazFQalRneEh5MThmVEo0LVdvUTZvNE85ZVNSX3dzeE9hV1ROX3o4dGZRaFRMUnktNWZySkFGalZudFJDMDlzNktWNW02b1plZDNhNXNqYkVsT3JDWHpKRWE2cE80Q2hMM0JkT0RTdWtCTkQwOGZuOXlnTGtvOVlBVDlyWkZVT1Bnc0pxM1VsY19nS1diV08zT2UxVDg3RnBrTDhNSmZNQUxTZE4yWkVyUjVLczBsS29FUWFTOW1pV0tYUTgwdjRzc1JESk04SG92TDBkWFJaY2U4aW5sUE1JdjZybHhuRWhaUnVxWTFFQmxjamtQM0dyM0tVUThJQzdlTFh6dGhKY1dndmV5NGZVTGZR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgJBVV95cUxQRU1nOHltUHZhdXNGRjExajhLV085Q1NUdGI2ZzNWdjk1czlhazFQalRneEh5MThmVEo0LVdvUTZvNE85ZVNSX3dzeE9hV1ROX3o4dGZRaFRMUnktNWZySkFGalZudFJDMDlzNktWNW02b1plZDNhNXNqYkVsT3JDWHpKRWE2cE80Q2hMM0JkT0RTdWtCTkQwOGZuOXlnTGtvOVlBVDlyWkZVT1",
+   "source": "SPOX",
+   "date": "2026-12-09T22:37:14.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern: Lustige Anekdote zum Ribéry-Transfer",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXRyOG1ISlV5bWlOcGNjYmYtTlA4VFBVYnBJMTR6Um5lUF9MWklOdmFUTm9kMzdxdnpMYkhzZ3ByMXBuMHJKVUQwZ1pkUkplekUxNzJIYklEVmdRS1pPQW8yS2hoVzAzSmMwWkVRc2FmQVhmY3R6RVE1VXJrWGEyYW9hTzhJQlZRSlBXSUk1VFhtTjhtT2lqMWk1azhvYkxrM1BJ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXRyOG1ISlV5bWlOcGNjYmYtTlA4VFBVYnBJMTR6Um5lUF9MWklOdmFUTm9kMzdxdnpMYkhzZ3ByMXBuMHJKVUQwZ1pkUkplekUxNzJIYklEVmdRS1pPQW8yS2hoVzAzSmMwWkVRc2FmQVhmY3R6RVE1VXJrWGEyYW9hTzhJQlZRSlBXSUk1VFhtTjhtT2lqMWk1azhvYkxrM1BJ?oc=5\" tar",
+   "source": "Fussball Transfers",
+   "date": "2026-12-09T22:21:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "BVB-Transfer: Younes Ebnoutalib wäre „behämmert“",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaVZUejB6YmtEbG9pQy0tSGZOMXptY0Q3NUhndGJPUW4wa3NIeE9OZ0RfUG15WU5DWGYxaHFYeThRVXR0NjJKdVlfSlFfS293ZDk1bGliNk1vOGp2UTZQU01PdndzenNjeW9WWmxrWTUtN3hYYlNsM2FFWlFOd1gwODh3MWxTN3BFdV90elBqeHdqejBuZ2lUS1BZVQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOaVZUejB6YmtEbG9pQy0tSGZOMXptY0Q3NUhndGJPUW4wa3NIeE9OZ0RfUG15WU5DWGYxaHFYeThRVXR0NjJKdVlfSlFfS293ZDk1bGliNk1vOGp2UTZQU01PdndzenNjeW9WWmxrWTUtN3hYYlNsM2FFWlFOd1gwODh3MWxTN3BFdV90elBqeHdqejBuZ2lUS1BZVQ?oc=5\" target=\"_blan",
@@ -55,34 +83,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Guter Deal mit Karim Adeyemi | Barça",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNajFDUDlQZUNwdVRrN19hbmxFdXBqS1JTZE1vazdiaFhiUk1kVFpiOGdDa1pGYTZQRkdYTE5aVWJMVG0xQnFPVG5BbjVSVFJqX1AwSjEySEUtRlZWbmx1c1hTWmZjNVZiVzBST0tUYVdFTXRZVU1EandGemZxbm8tZi1SSQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNajFDUDlQZUNwdVRrN19hbmxFdXBqS1JTZE1vazdiaFhiUk1kVFpiOGdDa1pGYTZQRkdYTE5aVWJMVG0xQnFPVG5BbjVSVFJqX1AwSjEySEUtRlZWbmx1c1hTWmZjNVZiVzBST0tUYVdFTXRZVU1EandGemZxbm8tZi1SSQ?oc=5\" target=\"_blank\">Guter Deal mit Karim Adeyemi ",
-   "source": "Fussball Transfers",
-   "date": "2026-12-09T20:06:49.000Z",
-   "fee": null,
-   "clubs": [
-    "Barça"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "20:16 Hansi Flick und der FC Barcelona befeuern heiße Gerüchte über Mega-Transfer",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON2NJSUVaVjlVbjRTZVlEdy1haThEYmduSUxxWGFJaTMzQnFNRUFYZUU3Vk94RlQ5dDJDTEdXQ1RNcGpQR0xHVzZadW9udk1NR3ZTeGlhVzBCTnVjZ2tnRmxRMU9mb25NdWRkR0xfRGdsQW5ocktNNmVDWC10YWNveTk4TVFvQnNoSjZsZTVnTGpIWUl4SDdJcVNpY0syTGp1RXlEWjNLTjBsZ2JtRGRSVTdmb3lVOGlOTGJvOUREajNmTVZTSnVCQTk0anR4Wmx3MU1jTXB3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxON2NJSUVaVjlVbjRTZVlEdy1haThEYmduSUxxWGFJaTMzQnFNRUFYZUU3Vk94RlQ5dDJDTEdXQ1RNcGpQR0xHVzZadW9udk1NR3ZTeGlhVzBCTnVjZ2tnRmxRMU9mb25NdWRkR0xfRGdsQW5ocktNNmVDWC10YWNveTk4TVFvQnNoSjZsZTVnTGpIWUl4SDdJcVNpY0syTGp1RXlEWjNLTjBsZ2",
-   "source": "n-tv.de",
-   "date": "2026-12-09T19:46:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -229,20 +229,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Ribérys Bayern-Transfer wäre fast gescheitert – „Dann ist Uli Hoeneß explodiert“",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlh5RFhPTVZDdHhIcFNQbmJDY1NaeDNhblkwNnhTLV9hUEdwa3huTjVoYXg5WUFPUW50NlcwMEM2dUdJc2k0NVNONDAxZlRndERkUk4tRWxaSEZ0MU55c3lweFNsM1I4RDFXUGxJRFJ6Wk5Zc1FmQkNVR2JCQ0dncUNfcGdudVNzbmZLQTlrSXZVa05BTVplajRUbWZGcnktSW5sVE9XMWlsYUdrRUlkeExQVzFSRlg1NDZWOHViYjZtSjk2QVQwbg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlh5RFhPTVZDdHhIcFNQbmJDY1NaeDNhblkwNnhTLV9hUEdwa3huTjVoYXg5WUFPUW50NlcwMEM2dUdJc2k0NVNONDAxZlRndERkUk4tRWxaSEZ0MU55c3lweFNsM1I4RDFXUGxJRFJ6Wk5Zc1FmQkNVR2JCQ0dncUNfcGdudVNzbmZLQTlrSXZVa05BTVplajRUbWZGcnktSW5sVE9XMWlsYU",
-   "source": "Transfermarkt",
-   "date": "2026-12-09T15:12:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Neue Transfer-Hoffnung? Bayern wieder in Kontakt zu Rio Ngumoha",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFNwMmFKTHpIYVRSNUIzOS1LVWJkV1dVcUNzOEY4cVJWWnAyQjJOSnh0MnZnWW9FWllSMHJlcXdmSFQ1WXZwZXgxNHhmbjhnT0Rzakl0LWpiWnRud0dxd3NyQm5Oci0yRjRfYnFNWl9tVDFnWS1tNTNxZ0F6MExWSmlsV010WWxQRmc4Tk15X2V6QmxOSkE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFNwMmFKTHpIYVRSNUIzOS1LVWJkV1dVcUNzOEY4cVJWWnAyQjJOSnh0MnZnWW9FWllSMHJlcXdmSFQ1WXZwZXgxNHhmbjhnT0Rzakl0LWpiWnRud0dxd3NyQm5Oci0yRjRfYnFNWl9tVDFnWS1tNTNxZ0F6MExWSmlsV010WWxQRmc4Tk15X2V6QmxOSkE?oc=5\" target=\"_blank\">Neue",
@@ -328,20 +314,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Bayern-Ziel: Geheime Transfer-Absprache bei Jorge",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlVpRWktRkxsODE3VWFkSjRtUHJkaHpIQVIzQTlrUHBDQy1IVlNkQ2JCNlhGNXRMUnREYXJOSzZFMGFPZ1JGTFlSai1GX0dCeWxhMlM4alhWbG1Da3FnMTNzRVJISDBiVVBDNnM0OUp5WXktOVoxcUIyYldkMDBlMFlnNVJiNERaUXRLX2JCV0dFMGxjWmFWcjdpTEg4Um5oNVNkV2R3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlVpRWktRkxsODE3VWFkSjRtUHJkaHpIQVIzQTlrUHBDQy1IVlNkQ2JCNlhGNXRMUnREYXJOSzZFMGFPZ1JGTFlSai1GX0dCeWxhMlM4alhWbG1Da3FnMTNzRVJISDBiVVBDNnM0OUp5WXktOVoxcUIyYldkMDBlMFlnNVJiNERaUXRLX2JCV0dFMGxjWmFWcjdpTEg4Um5oNVNkV2R3?oc=5\"",
-   "source": "Fussball Transfers",
-   "date": "2026-12-08T20:19:15.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Geht der BVB leer aus? Bundesliga-Juwel offen für Bayern-Wechsel",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NT2RSd25iZEh3UDU3VXdMYk9weF9QU2w3ZTdadDdiMV9DY0J3ZVV5Z2c1OWRjV1UwLTg0cDVYdDltSXZ0Y1g0eFJKZk43WEsxYzVuaTgtUEZHNWlfQVhCRFo4QUFoZVJnNTZNY0NqRm1ZZk03MlhlZ0dMVlpEb0V6X1d4S1p5WUhlWlVSeDU0Y3VU?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NT2RSd25iZEh3UDU3VXdMYk9weF9QU2w3ZTdadDdiMV9DY0J3ZVV5Z2c1OWRjV1UwLTg0cDVYdDltSXZ0Y1g0eFJKZk43WEsxYzVuaTgtUEZHNWlfQVhCRFo4QUFoZVJnNTZNY0NqRm1ZZk03MlhlZ0dMVlpEb0V6X1d4S1p5WUhlWlVSeDU0Y3VU?oc=5\" target=\"_blank\">Geht de",
@@ -380,6 +352,35 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern und BVB jagen Brasilien-Torjäger: Transfer-Details enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlBVbzZuamgxZHJzWlo5NzZOMDJpT0xFdUVaT0dXN0I5ZjltY09QenpnS09MdTdpY21fbHpleVl3amZpeWtzQ1NGRlFCaVNLMWQ4SDZOR1llWVNEV05iZFFXbnRhS1UwbThRWHhKTkpiSzRRVDBjb0RQSnZSMlh5S2J6MDJaSEY2YjhTTHdHZmo1OG0tMThSZGxxejRDeGRBZUFR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlBVbzZuamgxZHJzWlo5NzZOMDJpT0xFdUVaT0dXN0I5ZjltY09QenpnS09MdTdpY21fbHpleVl3amZpeWtzQ1NGRlFCaVNLMWQ4SDZOR1llWVNEV05iZFFXbnRhS1UwbThRWHhKTkpiSzRRVDBjb0RQSnZSMlh5S2J6MDJaSEY2YjhTTHdHZmo1OG0tMThSZGxxejRDeGRBZUFR?oc=5\" tar",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T17:25:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "HSV-Idol vor Transfer zu Manchester United – So wurde er verhindert",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5\" target=\"_blank\">HSV-Idol vor Transfer zu Manchester United ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T17:05:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Manchester United"
    ],
    "tags": [
     "Transfer"

@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-09T21:21:11.773Z",
+ "updated": "2026-12-09T23:21:40.786Z",
  "matches": [
   {
    "matchID": 83270,
@@ -30,14 +30,14 @@ window.FUPPES_DATA["tv"] = {
    ],
    "evidence": [
     {
-     "title": "Bayern Slavia Prag live streamen: Heute Champions League kostenlos live bei Amazon Prime",
-     "source": "dslweb",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm1qdUFoUXlyVFhBTGM5dnJGdGhSTVROUWR5Um9MeVdvS2VrN3lxOXRjcDRxdU9RUmFGMmlPTXRfM0dOcG5TcExYNEtsYXNmTjJ2aHVscW1WNEltOHF1eElVeXVUUFYycnNKOEhFeUhpQ2ROLU5aZTRHZ081bWh0ZVZfNXppVmZlX2Y2UldaZmgtQ0R4RFcxSnZhUndSQnJfell5WlJPRTZYb0laWVk3ZQ?oc=5"
-    },
-    {
      "title": "Bayern gegen Slavia Prag nur bei Amazon Prime Video – auch gratis möglich",
      "source": "懂球帝",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fMGtKTE9XdDFsUWpZeGw2RG1EamJJbjM0ZFpUc3ltekxFeWlvVy01TFVieWVpNC1jRzNhcGxXY0xWRkFzZExfTFNiT0d5dHM?oc=5"
+    },
+    {
+     "title": "Bayern Slavia Prag live streamen: Heute Champions League kostenlos live bei Amazon Prime",
+     "source": "dslweb",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm1qdUFoUXlyVFhBTGM5dnJGdGhSTVROUWR5Um9MeVdvS2VrN3lxOXRjcDRxdU9RUmFGMmlPTXRfM0dOcG5TcExYNEtsYXNmTjJ2aHVscW1WNEltOHF1eElVeXVUUFYycnNKOEhFeUhpQ2ROLU5aZTRHZ081bWh0ZVZfNXppVmZlX2Y2UldaZmgtQ0R4RFcxSnZhUndSQnJfell5WlJPRTZYb0laWVk3ZQ?oc=5"
     }
    ],
    "kicker": null
