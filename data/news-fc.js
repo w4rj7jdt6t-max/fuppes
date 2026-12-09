@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-09T01:35:52.261Z",
+ "updated": "2026-12-09T03:32:50.227Z",
  "items": [
   {
    "title": "Eigengewächs über FC-Rückkehr: „Habe Ja gesagt – danach kam nichts mehr“",

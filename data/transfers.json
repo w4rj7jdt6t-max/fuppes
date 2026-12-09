@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:35:53.653Z",
+ "updated": "2026-12-09T03:32:51.699Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -116,6 +116,20 @@
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Leipzig-Legende mit Wechseloption in Belgien - Aktuell nur Reservist",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTdVbURQSlpoVDhwam1WYVhaYW9UTTBnNnQzUXEwbmd0T1ZTY0pHa3Z3NUd5czQtaGN2ZUxOQkoxU0dndnBDUGxZeFFxVlZUMkpUQVRWcmZrcGxBaVYxNjhDdGhKSDdrZElTbDZrTkNSeVFtaS1YNDFOZzhhTHd3OF9rTXZlcjN4UUhZcWpyeDJvT0xV?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTdVbURQSlpoVDhwam1WYVhaYW9UTTBnNnQzUXEwbmd0T1ZTY0pHa3Z3NUd5czQtaGN2ZUxOQkoxU0dndnBDUGxZeFFxVlZUMkpUQVRWcmZrcGxBaVYxNjhDdGhKSDdrZElTbDZrTkNSeVFtaS1YNDFOZzhhTHd3OF9rTXZlcjN4UUhZcWpyeDJvT0xV?oc=5\" target=\"_blank\">Leipzig",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T20:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Leipzig"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -268,20 +282,6 @@
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXk0Y3dPeTJETnBNVEljc3hZQnFTWE1WV01HX2xmVWk2b2Q4aWRyRlRTaExrM0VJS3QxNnk4SWt4Wl9Eb3hJXzJ2b0FVdUx2c0cyQ3lVTWF3WHZ3Z2NlQVJBQmFiWGY0elMtbi1kbk01bUI1MFlGcE1YQ0oybFkzYlZLSkN3S3NE?oc=5\" target=\"_blank\">FC Bayern erteilt offen",
    "source": "sport.de",
    "date": "2026-12-08T15:26:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Überraschendes Gerücht: Schlägt Gladbach bei einem Bayern-Star zu?",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGVDQzZabFRxSVVPbnhWbzBnZDV0d3RfZXBwOUM2YzJEWHItVkh3bXdHNG1lblo5LWlmYmpiVW9MZm81UlhHbWJFWUdkRF9HR2pVa2xNNjBUU3JfejJNWWMxQ2g1QmxwaklQd1ZvRG9yMVNNRkRTdEJ4NkkyNThXTHY2Vmk0bWxuRC1WSkh4WVNPZDQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGVDQzZabFRxSVVPbnhWbzBnZDV0d3RfZXBwOUM2YzJEWHItVkh3bXdHNG1lblo5LWlmYmpiVW9MZm81UlhHbWJFWUdkRF9HR2pVa2xNNjBUU3JfejJNWWMxQ2g1QmxwaklQd1ZvRG9yMVNNRkRTdEJ4NkkyNThXTHY2Vmk0bWxuRC1WSkh4WVNPZDQ?oc=5\" target=\"_blank\">Überrasc",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T15:15:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
