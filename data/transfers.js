@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-09T10:06:51.540Z",
+ "updated": "2026-12-09T11:52:32.843Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -132,22 +132,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Champions League: Slavia Prag schockt FC Bayern – RB Leipzig holt Punkt",
-   "link": "https://www.transfermarkt.de/slavia-prag-schenkt-fc-bayern-funferpack-ein-leipzig-verpasst-sieg-in-manchester/view/news/491998",
-   "summary": "Im leichten M&uuml;nchner Schneefall hat der FC Bayern eine krachende Bauchlandung in der Champions League erlebt. Nach dem 3:5 (1:3) in einem irren Heimspiel gegen Slavia Prag ist an das direkte...",
-   "source": "Transfermarkt",
-   "date": "2026-12-08T21:53:37.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "RB Leipzig",
-    "Leipzig"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
    "title": "Historische Blamage perfekt: FC Bayern verliert Torfestival gegen Slavia Prag",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1FXUlFEX0ZkaFo1MGNlLUdjTGx0aGsxTmt3b1VGRHJ1b2pvQVQ5RDZ0Mm5zM0Rza3NGT2hESmFnbVBaamZoMlg4ZDNVLVN6ajF3T3IyZ1RzWG1DSWg4MXNQV2xFZGJCU1RNM3Z6RzVkQlpSdkxiRU83SkVwSFozaGItWktqSWMtRDVyNlpzWjVhbTZUNFd1V05iS05sWWIza0lfYjRwNA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1FXUlFEX0ZkaFo1MGNlLUdjTGx0aGsxTmt3b1VGRHJ1b2pvQVQ5RDZ0Mm5zM0Rza3NGT2hESmFnbVBaamZoMlg4ZDNVLVN6ajF3T3IyZ1RzWG1DSWg4MXNQV2xFZGJCU1RNM3Z6RzVkQlpSdkxiRU83SkVwSFozaGItWktqSWMtRDVyNlpzWjVhbTZUNFd1V05iS05sWWIza0lfYjRwNA?oc=",
@@ -173,20 +157,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Leipzig-Legende mit Wechseloption in Belgien - Aktuell nur Reservist",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTdVbURQSlpoVDhwam1WYVhaYW9UTTBnNnQzUXEwbmd0T1ZTY0pHa3Z3NUd5czQtaGN2ZUxOQkoxU0dndnBDUGxZeFFxVlZUMkpUQVRWcmZrcGxBaVYxNjhDdGhKSDdrZElTbDZrTkNSeVFtaS1YNDFOZzhhTHd3OF9rTXZlcjN4UUhZcWpyeDJvT0xV?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTdVbURQSlpoVDhwam1WYVhaYW9UTTBnNnQzUXEwbmd0T1ZTY0pHa3Z3NUd5czQtaGN2ZUxOQkoxU0dndnBDUGxZeFFxVlZUMkpUQVRWcmZrcGxBaVYxNjhDdGhKSDdrZElTbDZrTkNSeVFtaS1YNDFOZzhhTHd3OF9rTXZlcjN4UUhZcWpyeDJvT0xV?oc=5\" target=\"_blank\">Leipzig",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T20:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Leipzig"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -386,6 +356,34 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Declan Rice verlängert bei Arsenal bis 2031: England-Star unterschreibt neuen Mega-Vertrag",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3ZEcGdpU2taLXM1bWVhWi1McTgxRnYySmxRYnNfNWdpUzktOGNPRGhkd1pzVEhzM056ZFE5ZmhUNkQ0dDB1RVhFYTQ4bDI2ck14aHNZNWRRMFRfSzl2SktMVGRobk9tWmJodTNMamh6OHJwMW1HNTZVVnRXYURBX3ZZQ2V3OVVyMnd3WWMwemhjMjdMS252aUNPWExwcUx4Y21hUE5RRG9ld1RseGJsVXJWdTFUX1dLQm44eU5DRVA3NFMwMHJOZVJ0YmFLVGVOd3RXMThMcw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3ZEcGdpU2taLXM1bWVhWi1McTgxRnYySmxRYnNfNWdpUzktOGNPRGhkd1pzVEhzM056ZFE5ZmhUNkQ0dDB1RVhFYTQ4bDI2ck14aHNZNWRRMFRfSzl2SktMVGRobk9tWmJodTNMamh6OHJwMW1HNTZVVnRXYURBX3ZZQ2V3OVVyMnd3WWMwemhjMjdMS252aUNPWExwcUx4Y21hUE5RRG9ld1",
+   "source": "Sky.de",
+   "date": "2026-12-08T10:28:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Neuer Torwart: Transfer-Ratschlag an FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5\" target=\"_",
+   "source": "Fussball Transfers",
+   "date": "2026-12-08T10:25:07.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
    ]
   }
  ]
