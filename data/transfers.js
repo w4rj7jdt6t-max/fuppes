@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-08T23:14:46.354Z",
+ "updated": "2026-12-09T01:35:53.653Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,7 +44,39 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Champions League: Slavia Prag gewinnt beim FC Bayern - Leipzig holt Punkt",
+   "title": "\"Klare Rote Karte\": Baumgartner nach umstrittener Hand-Szene fassungslos",
+   "link": "https://www.kicker.de/klare-rote-karte-baumgartner-nach-umstrittener-hand-szene-fassungslos-1279359/artikel#omrss",
+   "summary": "Bei Manchester United legte RB Leipzig einen über weite Strecken ganz starken Auftritt an den Tag und holte einen mehr als verdienten ersten Auswärtspunkt in der Königsklasse. Dennoch hielt sich die Freude bei Christoph Baumgartner hinterher schwer in Grenzen - was vor allem an e",
+   "source": "kicker",
+   "date": "2026-12-08T23:59:16.000Z",
+   "fee": null,
+   "clubs": [
+    "RB Leipzig",
+    "Leipzig",
+    "Manchester United"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "\"Dieser Punkt könnte für RB am Ende Gold wert sein\"",
+   "link": "https://www.kicker.de/dieser-punkt-koennte-fuer-rb-am-ende-gold-wert-sein-1279383/video#omrss",
+   "summary": "RB Leipzig holt einen Punkt im Old Trafford gegen Manchester United und dieser könnte am Ende der Champions-League-Vorrunde noch extrem wichtig werden, wie kicker-Reporter Oliver Hartmann weiß.",
+   "source": "kicker",
+   "date": "2026-12-08T23:51:02.000Z",
+   "fee": null,
+   "clubs": [
+    "RB Leipzig",
+    "Leipzig",
+    "Manchester United"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Champions League: Slavia Prag schockt FC Bayern – RB Leipzig holt Punkt",
    "link": "https://www.transfermarkt.de/slavia-prag-schenkt-fc-bayern-funferpack-ein-leipzig-verpasst-sieg-in-manchester/view/news/491998",
    "summary": "Im leichten M&uuml;nchner Schneefall hat der FC Bayern eine krachende Bauchlandung in der Champions League erlebt. Nach dem 3:5 (1:3) in einem irren Heimspiel gegen Slavia Prag ist an das direkte...",
    "source": "Transfermarkt",
@@ -52,6 +84,7 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern",
+    "RB Leipzig",
     "Leipzig"
    ],
    "tags": [
@@ -145,20 +178,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern: SPORT BILD enthüllt die Transfer-Pläne! Kommt Lewandowski?",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbUZNdHJGUUpQSEFVNzlIbjhXOXI3VlN4MThzZTAxTktZeE0yOHFVb3ZFeHVHSDltcEs1ZDB5eTUwSnFLQWRMWTllR2ZpMlhzNExhNTF3LTRReUhVUFhFbTlzdjZuY1QxWGpLUXB3OWxoYUZjbnpsS1NqNE5sOXlsZ0w1d1VtZ1JzRVF4TGFXaHZzSG9jTGdkaW5lVW5rNVo2cmZOLThJRFZtaVF2MTlZREROb1NxMnF0RkhldUt2aFNEb2RSXzhfV3BpNTFaRm5QV0ZucUZVMnFqNXBDSEdsTA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbUZNdHJGUUpQSEFVNzlIbjhXOXI3VlN4MThzZTAxTktZeE0yOHFVb3ZFeHVHSDltcEs1ZDB5eTUwSnFLQWRMWTllR2ZpMlhzNExhNTF3LTRReUhVUFhFbTlzdjZuY1QxWGpLUXB3OWxoYUZjbnpsS1NqNE5sOXlsZ0w1d1VtZ1JzRVF4TGFXaHZzSG9jTGdkaW5lVW5rNVo2cmZOLThJRFZtaV",
-   "source": "Sport Bild",
-   "date": "2026-12-08T17:34:53.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "FC Bayern und BVB jagen Brasilien-Torjäger: Transfer-Details enthüllt",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlBVbzZuamgxZHJzWlo5NzZOMDJpT0xFdUVaT0dXN0I5ZjltY09QenpnS09MdTdpY21fbHpleVl3amZpeWtzQ1NGRlFCaVNLMWQ4SDZOR1llWVNEV05iZFFXbnRhS1UwbThRWHhKTkpiSzRRVDBjb0RQSnZSMlh5S2J6MDJaSEY2YjhTTHdHZmo1OG0tMThSZGxxejRDeGRBZUFR?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlBVbzZuamgxZHJzWlo5NzZOMDJpT0xFdUVaT0dXN0I5ZjltY09QenpnS09MdTdpY21fbHpleVl3amZpeWtzQ1NGRlFCaVNLMWQ4SDZOR1llWVNEV05iZFFXbnRhS1UwbThRWHhKTkpiSzRRVDBjb0RQSnZSMlh5S2J6MDJaSEY2YjhTTHdHZmo1OG0tMThSZGxxejRDeGRBZUFR?oc=5\" tar",
@@ -242,6 +261,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern erteilt offenbar Wechselfreigaben",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXk0Y3dPeTJETnBNVEljc3hZQnFTWE1WV01HX2xmVWk2b2Q4aWRyRlRTaExrM0VJS3QxNnk4SWt4Wl9Eb3hJXzJ2b0FVdUx2c0cyQ3lVTWF3WHZ3Z2NlQVJBQmFiWGY0elMtbi1kbk01bUI1MFlGcE1YQ0oybFkzYlZLSkN3S3NE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXk0Y3dPeTJETnBNVEljc3hZQnFTWE1WV01HX2xmVWk2b2Q4aWRyRlRTaExrM0VJS3QxNnk4SWt4Wl9Eb3hJXzJ2b0FVdUx2c0cyQ3lVTWF3WHZ3Z2NlQVJBQmFiWGY0elMtbi1kbk01bUI1MFlGcE1YQ0oybFkzYlZLSkN3S3NE?oc=5\" target=\"_blank\">FC Bayern erteilt offen",
+   "source": "sport.de",
+   "date": "2026-12-08T15:26:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -329,22 +362,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Mega-Ablöse für Younes Ebnoutalib: Eintracht Frankfurt lässt BVB bei Stürmer-Transfer zittern",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjNQT2tCU1BVTzV4N3FaU0pZRTRXRThnZUFKNWgwekFmSUFkZy13N3cyd2hsZWVHbVcwalhPNzd4NWJKbURuLXR5dWxKYkc0R204aDg0RTFwclJFbWpLUjduYlNFYXdHRVNTYm5ZQmtUalVfUXRtTlBPTElzSmhJQUVOZ0x0ci13OFh3aVNGd3I3NEdQeEJZX3JRaEgxSHlvSVNLdXNjSkJIdFFueUZLTS1SNUdDdi13aU54ZmZB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjNQT2tCU1BVTzV4N3FaU0pZRTRXRThnZUFKNWgwekFmSUFkZy13N3cyd2hsZWVHbVcwalhPNzd4NWJKbURuLXR5dWxKYkc0R204aDg0RTFwclJFbWpLUjduYlNFYXdHRVNTYm5ZQmtUalVfUXRtTlBPTElzSmhJQUVOZ0x0ci13OFh3aVNGd3I3NEdQeEJZX3JRaEgxSHlvSVNLdXNjSkJIdF",
-   "source": "Frankfurter Rundschau",
-   "date": "2026-12-08T10:41:38.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Eintracht Frankfurt",
-    "Frankfurt"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Declan Rice verlängert bei Arsenal bis 2031: England-Star unterschreibt neuen Mega-Vertrag",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3ZEcGdpU2taLXM1bWVhWi1McTgxRnYySmxRYnNfNWdpUzktOGNPRGhkd1pzVEhzM056ZFE5ZmhUNkQ0dDB1RVhFYTQ4bDI2ck14aHNZNWRRMFRfSzl2SktMVGRobk9tWmJodTNMamh6OHJwMW1HNTZVVnRXYURBX3ZZQ2V3OVVyMnd3WWMwemhjMjdMS252aUNPWExwcUx4Y21hUE5RRG9ld1RseGJsVXJWdTFUX1dLQm44eU5DRVA3NFMwMHJOZVJ0YmFLVGVOd3RXMThMcw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3ZEcGdpU2taLXM1bWVhWi1McTgxRnYySmxRYnNfNWdpUzktOGNPRGhkd1pzVEhzM056ZFE5ZmhUNkQ0dDB1RVhFYTQ4bDI2ck14aHNZNWRRMFRfSzl2SktMVGRobk9tWmJodTNMamh6OHJwMW1HNTZVVnRXYURBX3ZZQ2V3OVVyMnd3WWMwemhjMjdMS252aUNPWExwcUx4Y21hUE5RRG9ld1",
@@ -359,32 +376,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Bayern-Wechsel? Nicolò Tresoldi lässt Hintertür offen",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1Z0eG5odVZjaUg2YkRoNkItMUkydVpsSkowUVhmMzdRRkx2cnl6cWRPZ19OYVJuOFVHU0dtZmI2WlphbGFoU1RMaUdHb3ZXclR0MUhOckxoOFhxMmE1dFowN1FfMThnN1MzczBrM3ZVcjQ5bE5hSnVHcWxiNmsza1JHdTQ5S2hmVFo2X1R5allBdHM?oc=5\" target=\"_blank\">Bayern-W",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T10:10:00.000Z",
+   "title": "Neuer Torwart: Transfer-Ratschlag an Bayern",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNbFFaNjdlWVBHRDZZTnNMbGQySko3dFBINkprMHVvRzNSSnZWSURRa2cxRjRtd05wSlJFNUE4WWlVajVLUnVwM0JhN0FsZ1FhVklydXNFdWNaWEJKdFdoelVEUlFJWDRGNXBKSk9xZmJkcDRtb0lVdmRPbG1KOUNhbVVjVmJUYWNnV3ZoUkg5a2ZRNXRaOHA2NTIxaWFSZw?oc=5\" target=\"_",
+   "source": "Fussball Transfers",
+   "date": "2026-12-08T10:25:07.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
    ],
    "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Fußball-Transfergerüchte heute: Bayern & Liverpool beobachten \"neuen Busquets\" – Vini Jr. vor Real-Abflug?",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90N1dwRHM1M1NDREZ3LVFId1dCZEd0NWlYQldfLTlQVlFrcy1hZy1Ceml1SFdLa1lmNFVQOXp2MVVVNVQzRllQUjh4T0JjM05feUJGeFpjWl9UMDBPeUVWXzZqSkJJckdkeXZ6R3RoZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE90N1dwRHM1M1NDREZ3LVFId1dCZEd0NWlYQldfLTlQVlFrcy1hZy1Ceml1SFdLa1lmNFVQOXp2MVVVNVQzRllQUjh4T0JjM05feUJGeFpjWl9UMDBPeUVWXzZqSkJJckdkeXZ6R3RoZw?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Bayern & Liverpool beobac",
-   "source": "90min.de",
-   "date": "2026-12-08T08:58:10.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Liverpool"
-   ],
-   "tags": [
-    "Gerücht"
+    "Transfer"
    ]
   }
  ]
