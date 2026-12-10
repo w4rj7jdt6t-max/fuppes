@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-10T05:57:09.704Z",
+ "updated": "2026-12-10T08:14:55.635Z",
  "items": [
   {
    "title": "„Vielleicht letzte Chance“: Vom Pech verfolgt! Muss der FC diese Leihe abbrechen?",

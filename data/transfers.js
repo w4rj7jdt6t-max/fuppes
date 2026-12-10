@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-10T05:57:11.312Z",
+ "updated": "2026-12-10T08:14:57.251Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,20 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "\"Scheinfrieden\" bei Musiala: Scheitert ein Tresoldi-Transfer zu Bayern am Widerspruch der Bosse?",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMlR6UlE4S2Y4TTFpbjRQZndGSjc0YVpGdERjNk5Wd0JIbjBOa2dHemJ4TEowRjgzejRLSkQwZXZ1dGVkZzIwS1NqaHB3V3hqX2gzdWtXWVRJcTFERHY0STZvMENjejRCbnVEaXZSVnBONHc0UVJ6LXpBTllQRTN4MjNPT1hEeHBLV0NXRnFuT2t6UVp1eDM2N1pCcWJITjlnaGFpbHBzaW9vNTNsamJOYnJ5TjZadEFpQUVoM05JNVQwaXloY2hGRXpaUGVmVnI3T0FVV0tjLVFlWlhuUnpvM2Q3QnV0SWE0dnJvdVFjVmxWZ1dNT2JKOERCbUxNV2ozeEx1UkFUWEE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMlR6UlE4S2Y4TTFpbjRQZndGSjc0YVpGdERjNk5Wd0JIbjBOa2dHemJ4TEowRjgzejRLSkQwZXZ1dGVkZzIwS1NqaHB3V3hqX2gzdWtXWVRJcTFERHY0STZvMENjejRCbnVEaXZSVnBONHc0UVJ6LXpBTllQRTN4MjNPT1hEeHBLV0NXRnFuT2t6UVp1eDM2N1pCcWJITjlnaGFpbHBzaW9vNT",
+   "source": "SPOX",
+   "date": "2026-12-10T06:54:07.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "\"Unreal\" Madrid: Mourinho fehlen die Worte - Haaland reicht eins",
    "link": "https://www.kicker.de/unreal-madrid-mourinho-fehlen-die-worte-haaland-reicht-eins-1279694/artikel#omrss",
@@ -96,6 +110,20 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Guter Deal mit Karim Adeyemi | Barça",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNajFDUDlQZUNwdVRrN19hbmxFdXBqS1JTZE1vazdiaFhiUk1kVFpiOGdDa1pGYTZQRkdYTE5aVWJMVG0xQnFPVG5BbjVSVFJqX1AwSjEySEUtRlZWbmx1c1hTWmZjNVZiVzBST0tUYVdFTXRZVU1EandGemZxbm8tZi1SSQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNajFDUDlQZUNwdVRrN19hbmxFdXBqS1JTZE1vazdiaFhiUk1kVFpiOGdDa1pGYTZQRkdYTE5aVWJMVG0xQnFPVG5BbjVSVFJqX1AwSjEySEUtRlZWbmx1c1hTWmZjNVZiVzBST0tUYVdFTXRZVU1EandGemZxbm8tZi1SSQ?oc=5\" target=\"_blank\">Guter Deal mit Karim Adeyemi ",
+   "source": "Fussball Transfers",
+   "date": "2026-12-09T20:06:49.000Z",
+   "fee": null,
+   "clubs": [
+    "Barça"
    ],
    "tags": [
     "Transfer"
@@ -158,20 +186,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Bayern-Boss Dreesen reagiert auf Prag-Klatsche: „Die Antwort ist nicht Winter-Transfers“",
-   "link": "https://www.transfermarkt.de/bayern-boss-dreesen-reagiert-auf-prag-klatsche-die-antwort-ist-nicht-winter-transfers-quot-/view/news/492075",
-   "summary": "Vorstandschef Jan-Christian Dreesen sieht auch nach der alarmierenden Niederlage des FC Bayern gegen Slavia Prag in der Champions League m&ouml;gliche Winter-Eink&auml;ufe nicht als Allheilmittel...",
-   "source": "Transfermarkt",
-   "date": "2026-12-09T18:05:16.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Transfer-Attacke? Bayern-Bosse äußern sich",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9kbDM0V0Jra3QtNXNWT19jeGZHb3AzdHduVU1aQVdkMm52QTFyV3Z3ZlZkNzU2ZWFxUTU3QS1mSEhmZzg2NW9sV0x4QWl4WUNKal9oWk5LS2pDRzRvaUhJMFRpc3F6cjhBYV9nVC02MDJEemUxUDA5bXhBQkhPS0RPNk5lX0dpa053WG05ektWQQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9kbDM0V0Jra3QtNXNWT19jeGZHb3AzdHduVU1aQVdkMm52QTFyV3Z3ZlZkNzU2ZWFxUTU3QS1mSEhmZzg2NW9sV0x4QWl4WUNKal9oWk5LS2pDRzRvaUhJMFRpc3F6cjhBYV9nVC02MDJEemUxUDA5bXhBQkhPS0RPNk5lX0dpa053WG05ektWQQ?oc=5\" target=\"_blank\">Transfer-",
@@ -206,21 +220,6 @@ window.FUPPES_DATA["transfers"] = {
    "summary": "Der VfB Stuttgart hat den Vertrag mit Yanik Spalt vorzeitig bis 2031 verlängert. Für den 19-Jährigen ist es der krönende Abschluss eines besonderen Jahres.",
    "source": "kicker",
    "date": "2026-12-09T16:43:38.000Z",
-   "fee": null,
-   "clubs": [
-    "Stuttgart",
-    "VfB"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "VfB Stuttgart verlängert Vertrag mit Zukunftshoffnung Yanik Spalt",
-   "link": "https://www.transfermarkt.de/vfb-bindet-zukunftshoffnung-spalt-langste-vertragslaufzeit-in-stuttgart/view/news/492070",
-   "summary": "Beim VfB Stuttgart hat sich Yanik Spalt l&auml;ngst zur Zukunftshoffnung im Mittelfeld gemausert. Jetzt verl&auml;ngerten die Schwaben den bis 2028 laufenden Vertrag mit dem 19-j&auml;hrigen...",
-   "source": "Transfermarkt",
-   "date": "2026-12-09T16:41:26.000Z",
    "fee": null,
    "clubs": [
     "Stuttgart",
@@ -316,6 +315,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Bayern-Ziel: Geheime Transfer-Absprache bei Jorge",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlVpRWktRkxsODE3VWFkSjRtUHJkaHpIQVIzQTlrUHBDQy1IVlNkQ2JCNlhGNXRMUnREYXJOSzZFMGFPZ1JGTFlSai1GX0dCeWxhMlM4alhWbG1Da3FnMTNzRVJISDBiVVBDNnM0OUp5WXktOVoxcUIyYldkMDBlMFlnNVJiNERaUXRLX2JCV0dFMGxjWmFWcjdpTEg4Um5oNVNkV2R3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlVpRWktRkxsODE3VWFkSjRtUHJkaHpIQVIzQTlrUHBDQy1IVlNkQ2JCNlhGNXRMUnREYXJOSzZFMGFPZ1JGTFlSai1GX0dCeWxhMlM4alhWbG1Da3FnMTNzRVJISDBiVVBDNnM0OUp5WXktOVoxcUIyYldkMDBlMFlnNVJiNERaUXRLX2JCV0dFMGxjWmFWcjdpTEg4Um5oNVNkV2R3?oc=5\"",
+   "source": "Fussball Transfers",
+   "date": "2026-12-08T20:19:15.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Geht der BVB leer aus? Bundesliga-Juwel offen für Bayern-Wechsel",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NT2RSd25iZEh3UDU3VXdMYk9weF9QU2w3ZTdadDdiMV9DY0J3ZVV5Z2c1OWRjV1UwLTg0cDVYdDltSXZ0Y1g0eFJKZk43WEsxYzVuaTgtUEZHNWlfQVhCRFo4QUFoZVJnNTZNY0NqRm1ZZk03MlhlZ0dMVlpEb0V6X1d4S1p5WUhlWlVSeDU0Y3VU?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NT2RSd25iZEh3UDU3VXdMYk9weF9QU2w3ZTdadDdiMV9DY0J3ZVV5Z2c1OWRjV1UwLTg0cDVYdDltSXZ0Y1g0eFJKZk43WEsxYzVuaTgtUEZHNWlfQVhCRFo4QUFoZVJnNTZNY0NqRm1ZZk03MlhlZ0dMVlpEb0V6X1d4S1p5WUhlWlVSeDU0Y3VU?oc=5\" target=\"_blank\">Geht de",
@@ -343,20 +356,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Transfer-Korb für den FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWSk9WOVJlWGt3Q0g3RGJZVGtiSGdvc3pPUDJIUExUdmQ0ZnU3TUpqXzhXM210bU5KZ1NPS1RyNVZCZUhVS0hIRkhjY1p2UmlKN3h0TURsOFhoZGVCUEhkT21mWi1xX0RRMndhcG9JUl9pZllkRGtQWE9B?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBWSk9WOVJlWGt3Q0g3RGJZVGtiSGdvc3pPUDJIUExUdmQ0ZnU3TUpqXzhXM210bU5KZ1NPS1RyNVZCZUhVS0hIRkhjY1p2UmlKN3h0TURsOFhoZGVCUEhkT21mWi1xX0RRMndhcG9JUl9pZllkRGtQWE9B?oc=5\" target=\"_blank\">Transfer-Korb für den FC Bayern</a>&nbsp;&n",
-   "source": "sport.de",
-   "date": "2026-12-08T17:44:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {

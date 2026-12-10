@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-10T05:57:12.577Z",
+ "updated": "2026-12-10T08:14:58.412Z",
  "matches": [
   {
    "matchID": 83270,
@@ -108,7 +108,7 @@ window.FUPPES_DATA["tv"] = {
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWhjbEJ6bDROQW9Jc18tRmlNME83SHlzZWNuT1pyV3NURmlTaDZ6YlFOSzNDSmpxUXFVZmlmMEFXSjNkXzF3Z2tMMDg4LWpOSldvSmtsb0tqeU83dnVkdDZvYlFndk9Ham5VOW9FeXVCOTRTdHYxZy1iMUNYOXZJVTFvWkd3R2JJbzEtT1lBT2FtYm9aN216aThkVEJRMVRpLXNiNHgxWkVOWlVickE?oc=5"
     }
    ],
-   "kicker": null
+   "kicker": "https://www.kicker.de/wer-uebertraegt-rsc-anderlecht-gegen-tsg-hoffenheim-heute-live-im-tv-stream-1279240/artikel"
   },
   {
    "matchID": 87756,
@@ -125,15 +125,23 @@ window.FUPPES_DATA["tv"] = {
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTkVKX0NuaUp6UFZmMXRWQUpFcW5IWXRlTFdXNGlJY2R5d0hhTHFtbTFhcklJNHB4Q3ZmQ3J6bkpLTkFESVpYZXl4NDlHRTRXc0xKZDBxMmROcDlJNmNnendIZVpnN05oSWpzNVZsMmRVVzQ3UUJvV1M5ZHRzVmxYQmowRXBzeGtYZG5YX2tCdndjSDRWUzNyU1ZrX1BsWC1Xd1EzVDBSNms1dG9ZYl9GbkJjUUJBRTdEQV9DdU5nUXpQam41TFlKQWVZTDlNVEh4WWtyMmxxeFNPVk0?oc=5"
     }
    ],
-   "kicker": null
+   "kicker": "https://www.kicker.de/wer-uebertraegt-bayer-04-leverkusen-gegen-besiktas-live-im-tv-stream-1279260/artikel"
   },
   {
    "matchID": 88358,
    "kick": "2026-12-10T17:45:00Z",
    "team1": "SC Freiburg",
    "team2": "Panathinaikos FC",
-   "channels": [],
-   "evidence": [],
+   "channels": [
+    "RTL"
+   ],
+   "evidence": [
+    {
+     "title": "Freiburg gegen Panathinaikos heute live bei RTL+: Was der Sport-Club für die Top acht braucht",
+     "source": "News zur deutschen Nationalmannschaft",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWG5rUVNRdE1ULW52Y2pOemRTaVZTWVNwM0NtTncyUllUbzBvN1FCdWxBWmRhZmpNU2p0U1IwZ3M1RHdpUDRNMzU2eGZWRDZ0Y2c5Y201cHZNbnlNSW14anlUMzhnQVV5S2hoN3BOVmZRTnAtNjB0NXc3eGE4QVJ4LUFNdlZMMEZud1hlc2RhdG15OHF4OE14Y2ZjSUlrZThfZ3hjTDVsVFJSSGtkYUhv?oc=5"
+    }
+   ],
    "kicker": null
   },
   {
