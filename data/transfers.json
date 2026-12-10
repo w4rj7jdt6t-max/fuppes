@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:57:41.689Z",
+ "updated": "2026-12-10T03:54:53.345Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -329,20 +329,6 @@
    ]
   },
   {
-   "title": "Transfer-Ticker: Tresoldi \"Top-Kandidat\" des FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkJ4VGVUZXQ1VXBsbzFmNF9DSlFWdElWSjA3czlLYjJfOFFMQXBfR2UxTGtzbjRDQklWNEQ1Wm1GcUV0S0ktTEJ5NWhVZVZ2V1plY21KX3lMc01fY3ZZS080WUt6b3pEQmxoLXZ5YUFzUHlIcHRJTWd4MFNacHV4dG1rU1lmLWYtSWtMdzlaVnI1dw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkJ4VGVUZXQ1VXBsbzFmNF9DSlFWdElWSjA3czlLYjJfOFFMQXBfR2UxTGtzbjRDQklWNEQ1Wm1GcUV0S0ktTEJ5NWhVZVZ2V1plY21KX3lMc01fY3ZZS080WUt6b3pEQmxoLXZ5YUFzUHlIcHRJTWd4MFNacHV4dG1rU1lmLWYtSWtMdzlaVnI1dw?oc=5\" target=\"_blank\">Transfer-",
-   "source": "sport.de",
-   "date": "2026-12-09T07:10:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Historische Blamage perfekt: FC Bayern verliert Torfestival gegen Slavia Prag",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1FXUlFEX0ZkaFo1MGNlLUdjTGx0aGsxTmt3b1VGRHJ1b2pvQVQ5RDZ0Mm5zM0Rza3NGT2hESmFnbVBaamZoMlg4ZDNVLVN6ajF3T3IyZ1RzWG1DSWg4MXNQV2xFZGJCU1RNM3Z6RzVkQlpSdkxiRU83SkVwSFozaGItWktqSWMtRDVyNlpzWjVhbTZUNFd1V05iS05sWWIza0lfYjRwNA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1FXUlFEX0ZkaFo1MGNlLUdjTGx0aGsxTmt3b1VGRHJ1b2pvQVQ5RDZ0Mm5zM0Rza3NGT2hESmFnbVBaamZoMlg4ZDNVLVN6ajF3T3IyZ1RzWG1DSWg4MXNQV2xFZGJCU1RNM3Z6RzVkQlpSdkxiRU83SkVwSFozaGItWktqSWMtRDVyNlpzWjVhbTZUNFd1V05iS05sWWIza0lfYjRwNA?oc=",
@@ -380,6 +366,21 @@
    "clubs": [
     "Bayern",
     "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "60-Millionen-Transfer zum FC Bayern? Inter-Boss spricht Klartext",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHNzOExTZ3dWVF85eG1xNzFNSkdYZFlXZjBLWHhlbVBMUVVTSjdrZHJPZzhkeVRjYno5a2o5ZWMzSTdPaEpBMTNMbXBkUVI1Z0ZpcnljbDJVMWlhQ2Q1UTliZFJldjNrVjNpS1dfSVFmUVZRZU44cHhDTjI4QWxRRFJlWnpkSzk2eWcySEE0M2RwQ0VnWDVDVGxB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHNzOExTZ3dWVF85eG1xNzFNSkdYZFlXZjBLWHhlbVBMUVVTSjdrZHJPZzhkeVRjYno5a2o5ZWMzSTdPaEpBMTNMbXBkUVI1Z0ZpcnljbDJVMWlhQ2Q1UTliZFJldjNrVjNpS1dfSVFmUVZRZU44cHhDTjI4QWxRRFJlWnpkSzk2eWcySEE0M2RwQ0VnWDVDVGxB?oc=5\" target=\"_blank\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-08T19:05:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Inter"
    ],
    "tags": [
     "Gerücht"
