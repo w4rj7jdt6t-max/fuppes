@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-10T17:51:26.706Z",
+ "updated": "2026-12-10T19:44:04.784Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,20 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "FC Bayern News: DFB-Talent Tresoldi offen für Wechsel, Brügge will 50 Millionen",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU5ScFJNdGY4ZFlRRFE2bE54VnhMaGpyR1dReHhILUc2N0ZyUzZleG9xOTA5bU9NclQxUm45Nzd5dFBMZThZNGtHdUtvYWI5VFRzWE5qcU45MWlGdE43TENjaXhoM3ctbGxyNW5zeDRKVlNwZGc2TnVkOTJJTFl4YnBDVDFLemxZN1JWLUpPcm9VSFluaFBPU0h5N2JRRjd0MGdrTQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU5ScFJNdGY4ZFlRRFE2bE54VnhMaGpyR1dReHhILUc2N0ZyUzZleG9xOTA5bU9NclQxUm45Nzd5dFBMZThZNGtHdUtvYWI5VFRzWE5qcU45MWlGdE43TENjaXhoM3ctbGxyNW5zeDRKVlNwZGc2TnVkOTJJTFl4YnBDVDFLemxZN1JWLUpPcm9VSFluaFBPU0h5N2JRRjd0MGdrTQ?oc=5\" t",
+   "source": "News zur deutschen Nationalmannschaft",
+   "date": "2026-12-10T18:47:00.000Z",
+   "fee": 50,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Türkei-Legende behauptet: \"Victor Osimhen wechselt für 105 Millionen zum FC Bayern\"",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUDg5LVk0MEdyb1FTcHZJbDJxd2RPRnNwbUwtVVBjN19iS1ZIRE1fR3lBQ1JQRmJSS2Z6SU5wSllDV1JvQ1Y2UGlid3oxMlUxeTVqV3Q2MlZZMWVsY2RtOG1PR0ptZjVqZWVZeGZXOE9RTHlLYWtkbHZiNnZ6U29CdDFGcVpCS1J5dkl4WjhnVHUtbkdha244cWJOd1VZc1lxdkFrdnl4OWp1VldVOVdhVkZKRmJxeVdubWl5VXh5MFZVUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUDg5LVk0MEdyb1FTcHZJbDJxd2RPRnNwbUwtVVBjN19iS1ZIRE1fR3lBQ1JQRmJSS2Z6SU5wSllDV1JvQ1Y2UGlid3oxMlUxeTVqV3Q2MlZZMWVsY2RtOG1PR0ptZjVqZWVZeGZXOE9RTHlLYWtkbHZiNnZ6U29CdDFGcVpCS1J5dkl4WjhnVHUtbkdha244cWJOd1VZc1lxdkFrdnl4OWp1Vl",
@@ -83,21 +97,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Thomas Müller zurück zum FC Bayern? Witzelei als Antwort",
-   "link": "https://www.transfermarkt.de/muller-brauche-taglich-acht-stunden-um-spielfit-zu-sein-witzelt-uber-bayern-geruchte/view/news/492114",
-   "summary": "Thomas M&uuml;ller denkt noch nicht an ein Karriereende. Zwar hat der 37 Jahre alte Weltmeister von 2014 seinen Vertrag bei den Vancouver Whitecaps k&uuml;rzlich nur um ein halbes Jahr bis zum...",
-   "source": "Transfermarkt",
-   "date": "2026-12-10T11:26:24.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht",
-    "Vertrag"
    ]
   },
   {
@@ -187,7 +186,7 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "BVB-Transfer: Ebnoutalib wäre „behämmert“",
+   "title": "BVB-Transfer: Younes Ebnoutalib wäre „behämmert“",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaVZUejB6YmtEbG9pQy0tSGZOMXptY0Q3NUhndGJPUW4wa3NIeE9OZ0RfUG15WU5DWGYxaHFYeThRVXR0NjJKdVlfSlFfS293ZDk1bGliNk1vOGp2UTZQU01PdndzenNjeW9WWmxrWTUtN3hYYlNsM2FFWlFOd1gwODh3MWxTN3BFdV90elBqeHdqejBuZ2lUS1BZVQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOaVZUejB6YmtEbG9pQy0tSGZOMXptY0Q3NUhndGJPUW4wa3NIeE9OZ0RfUG15WU5DWGYxaHFYeThRVXR0NjJKdVlfSlFfS293ZDk1bGliNk1vOGp2UTZQU01PdndzenNjeW9WWmxrWTUtN3hYYlNsM2FFWlFOd1gwODh3MWxTN3BFdV90elBqeHdqejBuZ2lUS1BZVQ?oc=5\" target=\"_blan",
    "source": "Fussball Transfers",
@@ -315,20 +314,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Ribery-Anekdote von Rummenigge: \"Wäre ein neuer Transfer-Weltrekord gewesen\"",
-   "link": "https://www.kicker.de/ribery-anekdote-von-rummenigge-waere-ein-neuer-transfer-weltrekord-gewesen-1279591/video#omrss",
-   "summary": "Im Rahmen der Wiedereröffnung des Bayern-Museums wurden Franck Ribery und Arjen Robben in die Hall of Fame des Vereins aufgenommen. Während der Laudatio plauderte Karl-Heinz Rummenigge eine spannende Anekdote von damals aus.",
-   "source": "kicker",
-   "date": "2026-12-09T16:30:58.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Legt Bayern nach? Hainer:\"Waren noch nie glücklich mit Wintertransfers\" | Bayern und die Transferfrage | Video",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOHh2ZG5qU2xjWG1ETjNleUtYZkZyQ19WT2RIMGNwZVpfY3d4RGVnUi1TbkQ4NklucTJPX3NCWGdHQktSb0xoRm1WU05KckJVUlRMbzBxUjZrSFVjdktkNDBZWmw5bUV5Ul83QzA4VmwxRlc5SHJ5RWM3Uno3ekVMMUdOLUNsVXVieFNRV1NrQ05OSVZBREI2MDhkY0c1eGhpZnVyUzFpYjg?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOHh2ZG5qU2xjWG1ETjNleUtYZkZyQ19WT2RIMGNwZVpfY3d4RGVnUi1TbkQ4NklucTJPX3NCWGdHQktSb0xoRm1WU05KckJVUlRMbzBxUjZrSFVjdktkNDBZWmw5bUV5Ul83QzA4VmwxRlc5SHJ5RWM3Uno3ekVMMUdOLUNsVXVieFNRV1NrQ05OSVZBREI2MDhkY0c1eGhpZnVyUzFpYjg?oc",
@@ -340,20 +325,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Winter-Transfers: Bayern hat die Kohle",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa28yWU4wSUpqR1g0c2ljSThpRUZndmd4TjFaYUhxSjlrSHl0Y0tyT3gyb3p3WkcxZU9pTml4NHdVbmxWS0E4cHFYWWF2MTBZNTFtRmxtc0FqUVNhTHJOSWhZdUg3LWpZVkVhZVVFNUVEZmM5RllZWUNSYVU4N1gwZmhCM1ZNemdLQ0ExZEdZZWJzc3RrSGJv?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNa28yWU4wSUpqR1g0c2ljSThpRUZndmd4TjFaYUhxSjlrSHl0Y0tyT3gyb3p3WkcxZU9pTml4NHdVbmxWS0E4cHFYWWF2MTBZNTFtRmxtc0FqUVNhTHJOSWhZdUg3LWpZVkVhZVVFNUVEZmM5RllZWUNSYVU4N1gwZmhCM1ZNemdLQ0ExZEdZZWJzc3RrSGJv?oc=5\" target=\"_blank\">Win",
-   "source": "Fussball Transfers",
-   "date": "2026-12-09T15:56:33.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -382,6 +353,35 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Wechsel zum BVB oder FC Bayern? Eintracht-Legende warnt Ebnoutalib",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQk5GaUl0VTJCYVF5Q0xsbzNQU2xBUDdiekFmeFRuaTE1SXhtMzJSMTFXcHJIUW4tSG56c2hSN0FqMFVqNl9BQm9jdEFXOHhsakNWdkc4WDQ2d2M2WkNPSlZWUC1JQmIwUkRXcmlTaEpkbUZ3T1NRQlFLVGlfNGNkai1qUzRRTnVld1p1S05pX1hnSVlsaUE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNQk5GaUl0VTJCYVF5Q0xsbzNQU2xBUDdiekFmeFRuaTE1SXhtMzJSMTFXcHJIUW4tSG56c2hSN0FqMFVqNl9BQm9jdEFXOHhsakNWdkc4WDQ2d2M2WkNPSlZWUC1JQmIwUkRXcmlTaEpkbUZ3T1NRQlFLVGlfNGNkai1qUzRRTnVld1p1S05pX1hnSVlsaUE?oc=5\" target=\"_blank\">Wech",
+   "source": "fussballdaten.de",
+   "date": "2026-12-09T14:00:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB-Transferziel Reguła hat seinen künftigen Klub gewählt",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWlnTVhoTm9JVHowUjI5ajJHU3ByTUhnckR0VGw2MU0zQklWNEdlaWI4TkZabGcyX2QxRXhZdlVPd2VZcmo1YWFpU2EydGdVNVhuYVNYMFFySFZKSXhFN2NHS05ocnB4dWtBVllfN0hqVXg5Q2ZUMFhScUdzZWp3c0VqT0o1MElFNGRxTnF5eC1GYTVi?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWlnTVhoTm9JVHowUjI5ajJHU3ByTUhnckR0VGw2MU0zQklWNEdlaWI4TkZabGcyX2QxRXhZdlVPd2VZcmo1YWFpU2EydGdVNVhuYVNYMFFySFZKSXhFN2NHS05ocnB4dWtBVllfN0hqVXg5Q2ZUMFhScUdzZWp3c0VqT0o1MElFNGRxTnF5eC1GYTVi?oc=5\" target=\"_blank\">BVB-Tra",
+   "source": "fussballdaten.de",
+   "date": "2026-12-09T13:02:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
    ]
   }
  ]
