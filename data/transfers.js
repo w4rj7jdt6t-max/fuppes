@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-10T08:14:57.251Z",
+ "updated": "2026-12-10T10:20:07.775Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,22 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Fußball-Transfergerüchte heute: Real Madrid heiß auf Winter-Deal mit Liverpool-Star – VfB an CL-Knipser dran?",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQRlVKcjFSRk8zYVpRb3Y0WGZBTzJIdDZJeWxidkx0Umc2ZktpSFNLZm5SXzRxVThjdFpiMGJJeVFReHVJcHFIV3lLaVNIbk51YUpiTFRhMTNjT2ZicmN5YWN0NTdsQ2U2bWxXSTN3SHk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBQRlVKcjFSRk8zYVpRb3Y0WGZBTzJIdDZJeWxidkx0Umc2ZktpSFNLZm5SXzRxVThjdFpiMGJJeVFReHVJcHFIV3lLaVNIbk51YUpiTFRhMTNjT2ZicmN5YWN0NTdsQ2U2bWxXSTN3SHk?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Real Madrid heiß auf Win",
+   "source": "90min.de",
+   "date": "2026-12-10T09:11:36.000Z",
+   "fee": null,
+   "clubs": [
+    "VfB",
+    "Real Madrid",
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "\"Scheinfrieden\" bei Musiala: Scheitert ein Tresoldi-Transfer zu Bayern am Widerspruch der Bosse?",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMlR6UlE4S2Y4TTFpbjRQZndGSjc0YVpGdERjNk5Wd0JIbjBOa2dHemJ4TEowRjgzejRLSkQwZXZ1dGVkZzIwS1NqaHB3V3hqX2gzdWtXWVRJcTFERHY0STZvMENjejRCbnVEaXZSVnBONHc0UVJ6LXpBTllQRTN4MjNPT1hEeHBLV0NXRnFuT2t6UVp1eDM2N1pCcWJITjlnaGFpbHBzaW9vNTNsamJOYnJ5TjZadEFpQUVoM05JNVQwaXloY2hGRXpaUGVmVnI3T0FVV0tjLVFlWlhuUnpvM2Q3QnV0SWE0dnJvdVFjVmxWZ1dNT2JKOERCbUxNV2ozeEx1UkFUWEE?oc=5",
@@ -93,6 +109,20 @@ window.FUPPES_DATA["transfers"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXRyOG1ISlV5bWlOcGNjYmYtTlA4VFBVYnBJMTR6Um5lUF9MWklOdmFUTm9kMzdxdnpMYkhzZ3ByMXBuMHJKVUQwZ1pkUkplekUxNzJIYklEVmdRS1pPQW8yS2hoVzAzSmMwWkVRc2FmQVhmY3R6RVE1VXJrWGEyYW9hTzhJQlZRSlBXSUk1VFhtTjhtT2lqMWk1azhvYkxrM1BJ?oc=5\" tar",
    "source": "Fussball Transfers",
    "date": "2026-12-09T22:21:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Helmer mit Transfer-Rat an Bayern",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMk10ckZ0eTF2Ul9obm5WTXZsUmdHbmt3SmxTc3BmSi1WZ285eTdiNllQZEszZW83YnhmMGNWNjNra253QXdrcW9iY1JEZmxwWEROX3ZxWmxmeGdlcnhrQ2RtY08wUnVsY2ZYaHVDeTVuVzRWaVJrTU05MTlkWUJJMkxxUTBlVEhaWHVFZGlRemNtRTBGTlByUlo4QmMtQ2NGNk1rR1VOOW5RcEJZenlNOGM3R3BfdWM1SXpJRTFabw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQMk10ckZ0eTF2Ul9obm5WTXZsUmdHbmt3SmxTc3BmSi1WZ285eTdiNllQZEszZW83YnhmMGNWNjNra253QXdrcW9iY1JEZmxwWEROX3ZxWmxmeGdlcnhrQ2RtY08wUnVsY2ZYaHVDeTVuVzRWaVJrTU05MTlkWUJJMkxxUTBlVEhaWHVFZGlRemNtRTBGTlByUlo4QmMtQ2NGNk1rR1VOOW5RcE",
+   "source": "SPORT1",
+   "date": "2026-12-09T21:25:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -356,35 +386,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern und BVB jagen Brasilien-Torjäger: Transfer-Details enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlBVbzZuamgxZHJzWlo5NzZOMDJpT0xFdUVaT0dXN0I5ZjltY09QenpnS09MdTdpY21fbHpleVl3amZpeWtzQ1NGRlFCaVNLMWQ4SDZOR1llWVNEV05iZFFXbnRhS1UwbThRWHhKTkpiSzRRVDBjb0RQSnZSMlh5S2J6MDJaSEY2YjhTTHdHZmo1OG0tMThSZGxxejRDeGRBZUFR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlBVbzZuamgxZHJzWlo5NzZOMDJpT0xFdUVaT0dXN0I5ZjltY09QenpnS09MdTdpY21fbHpleVl3amZpeWtzQ1NGRlFCaVNLMWQ4SDZOR1llWVNEV05iZFFXbnRhS1UwbThRWHhKTkpiSzRRVDBjb0RQSnZSMlh5S2J6MDJaSEY2YjhTTHdHZmo1OG0tMThSZGxxejRDeGRBZUFR?oc=5\" tar",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T17:25:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "HSV-Idol vor Transfer zu Manchester United – So wurde er verhindert",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBrN2xjZ2lzR3VCMEpLMHpFU21BUW16dFdncFpIT1pjaGVLNnVPRDhMNjRfdDEzbWFScTJwaWg4d0ZSWXNYY2xVcVBNaGsxWEMyR3lxQmZ3NTYtY205WWZXckxUN2NkN2drY2dVb1hqZEVNYXVMUTdaanln?oc=5\" target=\"_blank\">HSV-Idol vor Transfer zu Manchester United ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-08T17:05:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Manchester United"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]

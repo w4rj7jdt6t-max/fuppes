@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-10T08:14:58.412Z",
+ "updated": "2026-12-10T10:20:08.800Z",
  "matches": [
   {
    "matchID": 83270,
@@ -98,16 +98,8 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-10T17:45:00Z",
    "team1": "RSC Anderlecht",
    "team2": "TSG Hoffenheim",
-   "channels": [
-    "RTL"
-   ],
-   "evidence": [
-    {
-     "title": "Anderlecht gegen Hoffenheim heute live bei RTL+: Was das Duell für Hoffenheims Weg in die Play-offs heißt",
-     "source": "News zur deutschen Nationalmannschaft",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWhjbEJ6bDROQW9Jc18tRmlNME83SHlzZWNuT1pyV3NURmlTaDZ6YlFOSzNDSmpxUXFVZmlmMEFXSjNkXzF3Z2tMMDg4LWpOSldvSmtsb0tqeU83dnVkdDZvYlFndk9Ham5VOW9FeXVCOTRTdHYxZy1iMUNYOXZJVTFvWkd3R2JJbzEtT1lBT2FtYm9aN216aThkVEJRMVRpLXNiNHgxWkVOWlVickE?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": "https://www.kicker.de/wer-uebertraegt-rsc-anderlecht-gegen-tsg-hoffenheim-heute-live-im-tv-stream-1279240/artikel"
   },
   {
@@ -132,16 +124,8 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-10T17:45:00Z",
    "team1": "SC Freiburg",
    "team2": "Panathinaikos FC",
-   "channels": [
-    "RTL"
-   ],
-   "evidence": [
-    {
-     "title": "Freiburg gegen Panathinaikos heute live bei RTL+: Was der Sport-Club für die Top acht braucht",
-     "source": "News zur deutschen Nationalmannschaft",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWG5rUVNRdE1ULW52Y2pOemRTaVZTWVNwM0NtTncyUllUbzBvN1FCdWxBWmRhZmpNU2p0U1IwZ3M1RHdpUDRNMzU2eGZWRDZ0Y2c5Y201cHZNbnlNSW14anlUMzhnQVV5S2hoN3BOVmZRTnAtNjB0NXc3eGE4QVJ4LUFNdlZMMEZud1hlc2RhdG15OHF4OE14Y2ZjSUlrZThfZ3hjTDVsVFJSSGtkYUhv?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": null
   },
   {
