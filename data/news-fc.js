@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-10T21:34:02.815Z",
+ "updated": "2026-12-10T23:37:47.602Z",
  "items": [
   {
    "title": "Nicht schon wieder: Transfer-Gerücht lässt 1. FC Köln zittern",
@@ -125,17 +125,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Defensiv-Sorgen für Wagner? Zumindest ein Rückkehrer im FC-Training",
-   "link": "https://geissblog.koeln/2026/12/defensiv-sorgen-fuer-wagner-zumindest-ein-rueckkehrer-im-fc-training/",
-   "summary": "Der zweite Tag der Leipzig-Vorbereitung – und auf eine Stammkraft muss der 1. FC Köln weiterhin warten: Marvin Schwäbe hat auch am Mittwoch nicht mit... Der Beitrag Defensiv-Sorgen für Wagner? Zumindest ein Rückkehrer im FC-Training erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-09T10:30:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Personal"
-   ]
-  },
-  {
    "title": "Friedhelm Funkel signalisiert Rückkehr zum 1. FC Köln",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ET0xYSVJ0V3kycm9WekxvdHZRREJyZGh5VGI1dmtaZlFJd2FxREw3OHBBR0tnZDdoS1NtV19tS0M4Q2t0Rjd0Z2lkdjZFQVdRN3BTSmJsQy1JU0h1cnVmcmZROWJYUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ET0xYSVJ0V3kycm9WekxvdHZRREJyZGh5VGI1dmtaZlFJd2FxREw3OHBBR0tnZDdoS1NtV19tS0M4Q2t0Rjd0Z2lkdjZFQVdRN3BTSmJsQy1JU0h1cnVmcmZROWJYUQ?oc=5\" target=\"_blank\">Friedhelm Funkel signalisiert Rückkehr zum 1. FC Köln</a>&nbsp;&nbsp;",
@@ -202,6 +191,16 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVBIdnFCYlNzVEVBZ0hLTk40WU5ia2FoU1lWQk01dUlGZEVBWHpsaFc3ZzZETl9JTnJiaHdiTXRkMl9SNFVNemt4bklKUjJSUGYwdHZFU3FoVzh2X3JEb1VjcVZYdU9VT3VUeTBrdlZYTE92Ty02WmdsQlRfV0hDZEluZHpGdFZuSktzQ1FlNUJmZkFLTGZKYUtCc1lZY2RjYXU2VTFGdlFPYT",
    "source": "Express",
    "date": "2026-12-08T06:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "„Dinge, die mich beeindruckt haben“: FC-Legende wundert sich über Trainer-Debatte",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlZmUUc2a1NJWVN5dXdZcXVEX3NuUV8yUTM3WVVZeFBCSE44TVVEaE1ubEpoTkQ2ZXJ4M2Q3VjdtV2pFRXJ2WEdMWW5RZFUwdlZ1d3E4dnlzbk9lTm1kWDY3SzBWTWNnZGIzYlFNallmNGZ2SkZIOXMtVE5oYUZGSjZqUlpkM2xOQ2FjYXlHb0hwSTZibU5fc095Q1QyVGM5NEJ6Tk5Uemk1MFI0RHBENFpma1ZxR0E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlZmUUc2a1NJWVN5dXdZcXVEX3NuUV8yUTM3WVVZeFBCSE44TVVEaE1ubEpoTkQ2ZXJ4M2Q3VjdtV2pFRXJ2WEdMWW5RZFUwdlZ1d3E4dnlzbk9lTm1kWDY3SzBWTWNnZGIzYlFNallmNGZ2SkZIOXMtVE5oYUZGSjZqUlpkM2xOQ2FjYXlHb0hwSTZibU5fc095Q1QyVGM5NEJ6Tk5Uemk1MF",
+   "source": "Express",
+   "date": "2026-12-07T17:38:21.000Z",
    "tags": [
     "Verein"
    ]
