@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:54:54.417Z",
+ "updated": "2026-12-10T05:57:12.577Z",
  "matches": [
   {
    "matchID": 83270,
@@ -97,8 +97,16 @@
    "kick": "2026-12-10T17:45:00Z",
    "team1": "RSC Anderlecht",
    "team2": "TSG Hoffenheim",
-   "channels": [],
-   "evidence": [],
+   "channels": [
+    "RTL"
+   ],
+   "evidence": [
+    {
+     "title": "Anderlecht gegen Hoffenheim heute live bei RTL+: Was das Duell für Hoffenheims Weg in die Play-offs heißt",
+     "source": "News zur deutschen Nationalmannschaft",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWhjbEJ6bDROQW9Jc18tRmlNME83SHlzZWNuT1pyV3NURmlTaDZ6YlFOSzNDSmpxUXFVZmlmMEFXSjNkXzF3Z2tMMDg4LWpOSldvSmtsb0tqeU83dnVkdDZvYlFndk9Ham5VOW9FeXVCOTRTdHYxZy1iMUNYOXZJVTFvWkd3R2JJbzEtT1lBT2FtYm9aN216aThkVEJRMVRpLXNiNHgxWkVOWlVickE?oc=5"
+    }
+   ],
    "kicker": null
   },
   {
@@ -106,8 +114,16 @@
    "kick": "2026-12-10T20:00:00Z",
    "team1": "Bayer 04 Leverkusen",
    "team2": "Besiktas Istanbul",
-   "channels": [],
-   "evidence": [],
+   "channels": [
+    "RTL"
+   ],
+   "evidence": [
+    {
+     "title": "Bayer 04 Leverkusen gegen Besiktas Istanbul gratis im Live-Stream: So seht ihr die Europa League ohne RTL+-Abo",
+     "source": "Netzwelt",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTkVKX0NuaUp6UFZmMXRWQUpFcW5IWXRlTFdXNGlJY2R5d0hhTHFtbTFhcklJNHB4Q3ZmQ3J6bkpLTkFESVpYZXl4NDlHRTRXc0xKZDBxMmROcDlJNmNnendIZVpnN05oSWpzNVZsMmRVVzQ3UUJvV1M5ZHRzVmxYQmowRXBzeGtYZG5YX2tCdndjSDRWUzNyU1ZrX1BsWC1Xd1EzVDBSNms1dG9ZYl9GbkJjUUJBRTdEQV9DdU5nUXpQam41TFlKQWVZTDlNVEh4WWtyMmxxeFNPVk0?oc=5"
+    }
+   ],
    "kicker": null
   },
   {
