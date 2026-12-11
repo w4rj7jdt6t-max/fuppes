@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-10T23:37:47.602Z",
+ "updated": "2026-12-11T01:57:25.955Z",
  "items": [
   {
    "title": "Nicht schon wieder: Transfer-Gerücht lässt 1. FC Köln zittern",
