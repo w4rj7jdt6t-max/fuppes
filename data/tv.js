@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-11T08:04:49.159Z",
+ "updated": "2026-12-11T09:59:53.200Z",
  "matches": [
   {
    "matchID": 83270,
@@ -72,8 +72,16 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-09T20:00:00Z",
    "team1": "Borussia Dortmund",
    "team2": "Inter Mailand",
-   "channels": [],
-   "evidence": [],
+   "channels": [
+    "DAZN"
+   ],
+   "evidence": [
+    {
+     "title": "Borussia Dortmund (BVB) - Inter Mailand live ► Die Übertragung der Champions League auf DAZN ✅",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ0diUTdPZEpkTTdCUFV3TUttZjJoaWlPWTFtekdrdGcxVGpXREktaVFnYXB3OTRJa1YycjJqMDJZRFItQjBFd2NZQTkzTlo5eVQzMzZnbVdFZUt2alhQa2xuMVlUSHY0WGgzOEJTTWZmQVVtMzlkM3ZSamJKYXlyUWJwY3I4eGF5NVBJYi0ydEJPYk1rcWZ2bXRGM0lWZnVJRHNiLWhHWFJ3dTBBSk05LXFSa0FUcG1WcWJhOFZjajlUVHZidGwzWU9ZTlVfN1ZTRVMwa0xLdVc3NkhVXzh0NmZNRlU1OHo5RWc?oc=5"
+    }
+   ],
    "kicker": null
   },
   {
@@ -107,21 +115,8 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-10T20:00:00Z",
    "team1": "Bayer 04 Leverkusen",
    "team2": "Besiktas Istanbul",
-   "channels": [
-    "RTL"
-   ],
-   "evidence": [
-    {
-     "title": "Bayer 04 Leverkusen gegen Besiktas Istanbul gratis im Live-Stream: So seht ihr die Europa League ohne RTL+-Abo",
-     "source": "Netzwelt",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTkVKX0NuaUp6UFZmMXRWQUpFcW5IWXRlTFdXNGlJY2R5d0hhTHFtbTFhcklJNHB4Q3ZmQ3J6bkpLTkFESVpYZXl4NDlHRTRXc0xKZDBxMmROcDlJNmNnendIZVpnN05oSWpzNVZsMmRVVzQ3UUJvV1M5ZHRzVmxYQmowRXBzeGtYZG5YX2tCdndjSDRWUzNyU1ZrX1BsWC1Xd1EzVDBSNms1dG9ZYl9GbkJjUUJBRTdEQV9DdU5nUXpQam41TFlKQWVZTDlNVEh4WWtyMmxxeFNPVk0?oc=5"
-    },
-    {
-     "title": "Leverkusen Besiktas Istanbul live streamen: Heute Europa League ab 21 Uhr live bei RTL",
-     "source": "dslweb",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUGMycU45OGJReU9kTmdkanpidFVZLUV4cVFNNnAwNGdGcmdFdkt2T0U5UzU5VlYzMHM4SzNybmRDX3JnV21tY3pwS3JvWEZvZEg3Umk3VTVqSTdVMndjOEc3S0pwa1JUNUhDejZUb25sYjFlR2pNRUprTmlDeHY4LWxqNzY1UTlVRG1UbTB6Tzd2YjR3Sml5WmlfVjJvUlN5bjRQODNyQ2pRczZOMVkyTWIzTHJTWnRzdzBF?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": "https://www.kicker.de/wer-uebertraegt-bayer-04-leverkusen-gegen-besiktas-live-im-tv-stream-1279260/artikel"
   },
   {
