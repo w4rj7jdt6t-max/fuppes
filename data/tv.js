@@ -1,14 +1,22 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-11T05:54:57.730Z",
+ "updated": "2026-12-11T08:04:49.159Z",
  "matches": [
   {
    "matchID": 83270,
    "kick": "2026-12-12T14:30:00Z",
    "team1": "1. FC Köln",
    "team2": "RB Leipzig",
-   "channels": [],
-   "evidence": [],
+   "channels": [
+    "Sky"
+   ],
+   "evidence": [
+    {
+     "title": "Fußball heute: 1. FC Köln gegen RB Leipzig live im TV und Stream bei Sky",
+     "source": "News zur deutschen Nationalmannschaft",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnJKNF9LOTczeGx1eGdoWkJ3ZG5kMG43N01aYmVQbk9UMnJ4WEcyd0tnb0NyTFhUVVEyUmNiQWdjUExLbXZZZndfZk4xdXFCLVNXa3c2NF9XZmhnd3ZpZlBKZ01aUTFxRXpvbl9LY1l6ZC1VeXRZTVAtcXE5SmxZWXlBdlpLQl9WVVZJcHNfWnB6ek5ZWTl1U3NmOE1oZU1UTUNGNEl2Tm56VjF1azZn?oc=5"
+    }
+   ],
    "kicker": null
   },
   {
@@ -33,6 +41,11 @@ window.FUPPES_DATA["tv"] = {
      "title": "Bayern Slavia Prag live streamen: Heute Champions League kostenlos live bei Amazon Prime",
      "source": "dslweb",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm1qdUFoUXlyVFhBTGM5dnJGdGhSTVROUWR5Um9MeVdvS2VrN3lxOXRjcDRxdU9RUmFGMmlPTXRfM0dOcG5TcExYNEtsYXNmTjJ2aHVscW1WNEltOHF1eElVeXVUUFYycnNKOEhFeUhpQ2ROLU5aZTRHZ081bWh0ZVZfNXppVmZlX2Y2UldaZmgtQ0R4RFcxSnZhUndSQnJfell5WlJPRTZYb0laWVk3ZQ?oc=5"
+    },
+    {
+     "title": "Bayern gegen Slavia Prag nur bei Amazon Prime Video – auch gratis möglich",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fMGtKTE9XdDFsUWpZeGw2RG1EamJJbjM0ZFpUc3ltekxFeWlvVy01TFVieWVpNC1jRzNhcGxXY0xWRkFzZExfTFNiT0d5dHM?oc=5"
     }
    ],
    "kicker": null
@@ -59,16 +72,8 @@ window.FUPPES_DATA["tv"] = {
    "kick": "2026-12-09T20:00:00Z",
    "team1": "Borussia Dortmund",
    "team2": "Inter Mailand",
-   "channels": [
-    "DAZN"
-   ],
-   "evidence": [
-    {
-     "title": "Borussia Dortmund (BVB) - Inter Mailand live ► Die Übertragung der Champions League auf DAZN ✅",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ0diUTdPZEpkTTdCUFV3TUttZjJoaWlPWTFtekdrdGcxVGpXREktaVFnYXB3OTRJa1YycjJqMDJZRFItQjBFd2NZQTkzTlo5eVQzMzZnbVdFZUt2alhQa2xuMVlUSHY0WGgzOEJTTWZmQVVtMzlkM3ZSamJKYXlyUWJwY3I4eGF5NVBJYi0ydEJPYk1rcWZ2bXRGM0lWZnVJRHNiLWhHWFJ3dTBBSk05LXFSa0FUcG1WcWJhOFZjajlUVHZidGwzWU9ZTlVfN1ZTRVMwa0xLdVc3NkhVXzh0NmZNRlU1OHo5RWc?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": null
   },
   {

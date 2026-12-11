@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-11T05:54:56.560Z",
+ "updated": "2026-12-11T08:04:47.827Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,64 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "BVB will polnischen Bayern-Bezwinger – Wechsel für 10 Millionen möglich",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUkU4bUNramVrWlJ4UTdvenZGMTA3SVdUV2VqWms3VXJ0RGVWdFpvOTFnd2ZCbnNSN1Z0RmRYNmt3TlhlODdUUWRIVWVFMDdLNTh3YUhhQWlOUHR5VXVJd29YTmx1bFM4bmxKeW1pbkllcS0zQ2MzLUhtUUJMZ1dsTlVhRWRTUW9mUjFFU0RuODB5U29IVFV6NXJiTDgyVlpjZWZJ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNUkU4bUNramVrWlJ4UTdvenZGMTA3SVdUV2VqWms3VXJ0RGVWdFpvOTFnd2ZCbnNSN1Z0RmRYNmt3TlhlODdUUWRIVWVFMDdLNTh3YUhhQWlOUHR5VXVJd29YTmx1bFM4bmxKeW1pbkllcS0zQ2MzLUhtUUJMZ1dsTlVhRWRTUW9mUjFFU0RuODB5U29IVFV6NXJiTDgyVlpjZWZJ?oc=5\" tar",
+   "source": "fussballdaten.de",
+   "date": "2026-12-11T07:37:00.000Z",
+   "fee": 10,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern: Tresoldi kann sich Bayern-Wechsel \"sehr gut vorstellen\"",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTB0Q0IxTHplYVJwXzJaNzJTMjhlX1Y0bUV4WnFMRDJoYTBFa3I2RU5WSExjTUFuYlZFUU15azI4ekFlN0hES19RV3BtOHJaVmhOZE9UZ2xMcTA2S1NMdVFFUllBUURzbW1CVHVwY1JXeG9wenJNckJZdjhMa0ZsV2ctMkQwczlxOWVKVm15VHhFUDVOWmUxd2kwbXVCblB5OHow?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTB0Q0IxTHplYVJwXzJaNzJTMjhlX1Y0bUV4WnFMRDJoYTBFa3I2RU5WSExjTUFuYlZFUU15azI4ekFlN0hES19RV3BtOHJaVmhOZE9UZ2xMcTA2S1NMdVFFUllBUURzbW1CVHVwY1JXeG9wenJNckJZdjhMa0ZsV2ctMkQwczlxOWVKVm15VHhFUDVOWmUxd2kwbXVCblB5OHow?oc=5\" tar",
+   "source": "sport.de",
+   "date": "2026-12-11T06:34:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "TSG Hoffenheim: Fisnik Asllani unglaublich stolz nach Dreierpack",
+   "link": "https://www.transfermarkt.de/asllani-unglaublich-stolz-nach-dreierpack-boah-irgendwann-kommt-dieser-tag-quot-/view/news/492175",
+   "summary": "Im Sommer war sein Wechsel zu RB Leipzig wegen medizinischer Bedenken der Sachsen geplatzt. Jetzt hat Fisnik Asllani seine Tauglichkeit sogar auf internationaler B&uuml;hne bewiesen. Der Angreifer...",
+   "source": "Transfermarkt",
+   "date": "2026-12-11T06:15:17.000Z",
+   "fee": null,
+   "clubs": [
+    "RB Leipzig",
+    "Leipzig"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Entscheidender Trumpf im Transferpoker? FC Bayern München soll bei Ruben van Bommel offenbar einen besonderen Vorteil haben",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRTE5YWtXeW93TldxSWdhcWwxYjFWWkFRdUlfTDdfUS10a1Y3SmlBd29STTBLbHdzZ0JQQ1hRUTl1anEyY0x4RFJyX3BrYzdXM0RSVnRUUGhNbktlUVByTTU1eEpYNnNMbldUXzgzS1pjc2tVZXRRMG1JNXdOLWFfeTV3bnFBTjhMalBpLXZlVUpKS2JvR1VDVnJkMkd2aGZqdkdLcjRXVXBoT0wwTkxkNUdfTlRzYm53eWxtbG1hZmxDSGRqTEhTN0JuYjRTTTctU3BaWXNYTnRObXJ5Zk0ybVhpa004ZzFiTHI0VTdiR0lFWjljSGdzUmpQMC00NkEtU3dqUXp2UFE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRTE5YWtXeW93TldxSWdhcWwxYjFWWkFRdUlfTDdfUS10a1Y3SmlBd29STTBLbHdzZ0JQQ1hRUTl1anEyY0x4RFJyX3BrYzdXM0RSVnRUUGhNbktlUVByTTU1eEpYNnNMbldUXzgzS1pjc2tVZXRRMG1JNXdOLWFfeTV3bnFBTjhMalBpLXZlVUpKS2JvR1VDVnJkMkd2aGZqdkdLcjRXVXBoT0",
+   "source": "Goal.com",
+   "date": "2026-12-11T05:57:47.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Transfer-Ticker: Irres Tausch-Gerücht um Ex-BVB-Star Karim Adeyemi",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUlgyT1BIS1ZnMFJBdmFUSGowVzZnYl8waVByS3d0YUNSQjJQa3RReGprRnhNVkY1M3ROcGtPT1laU2NNYW1Ec2NYU29VRTB0em1IOUFGTHp3Z3l2ZThIMUt0cmJKVmZSRUNkTy1ncm5iVnVVZlR4T2V2ZVBLZHB6cFB5ODdZZ1hPNjhpY2NYaWFBWllWTWtPd01hc1NVaHJUdDVzNDBsamM?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUlgyT1BIS1ZnMFJBdmFUSGowVzZnYl8waVByS3d0YUNSQjJQa3RReGprRnhNVkY1M3ROcGtPT1laU2NNYW1Ec2NYU29VRTB0em1IOUFGTHp3Z3l2ZThIMUt0cmJKVmZSRUNkTy1ncm5iVnVVZlR4T2V2ZVBLZHB6cFB5ODdZZ1hPNjhpY2NYaWFBWllWTWtPd01hc1NVaHJUdDVzNDBsamM?oc",
@@ -86,31 +144,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern News: DFB-Talent Tresoldi offen für Wechsel, Brügge will 50 Millionen",
+   "title": "FC Bayern News: DFB-Talent Nicolò Tresoldi offen für Wechsel, Brügge will 50 Millionen",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU5ScFJNdGY4ZFlRRFE2bE54VnhMaGpyR1dReHhILUc2N0ZyUzZleG9xOTA5bU9NclQxUm45Nzd5dFBMZThZNGtHdUtvYWI5VFRzWE5qcU45MWlGdE43TENjaXhoM3ctbGxyNW5zeDRKVlNwZGc2TnVkOTJJTFl4YnBDVDFLemxZN1JWLUpPcm9VSFluaFBPU0h5N2JRRjd0MGdrTQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU5ScFJNdGY4ZFlRRFE2bE54VnhMaGpyR1dReHhILUc2N0ZyUzZleG9xOTA5bU9NclQxUm45Nzd5dFBMZThZNGtHdUtvYWI5VFRzWE5qcU45MWlGdE43TENjaXhoM3ctbGxyNW5zeDRKVlNwZGc2TnVkOTJJTFl4YnBDVDFLemxZN1JWLUpPcm9VSFluaFBPU0h5N2JRRjd0MGdrTQ?oc=5\" t",
    "source": "News zur deutschen Nationalmannschaft",
-   "date": "2026-12-10T18:47:00.000Z",
+   "date": "2026-12-10T18:48:04.000Z",
    "fee": 50,
    "clubs": [
     "Bayern"
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Flick entscheidet sich wohl gegen Schlotterbeck-Wechsel nach Barcelona",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjlrcy1RdEFQeDlWdzc3YThSYWVyQnFxa2NDM2dWQmUzcS1pZHVUakF4NW9uZmlScFMtMFlXMWZyMm96ZFRTTmRsVS1FNS1BWHp3TkpySTFvMHk1TXR4OW5xVjRFbkhiaUNjLXU4enVBNWpMNW91SGNCc0hNbUs1ZWIxODdwOElUMDVETVZjVm9GSGk2RElwY2NUU09YRzg0cjJZUEt2cDYzcnNvS2lXbGo3T0tSV0JUamxmdm5xZXFONGFjNUhzdVlRTDh0TWNK?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjlrcy1RdEFQeDlWdzc3YThSYWVyQnFxa2NDM2dWQmUzcS1pZHVUakF4NW9uZmlScFMtMFlXMWZyMm96ZFRTTmRsVS1FNS1BWHp3TkpySTFvMHk1TXR4OW5xVjRFbkhiaUNjLXU4enVBNWpMNW91SGNCc0hNbUs1ZWIxODdwOElUMDVETVZjVm9GSGk2RElwY2NUU09YRzg0cjJZUEt2cDYzcn",
-   "source": "T-Online",
-   "date": "2026-12-10T18:07:30.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -167,6 +211,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "„Skandalöser“ BVB-Sieg | United vor 12-Milliarden-Deal?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejBZNmJETWpBQ1RmMUJ0azg1RzJsdk9idzRwdVJNc0RjWXBaTXIzbWlfa0RnaDNIUlEzWTFMNE5fM2EyT0tJQjF2T2ctUnlDdUJyR0pJQmNTdlhDazNCV00wZDlIWE9YVWJKb3dRN2RzN3NDYVdSYkNHTUl3aUNvYThoM3F1blo3ZzdRM21MeDJXZV9ocWRNYzZzMERUTl9SRDhGcEFLTmx5QQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejBZNmJETWpBQ1RmMUJ0azg1RzJsdk9idzRwdVJNc0RjWXBaTXIzbWlfa0RnaDNIUlEzWTFMNE5fM2EyT0tJQjF2T2ctUnlDdUJyR0pJQmNTdlhDazNCV00wZDlIWE9YVWJKb3dRN2RzN3NDYVdSYkNHTUl3aUNvYThoM3F1blo3ZzdRM21MeDJXZV9ocWRNYzZzMERUTl9SRDhGcEFLTmx5QQ",
+   "source": "Fussball Transfers",
+   "date": "2026-12-10T10:22:24.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -320,63 +378,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": 100,
    "clubs": [
     "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Transfer-Attacke? Bayern-Bosse äußern sich",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9kbDM0V0Jra3QtNXNWT19jeGZHb3AzdHduVU1aQVdkMm52QTFyV3Z3ZlZkNzU2ZWFxUTU3QS1mSEhmZzg2NW9sV0x4QWl4WUNKal9oWk5LS2pDRzRvaUhJMFRpc3F6cjhBYV9nVC02MDJEemUxUDA5bXhBQkhPS0RPNk5lX0dpa053WG05ektWQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9kbDM0V0Jra3QtNXNWT19jeGZHb3AzdHduVU1aQVdkMm52QTFyV3Z3ZlZkNzU2ZWFxUTU3QS1mSEhmZzg2NW9sV0x4QWl4WUNKal9oWk5LS2pDRzRvaUhJMFRpc3F6cjhBYV9nVC02MDJEemUxUDA5bXhBQkhPS0RPNk5lX0dpa053WG05ektWQQ?oc=5\" target=\"_blank\">Transfer-",
-   "source": "sport.de",
-   "date": "2026-12-09T17:12:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "BVB und Bayer Leverkusen im Transfer-Duell um Stürmer",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHdMYVROMHBfSDk2Z3p5TXNISmZhREQybU4zZ2hrNWt2RDBzV2ZOUm9MZkhsSWcwaDFtNzlnREtIMXQwVXRERjdFRm1FRGN4N1dLSnRXMUppVERYVEUtclFlRnV1QzJBd2Vjb2ZGaDZxQkVBSUwxdkhDZnNfa2tHa1l6SlRldw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHdMYVROMHBfSDk2Z3p5TXNISmZhREQybU4zZ2hrNWt2RDBzV2ZOUm9MZkhsSWcwaDFtNzlnREtIMXQwVXRERjdFRm1FRGN4N1dLSnRXMUppVERYVEUtclFlRnV1QzJBd2Vjb2ZGaDZxQkVBSUwxdkhDZnNfa2tHa1l6SlRldw?oc=5\" target=\"_blank\">BVB und Bayer Leverkusen ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-09T17:10:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Leverkusen"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Legt Bayern nach? Hainer:\"Waren noch nie glücklich mit Wintertransfers\" | Bayern und die Transferfrage | Video",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOHh2ZG5qU2xjWG1ETjNleUtYZkZyQ19WT2RIMGNwZVpfY3d4RGVnUi1TbkQ4NklucTJPX3NCWGdHQktSb0xoRm1WU05KckJVUlRMbzBxUjZrSFVjdktkNDBZWmw5bUV5Ul83QzA4VmwxRlc5SHJ5RWM3Uno3ekVMMUdOLUNsVXVieFNRV1NrQ05OSVZBREI2MDhkY0c1eGhpZnVyUzFpYjg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOHh2ZG5qU2xjWG1ETjNleUtYZkZyQ19WT2RIMGNwZVpfY3d4RGVnUi1TbkQ4NklucTJPX3NCWGdHQktSb0xoRm1WU05KckJVUlRMbzBxUjZrSFVjdktkNDBZWmw5bUV5Ul83QzA4VmwxRlc5SHJ5RWM3Uno3ekVMMUdOLUNsVXVieFNRV1NrQ05OSVZBREI2MDhkY0c1eGhpZnVyUzFpYjg?oc",
-   "source": "Kicker",
-   "date": "2026-12-09T15:57:43.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Neue Transfer-Hoffnung? Bayern wieder in Kontakt zu Rio Ngumoha",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFNwMmFKTHpIYVRSNUIzOS1LVWJkV1dVcUNzOEY4cVJWWnAyQjJOSnh0MnZnWW9FWllSMHJlcXdmSFQ1WXZwZXgxNHhmbjhnT0Rzakl0LWpiWnRud0dxd3NyQm5Oci0yRjRfYnFNWl9tVDFnWS1tNTNxZ0F6MExWSmlsV010WWxQRmc4Tk15X2V6QmxOSkE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFNwMmFKTHpIYVRSNUIzOS1LVWJkV1dVcUNzOEY4cVJWWnAyQjJOSnh0MnZnWW9FWllSMHJlcXdmSFQ1WXZwZXgxNHhmbjhnT0Rzakl0LWpiWnRud0dxd3NyQm5Oci0yRjRfYnFNWl9tVDFnWS1tNTNxZ0F6MExWSmlsV010WWxQRmc4Tk15X2V6QmxOSkE?oc=5\" target=\"_blank\">Neue",
-   "source": "Fussball Europa",
-   "date": "2026-12-09T14:08:02.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Gerücht"
