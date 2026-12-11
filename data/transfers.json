@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:59:52.062Z",
+ "updated": "2026-12-11T11:47:28.470Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,36 @@
  },
  "items": [
   {
+   "title": "Ex-Stuttgarter erfüllt Transfer-Kriterien des FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMm9ObnhreUgtcWE2bGszX0RDWjd5RGRrc3ZYU3RVNko2ekNqMjJfR2RmeHpoQUxuaDJERE5xUFVlSUFrY3ltZDJfUlpHSGZua3dQMHR4MFcyOUF4ZmFMOXc4YlV2WTl4QVhDVUdFaHh6R01Yek5YRFl3c21VU3M0dXZWem9rQkxnN0ZadWtDdm1nY1ExX1pPLVBnaVRqZlJVNW9v?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQMm9ObnhreUgtcWE2bGszX0RDWjd5RGRrc3ZYU3RVNko2ekNqMjJfR2RmeHpoQUxuaDJERE5xUFVlSUFrY3ltZDJfUlpHSGZua3dQMHR4MFcyOUF4ZmFMOXc4YlV2WTl4QVhDVUdFaHh6R01Yek5YRFl3c21VU3M0dXZWem9rQkxnN0ZadWtDdm1nY1ExX1pPLVBnaVRqZlJVNW9v?oc=5\" tar",
+   "source": "sport.de",
+   "date": "2026-12-11T11:40:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Rückkehr zum BVB? Experte empfiehlt Transfer von Frankfurt-Star",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRC1XbWUwbUNpbVJFWV9zWDJodWxsMU1FWFUzQXJzSFNMQzlKVGhMZ0c0bVVxanIydUNxV2xTNTk4MV9Kek1nQmlZTk4tUDFpTkczZzlCSkRSbU84WWFYeU9DUnlPWW54VG4tUUdURDBVNXlxUnNxUlVZVWM3cWFQUTBuREF2MmV5WHcwMGxBMjF6UTR2?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPRC1XbWUwbUNpbVJFWV9zWDJodWxsMU1FWFUzQXJzSFNMQzlKVGhMZ0c0bVVxanIydUNxV2xTNTk4MV9Kek1nQmlZTk4tUDFpTkczZzlCSkRSbU84WWFYeU9DUnlPWW54VG4tUUdURDBVNXlxUnNxUlVZVWM3cWFQUTBuREF2MmV5WHcwMGxBMjF6UTR2?oc=5\" target=\"_blank\">Rückkeh",
+   "source": "fussballdaten.de",
+   "date": "2026-12-11T10:22:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Frankfurt"
+   ],
+   "tags": [
+    "Gerücht",
+    "Personal"
+   ]
+  },
+  {
    "title": "FC Bayern vor Rekord-Transfer? Gerüchte um Sohn von FCB-Legende",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHh3LVRpMmtuOWdZV1JuLXJkX05aRnIwZ1Q0WEZSMUl4ZWtKQm1XbEo3N01ZaWo1QmRXWjhacVdwamJxMU9QQW41QlFxNDdWS2JBamdjVXc2S1hoRi1YRFNrN0pJWTd0S2hBR19yNXNiVU5lb1Y5VzZRWHpITDROczJqak9DTzBiV19WMjRxQnlKV3NtdTBLaTNRZDhTSjJzM3kzVQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxONHh3LVRpMmtuOWdZV1JuLXJkX05aRnIwZ1Q0WEZSMUl4ZWtKQm1XbEo3N01ZaWo1QmRXWjhacVdwamJxMU9QQW41QlFxNDdWS2JBamdjVXc2S1hoRi1YRFNrN0pJWTd0S2hBR19yNXNiVU5lb1Y5VzZRWHpITDROczJqak9DTzBiV19WMjRxQnlKV3NtdTBLaTNRZDhTSjJzM3kzVQ?oc=5\" t",
@@ -52,20 +82,6 @@
    "clubs": [
     "Bayern",
     "FCB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern mit Interesse an Sohn von Klub-Legende?",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRzk5ZDUyU3J1V0c1RTVVWHQ2MV9waGQtaFRjUGNTTVdMc3VNWlNjMnJTdGlKdTFaNXFvOEpNVzhBQlhuQmRVMENMamJRRkNrYU0wdVpuZHdlYUx6VzlENnV3dXBCbDRRRExRTE9kZGoydHJYc2hlZTJGcWpyaVN4Zm5KVUdoa1ZCSTZMN2Y4YVpSeUY4dmxlc01LcU94MnNHeW0wV1VzUGw2Z1NSSzYzeW5UTXRhOFdlSHNXbFFqOWhYMEQweGpJVjBkM0duNVhTMWRBU1ZxSk9jQW9SZlN6VDBMTWc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRzk5ZDUyU3J1V0c1RTVVWHQ2MV9waGQtaFRjUGNTTVdMc3VNWlNjMnJTdGlKdTFaNXFvOEpNVzhBQlhuQmRVMENMamJRRkNrYU0wdVpuZHdlYUx6VzlENnV3dXBCbDRRRExRTE9kZGoydHJYc2hlZTJGcWpyaVN4Zm5KVUdoa1ZCSTZMN2Y4YVpSeUY4dmxlc01LcU94MnNHeW0wV1VzUGw2Z1",
-   "source": "T-Online",
-   "date": "2026-12-11T08:52:36.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Gerücht"
@@ -223,20 +239,6 @@
    "fee": 50,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Ampel auf Gelb: Warum der FCB mit Wintertransfers noch wartet",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSzVJTzVfUnBONklVV2NMMnVFUnozanhPTW5NY1VJT2ZJZjNCZUVqbEFSTHBBNkNxQjFSRjU0Mm5qUFlHeGVfZkd2dWpOZ2pxUDAtRlY3dmVNVkZ5LUlmSjFtSzhkNGpTamR6TTV0ZDF3aERITGlTVVI1Z3o3cEhBOVUtcGJJZE5neHlTRHhVRHVUYWFSQ1pZWTZwalFDcE1PQkVwZzR3TGxDTlh4bFI3XzRnS2NOS2pSSUk0X185bC1oMmtkbkJ3cG5hcDA0QQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNSzVJTzVfUnBONklVV2NMMnVFUnozanhPTW5NY1VJT2ZJZjNCZUVqbEFSTHBBNkNxQjFSRjU0Mm5qUFlHeGVfZkd2dWpOZ2pxUDAtRlY3dmVNVkZ5LUlmSjFtSzhkNGpTamR6TTV0ZDF3aERITGlTVVI1Z3o3cEhBOVUtcGJJZE5neHlTRHhVRHVUYWFSQ1pZWTZwalFDcE1PQkVwZzR3TGxDTl",
-   "source": "Sky.de",
-   "date": "2026-12-10T17:26:00.000Z",
-   "fee": null,
-   "clubs": [
-    "FCB"
    ],
    "tags": [
     "Transfer"
