@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-11T19:42:06.860Z",
+ "updated": "2026-12-11T21:24:42.798Z",
  "items": [
   {
    "title": "„Nachteil für mich“: Leipzig-Trainer hat eine Sorge vor FC-Duell",
@@ -165,6 +165,16 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "Friedhelm Funkel signalisiert Rückkehr zum 1. FC Köln",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ET0xYSVJ0V3kycm9WekxvdHZRREJyZGh5VGI1dmtaZlFJd2FxREw3OHBBR0tnZDdoS1NtV19tS0M4Q2t0Rjd0Z2lkdjZFQVdRN3BTSmJsQy1JU0h1cnVmcmZROWJYUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ET0xYSVJ0V3kycm9WekxvdHZRREJyZGh5VGI1dmtaZlFJd2FxREw3OHBBR0tnZDdoS1NtV19tS0M4Q2t0Rjd0Z2lkdjZFQVdRN3BTSmJsQy1JU0h1cnVmcmZROWJYUQ?oc=5\" target=\"_blank\">Friedhelm Funkel signalisiert Rückkehr zum 1. FC Köln</a>&nbsp;&nbsp;",
+   "source": "SuaraGarut.ID",
+   "date": "2026-12-09T06:00:31.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
    "title": "Trainer-Beben in Köln? Effzeh-Legende zweifelt an Wagner",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSGw4T1p3engwYW8zUUpoZmhpOG1ISzFwM3JJbGZtaWl6eENTVmQxZVpRNlo0TXQxb2NsU2pQNENla29JcFhiaXgzd0VGakdMelJXTnRuU05sbDdsY3Juc04yNWVaUFdQb19YVHRjMEMzWDM1VFNkVThnd2tRN3RhZFdTUmtpLTRoNlBGSTNuR1YwVWw3YlZ4WVdNV2pQSXNMRUlvRWhEYVhhUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSGw4T1p3engwYW8zUUpoZmhpOG1ISzFwM3JJbGZtaWl6eENTVmQxZVpRNlo0TXQxb2NsU2pQNENla29JcFhiaXgzd0VGakdMelJXTnRuU05sbDdsY3Juc04yNWVaUFdQb19YVHRjMEMzWDM1VFNkVThnd2tRN3RhZFdTUmtpLTRoNlBGSTNuR1YwVWw3YlZ4WVdNV2pQSXNMRUlvRWhEYVhhUQ",
@@ -191,16 +201,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzdVeThtR0tLa3hYMWZaNDNpSkV3QnhEQXJyTlkzM1AySU1BQk8tdS0wY2djWnFlZnY3VjFxMUozMWpJNmotYkJGZGppaUJQNTBwUUFlaGxZZDZaS2RjYlNPa243dUo4VHhfUFM2cE1zdFR4ZlQzM1dQN1plRl9HTW5HMXozMFpDZDRNUVhXaW1WRkwyRGtvZ3dEWjNXRGpJRTcyWTR0RVBoMD",
    "source": "Tu Futbolero",
    "date": "2026-12-08T10:27:50.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
-   "link": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel#omrss",
-   "summary": "Zum Wochenstart meldet der 1. FC Köln zwei positive Nachrichten beim Personal. Doch Torhüter Marvin Schwäbe tritt wieder kürzer.",
-   "source": "kicker",
-   "date": "2026-12-08T09:48:34.000Z",
    "tags": [
     "Personal"
    ]

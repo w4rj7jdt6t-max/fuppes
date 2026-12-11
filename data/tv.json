@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:42:09.255Z",
+ "updated": "2026-12-11T21:24:45.262Z",
  "matches": [
   {
    "matchID": 83270,
@@ -25,40 +25,6 @@
    "team2": "1. FC Köln",
    "channels": [],
    "evidence": [],
-   "kicker": null
-  },
-  {
-   "matchID": 87482,
-   "kick": "2026-12-08T20:00:00Z",
-   "team1": "FC Bayern München",
-   "team2": "Slavia Prag",
-   "channels": [
-    "Prime Video"
-   ],
-   "evidence": [
-    {
-     "title": "Bayern Slavia Prag live streamen: Heute Champions League kostenlos live bei Amazon Prime",
-     "source": "dslweb",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbm1qdUFoUXlyVFhBTGM5dnJGdGhSTVROUWR5Um9MeVdvS2VrN3lxOXRjcDRxdU9RUmFGMmlPTXRfM0dOcG5TcExYNEtsYXNmTjJ2aHVscW1WNEltOHF1eElVeXVUUFYycnNKOEhFeUhpQ2ROLU5aZTRHZ081bWh0ZVZfNXppVmZlX2Y2UldaZmgtQ0R4RFcxSnZhUndSQnJfell5WlJPRTZYb0laWVk3ZQ?oc=5"
-    }
-   ],
-   "kicker": null
-  },
-  {
-   "matchID": 87485,
-   "kick": "2026-12-08T20:00:00Z",
-   "team1": "Manchester United FC",
-   "team2": "RB Leipzig",
-   "channels": [
-    "DAZN"
-   ],
-   "evidence": [
-    {
-     "title": "Manchester United - RB Leipzig live ► Die Übertragung der Champions League auf DAZN ✅",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUHItbC1xUUtTaEJVRzVMSEdvUTM4WUFnVzdSU3NQNWhpdHVxOFNYNm5QTDRZd1dpNUM0eENqYVZqaEl3djRBdXJUR3ZJVVlIeUJwNGNGN1NuU0hNZDNOQllieTZBOUFaS0lsRWs1MmI1dzhDY3NUZFgzc2dNY0l3WWZzYTBqdHkyWUNLRUpld1Z6b0xtMTRwV0htb3BEb2JrN2J3SXJUTEU0QWRFMXdOLUFIM3V2X2JmNzEyeThnM2RWdnNKNTUzYTkzN3czcHdpell2Yi1xaWJTS2xvWUNVQ25n?oc=5"
-    }
-   ],
    "kicker": null
   },
   {
