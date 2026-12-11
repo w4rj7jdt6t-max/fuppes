@@ -1,7 +1,37 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-11T13:55:54.616Z",
+ "updated": "2026-12-11T15:49:53.195Z",
  "items": [
+  {
+   "title": "„Nachteil für mich“: Leipzig-Trainer hat eine Sorge vor FC-Duell",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWZpZ2tQclg4dVdqMllYcUlkNVNtZHZGMXNFcHM4TmhwMGdGOHEzR0J4LUhudU51Rnp3MkxYTHNDY1NjSzE3NnFGaTM5ak1Kblllb2w5SmhaZnh3dnZuaG15cmJ2NDFIY0hPbXM0TkJrNWlLZFBMNG1WMTdhTG9JSWdhc1plTjFxeGpXRm1PTmF1VGdkZ0RxY0NaZDlwa3lFdm4tVktmejBYQTBCQ3JGMmZRbWZEZ0IxYmNZ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWZpZ2tQclg4dVdqMllYcUlkNVNtZHZGMXNFcHM4TmhwMGdGOHEzR0J4LUhudU51Rnp3MkxYTHNDY1NjSzE3NnFGaTM5ak1Kblllb2w5SmhaZnh3dnZuaG15cmJ2NDFIY0hPbXM0TkJrNWlLZFBMNG1WMTdhTG9JSWdhc1plTjFxeGpXRm1PTmF1VGdkZ0RxY0NaZDlwa3lFdm4tVktmejBYQT",
+   "source": "Express",
+   "date": "2026-12-11T14:52:49.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "„Kein gutes Bild“: FC-Edelfan leidet – und äußert sich zur Trainer-Debatte",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN29VcUNONHpsdzM3cnQ0NHpMUERSZ1RZMWEyS19VZ3FTTXNNbGZYbGVlQXJpYkdVZUNWZ0FVWVdEdFZCVDZPTGdwR3pqNjJFcWZwVHRGWlZmWjQxNUVoaFk4b2F3a0dndUJEUXV5UEZZM0JHNkNRcGVFaVJrUE40a0phNWZIeUI3SzFlWFdJV09MNE1KZ29SYjJSZi03RWdZMVZIWHM2QlM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN29VcUNONHpsdzM3cnQ0NHpMUERSZ1RZMWEyS19VZ3FTTXNNbGZYbGVlQXJpYkdVZUNWZ0FVWVdEdFZCVDZPTGdwR3pqNjJFcWZwVHRGWlZmWjQxNUVoaFk4b2F3a0dndUJEUXV5UEZZM0JHNkNRcGVFaVJrUE40a0phNWZIeUI3SzFlWFdJV09MNE1KZ29SYjJSZi03RWdZMVZIWHM2QlM?oc",
+   "source": "Express",
+   "date": "2026-12-11T14:26:59.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Wagner über Kölner Stimmungs-Achterbahn: \"Das kennen wir\"",
+   "link": "https://www.kicker.de/wagner-ueber-koelner-stimmungs-achterbahn-das-kennen-wir-1280165/video#omrss",
+   "summary": "In Köln werden nach Niederlagen schnell kritische Stimmen spürbar und nach Siegen genauso schnell euphorische. Wie es René Wagner aktuell verspürt erklärte der Effzeh-Trainer auf der Pressekonferenz.",
+   "source": "kicker",
+   "date": "2026-12-11T14:08:46.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "\"Etwas, das ihn stört\": Köln-Kapitän Schwäbe ist weiter fraglich",
    "link": "https://www.kicker.de/etwas-das-ihn-stoert-koeln-kapitaen-schwaebe-ist-weiter-fraglich-1280134/artikel#omrss",
@@ -116,17 +146,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "„Vielleicht letzte Chance“: Vom Pech verfolgt! Muss der FC diese Leihe abbrechen?",
-   "link": "https://geissblog.koeln/2026/12/vielleicht-letzte-chance-vom-pech-verfolgt-muss-der-fc-diese-leihe-abbrechen/",
-   "summary": "Eigentlich will sich Elias Bakatukanda beim VfL Osnabrück für eine Zukunft beim 1. FC Köln empfehlen. Doch der Innenverteidiger wartet kurz vor dem Jahresabschluss noch... Der Beitrag „Vielleicht letzte Chance“: Vom Pech verfolgt! Muss der FC diese Leihe abbrechen? erschien zuers",
-   "source": "GEISSBLOG",
-   "date": "2026-12-09T23:01:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Leihe"
-   ]
-  },
-  {
    "title": "Vom Wechselkandidaten zum Leistungsträger: Maina will beim 1. FC Köln weiter überzeugen",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUmRsdGh4YWVPRFJPdmhJUlJqSlAwNTUwd1ZpalNPV2JRbjFCQ3N4Qm5BQmxPNnAtaU1mSTkzYjZ3UnlWQXVESTFCaU1XZUVCNTRZQXNqMXU0SmlESHdqLU11cGtHRk8tVjRNdTFxRi1NSG1xNURrYzllZkI3bjFZeHBRMkxOR3k5TDBvd2txWFpmVnZiczBSb3hQeTA4Szh6LWZwY2lsTEphcW94NUtsS1YwLWdnRDB5ZjZab2t0OGs2NEnSAcgBQVVfeXFMTVQ2Y3d2Y0gxWHpHdkU1bFM2S2JfM19yUVJmWC12a2xRSHF1cEI1bnpPMlE0LV9IVzBpQ1l4WUFtZEhwdzZjdG0xeGp4NS1COWVIZVN2WW5UOE9UcjJNWXJlUnRmMGVaNGM1X25iRXNTUFJRQ2ZaSXIxQ3dFLTZjTXFZSEZzd3lIYUo4dkxmcU9SaGExQWVFWm05cThvVkVyYU93N25IMkk1WXE1WFRMLV9wYlpldm9TRXJFVG1nZTFOVy1PUVJoSHE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUmRsdGh4YWVPRFJPdmhJUlJqSlAwNTUwd1ZpalNPV2JRbjFCQ3N4Qm5BQmxPNnAtaU1mSTkzYjZ3UnlWQXVESTFCaU1XZUVCNTRZQXNqMXU0SmlESHdqLU11cGtHRk8tVjRNdTFxRi1NSG1xNURrYzllZkI3bjFZeHBRMkxOR3k5TDBvd2txWFpmVnZiczBSb3hQeTA4Szh6LWZwY2lsTEphcW",
@@ -185,26 +204,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-08T15:37:00.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "Marvin Schwäbe trainiert wieder kürzer: zwei Rückkehrer in Köln",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzdVeThtR0tLa3hYMWZaNDNpSkV3QnhEQXJyTlkzM1AySU1BQk8tdS0wY2djWnFlZnY3VjFxMUozMWpJNmotYkJGZGppaUJQNTBwUUFlaGxZZDZaS2RjYlNPa243dUo4VHhfUFM2cE1zdFR4ZlQzM1dQN1plRl9HTW5HMXozMFpDZDRNUVhXaW1WRkwyRGtvZ3dEWjNXRGpJRTcyWTR0RVBoMDA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzdVeThtR0tLa3hYMWZaNDNpSkV3QnhEQXJyTlkzM1AySU1BQk8tdS0wY2djWnFlZnY3VjFxMUozMWpJNmotYkJGZGppaUJQNTBwUUFlaGxZZDZaS2RjYlNPa243dUo4VHhfUFM2cE1zdFR4ZlQzM1dQN1plRl9HTW5HMXozMFpDZDRNUVhXaW1WRkwyRGtvZ3dEWjNXRGpJRTcyWTR0RVBoMD",
-   "source": "Tu Futbolero",
-   "date": "2026-12-08T10:27:50.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
-   "link": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel#omrss",
-   "summary": "Zum Wochenstart meldet der 1. FC Köln zwei positive Nachrichten beim Personal. Doch Torhüter Marvin Schwäbe tritt wieder kürzer.",
-   "source": "kicker",
-   "date": "2026-12-08T09:48:34.000Z",
-   "tags": [
-    "Personal"
    ]
   }
  ]
