@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-11T11:47:29.180Z",
+ "updated": "2026-12-11T13:55:56.712Z",
  "fc": [
   {
    "start": "2025-12-13T17:30:00.000Z",
@@ -1870,7 +1870,7 @@ window.FUPPES_DATA["spielinfo"] = {
    "who": "fc",
    "id": "2IRnxbW5liY",
    "title": "Pressekonferenz vor Leipzig | 1. FC Köln",
-   "date": "2026-12-07T09:41:30+00:00",
+   "date": "2026-12-11T12:47:20+00:00",
    "url": "https://www.youtube.com/watch?v=2IRnxbW5liY",
    "summary": "Der 1. FC Köln trifft am 13. Spieltag der Bundesliga-Saison 2026/27 auf RB Leipzig. Das Spiel findet am Samstag, 12. Dezember 2026, um 15.30 Uhr im RheinEnergieSTADION statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Freitag, 11. Dezember 2026, um 13.30 Uhr die Fragen der Press",
    "quotes": []

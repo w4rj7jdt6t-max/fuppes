@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-11T11:47:28.470Z",
+ "updated": "2026-12-11T13:55:55.968Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,11 +44,70 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Ex-Stuttgarter erfüllt Transfer-Kriterien des FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMm9ObnhreUgtcWE2bGszX0RDWjd5RGRrc3ZYU3RVNko2ekNqMjJfR2RmeHpoQUxuaDJERE5xUFVlSUFrY3ltZDJfUlpHSGZua3dQMHR4MFcyOUF4ZmFMOXc4YlV2WTl4QVhDVUdFaHh6R01Yek5YRFl3c21VU3M0dXZWem9rQkxnN0ZadWtDdm1nY1ExX1pPLVBnaVRqZlJVNW9v?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQMm9ObnhreUgtcWE2bGszX0RDWjd5RGRrc3ZYU3RVNko2ekNqMjJfR2RmeHpoQUxuaDJERE5xUFVlSUFrY3ltZDJfUlpHSGZua3dQMHR4MFcyOUF4ZmFMOXc4YlV2WTl4QVhDVUdFaHh6R01Yek5YRFl3c21VU3M0dXZWem9rQkxnN0ZadWtDdm1nY1ExX1pPLVBnaVRqZlJVNW9v?oc=5\" tar",
+   "title": "VfB Stuttgart: Ex-Star der Schwaben erfüllt Transfer-Kriterien des FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTNPMlI4SzB4ZkM3cFFULW13SjhWU2R0ZlA3bVpBeU9IMmxFTG4yQWdrdk9Yc1psOGFYQUxOaVNQSmQ2STlOaVJyQ3FQNUtValk4N1llX3V3X25ybk8wTmszUDhoeHBwb0J0UERkRlM1dmt3VTRCSDFwS2RnQUEtSlJfZmZzSGRpczU1OXVjLXUwRHk0OHQyN1h2MG1DX290dVJLY0JISUpPSmJMTGZNTUlWQ3E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTNPMlI4SzB4ZkM3cFFULW13SjhWU2R0ZlA3bVpBeU9IMmxFTG4yQWdrdk9Yc1psOGFYQUxOaVNQSmQ2STlOaVJyQ3FQNUtValk4N1llX3V3X25ybk8wTmszUDhoeHBwb0J0UERkRlM1dmt3VTRCSDFwS2RnQUEtSlJfZmZzSGRpczU1OXVjLXUwRHk0OHQyN1h2MG1DX290dVJLY0JISUpPSm",
    "source": "sport.de",
-   "date": "2026-12-11T11:40:00.000Z",
+   "date": "2026-12-11T13:49:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Stuttgart",
+    "VfB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern: Boey bleibt Helfer in der Not – Abgang im Winter angedacht",
+   "link": "https://www.transfermarkt.de/boey-bleibt-helfer-in-der-not-freund-andert-nichts-an-unserer-herangehensweise-quot-/view/news/492217",
+   "summary": "In den vergangenen Wochen erhielt Sacha Boey unerwartet Spielzeit beim FC Bayern, dabei war der 26 Jahre alte Rechtsverteidiger l&auml;ngst aussortiert. Weil die Personalnot beim Rekordmeister aber...",
+   "source": "Transfermarkt",
+   "date": "2026-12-11T13:02:52.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Gerücht um Rüdiger-Transfer | 60-Millionen-Zugang für Arsenal?",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFltMzZjR1laSFU4VWFRUlpFVGs3RVhuUFo4VTVzRFZMR1ZFQ2lLT040ZE5tRC1TU05UdE4zN0VmT3M2TkhKQzk1Rkp6R2JjYTFaaWFXbGtwVXVfSHdRWEJKMW9oVGx2TEwtZ2F0dldtYjVkTEpMaGJjWUhKbHBJMHhNMVlWOFRpcHRjaGtGM1gtZUtCTk16c2xTc1BRWEszR0ZZdmtZT3RSTGZiT0pzblNsbEtHV2tU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFltMzZjR1laSFU4VWFRUlpFVGs3RVhuUFo4VTVzRFZMR1ZFQ2lLT040ZE5tRC1TU05UdE4zN0VmT3M2TkhKQzk1Rkp6R2JjYTFaaWFXbGtwVXVfSHdRWEJKMW9oVGx2TEwtZ2F0dldtYjVkTEpMaGJjWUhKbHBJMHhNMVlWOFRpcHRjaGtGM1gtZUtCTk16c2xTc1BRWEszR0ZZdmtZT3RSTG",
+   "source": "Fussball Transfers",
+   "date": "2026-12-11T12:48:39.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Das ist dran an den Bayern-Gerüchten um Lewandowski und Choupo-Moting",
+   "link": "https://www.kicker.de/das-ist-dran-an-den-bayern-geruechten-um-lewandowski-und-choupo-moting-1280101/artikel#omrss",
+   "summary": "Reagiert der FC Bayern auf die Verletzungsmisere mit Januar-Transfers oder nicht? Gibt er im Gegenteil sogar Spieler ab, die nicht zum Zug kommen? Der kicker gibt einen kleinen Überblick.",
+   "source": "kicker",
+   "date": "2026-12-11T12:47:40.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht",
+    "Personal"
+   ]
+  },
+  {
+   "title": "Warum der Deal mit dem FC Bayern den Fans der SpVgg Unterhaching schwer im Magen liegt",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdzhQZU12UDk4QXA2ck1QdlFvSXRKazkxWVlHdUdINDd6MXBOWmM3OUNRSy1uaG05cnAtQXppZTh4NGY0eDB3NUpGclE1TzlyTWo5cUpialJ5bTFvc3lMc2dLdFgzV1o1bDcyTHkwSUI1MTFBeUxxekg1YW44UnFidm1KYTE5NERRZEp1ZXoxOGJlSVRpaW1KM1cxV3ZqQWl6bHZTWGh6WVJsQ29mYko4VC1WSjNXby13QVd1QkVrNnJrcmVaWG5kaTVmUU1iQm05ajFMcXptd2xBUEVNaFEycDJsWjh4Q2FIbDNacFJYajY?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdzhQZU12UDk4QXA2ck1QdlFvSXRKazkxWVlHdUdINDd6MXBOWmM3OUNRSy1uaG05cnAtQXppZTh4NGY0eDB3NUpGclE1TzlyTWo5cUpialJ5bTFvc3lMc2dLdFgzV1o1bDcyTHkwSUI1MTFBeUxxekg1YW44UnFidm1KYTE5NERRZEp1ZXoxOGJlSVRpaW1KM1cxV3ZqQWl6bHZTWGh6WVJsQ2",
+   "source": "SPOX",
+   "date": "2026-12-11T12:31:31.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -83,6 +142,20 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "Bayern",
     "FCB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "FC Bayern mit Interesse an Sohn von Klub-Legende?",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRzk5ZDUyU3J1V0c1RTVVWHQ2MV9waGQtaFRjUGNTTVdMc3VNWlNjMnJTdGlKdTFaNXFvOEpNVzhBQlhuQmRVMENMamJRRkNrYU0wdVpuZHdlYUx6VzlENnV3dXBCbDRRRExRTE9kZGoydHJYc2hlZTJGcWpyaVN4Zm5KVUdoa1ZCSTZMN2Y4YVpSeUY4dmxlc01LcU94MnNHeW0wV1VzUGw2Z1NSSzYzeW5UTXRhOFdlSHNXbFFqOWhYMEQweGpJVjBkM0duNVhTMWRBU1ZxSk9jQW9SZlN6VDBMTWc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRzk5ZDUyU3J1V0c1RTVVWHQ2MV9waGQtaFRjUGNTTVdMc3VNWlNjMnJTdGlKdTFaNXFvOEpNVzhBQlhuQmRVMENMamJRRkNrYU0wdVpuZHdlYUx6VzlENnV3dXBCbDRRRExRTE9kZGoydHJYc2hlZTJGcWpyaVN4Zm5KVUdoa1ZCSTZMN2Y4YVpSeUY4dmxlc01LcU94MnNHeW0wV1VzUGw2Z1",
+   "source": "T-Online",
+   "date": "2026-12-11T08:52:36.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
    ],
    "tags": [
     "Gerücht"
@@ -147,40 +220,11 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "TSG Hoffenheim: Fisnik Asllani unglaublich stolz nach Dreierpack",
-   "link": "https://www.transfermarkt.de/asllani-unglaublich-stolz-nach-dreierpack-boah-irgendwann-kommt-dieser-tag-quot-/view/news/492175",
-   "summary": "Im Sommer war sein Wechsel zu RB Leipzig wegen medizinischer Bedenken der Sachsen geplatzt. Jetzt hat Fisnik Asllani seine Tauglichkeit sogar auf internationaler B&uuml;hne bewiesen. Der Angreifer...",
-   "source": "Transfermarkt",
-   "date": "2026-12-11T06:15:17.000Z",
-   "fee": null,
-   "clubs": [
-    "RB Leipzig",
-    "Leipzig"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Entscheidender Trumpf im Transferpoker? FC Bayern München soll bei Ruben van Bommel offenbar einen besonderen Vorteil haben",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRTE5YWtXeW93TldxSWdhcWwxYjFWWkFRdUlfTDdfUS10a1Y3SmlBd29STTBLbHdzZ0JQQ1hRUTl1anEyY0x4RFJyX3BrYzdXM0RSVnRUUGhNbktlUVByTTU1eEpYNnNMbldUXzgzS1pjc2tVZXRRMG1JNXdOLWFfeTV3bnFBTjhMalBpLXZlVUpKS2JvR1VDVnJkMkd2aGZqdkdLcjRXVXBoT0wwTkxkNUdfTlRzYm53eWxtbG1hZmxDSGRqTEhTN0JuYjRTTTctU3BaWXNYTnRObXJ5Zk0ybVhpa004ZzFiTHI0VTdiR0lFWjljSGdzUmpQMC00NkEtU3dqUXp2UFE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRTE5YWtXeW93TldxSWdhcWwxYjFWWkFRdUlfTDdfUS10a1Y3SmlBd29STTBLbHdzZ0JQQ1hRUTl1anEyY0x4RFJyX3BrYzdXM0RSVnRUUGhNbktlUVByTTU1eEpYNnNMbldUXzgzS1pjc2tVZXRRMG1JNXdOLWFfeTV3bnFBTjhMalBpLXZlVUpKS2JvR1VDVnJkMkd2aGZqdkdLcjRXVXBoT0",
    "source": "Goal.com",
    "date": "2026-12-11T05:57:47.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Einst Weltklasse, jetzt ablösefrei: Ist hier einer für den FC Bayern dabei?",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeGxmODFMbEZHa3BFbnZodll3aTZyLV8wUVllRm5Semo5UVMwZFgtdEMzcGcwN0x0a2NockEwNDItZjRCZzRIV2lKTldjemdkem5NbXNoTU1WMVg3U295QUhkdDZ0SENYYlg0RzI4LXJrZ19uUmk1Q2NnYVI2bU5pT1FhTjhTMEl1YTdSdkZCZnNQV2xZZFIwdmhlMmY5eFVIcEdPOVZiSUlWU3RpOE1WWnpMV0ZnbmJza1lad1ZjS2I?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeGxmODFMbEZHa3BFbnZodll3aTZyLV8wUVllRm5Semo5UVMwZFgtdEMzcGcwN0x0a2NockEwNDItZjRCZzRIV2lKTldjemdkem5NbXNoTU1WMVg3U295QUhkdDZ0SENYYlg0RzI4LXJrZ19uUmk1Q2NnYVI2bU5pT1FhTjhTMEl1YTdSdkZCZnNQV2xZZFIwdmhlMmY5eFVIcEdPOVZiSUlWU3",
-   "source": "TZ",
-   "date": "2026-12-11T05:56:07.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -332,53 +376,11 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Echter Knipser: Dortmund arbeitet an 25-Millionen-Transfer",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTUkzWHBKNXRENDlLckEyN3FxUHg2NFprYjNUMmpmMVVkOWFKVy05TmFjbzVwNTVldUZqYnRXdm9Ua2x5LXA0dzJXNDIxZ2JocHE4akJCR0plLWtCRnctdmF6QVBuemY0WEU5RHVZX3BqcjZpVXZ0VFl2SFNQQ1dpblJnMUhXdkh5TnJLRzVIdGdEdGRnM1B5RzB6c0dYVnpBc3FDWHo3eWxfZG5qNGljYw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPTUkzWHBKNXRENDlLckEyN3FxUHg2NFprYjNUMmpmMVVkOWFKVy05TmFjbzVwNTVldUZqYnRXdm9Ua2x5LXA0dzJXNDIxZ2JocHE4akJCR0plLWtCRnctdmF6QVBuemY0WEU5RHVZX3BqcjZpVXZ0VFl2SFNQQ1dpblJnMUhXdkh5TnJLRzVIdGdEdGRnM1B5RzB6c0dYVnpBc3FDWHo3eWxfZG",
-   "source": "Fussball Transfers",
-   "date": "2026-12-10T06:32:56.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "BVB-Noten: Kovacs Edeljoker bringen die spektakuläre Wende - ein Not-Transfer wird immer mehr zum Mega-Flop",
    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQRU1nOHltUHZhdXNGRjExajhLV085Q1NUdGI2ZzNWdjk1czlhazFQalRneEh5MThmVEo0LVdvUTZvNE85ZVNSX3dzeE9hV1ROX3o4dGZRaFRMUnktNWZySkFGalZudFJDMDlzNktWNW02b1plZDNhNXNqYkVsT3JDWHpKRWE2cE80Q2hMM0JkT0RTdWtCTkQwOGZuOXlnTGtvOVlBVDlyWkZVT1Bnc0pxM1VsY19nS1diV08zT2UxVDg3RnBrTDhNSmZNQUxTZE4yWkVyUjVLczBsS29FUWFTOW1pV0tYUTgwdjRzc1JESk04SG92TDBkWFJaY2U4aW5sUE1JdjZybHhuRWhaUnVxWTFFQmxjamtQM0dyM0tVUThJQzdlTFh6dGhKY1dndmV5NGZVTGZR?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgJBVV95cUxQRU1nOHltUHZhdXNGRjExajhLV085Q1NUdGI2ZzNWdjk1czlhazFQalRneEh5MThmVEo0LVdvUTZvNE85ZVNSX3dzeE9hV1ROX3o4dGZRaFRMUnktNWZySkFGalZudFJDMDlzNktWNW02b1plZDNhNXNqYkVsT3JDWHpKRWE2cE80Q2hMM0JkT0RTdWtCTkQwOGZuOXlnTGtvOVlBVDlyWkZVT1",
    "source": "SPOX",
    "date": "2026-12-09T22:37:14.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern: Lustige Anekdote zum Ribéry-Transfer",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXRyOG1ISlV5bWlOcGNjYmYtTlA4VFBVYnBJMTR6Um5lUF9MWklOdmFUTm9kMzdxdnpMYkhzZ3ByMXBuMHJKVUQwZ1pkUkplekUxNzJIYklEVmdRS1pPQW8yS2hoVzAzSmMwWkVRc2FmQVhmY3R6RVE1VXJrWGEyYW9hTzhJQlZRSlBXSUk1VFhtTjhtT2lqMWk1azhvYkxrM1BJ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXRyOG1ISlV5bWlOcGNjYmYtTlA4VFBVYnBJMTR6Um5lUF9MWklOdmFUTm9kMzdxdnpMYkhzZ3ByMXBuMHJKVUQwZ1pkUkplekUxNzJIYklEVmdRS1pPQW8yS2hoVzAzSmMwWkVRc2FmQVhmY3R6RVE1VXJrWGEyYW9hTzhJQlZRSlBXSUk1VFhtTjhtT2lqMWk1azhvYkxrM1BJ?oc=5\" tar",
-   "source": "Fussball Transfers",
-   "date": "2026-12-09T22:21:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "BVB-Transfer: Younes Ebnoutalib wäre „behämmert“",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaVZUejB6YmtEbG9pQy0tSGZOMXptY0Q3NUhndGJPUW4wa3NIeE9OZ0RfUG15WU5DWGYxaHFYeThRVXR0NjJKdVlfSlFfS293ZDk1bGliNk1vOGp2UTZQU01PdndzenNjeW9WWmxrWTUtN3hYYlNsM2FFWlFOd1gwODh3MWxTN3BFdV90elBqeHdqejBuZ2lUS1BZVQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOaVZUejB6YmtEbG9pQy0tSGZOMXptY0Q3NUhndGJPUW4wa3NIeE9OZ0RfUG15WU5DWGYxaHFYeThRVXR0NjJKdVlfSlFfS293ZDk1bGliNk1vOGp2UTZQU01PdndzenNjeW9WWmxrWTUtN3hYYlNsM2FFWlFOd1gwODh3MWxTN3BFdV90elBqeHdqejBuZ2lUS1BZVQ?oc=5\" target=\"_blan",
-   "source": "Fussball Transfers",
-   "date": "2026-12-09T21:15:00.000Z",
    "fee": null,
    "clubs": [
     "BVB"

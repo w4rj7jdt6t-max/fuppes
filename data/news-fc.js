@@ -1,7 +1,29 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-11T11:47:27.224Z",
+ "updated": "2026-12-11T13:55:54.616Z",
  "items": [
+  {
+   "title": "\"Etwas, das ihn stört\": Köln-Kapitän Schwäbe ist weiter fraglich",
+   "link": "https://www.kicker.de/etwas-das-ihn-stoert-koeln-kapitaen-schwaebe-ist-weiter-fraglich-1280134/artikel#omrss",
+   "summary": "Seit zwei Wochen wird Torhüter Marvin Schwäbe von Rückenproblemen geplagt. Die sind auch vor dem Heimspiel gegen RB Leipzig noch nicht vollends überwunden.",
+   "source": "kicker",
+   "date": "2026-12-11T13:14:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "„Keine schöne Situation“: So steht’s um Schwäbe – Gefahr für FC-Verlängerung?",
+   "link": "https://geissblog.koeln/2026/12/keine-schoene-situation-so-stehts-um-schwaebe-gefahr-fuer-fc-verlaengerung/",
+   "summary": "Der 1. FC Köln muss weiterhin um Marvin Schwäbe zittern. Aufgrund seiner Rückenbeschwerden kann der Torhüter nur sehr eingeschränkt trainieren. Eine schwerere Verletzung hätte Auswirkungen... Der Beitrag „Keine schöne Situation“: So steht’s um Schwäbe – Gefahr für FC-Verlängerung",
+   "source": "GEISSBLOG",
+   "date": "2026-12-11T13:00:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Vertrag",
+    "Personal"
+   ]
+  },
   {
    "title": "Jahresabschluss ohne Kapitän und Top-Scorer: „Haben verschiedene Optionen“",
    "link": "https://geissblog.koeln/2026/12/jahresabschluss-ohne-kapitaen-und-top-scorer-haben-verschiedene-optionen/",
@@ -23,7 +45,7 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "„Tolles Gefühl“: Verletzter FC-Star jubelt über Kölschen Jungen",
+   "title": "„Tolles Gefühl“: Verletzter FC-Star jubelt über kölschen Jungen",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0VOUzZ1cVF1TnJ1bnpleEN5Mmx3UmNIX0djdjhRWnJjWDZocTZoUFZmZkY0cHlRYnZtbTRKMFQ0cndncl8tMFRUQm8xWlFuR1FOa3F6Y25kQVJjdkxrdG9LVnNGNEZHNmJ1dHBFa3FKbGhkNERHNUkzUTZqSVk2Ry1YU28tekJvS0ZtVkpJVndtanpOTndOQWpFcEdxUlpsOS1hRU5vRWhkQVdfRmJlbFVLTzhzRFBoU2c?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0VOUzZ1cVF1TnJ1bnpleEN5Mmx3UmNIX0djdjhRWnJjWDZocTZoUFZmZkY0cHlRYnZtbTRKMFQ0cndncl8tMFRUQm8xWlFuR1FOa3F6Y25kQVJjdkxrdG9LVnNGNEZHNmJ1dHBFa3FKbGhkNERHNUkzUTZqSVk2Ry1YU28tekJvS0ZtVkpJVndtanpOTndOQWpFcEdxUlpsOS1hRU5vRWhkQV",
    "source": "Express",
@@ -125,16 +147,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Karriere auf der Kippe: FC-Trainer warnte Jakobs mit Rollstuhl-Fotos",
-   "link": "https://geissblog.koeln/2026/12/karriere-auf-der-kippe-fc-trainer-warnte-jakobs-mit-rollstuhl-fotos/",
-   "summary": "Ismail Jakobs hat es aus dem Nachwuchs des 1. FC Köln in die Champions League geschafft. 2021 sicherte der Außenverteidiger den Geißböcken wichtige Transfereinnahmen. Dabei... Der Beitrag Karriere auf der Kippe: FC-Trainer warnte Jakobs mit Rollstuhl-Fotos erschien zuerst auf GEI",
-   "source": "GEISSBLOG",
-   "date": "2026-12-09T17:30:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "Maina stellt sich hinter FC-Trainer: Fan-Wut gegen Wagner – „tut mir extrem leid“",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHZPNVlIX1ZRZXF5cDJjWl9XMmpvZmg0T3FuZWFvR1JpM2cwY1ZmN29JYlhBcEYwTFZuSkdnOTBucWxoZFhNVmRMYlVDZHB1bm5GVkFVejYxOVlMdWllNTJnV0FValZ2NWg1cE1GLS1aYnVrN3kzbVNLb3JEUGI2dDZpLUZ2X2Voc3U5OG14MUtJZ2RWajBZeVR5SDNYTnVkcjBSR0RqcENUXzg?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHZPNVlIX1ZRZXF5cDJjWl9XMmpvZmg0T3FuZWFvR1JpM2cwY1ZmN29JYlhBcEYwTFZuSkdnOTBucWxoZFhNVmRMYlVDZHB1bm5GVkFVejYxOVlMdWllNTJnV0FValZ2NWg1cE1GLS1aYnVrN3kzbVNLb3JEUGI2dDZpLUZ2X2Voc3U5OG14MUtJZ2RWajBZeVR5SDNYTnVkcjBSR0RqcENUXz",
@@ -193,16 +205,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-08T09:48:34.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "Er ist zurück in Köln: Ex-FC-Profi forciert seine Trainer-Karriere",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVBIdnFCYlNzVEVBZ0hLTk40WU5ia2FoU1lWQk01dUlGZEVBWHpsaFc3ZzZETl9JTnJiaHdiTXRkMl9SNFVNemt4bklKUjJSUGYwdHZFU3FoVzh2X3JEb1VjcVZYdU9VT3VUeTBrdlZYTE92Ty02WmdsQlRfV0hDZEluZHpGdFZuSktzQ1FlNUJmZkFLTGZKYUtCc1lZY2RjYXU2VTFGdlFPYTFYQ3BZTEI5enNsOXRsWlhKNlEwTko?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVBIdnFCYlNzVEVBZ0hLTk40WU5ia2FoU1lWQk01dUlGZEVBWHpsaFc3ZzZETl9JTnJiaHdiTXRkMl9SNFVNemt4bklKUjJSUGYwdHZFU3FoVzh2X3JEb1VjcVZYdU9VT3VUeTBrdlZYTE92Ty02WmdsQlRfV0hDZEluZHpGdFZuSktzQ1FlNUJmZkFLTGZKYUtCc1lZY2RjYXU2VTFGdlFPYT",
-   "source": "Express",
-   "date": "2026-12-08T06:00:00.000Z",
-   "tags": [
-    "Verein"
    ]
   }
  ]
