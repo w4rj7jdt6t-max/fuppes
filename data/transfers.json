@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:53:57.929Z",
+ "updated": "2026-12-11T05:54:56.560Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,11 +43,25 @@
  },
  "items": [
   {
-   "title": "Juve: Bleibt Woltemade? Tresoldi & Kane?! So denkt Bayern | Transfer Update Fan Club",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVVTNHFPTDdkcWU4NHBfc1MwZmhnSFhHcDVrMUtzYWM1ZVFfYnpqVlZEME8tcVRiV2lRakVBcFNRSkREMWNGRkRiT2NRaWZUSzhBZU1lcnZLaWFNQXRpZnRMR3Mzb0E4NGlLRThrbzVncW9UaFJQNWJacWVLRG1uaVNMMlQ0NURNaU5xTjdobzRtNmlGbmJkdmRudHRjYVRRT1BXMVNlNWJCQmF5S0lmTlE5NHc1QTFxR3lqcFdneVNkUnhzZC1HSA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVVTNHFPTDdkcWU4NHBfc1MwZmhnSFhHcDVrMUtzYWM1ZVFfYnpqVlZEME8tcVRiV2lRakVBcFNRSkREMWNGRkRiT2NRaWZUSzhBZU1lcnZLaWFNQXRpZnRMR3Mzb0E4NGlLRThrbzVncW9UaFJQNWJacWVLRG1uaVNMMlQ0NURNaU5xTjdobzRtNmlGbmJkdmRudHRjYVRRT1BXMVNlNWJCQm",
-   "source": "Sky.de",
-   "date": "2026-12-10T20:27:00.000Z",
+   "title": "Transfer-Ticker: Irres Tausch-Gerücht um Ex-BVB-Star Karim Adeyemi",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUlgyT1BIS1ZnMFJBdmFUSGowVzZnYl8waVByS3d0YUNSQjJQa3RReGprRnhNVkY1M3ROcGtPT1laU2NNYW1Ec2NYU29VRTB0em1IOUFGTHp3Z3l2ZThIMUt0cmJKVmZSRUNkTy1ncm5iVnVVZlR4T2V2ZVBLZHB6cFB5ODdZZ1hPNjhpY2NYaWFBWllWTWtPd01hc1NVaHJUdDVzNDBsamM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUlgyT1BIS1ZnMFJBdmFUSGowVzZnYl8waVByS3d0YUNSQjJQa3RReGprRnhNVkY1M3ROcGtPT1laU2NNYW1Ec2NYU29VRTB0em1IOUFGTHp3Z3l2ZThIMUt0cmJKVmZSRUNkTy1ncm5iVnVVZlR4T2V2ZVBLZHB6cFB5ODdZZ1hPNjhpY2NYaWFBWllWTWtPd01hc1NVaHJUdDVzNDBsamM?oc",
+   "source": "sport.de",
+   "date": "2026-12-11T05:44:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Wird beim FC Bayern über einen überraschenden Torhüter-Transfer diskutiert?",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMFBsa0NvME5YMWp3ekJBdEYxdVBOQV9sYTU5R2UyTWJ2MmhNQ25GRmpHbnVReGMzTGxIbW5Xei1BTEdqeEhYUmxsNVlYMWY3TjU0Wm1aeUQxQ1h5MHUwYVlVNXh6bkxmNU42WVVZT3NyeFpsdjlCdTlDVUc3aHZaamhCLUY3Q0RCY2ZnT1dXSEFGZThfQkpTdTBGTG5GRElBbjdxUksyaG1JeUVpWkV4bEZocFNzNlREcU5fZTJaU2lPWW91cUFsUG9JLUtVenlDLVFEMTFqdFdtUHkzbEpraEV6N1Q0TGtYTEpJ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMFBsa0NvME5YMWp3ekJBdEYxdVBOQV9sYTU5R2UyTWJ2MmhNQ25GRmpHbnVReGMzTGxIbW5Xei1BTEdqeEhYUmxsNVlYMWY3TjU0Wm1aeUQxQ1h5MHUwYVlVNXh6bkxmNU42WVVZT3NyeFpsdjlCdTlDVUc3aHZaamhCLUY3Q0RCY2ZnT1dXSEFGZThfQkpTdTBGTG5GRElBbjdxUksyaG1JeU",
+   "source": "SPOX",
+   "date": "2026-12-11T05:12:30.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -57,14 +71,14 @@
    ]
   },
   {
-   "title": "Aurélien Tchouaméni bestätigt Interesse von Liverpool",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbC1UVlZZa2cwWkM0MHdMTzhvdFRIclpTTEVNQnRSYUt1Tlltd1FmcDBnNk5IdWlGQ2pYeHlHeDFTUnh2dTI0QWQ1T0JVLTgwdlo4MFdSWm5oRERzTWI5aXdLWjd6TmVCVHJfTEFRMTFSdUN0dFRqdE9FX29WbWR5MkhiSzF1TEEzYUY5SXI2VTlISUVDVjJPZ0xxWEdJdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPbC1UVlZZa2cwWkM0MHdMTzhvdFRIclpTTEVNQnRSYUt1Tlltd1FmcDBnNk5IdWlGQ2pYeHlHeDFTUnh2dTI0QWQ1T0JVLTgwdlo4MFdSWm5oRERzTWI5aXdLWjd6TmVCVHJfTEFRMTFSdUN0dFRqdE9FX29WbWR5MkhiSzF1TEEzYUY5SXI2VTlISUVDVjJPZ0xxWEdJdw?oc=5\" target=\"_",
-   "source": "Fussball Europa",
-   "date": "2026-12-10T20:23:01.000Z",
+   "title": "Juve: Bleibt Woltemade? Tresoldi & Kane?! So denkt Bayern | Transfer Update Fan Club",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVVTNHFPTDdkcWU4NHBfc1MwZmhnSFhHcDVrMUtzYWM1ZVFfYnpqVlZEME8tcVRiV2lRakVBcFNRSkREMWNGRkRiT2NRaWZUSzhBZU1lcnZLaWFNQXRpZnRMR3Mzb0E4NGlLRThrbzVncW9UaFJQNWJacWVLRG1uaVNMMlQ0NURNaU5xTjdobzRtNmlGbmJkdmRudHRjYVRRT1BXMVNlNWJCQmF5S0lmTlE5NHc1QTFxR3lqcFdneVNkUnhzZC1HSA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVVTNHFPTDdkcWU4NHBfc1MwZmhnSFhHcDVrMUtzYWM1ZVFfYnpqVlZEME8tcVRiV2lRakVBcFNRSkREMWNGRkRiT2NRaWZUSzhBZU1lcnZLaWFNQXRpZnRMR3Mzb0E4NGlLRThrbzVncW9UaFJQNWJacWVLRG1uaVNMMlQ0NURNaU5xTjdobzRtNmlGbmJkdmRudHRjYVRRT1BXMVNlNWJCQm",
+   "source": "Sky.de",
+   "date": "2026-12-10T20:27:00.000Z",
    "fee": null,
    "clubs": [
-    "Liverpool"
+    "Bayern"
    ],
    "tags": [
     "Gerücht"
@@ -82,6 +96,20 @@
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Flick entscheidet sich wohl gegen Schlotterbeck-Wechsel nach Barcelona",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjlrcy1RdEFQeDlWdzc3YThSYWVyQnFxa2NDM2dWQmUzcS1pZHVUakF4NW9uZmlScFMtMFlXMWZyMm96ZFRTTmRsVS1FNS1BWHp3TkpySTFvMHk1TXR4OW5xVjRFbkhiaUNjLXU4enVBNWpMNW91SGNCc0hNbUs1ZWIxODdwOElUMDVETVZjVm9GSGk2RElwY2NUU09YRzg0cjJZUEt2cDYzcnNvS2lXbGo3T0tSV0JUamxmdm5xZXFONGFjNUhzdVlRTDh0TWNK?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjlrcy1RdEFQeDlWdzc3YThSYWVyQnFxa2NDM2dWQmUzcS1pZHVUakF4NW9uZmlScFMtMFlXMWZyMm96ZFRTTmRsVS1FNS1BWHp3TkpySTFvMHk1TXR4OW5xVjRFbkhiaUNjLXU4enVBNWpMNW91SGNCc0hNbUs1ZWIxODdwOElUMDVETVZjVm9GSGk2RElwY2NUU09YRzg0cjJZUEt2cDYzcn",
+   "source": "T-Online",
+   "date": "2026-12-10T18:07:30.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -138,20 +166,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "„Skandalöser“ BVB-Sieg | United vor 12-Milliarden-Deal?",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejBZNmJETWpBQ1RmMUJ0azg1RzJsdk9idzRwdVJNc0RjWXBaTXIzbWlfa0RnaDNIUlEzWTFMNE5fM2EyT0tJQjF2T2ctUnlDdUJyR0pJQmNTdlhDazNCV00wZDlIWE9YVWJKb3dRN2RzN3NDYVdSYkNHTUl3aUNvYThoM3F1blo3ZzdRM21MeDJXZV9ocWRNYzZzMERUTl9SRDhGcEFLTmx5QQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejBZNmJETWpBQ1RmMUJ0azg1RzJsdk9idzRwdVJNc0RjWXBaTXIzbWlfa0RnaDNIUlEzWTFMNE5fM2EyT0tJQjF2T2ctUnlDdUJyR0pJQmNTdlhDazNCV00wZDlIWE9YVWJKb3dRN2RzN3NDYVdSYkNHTUl3aUNvYThoM3F1blo3ZzdRM21MeDJXZV9ocWRNYzZzMERUTl9SRDhGcEFLTmx5QQ",
-   "source": "Fussball Transfers",
-   "date": "2026-12-10T10:22:24.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -337,21 +351,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "\"Noch viel Potenzial\": VfB verlängert langfristig mit Spalt",
-   "link": "https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel#omrss",
-   "summary": "Der VfB Stuttgart hat den Vertrag mit Yanik Spalt vorzeitig bis 2031 verlängert. Für den 19-Jährigen ist es der krönende Abschluss eines besonderen Jahres.",
-   "source": "kicker",
-   "date": "2026-12-09T16:43:38.000Z",
-   "fee": null,
-   "clubs": [
-    "Stuttgart",
-    "VfB"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   },
   {
