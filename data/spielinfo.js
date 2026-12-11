@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-11T01:57:28.258Z",
+ "updated": "2026-12-11T03:53:58.627Z",
  "fc": [
   {
    "start": "2025-12-13T17:30:00.000Z",
@@ -1932,13 +1932,6 @@ window.FUPPES_DATA["spielinfo"] = {
    "source": "Bundesliga | official website",
    "date": "2026-12-05T08:00:00.000Z",
    "matchday": 15
-  },
-  {
-   "title": "Voraussichtliche Aufstellungen und Ausfälle am 10. Spieltag",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVk4aDdyU3QwRlF0ZklFd3ZCRVhZRVQ4MmdvYlM5U3hDLXpqNmNjLURFM1E5aFdvaVBiNkpCT0NrWHdLbEhwTzg1N1BjME5VTnBuRjJkY2xidjZDZ3BaNXMxbnB1U1lMdkFsQ0RneHJVajBRUm04dHpwcXhybUlibF9vNDA1VER5ckw3aDZIRldnMlU4SDQ0Yy1kbGpwaUN6S0dWdWVZUU5JRG55R3lkbUtzQ2NzdFBkdHUxWUM2VllQdw?oc=5",
-   "source": "Bundesliga | official website",
-   "date": "2026-11-20T08:00:00.000Z",
-   "matchday": 10
   }
  ]
 };
