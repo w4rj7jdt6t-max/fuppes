@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-11T21:24:44.117Z",
+ "updated": "2026-12-11T23:23:17.643Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,20 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Ajax bringt sich bei Barcelona-Stürmer in Stellung - 150-Millionen-Klausel",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY09EMW5BdFl2MDBvTHBtdDhpc1Exc1AzaVlNU29jQXJzTmNwMzU1UEItTUlVWGhCWDVGUEJFWHNvTWpqaG95M3RHRHEwSWpIUldhY0RJZ05uWVNjeXpVSnlJeHlodmppWkpFaE9Ua0tiZndSMzZGVk5IQXd3Vy1kT0FIUXZva3ExcGR0VE1nLXFPd1hJNXd0MXpiVS1Idng0LVl3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOY09EMW5BdFl2MDBvTHBtdDhpc1Exc1AzaVlNU29jQXJzTmNwMzU1UEItTUlVWGhCWDVGUEJFWHNvTWpqaG95M3RHRHEwSWpIUldhY0RJZ05uWVNjeXpVSnlJeHlodmppWkpFaE9Ua0tiZndSMzZGVk5IQXd3Vy1kT0FIUXZva3ExcGR0VE1nLXFPd1hJNXd0MXpiVS1Idng0LVl3?oc=5\" tar",
+   "source": "fussballdaten.de",
+   "date": "2026-12-11T18:48:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
   {
    "title": "Leipzig an Dalipi interessiert – Wechselrochade entscheidet",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdjRNbmJIRUhyX2tqR1g4VG5Ob0NMQUdtSy1Uc3o0T1NuMVJvMkpLUFhVREI3TWtkeWotekZCeHoyWm82dUd4RjdiSXoybV9hR21pd0F2THJib2trME4tZ2VOakkwLUl3d01FemhKRGVSWWFLY1RKZFlpOXlSc0l2LVlySjZpT0ZkeGppYXNuaUlzYzA?oc=5",
@@ -151,6 +165,20 @@ window.FUPPES_DATA["transfers"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEJzb2ZIQmVRU3lkSFFGa0ZxTG9WUW4wNlI1RnJXYmdwVk9KN3BiLXBBV29POFhRYkVrRzExNmIwWUNBV0pWN0M3RWlqT2YyLTY1ekxfSHNjcFFiWEVkZmZ2aXV2N0NLY01zUnBkVWhOVXBTWnNyYkpEQ1JOS0dPUS13Z2VWcnoxM3VsVUdCR096MVZHdDR2X2t0ODhzMHRNVFFpVU9ZSUJBS1",
    "source": "KarloBag.eu",
    "date": "2026-12-11T13:16:11.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Liverpool plant 50-Millionen-Pfund-Transfer von Lamine Camara im Winter",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGQ1VlVDJjbV9aSU00Sk1DYzZsV1p4TGlzLW9uaUxBLUJTMEpFRm4tY3VGUGdTT2JBeVJTYWQwWVlaNm5NZjgyaTNiNWpiU2M?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGQ1VlVDJjbV9aSU00Sk1DYzZsV1p4TGlzLW9uaUxBLUJTMEpFRm4tY3VGUGdTT2JBeVJTYWQwWVlaNm5NZjgyaTNiNWpiU2M?oc=5\" target=\"_blank\">Liverpool plant 50-Millionen-Pfund-Transfer von Lamine Camara im Winter</a>&nbsp;&nbsp;<font color=\"",
+   "source": "懂球帝",
+   "date": "2026-12-11T12:51:00.000Z",
    "fee": null,
    "clubs": [
     "Liverpool"
@@ -306,6 +334,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "FC Bayern: Tresoldi kann sich Bayern-Wechsel \"sehr gut vorstellen\"",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTB0Q0IxTHplYVJwXzJaNzJTMjhlX1Y0bUV4WnFMRDJoYTBFa3I2RU5WSExjTUFuYlZFUU15azI4ekFlN0hES19RV3BtOHJaVmhOZE9UZ2xMcTA2S1NMdVFFUllBUURzbW1CVHVwY1JXeG9wenJNckJZdjhMa0ZsV2ctMkQwczlxOWVKVm15VHhFUDVOWmUxd2kwbXVCblB5OHow?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTB0Q0IxTHplYVJwXzJaNzJTMjhlX1Y0bUV4WnFMRDJoYTBFa3I2RU5WSExjTUFuYlZFUU15azI4ekFlN0hES19RV3BtOHJaVmhOZE9UZ2xMcTA2S1NMdVFFUllBUURzbW1CVHVwY1JXeG9wenJNckJZdjhMa0ZsV2ctMkQwczlxOWVKVm15VHhFUDVOWmUxd2kwbXVCblB5OHow?oc=5\" tar",
+   "source": "sport.de",
+   "date": "2026-12-11T06:34:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Entscheidender Trumpf im Transferpoker? FC Bayern München soll bei Ruben van Bommel offenbar einen besonderen Vorteil haben",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRTE5YWtXeW93TldxSWdhcWwxYjFWWkFRdUlfTDdfUS10a1Y3SmlBd29STTBLbHdzZ0JQQ1hRUTl1anEyY0x4RFJyX3BrYzdXM0RSVnRUUGhNbktlUVByTTU1eEpYNnNMbldUXzgzS1pjc2tVZXRRMG1JNXdOLWFfeTV3bnFBTjhMalBpLXZlVUpKS2JvR1VDVnJkMkd2aGZqdkdLcjRXVXBoT0wwTkxkNUdfTlRzYm53eWxtbG1hZmxDSGRqTEhTN0JuYjRTTTctU3BaWXNYTnRObXJ5Zk0ybVhpa004ZzFiTHI0VTdiR0lFWjljSGdzUmpQMC00NkEtU3dqUXp2UFE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRTE5YWtXeW93TldxSWdhcWwxYjFWWkFRdUlfTDdfUS10a1Y3SmlBd29STTBLbHdzZ0JQQ1hRUTl1anEyY0x4RFJyX3BrYzdXM0RSVnRUUGhNbktlUVByTTU1eEpYNnNMbldUXzgzS1pjc2tVZXRRMG1JNXdOLWFfeTV3bnFBTjhMalBpLXZlVUpKS2JvR1VDVnJkMkd2aGZqdkdLcjRXVXBoT0",
@@ -345,48 +387,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern News: DFB-Talent Nicolò Tresoldi offen für Wechsel, Brügge will 50 Millionen",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU5ScFJNdGY4ZFlRRFE2bE54VnhMaGpyR1dReHhILUc2N0ZyUzZleG9xOTA5bU9NclQxUm45Nzd5dFBMZThZNGtHdUtvYWI5VFRzWE5qcU45MWlGdE43TENjaXhoM3ctbGxyNW5zeDRKVlNwZGc2TnVkOTJJTFl4YnBDVDFLemxZN1JWLUpPcm9VSFluaFBPU0h5N2JRRjd0MGdrTQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU5ScFJNdGY4ZFlRRFE2bE54VnhMaGpyR1dReHhILUc2N0ZyUzZleG9xOTA5bU9NclQxUm45Nzd5dFBMZThZNGtHdUtvYWI5VFRzWE5qcU45MWlGdE43TENjaXhoM3ctbGxyNW5zeDRKVlNwZGc2TnVkOTJJTFl4YnBDVDFLemxZN1JWLUpPcm9VSFluaFBPU0h5N2JRRjd0MGdrTQ?oc=5\" t",
-   "source": "News zur deutschen Nationalmannschaft",
-   "date": "2026-12-10T18:48:04.000Z",
-   "fee": 50,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Ampel auf Gelb: Warum der FCB mit Wintertransfers noch wartet",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSzVJTzVfUnBONklVV2NMMnVFUnozanhPTW5NY1VJT2ZJZjNCZUVqbEFSTHBBNkNxQjFSRjU0Mm5qUFlHeGVfZkd2dWpOZ2pxUDAtRlY3dmVNVkZ5LUlmSjFtSzhkNGpTamR6TTV0ZDF3aERITGlTVVI1Z3o3cEhBOVUtcGJJZE5neHlTRHhVRHVUYWFSQ1pZWTZwalFDcE1PQkVwZzR3TGxDTlh4bFI3XzRnS2NOS2pSSUk0X185bC1oMmtkbkJ3cG5hcDA0QQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNSzVJTzVfUnBONklVV2NMMnVFUnozanhPTW5NY1VJT2ZJZjNCZUVqbEFSTHBBNkNxQjFSRjU0Mm5qUFlHeGVfZkd2dWpOZ2pxUDAtRlY3dmVNVkZ5LUlmSjFtSzhkNGpTamR6TTV0ZDF3aERITGlTVVI1Z3o3cEhBOVUtcGJJZE5neHlTRHhVRHVUYWFSQ1pZWTZwalFDcE1PQkVwZzR3TGxDTl",
-   "source": "Sky.de",
-   "date": "2026-12-10T17:26:00.000Z",
-   "fee": null,
-   "clubs": [
-    "FCB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Türkei-Legende behauptet: \"Victor Osimhen wechselt für 105 Millionen zum FC Bayern\"",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUDg5LVk0MEdyb1FTcHZJbDJxd2RPRnNwbUwtVVBjN19iS1ZIRE1fR3lBQ1JQRmJSS2Z6SU5wSllDV1JvQ1Y2UGlid3oxMlUxeTVqV3Q2MlZZMWVsY2RtOG1PR0ptZjVqZWVZeGZXOE9RTHlLYWtkbHZiNnZ6U29CdDFGcVpCS1J5dkl4WjhnVHUtbkdha244cWJOd1VZc1lxdkFrdnl4OWp1VldVOVdhVkZKRmJxeVdubWl5VXh5MFZVUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUDg5LVk0MEdyb1FTcHZJbDJxd2RPRnNwbUwtVVBjN19iS1ZIRE1fR3lBQ1JQRmJSS2Z6SU5wSllDV1JvQ1Y2UGlid3oxMlUxeTVqV3Q2MlZZMWVsY2RtOG1PR0ptZjVqZWVZeGZXOE9RTHlLYWtkbHZiNnZ6U29CdDFGcVpCS1J5dkl4WjhnVHUtbkdha244cWJOd1VZc1lxdkFrdnl4OWp1Vl",
-   "source": "Fussball Europa",
-   "date": "2026-12-10T17:20:01.000Z",
-   "fee": 105,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Fix"
    ]
   }
  ]

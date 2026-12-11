@@ -1,22 +1,14 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["tv"] = {
- "updated": "2026-12-11T21:24:45.262Z",
+ "updated": "2026-12-11T23:23:19.021Z",
  "matches": [
   {
    "matchID": 83270,
    "kick": "2026-12-12T14:30:00Z",
    "team1": "1. FC Köln",
    "team2": "RB Leipzig",
-   "channels": [
-    "Sky"
-   ],
-   "evidence": [
-    {
-     "title": "Fußball heute: 1. FC Köln gegen RB Leipzig live im TV und Stream bei Sky",
-     "source": "News zur deutschen Nationalmannschaft",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnJKNF9LOTczeGx1eGdoWkJ3ZG5kMG43N01aYmVQbk9UMnJ4WEcyd0tnb0NyTFhUVVEyUmNiQWdjUExLbXZZZndfZk4xdXFCLVNXa3c2NF9XZmhnd3ZpZlBKZ01aUTFxRXpvbl9LY1l6ZC1VeXRZTVAtcXE5SmxZWXlBdlpLQl9WVVZJcHNfWnB6ek5ZWTl1U3NmOE1oZU1UTUNGNEl2Tm56VjF1azZn?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": null
   },
   {
