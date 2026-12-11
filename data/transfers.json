@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:49:54.745Z",
+ "updated": "2026-12-11T17:47:06.472Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -100,6 +100,21 @@
    ]
   },
   {
+   "title": "FC Barcelona: Tausch-Gerücht um Ex-BVB-Star Karim Adeyemi",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVGhiWHRVbjZpaWhONmUzUUZHREdmMXdWdnBtTldPbzFTNU16RmhNYllyWWRLME9KNEtITU05aTQ4RlAzZHFwRE53dW1GN3RlZ3pIdUZ0eGF4VU5ybFpmYUdSR0VqdER2NXI1ZnJja2ExblhDSjM4XzRvbGpYY3ltT1BfUGlrX0Y4Rl9lV2ZYejVXUDZYU214NjJiZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPVGhiWHRVbjZpaWhONmUzUUZHREdmMXdWdnBtTldPbzFTNU16RmhNYllyWWRLME9KNEtITU05aTQ4RlAzZHFwRE53dW1GN3RlZ3pIdUZ0eGF4VU5ybFpmYUdSR0VqdER2NXI1ZnJja2ExblhDSjM4XzRvbGpYY3ltT1BfUGlrX0Y4Rl9lV2ZYejVXUDZYU214NjJiZw?oc=5\" target=\"_blan",
+   "source": "sport.de",
+   "date": "2026-12-11T14:09:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "VfB Stuttgart: Ex-Star der Schwaben erfüllt Transfer-Kriterien des FC Bayern",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTNPMlI4SzB4ZkM3cFFULW13SjhWU2R0ZlA3bVpBeU9IMmxFTG4yQWdrdk9Yc1psOGFYQUxOaVNQSmQ2STlOaVJyQ3FQNUtValk4N1llX3V3X25ybk8wTmszUDhoeHBwb0J0UERkRlM1dmt3VTRCSDFwS2RnQUEtSlJfZmZzSGRpczU1OXVjLXUwRHk0OHQyN1h2MG1DX290dVJLY0JISUpPSmJMTGZNTUlWQ3E?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTNPMlI4SzB4ZkM3cFFULW13SjhWU2R0ZlA3bVpBeU9IMmxFTG4yQWdrdk9Yc1psOGFYQUxOaVNQSmQ2STlOaVJyQ3FQNUtValk4N1llX3V3X25ybk8wTmszUDhoeHBwb0J0UERkRlM1dmt3VTRCSDFwS2RnQUEtSlJfZmZzSGRpczU1OXVjLXUwRHk0OHQyN1h2MG1DX290dVJLY0JISUpPSm",
@@ -110,20 +125,6 @@
     "Bayern",
     "Stuttgart",
     "VfB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Liverpool verhandelt über Transfer von Lamine Camara",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEJzb2ZIQmVRU3lkSFFGa0ZxTG9WUW4wNlI1RnJXYmdwVk9KN3BiLXBBV29POFhRYkVrRzExNmIwWUNBV0pWN0M3RWlqT2YyLTY1ekxfSHNjcFFiWEVkZmZ2aXV2N0NLY01zUnBkVWhOVXBTWnNyYkpEQ1JOS0dPUS13Z2VWcnoxM3VsVUdCR096MVZHdDR2X2t0ODhzMHRNVFFpVU9ZSUJBS1VmZlNBYVE5MEtOV0k?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEJzb2ZIQmVRU3lkSFFGa0ZxTG9WUW4wNlI1RnJXYmdwVk9KN3BiLXBBV29POFhRYkVrRzExNmIwWUNBV0pWN0M3RWlqT2YyLTY1ekxfSHNjcFFiWEVkZmZ2aXV2N0NLY01zUnBkVWhOVXBTWnNyYkpEQ1JOS0dPUS13Z2VWcnoxM3VsVUdCR096MVZHdDR2X2t0ODhzMHRNVFFpVU9ZSUJBS1",
-   "source": "KarloBag.eu",
-   "date": "2026-12-11T13:16:11.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
    ],
    "tags": [
     "Transfer"
@@ -177,7 +178,7 @@
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdzhQZU12UDk4QXA2ck1QdlFvSXRKazkxWVlHdUdINDd6MXBOWmM3OUNRSy1uaG05cnAtQXppZTh4NGY0eDB3NUpGclE1TzlyTWo5cUpialJ5bTFvc3lMc2dLdFgzV1o1bDcyTHkwSUI1MTFBeUxxekg1YW44UnFidm1KYTE5NERRZEp1ZXoxOGJlSVRpaW1KM1cxV3ZqQWl6bHZTWGh6WVJsQ29mYko4VC1WSjNXby13QVd1QkVrNnJrcmVaWG5kaTVmUU1iQm05ajFMcXptd2xBUEVNaFEycDJsWjh4Q2FIbDNacFJYajY?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdzhQZU12UDk4QXA2ck1QdlFvSXRKazkxWVlHdUdINDd6MXBOWmM3OUNRSy1uaG05cnAtQXppZTh4NGY0eDB3NUpGclE1TzlyTWo5cUpialJ5bTFvc3lMc2dLdFgzV1o1bDcyTHkwSUI1MTFBeUxxekg1YW44UnFidm1KYTE5NERRZEp1ZXoxOGJlSVRpaW1KM1cxV3ZqQWl6bHZTWGh6WVJsQ2",
    "source": "SPOX",
-   "date": "2026-12-11T12:31:05.000Z",
+   "date": "2026-12-11T12:31:31.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -346,20 +347,6 @@
    ]
   },
   {
-   "title": "FC Bayern News: DFB-Talent Nicolò Tresoldi offen für Wechsel, Brügge will 50 Millionen",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU5ScFJNdGY4ZFlRRFE2bE54VnhMaGpyR1dReHhILUc2N0ZyUzZleG9xOTA5bU9NclQxUm45Nzd5dFBMZThZNGtHdUtvYWI5VFRzWE5qcU45MWlGdE43TENjaXhoM3ctbGxyNW5zeDRKVlNwZGc2TnVkOTJJTFl4YnBDVDFLemxZN1JWLUpPcm9VSFluaFBPU0h5N2JRRjd0MGdrTQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU5ScFJNdGY4ZFlRRFE2bE54VnhMaGpyR1dReHhILUc2N0ZyUzZleG9xOTA5bU9NclQxUm45Nzd5dFBMZThZNGtHdUtvYWI5VFRzWE5qcU45MWlGdE43TENjaXhoM3ctbGxyNW5zeDRKVlNwZGc2TnVkOTJJTFl4YnBDVDFLemxZN1JWLUpPcm9VSFluaFBPU0h5N2JRRjd0MGdrTQ?oc=5\" t",
-   "source": "News zur deutschen Nationalmannschaft",
-   "date": "2026-12-10T18:48:04.000Z",
-   "fee": 50,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Türkei-Legende behauptet: \"Victor Osimhen wechselt für 105 Millionen zum FC Bayern\"",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUDg5LVk0MEdyb1FTcHZJbDJxd2RPRnNwbUwtVVBjN19iS1ZIRE1fR3lBQ1JQRmJSS2Z6SU5wSllDV1JvQ1Y2UGlid3oxMlUxeTVqV3Q2MlZZMWVsY2RtOG1PR0ptZjVqZWVZeGZXOE9RTHlLYWtkbHZiNnZ6U29CdDFGcVpCS1J5dkl4WjhnVHUtbkdha244cWJOd1VZc1lxdkFrdnl4OWp1VldVOVdhVkZKRmJxeVdubWl5VXh5MFZVUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUDg5LVk0MEdyb1FTcHZJbDJxd2RPRnNwbUwtVVBjN19iS1ZIRE1fR3lBQ1JQRmJSS2Z6SU5wSllDV1JvQ1Y2UGlid3oxMlUxeTVqV3Q2MlZZMWVsY2RtOG1PR0ptZjVqZWVZeGZXOE9RTHlLYWtkbHZiNnZ6U29CdDFGcVpCS1J5dkl4WjhnVHUtbkdha244cWJOd1VZc1lxdkFrdnl4OWp1Vl",
@@ -385,6 +372,20 @@
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB steigt in Transfer-Poker ein",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFd0Q0tjbkhDWkdGZWZKaXVmTXNMNHU2alh5X0xlZ0c0UUxNeFpKTFZZVEZzeXJNZzlVa2NNWE1jenNkci1kZ1BwdUhkQjNMOW9xdWJ6ZHFQbjE4aENVVTFOeHM5ZzdTb3h6NWRaRkh3ZHN3Yzk2cEZZZjNIMGZGY2FJMEl2akZNenc2TFB4RFZqYW9HR3RDdTNaRjNPdUd5LUpXODh1bkVjNUJp?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFd0Q0tjbkhDWkdGZWZKaXVmTXNMNHU2alh5X0xlZ0c0UUxNeFpKTFZZVEZzeXJNZzlVa2NNWE1jenNkci1kZ1BwdUhkQjNMOW9xdWJ6ZHFQbjE4aENVVTFOeHM5ZzdTb3h6NWRaRkh3ZHN3Yzk2cEZZZjNIMGZGY2FJMEl2akZNenc2TFB4RFZqYW9HR3RDdTNaRjNPdUd5LUpXODh1bkVjNU",
+   "source": "sport.de",
+   "date": "2026-12-10T13:02:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
    ]
   }
  ]
