@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:28:51.309Z",
+ "updated": "2026-12-12T21:22:17.678Z",
  "matches": [
   {
    "matchID": 83270,
@@ -17,40 +17,6 @@
    "team2": "1. FC Köln",
    "channels": [],
    "evidence": [],
-   "kicker": null
-  },
-  {
-   "matchID": 87490,
-   "kick": "2026-12-09T20:00:00Z",
-   "team1": "Borussia Dortmund",
-   "team2": "Inter Mailand",
-   "channels": [
-    "DAZN"
-   ],
-   "evidence": [
-    {
-     "title": "Borussia Dortmund (BVB) - Inter Mailand live ► Die Übertragung der Champions League auf DAZN ✅",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ0diUTdPZEpkTTdCUFV3TUttZjJoaWlPWTFtekdrdGcxVGpXREktaVFnYXB3OTRJa1YycjJqMDJZRFItQjBFd2NZQTkzTlo5eVQzMzZnbVdFZUt2alhQa2xuMVlUSHY0WGgzOEJTTWZmQVVtMzlkM3ZSamJKYXlyUWJwY3I4eGF5NVBJYi0ydEJPYk1rcWZ2bXRGM0lWZnVJRHNiLWhHWFJ3dTBBSk05LXFSa0FUcG1WcWJhOFZjajlUVHZidGwzWU9ZTlVfN1ZTRVMwa0xLdVc3NkhVXzh0NmZNRlU1OHo5RWc?oc=5"
-    }
-   ],
-   "kicker": null
-  },
-  {
-   "matchID": 87495,
-   "kick": "2026-12-09T20:00:00Z",
-   "team1": "VfB Stuttgart",
-   "team2": "Lille OSC",
-   "channels": [
-    "DAZN"
-   ],
-   "evidence": [
-    {
-     "title": "VfB Stuttgart - OSC Lille live ► Die Übertragung der Champions League auf DAZN ✅",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUnQxd0J4bFN6YURqWU1xTmxDbWdsd21KWnNXdmE1RkkwTjRDbm5GMmZvRnRXMTZXS05QQk1EWExXNThKZS1HVXJGVFJFWEJMRy1WXzJQZkpXUWVnaDNsWnpzazlWb1liZUVHaUtPWmZWR1NNVndMaGxjVHNhWFdpSnRIbDRxaEY5bE92eldhUjh0dXVkVUp2R290TGUySXZ3Wkc4R3Jvbm5RWnZTcWIwQVlTM2Q3VEJuMFFPbmdkakF0NUlzdHNzVXIwekxndlpaNC1OVWpTc2l3NEU?oc=5"
-    }
-   ],
    "kicker": null
   },
   {
