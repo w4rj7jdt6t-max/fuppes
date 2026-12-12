@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-11T23:23:17.643Z",
+ "updated": "2026-12-12T01:54:50.513Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -174,20 +174,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Liverpool plant 50-Millionen-Pfund-Transfer von Lamine Camara im Winter",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGQ1VlVDJjbV9aSU00Sk1DYzZsV1p4TGlzLW9uaUxBLUJTMEpFRm4tY3VGUGdTT2JBeVJTYWQwWVlaNm5NZjgyaTNiNWpiU2M?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGQ1VlVDJjbV9aSU00Sk1DYzZsV1p4TGlzLW9uaUxBLUJTMEpFRm4tY3VGUGdTT2JBeVJTYWQwWVlaNm5NZjgyaTNiNWpiU2M?oc=5\" target=\"_blank\">Liverpool plant 50-Millionen-Pfund-Transfer von Lamine Camara im Winter</a>&nbsp;&nbsp;<font color=\"",
-   "source": "懂球帝",
-   "date": "2026-12-11T12:51:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Liverpool"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Gerücht um Rüdiger-Transfer | 60-Millionen-Zugang für Arsenal?",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFltMzZjR1laSFU4VWFRUlpFVGs3RVhuUFo4VTVzRFZMR1ZFQ2lLT040ZE5tRC1TU05UdE4zN0VmT3M2TkhKQzk1Rkp6R2JjYTFaaWFXbGtwVXVfSHdRWEJKMW9oVGx2TEwtZ2F0dldtYjVkTEpMaGJjWUhKbHBJMHhNMVlWOFRpcHRjaGtGM1gtZUtCTk16c2xTc1BRWEszR0ZZdmtZT3RSTGZiT0pzblNsbEtHV2tU?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFltMzZjR1laSFU4VWFRUlpFVGs3RVhuUFo4VTVzRFZMR1ZFQ2lLT040ZE5tRC1TU05UdE4zN0VmT3M2TkhKQzk1Rkp6R2JjYTFaaWFXbGtwVXVfSHdRWEJKMW9oVGx2TEwtZ2F0dldtYjVkTEpMaGJjWUhKbHBJMHhNMVlWOFRpcHRjaGtGM1gtZUtCTk16c2xTc1BRWEszR0ZZdmtZT3RSTG",
@@ -221,7 +207,7 @@ window.FUPPES_DATA["transfers"] = {
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdzhQZU12UDk4QXA2ck1QdlFvSXRKazkxWVlHdUdINDd6MXBOWmM3OUNRSy1uaG05cnAtQXppZTh4NGY0eDB3NUpGclE1TzlyTWo5cUpialJ5bTFvc3lMc2dLdFgzV1o1bDcyTHkwSUI1MTFBeUxxekg1YW44UnFidm1KYTE5NERRZEp1ZXoxOGJlSVRpaW1KM1cxV3ZqQWl6bHZTWGh6WVJsQ29mYko4VC1WSjNXby13QVd1QkVrNnJrcmVaWG5kaTVmUU1iQm05ajFMcXptd2xBUEVNaFEycDJsWjh4Q2FIbDNacFJYajY?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdzhQZU12UDk4QXA2ck1QdlFvSXRKazkxWVlHdUdINDd6MXBOWmM3OUNRSy1uaG05cnAtQXppZTh4NGY0eDB3NUpGclE1TzlyTWo5cUpialJ5bTFvc3lMc2dLdFgzV1o1bDcyTHkwSUI1MTFBeUxxekg1YW44UnFidm1KYTE5NERRZEp1ZXoxOGJlSVRpaW1KM1cxV3ZqQWl6bHZTWGh6WVJsQ2",
    "source": "SPOX",
-   "date": "2026-12-11T12:31:31.000Z",
+   "date": "2026-12-11T12:31:05.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -245,6 +231,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "BVB-Star Schlotterbeck im Sommer weg? Klub trifft Transfer-Entscheidung",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjlMQmRuMHcwT0kybmZRWHI0anhkOGdHYjV6SzVSVzNSdVNyMFZRaTRQa2xLSzl6ZDFmb2tWRVVSNldMOVFBNlBzZUx4dXIwbjZSWGY5RWpJcHM0emtsN3RfWEVKTC11MHZEQk1tN2ZGczJ5SERraUtFWWVuNXpsa3V1MjhpVDRNMzAtY1Z6TnRSTnFudXpVM0pvRFdTZHQ5Y2ZCLXdsMlpaRVpBRXVzQWNLaXlibGFLbVZR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjlMQmRuMHcwT0kybmZRWHI0anhkOGdHYjV6SzVSVzNSdVNyMFZRaTRQa2xLSzl6ZDFmb2tWRVVSNldMOVFBNlBzZUx4dXIwbjZSWGY5RWpJcHM0emtsN3RfWEVKTC11MHZEQk1tN2ZGczJ5SERraUtFWWVuNXpsa3V1MjhpVDRNMzAtY1Z6TnRSTnFudXpVM0pvRFdTZHQ5Y2ZCLXdsMlpaRV",
+   "source": "DerWesten",
+   "date": "2026-12-11T10:26:45.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Rückkehr zum BVB? Experte empfiehlt Transfer von Frankfurt-Star",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRC1XbWUwbUNpbVJFWV9zWDJodWxsMU1FWFUzQXJzSFNMQzlKVGhMZ0c0bVVxanIydUNxV2xTNTk4MV9Kek1nQmlZTk4tUDFpTkczZzlCSkRSbU84WWFYeU9DUnlPWW54VG4tUUdURDBVNXlxUnNxUlVZVWM3cWFQUTBuREF2MmV5WHcwMGxBMjF6UTR2?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPRC1XbWUwbUNpbVJFWV9zWDJodWxsMU1FWFUzQXJzSFNMQzlKVGhMZ0c0bVVxanIydUNxV2xTNTk4MV9Kek1nQmlZTk4tUDFpTkczZzlCSkRSbU84WWFYeU9DUnlPWW54VG4tUUdURDBVNXlxUnNxUlVZVWM3cWFQUTBuREF2MmV5WHcwMGxBMjF6UTR2?oc=5\" target=\"_blank\">Rückkeh",
@@ -261,6 +261,35 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Kane-Ersatz: Bayern arbeitet an überraschendem Stürmer-Transfer!",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjkyekdTLTgwLTVNMVVkT2ltckcyeUZnTW5TTlVfVlI1Z3BKZExYbHoxdWFpSzgweldWOWtnTDhDeXRjeGMyQm9WQkVRSUZfdmNncWtxT1BISDNxYXFFSHdRZ0lFMWNEdU00N0o1a1Z5aDlUWDV0S3Y0el9vVTBzTzdfMlRocXJVdkdiSU9GOHp1aTh5bjZNa1czQ0l3dw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPYjkyekdTLTgwLTVNMVVkT2ltckcyeUZnTW5TTlVfVlI1Z3BKZExYbHoxdWFpSzgweldWOWtnTDhDeXRjeGMyQm9WQkVRSUZfdmNncWtxT1BISDNxYXFFSHdRZ0lFMWNEdU00N0o1a1Z5aDlUWDV0S3Y0el9vVTBzTzdfMlRocXJVdkdiSU9GOHp1aTh5bjZNa1czQ0l3dw?oc=5\" target=\"_",
+   "source": "FCBinside",
+   "date": "2026-12-11T09:56:23.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Sky Sports: Arsenal forciert Nusa-Transfer, Leipzig will im Januar nicht verkaufen",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxWExfX1FiT01HUHA0QmVfLVlhVXdraElqUTZaWl9qXy1wRk1nLUdsMThKa19SRjhTUnFnTWdZamZUREtqbGt2a2ZHQURUQkw2N2JMTWRNdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxWExfX1FiT01HUHA0QmVfLVlhVXdraElqUTZaWl9qXy1wRk1nLUdsMThKa19SRjhTUnFnTWdZamZUREtqbGt2a2ZHQURUQkw2N2JMTWRNdw?oc=5\" target=\"_blank\">Sky Sports: Arsenal forciert Nusa-Transfer, Leipzig will im Januar nicht verkaufen</a>&nb",
+   "source": "懂球帝",
+   "date": "2026-12-11T09:13:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Leipzig",
+    "Arsenal"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Neuer Rekord-Transfer? FC Bayern will wohl Sohn von FCB-Legende",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHh3LVRpMmtuOWdZV1JuLXJkX05aRnIwZ1Q0WEZSMUl4ZWtKQm1XbEo3N01ZaWo1QmRXWjhacVdwamJxMU9QQW41QlFxNDdWS2JBamdjVXc2S1hoRi1YRFNrN0pJWTd0S2hBR19yNXNiVU5lb1Y5VzZRWHpITDROczJqak9DTzBiV19WMjRxQnlKV3NtdTBLaTNRZDhTSjJzM3kzVQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxONHh3LVRpMmtuOWdZV1JuLXJkX05aRnIwZ1Q0WEZSMUl4ZWtKQm1XbEo3N01ZaWo1QmRXWjhacVdwamJxMU9QQW41QlFxNDdWS2JBamdjVXc2S1hoRi1YRFNrN0pJWTd0S2hBR19yNXNiVU5lb1Y5VzZRWHpITDROczJqak9DTzBiV19WMjRxQnlKV3NtdTBLaTNRZDhTSjJzM3kzVQ?oc=5\" t",
@@ -270,20 +299,6 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "Bayern",
     "FCB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern mit Interesse an Sohn von Klub-Legende?",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRzk5ZDUyU3J1V0c1RTVVWHQ2MV9waGQtaFRjUGNTTVdMc3VNWlNjMnJTdGlKdTFaNXFvOEpNVzhBQlhuQmRVMENMamJRRkNrYU0wdVpuZHdlYUx6VzlENnV3dXBCbDRRRExRTE9kZGoydHJYc2hlZTJGcWpyaVN4Zm5KVUdoa1ZCSTZMN2Y4YVpSeUY4dmxlc01LcU94MnNHeW0wV1VzUGw2Z1NSSzYzeW5UTXRhOFdlSHNXbFFqOWhYMEQweGpJVjBkM0duNVhTMWRBU1ZxSk9jQW9SZlN6VDBMTWc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRzk5ZDUyU3J1V0c1RTVVWHQ2MV9waGQtaFRjUGNTTVdMc3VNWlNjMnJTdGlKdTFaNXFvOEpNVzhBQlhuQmRVMENMamJRRkNrYU0wdVpuZHdlYUx6VzlENnV3dXBCbDRRRExRTE9kZGoydHJYc2hlZTJGcWpyaVN4Zm5KVUdoa1ZCSTZMN2Y4YVpSeUY4dmxlc01LcU94MnNHeW0wV1VzUGw2Z1",
-   "source": "T-Online",
-   "date": "2026-12-11T08:52:36.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Gerücht"
@@ -319,6 +334,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Wichtiger Schritt: Bayern stellen Weichen für Tresoldi-Transfer",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLUJJRk1tUnBOMldGLWF4YnI1NHR0cFRNZWJINEVjQWx6YmFYc3JnZ09oWFpiQUNmWndvU2M2eVJORlZRVWE2OFZFaDFkYnU3cDdadWFla0tfVVJMVHdnQW5ablU3SmtSSWlXQ1lSYnE2Rzh6ckFMQlpLY3lCRkEwQVdBUktDemdmREpDODNxaFZQbE1WN0p5aGNFNHQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQLUJJRk1tUnBOMldGLWF4YnI1NHR0cFRNZWJINEVjQWx6YmFYc3JnZ09oWFpiQUNmWndvU2M2eVJORlZRVWE2OFZFaDFkYnU3cDdadWFla0tfVVJMVHdnQW5ablU3SmtSSWlXQ1lSYnE2Rzh6ckFMQlpLY3lCRkEwQVdBUktDemdmREpDODNxaFZQbE1WN0p5aGNFNHQ?oc=5\" target=\"_bla",
+   "source": "FCBinside",
+   "date": "2026-12-11T08:00:34.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "BVB will polnischen Bayern-Bezwinger – Wechsel für 10 Millionen möglich",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUkU4bUNramVrWlJ4UTdvenZGMTA3SVdUV2VqWms3VXJ0RGVWdFpvOTFnd2ZCbnNSN1Z0RmRYNmt3TlhlODdUUWRIVWVFMDdLNTh3YUhhQWlOUHR5VXVJd29YTmx1bFM4bmxKeW1pbkllcS0zQ2MzLUhtUUJMZ1dsTlVhRWRTUW9mUjFFU0RuODB5U29IVFV6NXJiTDgyVlpjZWZJ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNUkU4bUNramVrWlJ4UTdvenZGMTA3SVdUV2VqWms3VXJ0RGVWdFpvOTFnd2ZCbnNSN1Z0RmRYNmt3TlhlODdUUWRIVWVFMDdLNTh3YUhhQWlOUHR5VXVJd29YTmx1bFM4bmxKeW1pbkllcS0zQ2MzLUhtUUJMZ1dsTlVhRWRTUW9mUjFFU0RuODB5U29IVFV6NXJiTDgyVlpjZWZJ?oc=5\" tar",
@@ -348,39 +377,11 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Entscheidender Trumpf im Transferpoker? FC Bayern München soll bei Ruben van Bommel offenbar einen besonderen Vorteil haben",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRTE5YWtXeW93TldxSWdhcWwxYjFWWkFRdUlfTDdfUS10a1Y3SmlBd29STTBLbHdzZ0JQQ1hRUTl1anEyY0x4RFJyX3BrYzdXM0RSVnRUUGhNbktlUVByTTU1eEpYNnNMbldUXzgzS1pjc2tVZXRRMG1JNXdOLWFfeTV3bnFBTjhMalBpLXZlVUpKS2JvR1VDVnJkMkd2aGZqdkdLcjRXVXBoT0wwTkxkNUdfTlRzYm53eWxtbG1hZmxDSGRqTEhTN0JuYjRTTTctU3BaWXNYTnRObXJ5Zk0ybVhpa004ZzFiTHI0VTdiR0lFWjljSGdzUmpQMC00NkEtU3dqUXp2UFE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRTE5YWtXeW93TldxSWdhcWwxYjFWWkFRdUlfTDdfUS10a1Y3SmlBd29STTBLbHdzZ0JQQ1hRUTl1anEyY0x4RFJyX3BrYzdXM0RSVnRUUGhNbktlUVByTTU1eEpYNnNMbldUXzgzS1pjc2tVZXRRMG1JNXdOLWFfeTV3bnFBTjhMalBpLXZlVUpKS2JvR1VDVnJkMkd2aGZqdkdLcjRXVXBoT0",
-   "source": "Goal.com",
-   "date": "2026-12-11T05:57:47.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Wird beim FC Bayern über einen überraschenden Torhüter-Transfer diskutiert?",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMFBsa0NvME5YMWp3ekJBdEYxdVBOQV9sYTU5R2UyTWJ2MmhNQ25GRmpHbnVReGMzTGxIbW5Xei1BTEdqeEhYUmxsNVlYMWY3TjU0Wm1aeUQxQ1h5MHUwYVlVNXh6bkxmNU42WVVZT3NyeFpsdjlCdTlDVUc3aHZaamhCLUY3Q0RCY2ZnT1dXSEFGZThfQkpTdTBGTG5GRElBbjdxUksyaG1JeUVpWkV4bEZocFNzNlREcU5fZTJaU2lPWW91cUFsUG9JLUtVenlDLVFEMTFqdFdtUHkzbEpraEV6N1Q0TGtYTEpJ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMFBsa0NvME5YMWp3ekJBdEYxdVBOQV9sYTU5R2UyTWJ2MmhNQ25GRmpHbnVReGMzTGxIbW5Xei1BTEdqeEhYUmxsNVlYMWY3TjU0Wm1aeUQxQ1h5MHUwYVlVNXh6bkxmNU42WVVZT3NyeFpsdjlCdTlDVUc3aHZaamhCLUY3Q0RCY2ZnT1dXSEFGZThfQkpTdTBGTG5GRElBbjdxUksyaG1JeU",
+   "title": "FC Bayern München: Emotionaler Vorteil bei Transferkandidat Ruben van Bommel?",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSVNsMndqRmU1TmZxb0U4MzVjaGJyREVHUFE0SlVFLW1ncUxDT3NobXg0SmI5LXp1SHo0MHFTNExOY245b1p1NjI3ZFh0R0d1elVRMzdtX1kxMlROSUViVHlvUW4wdjlvNGUtVkNVdkZ2Q1dzd3loRmh2UDlqb3RGQklkWGZuc1lFUTZuaERQczVMTGx1RlBKUE1QeU1EUzBjcV9uT2dtdHl3Mkc1OFJ3cWhMWExZUkswWmFiaDd3NW11cW1ha05sX1pnYWZ4MkhQM2JwQThzY1BRVGplYmVZcHcwUlo2TWd0WTRjUXdob1Vfdjg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSVNsMndqRmU1TmZxb0U4MzVjaGJyREVHUFE0SlVFLW1ncUxDT3NobXg0SmI5LXp1SHo0MHFTNExOY245b1p1NjI3ZFh0R0d1elVRMzdtX1kxMlROSUViVHlvUW4wdjlvNGUtVkNVdkZ2Q1dzd3loRmh2UDlqb3RGQklkWGZuc1lFUTZuaERQczVMTGx1RlBKUE1QeU1EUzBjcV9uT2dtdHl3Mk",
    "source": "SPOX",
-   "date": "2026-12-11T05:12:30.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Juve: Bleibt Woltemade? Tresoldi & Kane?! So denkt Bayern | Transfer Update Fan Club",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVVTNHFPTDdkcWU4NHBfc1MwZmhnSFhHcDVrMUtzYWM1ZVFfYnpqVlZEME8tcVRiV2lRakVBcFNRSkREMWNGRkRiT2NRaWZUSzhBZU1lcnZLaWFNQXRpZnRMR3Mzb0E4NGlLRThrbzVncW9UaFJQNWJacWVLRG1uaVNMMlQ0NURNaU5xTjdobzRtNmlGbmJkdmRudHRjYVRRT1BXMVNlNWJCQmF5S0lmTlE5NHc1QTFxR3lqcFdneVNkUnhzZC1HSA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVVTNHFPTDdkcWU4NHBfc1MwZmhnSFhHcDVrMUtzYWM1ZVFfYnpqVlZEME8tcVRiV2lRakVBcFNRSkREMWNGRkRiT2NRaWZUSzhBZU1lcnZLaWFNQXRpZnRMR3Mzb0E4NGlLRThrbzVncW9UaFJQNWJacWVLRG1uaVNMMlQ0NURNaU5xTjdobzRtNmlGbmJkdmRudHRjYVRRT1BXMVNlNWJCQm",
-   "source": "Sky.de",
-   "date": "2026-12-10T20:27:00.000Z",
+   "date": "2026-12-11T05:57:47.000Z",
    "fee": null,
    "clubs": [
     "Bayern"

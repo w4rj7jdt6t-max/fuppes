@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-11T23:23:16.054Z",
+ "updated": "2026-12-12T01:54:49.172Z",
  "items": [
   {
    "title": "Wagner-Premiere oder neue Rufe? So steht es wirklich um den FC-Trainer",
