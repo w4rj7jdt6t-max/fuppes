@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-12T17:21:11.273Z",
+ "updated": "2026-12-12T19:28:50.264Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,17 +44,46 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Salihamidzic: „Sehr gute Transferperiode 2022“ – FC Bayern holte Mané & Co.",
-   "link": "https://www.transfermarkt.de/salihamidzic-sehr-gute-transferperiode-2022-gehabt-quot-bayern-investierte-147-millionen/view/news/492263",
-   "summary": "Ex-Bayern-Sportvorstand Hasan Salihamidzic hat im Podcast &bdquo;Long Story Shirt&ldquo; mit Kommentator Florian Malburg &uuml;ber sein Aus beim Rekordmeister im Mai 2023 gesprochen. Der...",
-   "source": "Transfermarkt",
-   "date": "2026-12-12T14:41:21.000Z",
+   "title": "Vier frische Transfer-Spuren beim FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1lsUWN2MEVyWjNKWlZKRDhLcUllZTVZWnZnYkJFN3VrYzM2V0xOM1Q5TWFyZF8xd3FGNU5wY0g5a20zV2RjbWUwejVMMkw3cXNWVjQ0NUp6Z2NqVUlabTdlRDV1S2xwZkU0LWxPVXB3blprVTAtZWZkWFlMRzh4eDk2aDYxNVVfaGxGNWg4c005TnFxYVN5ZVc4MzV1cTA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1lsUWN2MEVyWjNKWlZKRDhLcUllZTVZWnZnYkJFN3VrYzM2V0xOM1Q5TWFyZF8xd3FGNU5wY0g5a20zV2RjbWUwejVMMkw3cXNWVjQ0NUp6Z2NqVUlabTdlRDV1S2xwZkU0LWxPVXB3blprVTAtZWZkWFlMRzh4eDk2aDYxNVVfaGxGNWg4c005TnFxYVN5ZVc4MzV1cTA?oc=5\" target=\"",
+   "source": "Fussball Transfers",
+   "date": "2026-12-12T18:57:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
    ],
    "tags": [
-    "Fix"
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Raphinha verlängert und Fermin hält den Fuß rein: Barcelona führt in Malaga",
+   "link": "https://www.kicker.de/raphinha-verlaengert-und-fermin-haelt-den-fuss-rein-barcelona-fuehrt-in-malaga-1280482/video#omrss",
+   "summary": "Fermin Lopez trifft aus kurzer Distanz zum 1:0 gegen Malaga.",
+   "source": "kicker",
+   "date": "2026-12-12T17:53:13.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Luis Diaz zum FC Bayern? Ex-Liverpool-Coach Slot gesteht Transfer-Patzer",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcUlWeS1USHhGeW5lQkhabmFfOXJYRno0akttU2VUNC1RMFpaLWZ4alM3QlZsZkFvR1BOSGdqZkxsYkFyT2RrSWVzYk9uZHNmVFZuTzZjdmIyRlRqQ2trWjVZUmVRRTRoSlNnWFU1LWFqcFNVeENJeHlzQXJKTldVZG5ReDZPZElXcWlVV3hacGFHb0xPc2JZQ3pTLVNJaDV2eDVadXE5UjJyczVRSkJNTGtFaE9leS01MExDTUVpWjZZcFhvdGZ0bnhRTjFNV3N2eEJZdkUyQUpSRnNmN1FJU0dzYXN5dE5EekJhVA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcUlWeS1USHhGeW5lQkhabmFfOXJYRno0akttU2VUNC1RMFpaLWZ4alM3QlZsZkFvR1BOSGdqZkxsYkFyT2RrSWVzYk9uZHNmVFZuTzZjdmIyRlRqQ2trWjVZUmVRRTRoSlNnWFU1LWFqcFNVeENJeHlzQXJKTldVZG5ReDZPZElXcWlVV3hacGFHb0xPc2JZQ3pTLVNJaDV2eDVadXE5UjJycz",
+   "source": "Sport Bild",
+   "date": "2026-12-12T17:27:07.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -87,21 +116,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Pochettino-Nachfolge: Richards möchte Trainer aus den USA – Chance für Cherundolo?",
-   "link": "https://www.transfermarkt.de/pochettino-nachfolge-richards-mochte-trainer-aus-den-usa-chance-fur-cherundolo-/view/news/492259",
-   "summary": "Knapp einen Monat nach dem Wechsel von Mauricio Pochettino zu Manchester United hat der US-Verband noch keinen neuen Trainer f&uuml;r die Nationalmannschaft pr&auml;sentiert. Im Testspiel gegen...",
-   "source": "Transfermarkt",
-   "date": "2026-12-12T12:19:59.000Z",
-   "fee": null,
-   "clubs": [
-    "Manchester United"
-   ],
-   "tags": [
-    "Gerücht",
-    "Verein"
-   ]
-  },
-  {
    "title": "Fußball-Transfergerüchte heute: City-Star vor Blockbuster-Transfer? Real will sich Bayern-Krise zunutze machen",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHlSQ0dqdG5icWRZN2JxUXRjRWpveno3WFpZa090RExJb3hhS0Q3T0poWi1Td2RFbGZqNloxZlkwY3pnVkJjUmFMbHFZSWMtWkJNVmxBbnN2VWdEaFZ2MG12ZFh3OXRId0huTnRYY3laejFhMERiczF1NEsxQ1RnMEhhWkJ0bzZhMjM1bzhLbmYtR0o0LXdQbmg0Z042ZEpQR0E5MDFIcUlUMThGbGRyLTBvamVOT0d4a0pjZi02Zy1iWm45REV3bVRB?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHlSQ0dqdG5icWRZN2JxUXRjRWpveno3WFpZa090RExJb3hhS0Q3T0poWi1Td2RFbGZqNloxZlkwY3pnVkJjUmFMbHFZSWMtWkJNVmxBbnN2VWdEaFZ2MG12ZFh3OXRId0huTnRYY3laejFhMERiczF1NEsxQ1RnMEhhWkJ0bzZhMjM1bzhLbmYtR0o0LXdQbmg0Z042ZEpQR0E5MDFIcUlUMT",
@@ -113,20 +127,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Arne Slot bereut Bayern-Transfer von Luis Díaz",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY19KRXFWUjlwVzRmNURrcTNKUlpTQWtRTy1vQWVGYnNRc00xME0yYXhtRWJsTDhYUlFCQl82YjhVeHBrU2JNTlZxa191MU5wbl9zT0RPdU1aajJWOVppeWlneElJMm1kUFpFYkR1QnltRUlLc194akpjVjVaTTdhUDhHSWFsNE9lUU45d1AtNEc5N1MzcEVzUjdROUw3V0k?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOY19KRXFWUjlwVzRmNURrcTNKUlpTQWtRTy1vQWVGYnNRc00xME0yYXhtRWJsTDhYUlFCQl82YjhVeHBrU2JNTlZxa191MU5wbl9zT0RPdU1aajJWOVppeWlneElJMm1kUFpFYkR1QnltRUlLc194akpjVjVaTTdhUDhHSWFsNE9lUU45d1AtNEc5N1MzcEVzUjdROUw3V0k?oc=5\" target=\"",
-   "source": "4-4-2.com",
-   "date": "2026-12-12T10:00:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -197,6 +197,22 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Arsenal forciert Nusa-Transfer, RB Leipzig fordert zweistellige Millionenablöse",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PY0Q4OVBNYTAwRHB6QjNwVTVPUDh4a1JzbFhWVGVkcGJ0Wkw2SHpGVHpvQjRPNzU5UHJwWEU4aml5UHhfS1o0NTZYVWVoQWs?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PY0Q4OVBNYTAwRHB6QjNwVTVPUDh4a1JzbFhWVGVkcGJ0Wkw2SHpGVHpvQjRPNzU5UHJwWEU4aml5UHhfS1o0NTZYVWVoQWs?oc=5\" target=\"_blank\">Arsenal forciert Nusa-Transfer, RB Leipzig fordert zweistellige Millionenablöse</a>&nbsp;&nbsp;<font",
+   "source": "懂球帝",
+   "date": "2026-12-11T14:36:00.000Z",
+   "fee": null,
+   "clubs": [
+    "RB Leipzig",
+    "Leipzig",
+    "Arsenal"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -340,21 +356,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Fix"
-   ]
-  },
-  {
-   "title": "Sky Sports: Arsenal forciert Nusa-Transfer, Leipzig will im Januar nicht verkaufen",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxWExfX1FiT01HUHA0QmVfLVlhVXdraElqUTZaWl9qXy1wRk1nLUdsMThKa19SRjhTUnFnTWdZamZUREtqbGt2a2ZHQURUQkw2N2JMTWRNdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxWExfX1FiT01HUHA0QmVfLVlhVXdraElqUTZaWl9qXy1wRk1nLUdsMThKa19SRjhTUnFnTWdZamZUREtqbGt2a2ZHQURUQkw2N2JMTWRNdw?oc=5\" target=\"_blank\">Sky Sports: Arsenal forciert Nusa-Transfer, Leipzig will im Januar nicht verkaufen</a>&nb",
-   "source": "懂球帝",
-   "date": "2026-12-11T09:13:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Leipzig",
-    "Arsenal"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {

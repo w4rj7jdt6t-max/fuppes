@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-12T17:21:09.931Z",
+ "updated": "2026-12-12T19:28:49.012Z",
  "items": [
+  {
+   "title": "„Das Spiel ist für uns Gold wert“: Glücklicher FC dankt Zieler und Moore",
+   "link": "https://geissblog.koeln/2026/12/das-spiel-ist-fuer-uns-gold-wert-gluecklicher-fc-dankt-zieler-und-moore/",
+   "summary": "Der 1. FC Köln zeigt gegen RB Leipzig eine starke Reaktion, bezwingt den Favoriten deutlich mit 4:1 (3:1). Spieler und Trainer sind nach dem Sieg... Der Beitrag „Das Spiel ist für uns Gold wert“: Glücklicher FC dankt Zieler und Moore erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-12T19:16:55.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Newsticker 1. FC Köln: Autounfall nachts um vier! Inter schmeißt Bisseck aus Kader",
    "link": "https://geissblog.koeln/2026/12/newsticker-1-fc-koeln-alle-nachrichten-zum-effzeh-im-newsticker-4/",
@@ -106,16 +116,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "„Ordentlich Budget“: So will der FC auf dem Transfermarkt gegensteuern",
-   "link": "https://geissblog.koeln/2026/12/ordentlich-budget-so-will-der-fc-auf-dem-transfermarkt-gegensteuern/",
-   "summary": "Der 1. FC Köln will einen wichtigen Teil seiner Transferstrategie professionalisieren. Leihgeschäfte sollen profitabler für alle Seiten werden. Dafür wurde personell und finanziell aufgerüstet. Bei... Der Beitrag „Ordentlich Budget“: So will der FC auf dem Transfermarkt gegensteu",
-   "source": "GEISSBLOG",
-   "date": "2026-12-11T09:00:00.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "„Tolles Gefühl“: Verletzter FC-Star jubelt über kölschen Jungen",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0VOUzZ1cVF1TnJ1bnpleEN5Mmx3UmNIX0djdjhRWnJjWDZocTZoUFZmZkY0cHlRYnZtbTRKMFQ0cndncl8tMFRUQm8xWlFuR1FOa3F6Y25kQVJjdkxrdG9LVnNGNEZHNmJ1dHBFa3FKbGhkNERHNUkzUTZqSVk2Ry1YU28tekJvS0ZtVkpJVndtanpOTndOQWpFcEdxUlpsOS1hRU5vRWhkQVdfRmJlbFVLTzhzRFBoU2c?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0VOUzZ1cVF1TnJ1bnpleEN5Mmx3UmNIX0djdjhRWnJjWDZocTZoUFZmZkY0cHlRYnZtbTRKMFQ0cndncl8tMFRUQm8xWlFuR1FOa3F6Y25kQVJjdkxrdG9LVnNGNEZHNmJ1dHBFa3FKbGhkNERHNUkzUTZqSVk2Ry1YU28tekJvS0ZtVkpJVndtanpOTndOQWpFcEdxUlpsOS1hRU5vRWhkQV",
@@ -187,6 +187,16 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "Marvin Schwäbe trainiert wieder kürzer: zwei Rückkehrer in Köln",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzdVeThtR0tLa3hYMWZaNDNpSkV3QnhEQXJyTlkzM1AySU1BQk8tdS0wY2djWnFlZnY3VjFxMUozMWpJNmotYkJGZGppaUJQNTBwUUFlaGxZZDZaS2RjYlNPa243dUo4VHhfUFM2cE1zdFR4ZlQzM1dQN1plRl9HTW5HMXozMFpDZDRNUVhXaW1WRkwyRGtvZ3dEWjNXRGpJRTcyWTR0RVBoMDA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzdVeThtR0tLa3hYMWZaNDNpSkV3QnhEQXJyTlkzM1AySU1BQk8tdS0wY2djWnFlZnY3VjFxMUozMWpJNmotYkJGZGppaUJQNTBwUUFlaGxZZDZaS2RjYlNPa243dUo4VHhfUFM2cE1zdFR4ZlQzM1dQN1plRl9HTW5HMXozMFpDZDRNUVhXaW1WRkwyRGtvZ3dEWjNXRGpJRTcyWTR0RVBoMD",
+   "source": "Tu Futbolero",
+   "date": "2026-12-08T10:27:50.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
    "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
    "link": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel#omrss",
    "summary": "Zum Wochenstart meldet der 1. FC Köln zwei positive Nachrichten beim Personal. Doch Torhüter Marvin Schwäbe tritt wieder kürzer.",
@@ -194,16 +204,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-08T09:48:34.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "Er ist zurück in Köln: Ex-FC-Profi forciert seine Trainer-Karriere",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVBIdnFCYlNzVEVBZ0hLTk40WU5ia2FoU1lWQk01dUlGZEVBWHpsaFc3ZzZETl9JTnJiaHdiTXRkMl9SNFVNemt4bklKUjJSUGYwdHZFU3FoVzh2X3JEb1VjcVZYdU9VT3VUeTBrdlZYTE92Ty02WmdsQlRfV0hDZEluZHpGdFZuSktzQ1FlNUJmZkFLTGZKYUtCc1lZY2RjYXU2VTFGdlFPYTFYQ3BZTEI5enNsOXRsWlhKNlEwTko?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVBIdnFCYlNzVEVBZ0hLTk40WU5ia2FoU1lWQk01dUlGZEVBWHpsaFc3ZzZETl9JTnJiaHdiTXRkMl9SNFVNemt4bklKUjJSUGYwdHZFU3FoVzh2X3JEb1VjcVZYdU9VT3VUeTBrdlZYTE92Ty02WmdsQlRfV0hDZEluZHpGdFZuSktzQ1FlNUJmZkFLTGZKYUtCc1lZY2RjYXU2VTFGdlFPYT",
-   "source": "Express",
-   "date": "2026-12-08T06:00:00.000Z",
-   "tags": [
-    "Verein"
    ]
   }
  ]

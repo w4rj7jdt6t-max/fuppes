@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-12T17:21:12.198Z",
+ "updated": "2026-12-12T19:28:50.988Z",
  "fc": [
   {
    "start": "2025-12-13T17:30:00.000Z",
@@ -1868,6 +1868,17 @@ window.FUPPES_DATA["spielinfo"] = {
  "press": [
   {
    "who": "fc",
+   "id": "ps3txPnD3d0",
+   "title": "„Freue mich für die Mannschaft“ - PK nach Leipzig | 1. FC Köln - RB Leipzig | 4:1",
+   "date": "2026-12-12T19:17:21+00:00",
+   "url": "https://www.youtube.com/watch?v=ps3txPnD3d0",
+   "summary": "Nach dem 4:1Sieg gegen Leipzig sprechen die beiden Cheftrainer René Wagner und Martín Demichelis mit der Presse.",
+   "quotes": [
+    "Freue mich für die Mannschaft"
+   ]
+  },
+  {
+   "who": "fc",
    "id": "2IRnxbW5liY",
    "title": "Pressekonferenz vor Leipzig | 1. FC Köln",
    "date": "2026-12-11T12:47:20+00:00",
@@ -1905,17 +1916,6 @@ window.FUPPES_DATA["spielinfo"] = {
    "url": "https://www.youtube.com/watch?v=6KvmBNCVrPA",
    "summary": "Der 1. FC Köln trifft im DFB-Pokal-Achtelfinale auf Holstein Kiel. Das Spiel findet am Dienstag, 01. Dezember 2026, um 18.00 Uhr im Holstein Stadion statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Montag, 30. November 2026, um 10.00 Uhr die Fragen der Presse. Der PK-Livestream",
    "quotes": []
-  },
-  {
-   "who": "fc",
-   "id": "8iIB_ULtq8g",
-   "title": "„Im richtigen Moment Tore geschossen“ - Pressekonferenz nach Elversberg | Köln - SV Elversberg 5:0",
-   "date": "2026-11-28T21:03:15+00:00",
-   "url": "https://www.youtube.com/watch?v=8iIB_ULtq8g",
-   "summary": "Nach dem 5:0 Sieg sprechen die beiden Cheftrainer Vincent Wagner und René Wagner mit der Presse. #KOEELV #effzeh",
-   "quotes": [
-    "Im richtigen Moment Tore geschossen"
-   ]
   }
  ],
  "referees": [
