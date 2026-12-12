@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-12T01:54:49.172Z",
+ "updated": "2026-12-12T03:43:00.451Z",
  "items": [
   {
    "title": "Wagner-Premiere oder neue Rufe? So steht es wirklich um den FC-Trainer",
@@ -156,16 +156,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Nach Fan-Protesten: Linton Maina stellt sich demonstrativ hinter Köln-Trainer Wagner",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2VuYnFZTlVSWmNLTTdTYzZWUUlKZlpOWjFra19rZmMyNFY0MU5OZ1RrVVMtaXVHM29SM1l1QUhoMVNrcDBPSmhsWTlza0F3U1NjNjJBSklLSTVPN0hIbkI4bXdMaTBaazFPTWZ0aHN2TlVTcHg3Q0JkLXI4QVY1YUFoMFhzdHhaWDJwVi1NdEJXYm03Y1FqQ0pUSXJsQ3N2T3l4MnZCYUNLZEVfWkdKWjlNVmtkOGlWdmllcGRCVmd3VVHSAcMBQVVfeXFMT1dlbmJxWU5VUlpjS003U2M2VlFJSmZaTloxa2tfa2ZjMjRWNDFOTmdUa1VTLWl1RzNvUjNZdUFIaDFTa3AwT0pobFk5c2tBd1NTYzYyQUpJS0k1TzdISG5COG13TGkwWmsxT01mdGhzdk5VU3B4N0NCZC1yOEFWNWFBaDBYc3R4WlgycFYtTXRCV2JtN2NRakNKVElybENzdk95eDJ2QmFDS2RFX1pHSlo5TVZrZDhpVnZpZXBkQlZnd1VR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2VuYnFZTlVSWmNLTTdTYzZWUUlKZlpOWjFra19rZmMyNFY0MU5OZ1RrVVMtaXVHM29SM1l1QUhoMVNrcDBPSmhsWTlza0F3U1NjNjJBSklLSTVPN0hIbkI4bXdMaTBaazFPTWZ0aHN2TlVTcHg3Q0JkLXI4QVY1YUFoMFhzdHhaWDJwVi1NdEJXYm03Y1FqQ0pUSXJsQ3N2T3l4MnZCYUNLZE",
-   "source": "Tribuna.com",
-   "date": "2026-12-09T22:28:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "Maina stellt sich hinter FC-Trainer: Fan-Wut gegen Wagner – „tut mir extrem leid“",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHZPNVlIX1ZRZXF5cDJjWl9XMmpvZmg0T3FuZWFvR1JpM2cwY1ZmN29JYlhBcEYwTFZuSkdnOTBucWxoZFhNVmRMYlVDZHB1bm5GVkFVejYxOVlMdWllNTJnV0FValZ2NWg1cE1GLS1aYnVrN3kzbVNLb3JEUGI2dDZpLUZ2X2Voc3U5OG14MUtJZ2RWajBZeVR5SDNYTnVkcjBSR0RqcENUXzg?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHZPNVlIX1ZRZXF5cDJjWl9XMmpvZmg0T3FuZWFvR1JpM2cwY1ZmN29JYlhBcEYwTFZuSkdnOTBucWxoZFhNVmRMYlVDZHB1bm5GVkFVejYxOVlMdWllNTJnV0FValZ2NWg1cE1GLS1aYnVrN3kzbVNLb3JEUGI2dDZpLUZ2X2Voc3U5OG14MUtJZ2RWajBZeVR5SDNYTnVkcjBSR0RqcENUXz",
@@ -204,6 +194,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-08T15:37:00.000Z",
    "tags": [
     "Verein"
+   ]
+  },
+  {
+   "title": "Marvin Schwäbe trainiert wieder kürzer: zwei Rückkehrer in Köln",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzdVeThtR0tLa3hYMWZaNDNpSkV3QnhEQXJyTlkzM1AySU1BQk8tdS0wY2djWnFlZnY3VjFxMUozMWpJNmotYkJGZGppaUJQNTBwUUFlaGxZZDZaS2RjYlNPa243dUo4VHhfUFM2cE1zdFR4ZlQzM1dQN1plRl9HTW5HMXozMFpDZDRNUVhXaW1WRkwyRGtvZ3dEWjNXRGpJRTcyWTR0RVBoMDA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzdVeThtR0tLa3hYMWZaNDNpSkV3QnhEQXJyTlkzM1AySU1BQk8tdS0wY2djWnFlZnY3VjFxMUozMWpJNmotYkJGZGppaUJQNTBwUUFlaGxZZDZaS2RjYlNPa243dUo4VHhfUFM2cE1zdFR4ZlQzM1dQN1plRl9HTW5HMXozMFpDZDRNUVhXaW1WRkwyRGtvZ3dEWjNXRGpJRTcyWTR0RVBoMD",
+   "source": "Tu Futbolero",
+   "date": "2026-12-08T10:27:50.000Z",
+   "tags": [
+    "Personal"
    ]
   }
  ]
