@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-12T15:20:01.529Z",
+ "updated": "2026-12-12T17:21:12.198Z",
  "fc": [
   {
    "start": "2025-12-13T17:30:00.000Z",
@@ -1668,7 +1668,7 @@ window.FUPPES_DATA["spielinfo"] = {
   },
   {
    "start": "2026-12-12T14:30:00.000Z",
-   "title": "1. FC Köln - RB Leipzig",
+   "title": "1. FC Köln 4:1 RB Leipzig",
    "result": null,
    "stadium": "RheinEnergieStadion",
    "city": "Köln",

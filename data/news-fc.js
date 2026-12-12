@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-12T15:19:59.143Z",
+ "updated": "2026-12-12T17:21:09.931Z",
  "items": [
   {
    "title": "Newsticker 1. FC Köln: Autounfall nachts um vier! Inter schmeißt Bisseck aus Kader",
@@ -156,26 +156,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Vom Wechselkandidaten zum Leistungsträger: Maina will beim 1. FC Köln weiter überzeugen",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDZjd3ZjSDFYekd2RTVsUzZLYl8zX3JRUmZYLXZrbFFIcXVwQjVuek8yUTQtX0hXMGlDWXhZQW1kSHB3NmN0bTF4ang1LUI5ZUhlU3ZZblQ4T1RyMk1ZcmVSdGYwZVo0YzVfbmJFc1NQUlFDZlpJcjFDd0UtNmNNcVlIRnN3eUhhSjh2TGZxT1JoYTFBZUVabTlxOG9WRXJhT3c3bkgySTVZcTVYVEwtX3BiWmV2b1NFckVUbWdlMU5XLU9RUmhIcdIByAFBVV95cUxNVDZjd3ZjSDFYekd2RTVsUzZLYl8zX3JRUmZYLXZrbFFIcXVwQjVuek8yUTQtX0hXMGlDWXhZQW1kSHB3NmN0bTF4ang1LUI5ZUhlU3ZZblQ4T1RyMk1ZcmVSdGYwZVo0YzVfbmJFc1NQUlFDZlpJcjFDd0UtNmNNcVlIRnN3eUhhSjh2TGZxT1JoYTFBZUVabTlxOG9WRXJhT3c3bkgySTVZcTVYVEwtX3BiWmV2b1NFckVUbWdlMU5XLU9RUmhIcQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDZjd3ZjSDFYekd2RTVsUzZLYl8zX3JRUmZYLXZrbFFIcXVwQjVuek8yUTQtX0hXMGlDWXhZQW1kSHB3NmN0bTF4ang1LUI5ZUhlU3ZZblQ4T1RyMk1ZcmVSdGYwZVo0YzVfbmJFc1NQUlFDZlpJcjFDd0UtNmNNcVlIRnN3eUhhSjh2TGZxT1JoYTFBZUVabTlxOG9WRXJhT3c3bkgySTVZcT",
-   "source": "Tribuna.com",
-   "date": "2026-12-09T22:57:44.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Nach Fan-Protesten: Linton Maina stellt sich demonstrativ hinter Köln-Trainer Wagner",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2VuYnFZTlVSWmNLTTdTYzZWUUlKZlpOWjFra19rZmMyNFY0MU5OZ1RrVVMtaXVHM29SM1l1QUhoMVNrcDBPSmhsWTlza0F3U1NjNjJBSklLSTVPN0hIbkI4bXdMaTBaazFPTWZ0aHN2TlVTcHg3Q0JkLXI4QVY1YUFoMFhzdHhaWDJwVi1NdEJXYm03Y1FqQ0pUSXJsQ3N2T3l4MnZCYUNLZEVfWkdKWjlNVmtkOGlWdmllcGRCVmd3VVHSAcMBQVVfeXFMT1dlbmJxWU5VUlpjS003U2M2VlFJSmZaTloxa2tfa2ZjMjRWNDFOTmdUa1VTLWl1RzNvUjNZdUFIaDFTa3AwT0pobFk5c2tBd1NTYzYyQUpJS0k1TzdISG5COG13TGkwWmsxT01mdGhzdk5VU3B4N0NCZC1yOEFWNWFBaDBYc3R4WlgycFYtTXRCV2JtN2NRakNKVElybENzdk95eDJ2QmFDS2RFX1pHSlo5TVZrZDhpVnZpZXBkQlZnd1VR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2VuYnFZTlVSWmNLTTdTYzZWUUlKZlpOWjFra19rZmMyNFY0MU5OZ1RrVVMtaXVHM29SM1l1QUhoMVNrcDBPSmhsWTlza0F3U1NjNjJBSklLSTVPN0hIbkI4bXdMaTBaazFPTWZ0aHN2TlVTcHg3Q0JkLXI4QVY1YUFoMFhzdHhaWDJwVi1NdEJXYm03Y1FqQ0pUSXJsQ3N2T3l4MnZCYUNLZE",
-   "source": "Tribuna.com",
-   "date": "2026-12-09T22:28:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "Maina stellt sich hinter FC-Trainer: Fan-Wut gegen Wagner – „tut mir extrem leid“",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHZPNVlIX1ZRZXF5cDJjWl9XMmpvZmg0T3FuZWFvR1JpM2cwY1ZmN29JYlhBcEYwTFZuSkdnOTBucWxoZFhNVmRMYlVDZHB1bm5GVkFVejYxOVlMdWllNTJnV0FValZ2NWg1cE1GLS1aYnVrN3kzbVNLb3JEUGI2dDZpLUZ2X2Voc3U5OG14MUtJZ2RWajBZeVR5SDNYTnVkcjBSR0RqcENUXzg?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHZPNVlIX1ZRZXF5cDJjWl9XMmpvZmg0T3FuZWFvR1JpM2cwY1ZmN29JYlhBcEYwTFZuSkdnOTBucWxoZFhNVmRMYlVDZHB1bm5GVkFVejYxOVlMdWllNTJnV0FValZ2NWg1cE1GLS1aYnVrN3kzbVNLb3JEUGI2dDZpLUZ2X2Voc3U5OG14MUtJZ2RWajBZeVR5SDNYTnVkcjBSR0RqcENUXz",
@@ -186,16 +166,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Friedhelm Funkel signalisiert Rückkehr zum 1. FC Köln",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ET0xYSVJ0V3kycm9WekxvdHZRREJyZGh5VGI1dmtaZlFJd2FxREw3OHBBR0tnZDdoS1NtV19tS0M4Q2t0Rjd0Z2lkdjZFQVdRN3BTSmJsQy1JU0h1cnVmcmZROWJYUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ET0xYSVJ0V3kycm9WekxvdHZRREJyZGh5VGI1dmtaZlFJd2FxREw3OHBBR0tnZDdoS1NtV19tS0M4Q2t0Rjd0Z2lkdjZFQVdRN3BTSmJsQy1JU0h1cnVmcmZROWJYUQ?oc=5\" target=\"_blank\">Friedhelm Funkel signalisiert Rückkehr zum 1. FC Köln</a>&nbsp;&nbsp;",
-   "source": "SuaraGarut.ID",
-   "date": "2026-12-09T06:00:31.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
    "title": "Trainer-Beben in Köln? Effzeh-Legende zweifelt an Wagner",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSGw4T1p3engwYW8zUUpoZmhpOG1ISzFwM3JJbGZtaWl6eENTVmQxZVpRNlo0TXQxb2NsU2pQNENla29JcFhiaXgzd0VGakdMelJXTnRuU05sbDdsY3Juc04yNWVaUFdQb19YVHRjMEMzWDM1VFNkVThnd2tRN3RhZFdTUmtpLTRoNlBGSTNuR1YwVWw3YlZ4WVdNV2pQSXNMRUlvRWhEYVhhUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSGw4T1p3engwYW8zUUpoZmhpOG1ISzFwM3JJbGZtaWl6eENTVmQxZVpRNlo0TXQxb2NsU2pQNENla29JcFhiaXgzd0VGakdMelJXTnRuU05sbDdsY3Juc04yNWVaUFdQb19YVHRjMEMzWDM1VFNkVThnd2tRN3RhZFdTUmtpLTRoNlBGSTNuR1YwVWw3YlZ4WVdNV2pQSXNMRUlvRWhEYVhhUQ",
@@ -203,6 +173,36 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-08T21:43:00.000Z",
    "tags": [
     "Gerücht",
+    "Verein"
+   ]
+  },
+  {
+   "title": "Littbarski zweifelt an FC-Entwicklung: \"Der Sportdirektor hat Kopfschmerzen“",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzRTbTktOW9RcDBIUUlud2YtVUJDVDZoMzhBakNNOUpINFpob3pkWGtzVTk0YktGUnJ6ZjJrMDJaYzBCc3R4YjNZN0dCdGJYZUo1X3YxMEo1Ym45MFlhNlBTekstdmNxR3JnNDcwdXpzYnBKWDJWSktXdll1blRRNng0R2lnM3IwODZvSFItb0tuajBrUU5YSHZDU2cxNjNsU3l4enQ0MVBRWU8zVGxISDdLSUd4M2JnUXF2cWJxQ0hpMVI4?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzRTbTktOW9RcDBIUUlud2YtVUJDVDZoMzhBakNNOUpINFpob3pkWGtzVTk0YktGUnJ6ZjJrMDJaYzBCc3R4YjNZN0dCdGJYZUo1X3YxMEo1Ym45MFlhNlBTekstdmNxR3JnNDcwdXpzYnBKWDJWSktXdll1blRRNng0R2lnM3IwODZvSFItb0tuajBrUU5YSHZDU2cxNjNsU3l4enQ0MVBRWU",
+   "source": "Sky.de",
+   "date": "2026-12-08T15:37:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
+   "link": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel#omrss",
+   "summary": "Zum Wochenstart meldet der 1. FC Köln zwei positive Nachrichten beim Personal. Doch Torhüter Marvin Schwäbe tritt wieder kürzer.",
+   "source": "kicker",
+   "date": "2026-12-08T09:48:34.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Er ist zurück in Köln: Ex-FC-Profi forciert seine Trainer-Karriere",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVBIdnFCYlNzVEVBZ0hLTk40WU5ia2FoU1lWQk01dUlGZEVBWHpsaFc3ZzZETl9JTnJiaHdiTXRkMl9SNFVNemt4bklKUjJSUGYwdHZFU3FoVzh2X3JEb1VjcVZYdU9VT3VUeTBrdlZYTE92Ty02WmdsQlRfV0hDZEluZHpGdFZuSktzQ1FlNUJmZkFLTGZKYUtCc1lZY2RjYXU2VTFGdlFPYTFYQ3BZTEI5enNsOXRsWlhKNlEwTko?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVBIdnFCYlNzVEVBZ0hLTk40WU5ia2FoU1lWQk01dUlGZEVBWHpsaFc3ZzZETl9JTnJiaHdiTXRkMl9SNFVNemt4bklKUjJSUGYwdHZFU3FoVzh2X3JEb1VjcVZYdU9VT3VUeTBrdlZYTE92Ty02WmdsQlRfV0hDZEluZHpGdFZuSktzQ1FlNUJmZkFLTGZKYUtCc1lZY2RjYXU2VTFGdlFPYT",
+   "source": "Express",
+   "date": "2026-12-08T06:00:00.000Z",
+   "tags": [
     "Verein"
    ]
   }
