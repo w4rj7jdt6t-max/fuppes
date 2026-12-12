@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-12T13:35:56.590Z",
+ "updated": "2026-12-12T15:19:59.143Z",
  "items": [
+  {
+   "title": "Newsticker 1. FC Köln: Autounfall nachts um vier! Inter schmeißt Bisseck aus Kader",
+   "link": "https://geissblog.koeln/2026/12/newsticker-1-fc-koeln-alle-nachrichten-zum-effzeh-im-newsticker-4/",
+   "summary": "Hier gibt es alle News zum 1. FC Köln: Bundesliga, Frauen-Bundesliga, die U21 in der Regionalliga West, die U19 und die U17 in den DFB-Nachwuchsligen.... Der Beitrag Newsticker 1. FC Köln: Autounfall nachts um vier! Inter schmeißt Bisseck aus Kader erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-12T13:54:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
   {
    "title": "„Man sieht, was passieren kann“: FC mit Bayern-Rezept und zwei Wechseln?",
    "link": "https://geissblog.koeln/2026/12/man-sieht-was-passieren-kann-fc-mit-bayern-rezept-und-zwei-wechseln/",
@@ -193,16 +203,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-08T21:43:00.000Z",
    "tags": [
     "Gerücht",
-    "Verein"
-   ]
-  },
-  {
-   "title": "Littbarski zweifelt an FC-Entwicklung: \"Der Sportdirektor hat Kopfschmerzen“",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzRTbTktOW9RcDBIUUlud2YtVUJDVDZoMzhBakNNOUpINFpob3pkWGtzVTk0YktGUnJ6ZjJrMDJaYzBCc3R4YjNZN0dCdGJYZUo1X3YxMEo1Ym45MFlhNlBTekstdmNxR3JnNDcwdXpzYnBKWDJWSktXdll1blRRNng0R2lnM3IwODZvSFItb0tuajBrUU5YSHZDU2cxNjNsU3l4enQ0MVBRWU8zVGxISDdLSUd4M2JnUXF2cWJxQ0hpMVI4?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzRTbTktOW9RcDBIUUlud2YtVUJDVDZoMzhBakNNOUpINFpob3pkWGtzVTk0YktGUnJ6ZjJrMDJaYzBCc3R4YjNZN0dCdGJYZUo1X3YxMEo1Ym45MFlhNlBTekstdmNxR3JnNDcwdXpzYnBKWDJWSktXdll1blRRNng0R2lnM3IwODZvSFItb0tuajBrUU5YSHZDU2cxNjNsU3l4enQ0MVBRWU",
-   "source": "Sky.de",
-   "date": "2026-12-08T15:37:00.000Z",
-   "tags": [
     "Verein"
    ]
   }

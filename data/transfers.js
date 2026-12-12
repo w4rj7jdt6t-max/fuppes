@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-12T13:35:58.190Z",
+ "updated": "2026-12-12T15:20:00.760Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,34 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Salihamidzic: „Sehr gute Transferperiode 2022“ – FC Bayern holte Mané & Co.",
+   "link": "https://www.transfermarkt.de/salihamidzic-sehr-gute-transferperiode-2022-gehabt-quot-bayern-investierte-147-millionen/view/news/492263",
+   "summary": "Ex-Bayern-Sportvorstand Hasan Salihamidzic hat im Podcast &bdquo;Long Story Shirt&ldquo; mit Kommentator Florian Malburg &uuml;ber sein Aus beim Rekordmeister im Mai 2023 gesprochen. Der...",
+   "source": "Transfermarkt",
+   "date": "2026-12-12T14:41:21.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "FC Bayern plant keinen Panik-Transfer im Winter: Kane-Rückkehr Mitte Februar",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90ZjZNaW5xXzR0SkN5bkE4enA0bW9KRGNuN0NiOEh5NGFYejU0UVJXUzdlTTNaM2V5U04wVktRc2ZBVVFkMnVucU5Qa1hBdW8?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE90ZjZNaW5xXzR0SkN5bkE4enA0bW9KRGNuN0NiOEh5NGFYejU0UVJXUzdlTTNaM2V5U04wVktRc2ZBVVFkMnVucU5Qa1hBdW8?oc=5\" target=\"_blank\">FC Bayern plant keinen Panik-Transfer im Winter: Kane-Rückkehr Mitte Februar</a>&nbsp;&nbsp;<font co",
+   "source": "懂球帝",
+   "date": "2026-12-12T14:21:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
    "title": "Bericht: Barça-Star hofft auf Bayern-Transfer",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0ydndrVUR5SS1sSUNXVC1rUlZCalZxaVk4R0R0TmsxcUZEOWc3eExyeTEtYlZOU0lCUktuZS1JTXNmNDlIbmt3V1gxOFJIY0NqNThvWG8zSDBOVmh1VExLYkV0ZjF1c0F6M0w1bEZPXzJKUlU?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE0ydndrVUR5SS1sSUNXVC1rUlZCalZxaVk4R0R0TmsxcUZEOWc3eExyeTEtYlZOU0lCUktuZS1JTXNmNDlIbmt3V1gxOFJIY0NqNThvWG8zSDBOVmh1VExLYkV0ZjF1c0F6M0w1bEZPXzJKUlU?oc=5\" target=\"_blank\">Bericht: Barça-Star hofft auf Bayern-Transfer</a>&nb",
@@ -56,20 +84,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Upamecano-Abgang? Warnung an den FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVhEeHBzdE91RDZfeV9aOGx5RHV1Tk1lWW1PUGVaUlRSdUJ6S2c4UU5XMnBYYVYzQVdqelhZUXFPVXY3LXVDV0tPOHFvZzdFX1A0aW9PYVE2UmdXMjRyc1VHOVFiVU8xS05JSFlkVnNER3k5Ull0XzlFMmtyVXdtdkFuVGFWZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVhEeHBzdE91RDZfeV9aOGx5RHV1Tk1lWW1PUGVaUlRSdUJ6S2c4UU5XMnBYYVYzQVdqelhZUXFPVXY3LXVDV0tPOHFvZzdFX1A0aW9PYVE2UmdXMjRyc1VHOVFiVU8xS05JSFlkVnNER3k5Ull0XzlFMmtyVXdtdkFuVGFWZw?oc=5\" target=\"_blank\">Upamecano-Abgang? Warnung",
-   "source": "sport.de",
-   "date": "2026-12-12T12:35:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -374,21 +388,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Fix"
-   ]
-  },
-  {
-   "title": "Sky Sports: Arsenal forciert Nusa-Transfer, Leipzig will im Januar nicht verkaufen",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxWExfX1FiT01HUHA0QmVfLVlhVXdraElqUTZaWl9qXy1wRk1nLUdsMThKa19SRjhTUnFnTWdZamZUREtqbGt2a2ZHQURUQkw2N2JMTWRNdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxWExfX1FiT01HUHA0QmVfLVlhVXdraElqUTZaWl9qXy1wRk1nLUdsMThKa19SRjhTUnFnTWdZamZUREtqbGt2a2ZHQURUQkw2N2JMTWRNdw?oc=5\" target=\"_blank\">Sky Sports: Arsenal forciert Nusa-Transfer, Leipzig will im Januar nicht verkaufen</a>&nb",
-   "source": "懂球帝",
-   "date": "2026-12-11T09:13:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Leipzig",
-    "Arsenal"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]
