@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-12T11:21:19.652Z",
+ "updated": "2026-12-12T13:35:56.590Z",
  "items": [
   {
    "title": "„Man sieht, was passieren kann“: FC mit Bayern-Rezept und zwei Wechseln?",
@@ -126,16 +126,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Bedenkzeit statt Comeback: Ex-FC-Coach lehnt Championship-Offerte ab",
-   "link": "https://geissblog.koeln/2026/12/ex-fc-coach-braucht-bedenkzeit-struber-lehnt-offerte-von-championship-club-ab/",
-   "summary": "Keine Rückkehr in die Championship: Gerhard Struber hat nach konkreten Gesprächen das Angebot eines Aufsteigers abgelehnt. Der Ex-Coach des 1. FC Köln ist damit weiter... Der Beitrag Bedenkzeit statt Comeback: Ex-FC-Coach lehnt Championship-Offerte ab erschien zuerst auf GEISSBLO",
-   "source": "GEISSBLOG",
-   "date": "2026-12-10T18:48:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
    "title": "Trainer zeigte ihm Kinder im Rollstuhl – dreimal Bruch im Rücken: Ex-FC-Profi packt aus",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHNuNVZ0MEF0RV9seWFrOTZSbHBhd290QWJZSERSNVl5QzMxcTRXdmNvSmgzZlJGWk42ZkFHR1QydmYtbTNWd2VsY21Wc1V4YXJTcHAtTkc2VGJzSUVfZl92MHJMRF9yZENiX3g5UXMtUi1sUFQ5R2p4eGVGYmMxTi13TDB6MUdWS0Y3aUMyT2JDeGF4TkF0Xzgwbk9wWW1sSHFlZDVsbDRBejA0MGNXeThoUWhFdXdu?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHNuNVZ0MEF0RV9seWFrOTZSbHBhd290QWJZSERSNVl5QzMxcTRXdmNvSmgzZlJGWk42ZkFHR1QydmYtbTNWd2VsY21Wc1V4YXJTcHAtTkc2VGJzSUVfZl92MHJMRF9yZENiX3g5UXMtUi1sUFQ5R2p4eGVGYmMxTi13TDB6MUdWS0Y3aUMyT2JDeGF4TkF0Xzgwbk9wWW1sSHFlZDVsbDRBej",
@@ -157,8 +147,8 @@ window.FUPPES_DATA["news-fc"] = {
   },
   {
    "title": "Vom Wechselkandidaten zum Leistungsträger: Maina will beim 1. FC Köln weiter überzeugen",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUmRsdGh4YWVPRFJPdmhJUlJqSlAwNTUwd1ZpalNPV2JRbjFCQ3N4Qm5BQmxPNnAtaU1mSTkzYjZ3UnlWQXVESTFCaU1XZUVCNTRZQXNqMXU0SmlESHdqLU11cGtHRk8tVjRNdTFxRi1NSG1xNURrYzllZkI3bjFZeHBRMkxOR3k5TDBvd2txWFpmVnZiczBSb3hQeTA4Szh6LWZwY2lsTEphcW94NUtsS1YwLWdnRDB5ZjZab2t0OGs2NEnSAcgBQVVfeXFMTVQ2Y3d2Y0gxWHpHdkU1bFM2S2JfM19yUVJmWC12a2xRSHF1cEI1bnpPMlE0LV9IVzBpQ1l4WUFtZEhwdzZjdG0xeGp4NS1COWVIZVN2WW5UOE9UcjJNWXJlUnRmMGVaNGM1X25iRXNTUFJRQ2ZaSXIxQ3dFLTZjTXFZSEZzd3lIYUo4dkxmcU9SaGExQWVFWm05cThvVkVyYU93N25IMkk1WXE1WFRMLV9wYlpldm9TRXJFVG1nZTFOVy1PUVJoSHE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUmRsdGh4YWVPRFJPdmhJUlJqSlAwNTUwd1ZpalNPV2JRbjFCQ3N4Qm5BQmxPNnAtaU1mSTkzYjZ3UnlWQXVESTFCaU1XZUVCNTRZQXNqMXU0SmlESHdqLU11cGtHRk8tVjRNdTFxRi1NSG1xNURrYzllZkI3bjFZeHBRMkxOR3k5TDBvd2txWFpmVnZiczBSb3hQeTA4Szh6LWZwY2lsTEphcW",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDZjd3ZjSDFYekd2RTVsUzZLYl8zX3JRUmZYLXZrbFFIcXVwQjVuek8yUTQtX0hXMGlDWXhZQW1kSHB3NmN0bTF4ang1LUI5ZUhlU3ZZblQ4T1RyMk1ZcmVSdGYwZVo0YzVfbmJFc1NQUlFDZlpJcjFDd0UtNmNNcVlIRnN3eUhhSjh2TGZxT1JoYTFBZUVabTlxOG9WRXJhT3c3bkgySTVZcTVYVEwtX3BiWmV2b1NFckVUbWdlMU5XLU9RUmhIcdIByAFBVV95cUxNVDZjd3ZjSDFYekd2RTVsUzZLYl8zX3JRUmZYLXZrbFFIcXVwQjVuek8yUTQtX0hXMGlDWXhZQW1kSHB3NmN0bTF4ang1LUI5ZUhlU3ZZblQ4T1RyMk1ZcmVSdGYwZVo0YzVfbmJFc1NQUlFDZlpJcjFDd0UtNmNNcVlIRnN3eUhhSjh2TGZxT1JoYTFBZUVabTlxOG9WRXJhT3c3bkgySTVZcTVYVEwtX3BiWmV2b1NFckVUbWdlMU5XLU9RUmhIcQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDZjd3ZjSDFYekd2RTVsUzZLYl8zX3JRUmZYLXZrbFFIcXVwQjVuek8yUTQtX0hXMGlDWXhZQW1kSHB3NmN0bTF4ang1LUI5ZUhlU3ZZblQ4T1RyMk1ZcmVSdGYwZVo0YzVfbmJFc1NQUlFDZlpJcjFDd0UtNmNNcVlIRnN3eUhhSjh2TGZxT1JoYTFBZUVabTlxOG9WRXJhT3c3bkgySTVZcT",
    "source": "Tribuna.com",
    "date": "2026-12-09T22:57:44.000Z",
    "tags": [
@@ -203,6 +193,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-08T21:43:00.000Z",
    "tags": [
     "Gerücht",
+    "Verein"
+   ]
+  },
+  {
+   "title": "Littbarski zweifelt an FC-Entwicklung: \"Der Sportdirektor hat Kopfschmerzen“",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzRTbTktOW9RcDBIUUlud2YtVUJDVDZoMzhBakNNOUpINFpob3pkWGtzVTk0YktGUnJ6ZjJrMDJaYzBCc3R4YjNZN0dCdGJYZUo1X3YxMEo1Ym45MFlhNlBTekstdmNxR3JnNDcwdXpzYnBKWDJWSktXdll1blRRNng0R2lnM3IwODZvSFItb0tuajBrUU5YSHZDU2cxNjNsU3l4enQ0MVBRWU8zVGxISDdLSUd4M2JnUXF2cWJxQ0hpMVI4?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOYzRTbTktOW9RcDBIUUlud2YtVUJDVDZoMzhBakNNOUpINFpob3pkWGtzVTk0YktGUnJ6ZjJrMDJaYzBCc3R4YjNZN0dCdGJYZUo1X3YxMEo1Ym45MFlhNlBTekstdmNxR3JnNDcwdXpzYnBKWDJWSktXdll1blRRNng0R2lnM3IwODZvSFItb0tuajBrUU5YSHZDU2cxNjNsU3l4enQ0MVBRWU",
+   "source": "Sky.de",
+   "date": "2026-12-08T15:37:00.000Z",
+   "tags": [
     "Verein"
    ]
   }
