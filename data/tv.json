@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-13T09:55:16.280Z",
+ "updated": "2026-12-13T11:34:43.837Z",
  "matches": [
   {
    "matchID": 83270,
    "kick": "2026-12-12T14:30:00Z",
    "team1": "1. FC Köln",
    "team2": "RB Leipzig",
-   "channels": [],
-   "evidence": [],
+   "channels": [
+    "DAZN"
+   ],
+   "evidence": [
+    {
+     "title": "1. FC Köln - RB Leipzig Live Stream | Jetzt Anmelden | DAZN DE",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1hOUVA4ZkhzS3ZqdnpiZW84VXFYeGtDV2d1TXQtMjYxM25UMTlOelIzVk55cWpNWEduRkxVYUhmaEZXT3VYeVJYN3FZcHZ3aUcwbTczOGZvUzROYWtQNUtONVZ6VVdmdnFDbUtPYTVnaUxocmJPR29vN2lRRGtxUjNnU21KLVdMeVlUSg?oc=5"
+    }
+   ],
    "kicker": null
   },
   {
