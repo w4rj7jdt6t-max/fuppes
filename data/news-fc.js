@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-13T11:34:41.146Z",
+ "updated": "2026-12-13T13:41:16.883Z",
  "items": [
+  {
+   "title": "„Muss ich ausblenden“: Eine solche Trainer-Stimmung gab es in Köln noch nie",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUZXYTRkWWFQQ0pjbGtVZ01QWjhhMDhGTDlBWFNTVlQ2bm1ERlFXZ1ZVb2I5QWhBN0VfVUJRcFlRR29vZ01Qd1NEUzNZLW9uSnpmb0V0Mmpoa2IyUTZpWkE1c0N3am5xUWx0QnZjcmVxc1p1ZmtWR0tyUWdXb19xbjk4eDJyb3pCS2ZGVnJsQmJzUG1Ud3FpbDRMUTZMRGV5MVZ6UEtfcEVhd0JtX2dzS3hVcUNuX1gxVEVmdDZnRWI?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUZXYTRkWWFQQ0pjbGtVZ01QWjhhMDhGTDlBWFNTVlQ2bm1ERlFXZ1ZVb2I5QWhBN0VfVUJRcFlRR29vZ01Qd1NEUzNZLW9uSnpmb0V0Mmpoa2IyUTZpWkE1c0N3am5xUWx0QnZjcmVxc1p1ZmtWR0tyUWdXb19xbjk4eDJyb3pCS2ZGVnJsQmJzUG1Ud3FpbDRMUTZMRGV5MVZ6UEtfcEVhd0",
+   "source": "Express",
+   "date": "2026-12-13T13:01:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "FC Bayern: Bayern-Gerüchte um Juwel des 1. FC Köln",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXpLNnJNaTM2U3U5OWRjLXFodzV4U0NOOTZFTHgwTmZlTEtiQlF6dTI1SEhfckZha0VaRlVYRjJnVWVGM29RRXR6UnBISGU1V2RQamxQdU9aajduTTAtd3l4Y3RjTzkzOVVLYmRCSjBiOF94bUpSU2FzaXowdUVaUHJvNTgyNFI4V0RxbWpDakh1UQ?oc=5",
@@ -90,17 +100,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-12T10:00:00.000Z",
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Wagner-Premiere oder neue Rufe? So steht es wirklich um den FC-Trainer",
-   "link": "https://geissblog.koeln/2026/12/wagner-premiere-oder-neue-rufe-so-denken-die-fc-bosse-in-der-trainerfrage/",
-   "summary": "Nach der verheerenden Auswärtswoche mit neuen „Wagner raus“-Rufen wartet auf den 1. FC Köln das letzte Heimspiel des Jahres gegen RB Leipzig. Intern deutet sich... Der Beitrag Wagner-Premiere oder neue Rufe? So steht es wirklich um den FC-Trainer erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-11T23:01:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Verein"
    ]
   },
   {
