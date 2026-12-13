@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:12:43.527Z",
+ "updated": "2026-12-13T01:57:28.005Z",
  "fc": [
   {
    "start": "2025-12-13T17:30:00.000Z",
@@ -1667,12 +1667,51 @@
   },
   {
    "start": "2026-12-12T14:30:00.000Z",
-   "title": "1. FC Köln 4:1 RB Leipzig",
-   "result": null,
+   "title": "KOE 4:1 (3:1) RB Leipzig",
+   "result": "1. FC Köln 4:1 (3:1) RB Leipzig",
    "stadium": "RheinEnergieStadion",
    "city": "Köln",
-   "lineups": [],
-   "goals": []
+   "lineups": [
+    {
+     "team": "1. FC Köln",
+     "players": [
+      "Zieler",
+      "Sosa (63. Mensah)",
+      "Maina (76. Thielmann)",
+      "Krauß (89. Yacobi)",
+      "Lochoshvili",
+      "Jóhannesson (63. Ache)",
+      "Moore",
+      "Sebulonsen",
+      "Simpson-Pusey",
+      "El Mala (76. El Mala)",
+      "Okon-Engstler"
+     ]
+    },
+    {
+     "team": "RB Leipzig",
+     "players": [
+      "Orbán",
+      "Raum",
+      "Baku",
+      "Baumgartner (71. Nkunku)",
+      "Vandevoordt",
+      "Nusa",
+      "Gruda",
+      "Banzuzi",
+      "Rômulo (71. Gomis)",
+      "Koné (63. Reitz)",
+      "El Aynaoui"
+     ]
+    }
+   ],
+   "goals": [
+    "1:0 Moore (5.)",
+    "2:0 Moore (32.)",
+    "3:0 El Mala (36.)",
+    "3:1 Baumgartner (45.)",
+    "4:1 Ache (73.)"
+   ]
   },
   {
    "start": "2026-12-19T14:30:00.000Z",

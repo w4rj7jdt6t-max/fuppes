@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-12T23:12:42.756Z",
+ "updated": "2026-12-13T01:57:27.312Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -70,20 +70,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern: Neuzugang auf dem Vormarsch",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUdNNlIyUVFtTnpQb0hfM1dCQ2R5NUF3ODJ5ckM2eUM1VHNXSTJyQUJNVmY5R211LWhTczJYX3A5YXBNVTJEMU9ES2hTOUhVMWdfdnI5OEwzZzFFTkR1NThyUFBRdkRoWEs3WGJWM0F4Q2dmLWJaMVpqVHZaNkhTMXBXX214c0ZheU5hSUQyOXVOZFE1eVI0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUdNNlIyUVFtTnpQb0hfM1dCQ2R5NUF3ODJ5ckM2eUM1VHNXSTJyQUJNVmY5R211LWhTczJYX3A5YXBNVTJEMU9ES2hTOUhVMWdfdnI5OEwzZzFFTkR1NThyUFBRdkRoWEs3WGJWM0F4Q2dmLWJaMVpqVHZaNkhTMXBXX214c0ZheU5hSUQyOXVOZFE1eVI0?oc=5\" target=\"_blank\">FC ",
-   "source": "Fussball Transfers",
-   "date": "2026-12-12T15:39:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Fix"
    ]
   },
   {
@@ -243,6 +229,22 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Arsenal forciert Nusa-Transfer, RB Leipzig fordert zweistellige Millionenablöse",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PY0Q4OVBNYTAwRHB6QjNwVTVPUDh4a1JzbFhWVGVkcGJ0Wkw2SHpGVHpvQjRPNzU5UHJwWEU4aml5UHhfS1o0NTZYVWVoQWs?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PY0Q4OVBNYTAwRHB6QjNwVTVPUDh4a1JzbFhWVGVkcGJ0Wkw2SHpGVHpvQjRPNzU5UHJwWEU4aml5UHhfS1o0NTZYVWVoQWs?oc=5\" target=\"_blank\">Arsenal forciert Nusa-Transfer, RB Leipzig fordert zweistellige Millionenablöse</a>&nbsp;&nbsp;<font",
+   "source": "懂球帝",
+   "date": "2026-12-11T14:36:00.000Z",
+   "fee": null,
+   "clubs": [
+    "RB Leipzig",
+    "Leipzig",
+    "Arsenal"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Wegen Transfer-Flop: FC Bayern droht nächster Millionenverlust",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUTVqR0F2aG5BUkNRUEN0X3RZNGd6TkQ0OHlCTGFSeXI0bXdJb21HcWw3NHBFdmI1aU9ycFdBclBpakgyQjZId19rMmpVdnZHd3FEM2ZzZjZJaFpab3Y4cndKcm5wQUdLaHp2UG9pMFYxSVVEdzFGd1ctRnYzc2RiUmw3QmEtdVVhOWlHaXNnYkRuWTNjcHZWZ3ZhSnZQQQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNUTVqR0F2aG5BUkNRUEN0X3RZNGd6TkQ0OHlCTGFSeXI0bXdJb21HcWw3NHBFdmI1aU9ycFdBclBpakgyQjZId19rMmpVdnZHd3FEM2ZzZjZJaFpab3Y4cndKcm5wQUdLaHp2UG9pMFYxSVVEdzFGd1ctRnYzc2RiUmw3QmEtdVVhOWlHaXNnYkRuWTNjcHZWZ3ZhSnZQQQ?oc=5\" target=\"_",
@@ -341,6 +343,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Marcel Regula und Angel Perez: BVB hat wohl zwei Transferkandidaten auf dem Schirm",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZzhDcTBnSTZ4aFgybGRtaFdJd010dlJuUlRWUXJXOFdlRjZmcnB2dVhBNk83eWh5ell6cnBtMFVCdTVrSFRvRkQ0MkluaW5qMDNna0VuS2NXNTdXaEpIaXRuTGFvMmJoM2lGbG1WOVFhOTVXMEJUcVNkZTAxOFJQNHQ3aEFWQmluQm9DMU9OelFna2E1bXAzYkxKeFVab0dKVkdBNmdNVm9obk1ZNkp2MG1ZTjRxVHN2TkkzeGZmQjRYV1UwNzNLX3plTWxmdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPZzhDcTBnSTZ4aFgybGRtaFdJd010dlJuUlRWUXJXOFdlRjZmcnB2dVhBNk83eWh5ell6cnBtMFVCdTVrSFRvRkQ0MkluaW5qMDNna0VuS2NXNTdXaEpIaXRuTGFvMmJoM2lGbG1WOVFhOTVXMEJUcVNkZTAxOFJQNHQ3aEFWQmluQm9DMU9OelFna2E1bXAzYkxKeFVab0dKVkdBNmdNVm9obk",
+   "source": "SPOX",
+   "date": "2026-12-11T11:21:04.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Juventus interessiert an Antonio Nusa, doch Leipzig fordert 100 Millionen Pfund",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OTEVQUFQ1Z1Q5VzdYa1lROG1jejV2SnBUWVgyWi1rUnVCUk5Hc1YxVDJ3UUhIMklfbkdjbE16d3llMlJ4ZXcwOFBHU25LRW8?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OTEVQUFQ1Z1Q5VzdYa1lROG1jejV2SnBUWVgyWi1rUnVCUk5Hc1YxVDJ3UUhIMklfbkdjbE16d3llMlJ4ZXcwOFBHU25LRW8?oc=5\" target=\"_blank\">Juventus interessiert an Antonio Nusa, doch Leipzig fordert 100 Millionen Pfund</a>&nbsp;&nbsp;<font",
@@ -369,20 +385,6 @@ window.FUPPES_DATA["transfers"] = {
    "tags": [
     "Gerücht",
     "Personal"
-   ]
-  },
-  {
-   "title": "Arsenal forciert Verpflichtung von Leipzigs Antonio Nusa im Januar",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEM0FkaEZNTGk2czZoYVhZci1jbVZZOHl4V3hWNXRPeDZ1Y0kwMVd2cjZ1eEVETXR5eVp4YjJtNFZPb1FvaExleEFpeVkweE0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEM0FkaEZNTGk2czZoYVhZci1jbVZZOHl4V3hWNXRPeDZ1Y0kwMVd2cjZ1eEVETXR5eVp4YjJtNFZPb1FvaExleEFpeVkweE0?oc=5\" target=\"_blank\">Arsenal forciert Verpflichtung von Leipzigs Antonio Nusa im Januar</a>&nbsp;&nbsp;<font color=\"#6f6f",
-   "source": "懂球帝",
-   "date": "2026-12-11T09:19:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Fix"
    ]
   }
  ]
