@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-13T01:57:27.312Z",
+ "updated": "2026-12-13T03:57:03.364Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -73,6 +73,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "FC Bayern: Neuzugang auf dem Vormarsch",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUdNNlIyUVFtTnpQb0hfM1dCQ2R5NUF3ODJ5ckM2eUM1VHNXSTJyQUJNVmY5R211LWhTczJYX3A5YXBNVTJEMU9ES2hTOUhVMWdfdnI5OEwzZzFFTkR1NThyUFBRdkRoWEs3WGJWM0F4Q2dmLWJaMVpqVHZaNkhTMXBXX214c0ZheU5hSUQyOXVOZFE1eVI0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUdNNlIyUVFtTnpQb0hfM1dCQ2R5NUF3ODJ5ckM2eUM1VHNXSTJyQUJNVmY5R211LWhTczJYX3A5YXBNVTJEMU9ES2hTOUhVMWdfdnI5OEwzZzFFTkR1NThyUFBRdkRoWEs3WGJWM0F4Q2dmLWJaMVpqVHZaNkhTMXBXX214c0ZheU5hSUQyOXVOZFE1eVI0?oc=5\" target=\"_blank\">FC ",
+   "source": "Fussball Transfers",
+   "date": "2026-12-12T15:39:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
    "title": "Salihamidzic: „Sehr gute Transferperiode 2022“ – FC Bayern holte Mané & Co.",
    "link": "https://www.transfermarkt.de/salihamidzic-sehr-gute-transferperiode-2022-gehabt-quot-bayern-investierte-147-millionen/view/news/492263",
    "summary": "Ex-Bayern-Sportvorstand Hasan Salihamidzic hat im Podcast &bdquo;Long Story Shirt&ldquo; mit Kommentator Florian Malburg &uuml;ber sein Aus beim Rekordmeister im Mai 2023 gesprochen. Der...",
@@ -142,20 +156,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Arne Slot bereut Bayern-Transfer von Luis Díaz",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY19KRXFWUjlwVzRmNURrcTNKUlpTQWtRTy1vQWVGYnNRc00xME0yYXhtRWJsTDhYUlFCQl82YjhVeHBrU2JNTlZxa191MU5wbl9zT0RPdU1aajJWOVppeWlneElJMm1kUFpFYkR1QnltRUlLc194akpjVjVaTTdhUDhHSWFsNE9lUU45d1AtNEc5N1MzcEVzUjdROUw3V0k?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOY19KRXFWUjlwVzRmNURrcTNKUlpTQWtRTy1vQWVGYnNRc00xME0yYXhtRWJsTDhYUlFCQl82YjhVeHBrU2JNTlZxa191MU5wbl9zT0RPdU1aajJWOVppeWlneElJMm1kUFpFYkR1QnltRUlLc194akpjVjVaTTdhUDhHSWFsNE9lUU45d1AtNEc5N1MzcEVzUjdROUw3V0k?oc=5\" target=\"",
-   "source": "4-4-2.com",
-   "date": "2026-12-12T10:00:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -343,20 +343,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Marcel Regula und Angel Perez: BVB hat wohl zwei Transferkandidaten auf dem Schirm",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZzhDcTBnSTZ4aFgybGRtaFdJd010dlJuUlRWUXJXOFdlRjZmcnB2dVhBNk83eWh5ell6cnBtMFVCdTVrSFRvRkQ0MkluaW5qMDNna0VuS2NXNTdXaEpIaXRuTGFvMmJoM2lGbG1WOVFhOTVXMEJUcVNkZTAxOFJQNHQ3aEFWQmluQm9DMU9OelFna2E1bXAzYkxKeFVab0dKVkdBNmdNVm9obk1ZNkp2MG1ZTjRxVHN2TkkzeGZmQjRYV1UwNzNLX3plTWxmdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPZzhDcTBnSTZ4aFgybGRtaFdJd010dlJuUlRWUXJXOFdlRjZmcnB2dVhBNk83eWh5ell6cnBtMFVCdTVrSFRvRkQ0MkluaW5qMDNna0VuS2NXNTdXaEpIaXRuTGFvMmJoM2lGbG1WOVFhOTVXMEJUcVNkZTAxOFJQNHQ3aEFWQmluQm9DMU9OelFna2E1bXAzYkxKeFVab0dKVkdBNmdNVm9obk",
-   "source": "SPOX",
-   "date": "2026-12-11T11:21:04.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Juventus interessiert an Antonio Nusa, doch Leipzig fordert 100 Millionen Pfund",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OTEVQUFQ1Z1Q5VzdYa1lROG1jejV2SnBUWVgyWi1rUnVCUk5Hc1YxVDJ3UUhIMklfbkdjbE16d3llMlJ4ZXcwOFBHU25LRW8?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OTEVQUFQ1Z1Q5VzdYa1lROG1jejV2SnBUWVgyWi1rUnVCUk5Hc1YxVDJ3UUhIMklfbkdjbE16d3llMlJ4ZXcwOFBHU25LRW8?oc=5\" target=\"_blank\">Juventus interessiert an Antonio Nusa, doch Leipzig fordert 100 Millionen Pfund</a>&nbsp;&nbsp;<font",
@@ -385,6 +371,20 @@ window.FUPPES_DATA["transfers"] = {
    "tags": [
     "Gerücht",
     "Personal"
+   ]
+  },
+  {
+   "title": "Arsenal forciert Verpflichtung von Leipzigs Antonio Nusa im Januar",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEM0FkaEZNTGk2czZoYVhZci1jbVZZOHl4V3hWNXRPeDZ1Y0kwMVd2cjZ1eEVETXR5eVp4YjJtNFZPb1FvaExleEFpeVkweE0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEM0FkaEZNTGk2czZoYVhZci1jbVZZOHl4V3hWNXRPeDZ1Y0kwMVd2cjZ1eEVETXR5eVp4YjJtNFZPb1FvaExleEFpeVkweE0?oc=5\" target=\"_blank\">Arsenal forciert Verpflichtung von Leipzigs Antonio Nusa im Januar</a>&nbsp;&nbsp;<font color=\"#6f6f",
+   "source": "懂球帝",
+   "date": "2026-12-11T09:19:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Fix"
    ]
   }
  ]
