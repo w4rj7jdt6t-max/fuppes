@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-13T03:57:01.678Z",
+ "updated": "2026-12-13T06:17:19.506Z",
  "items": [
   {
    "title": "Einzelkritik: Eins mit Sternchen! Zwei FC-Stars überragen gegen Leipzig",
