@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-13T13:41:18.221Z",
+ "updated": "2026-12-14T05:06:34.186Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,14 +44,57 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Transfer-Hammer? FC Bayern winkt Schnäppchen",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZThkaXRzdjBwMUZ2dHZwSHJIbXJtOHNiYnc5OTBnNTk0S0lVcmZFS2xnQk9PUHYyaXZVLXN6VGY0c1VMWUc0MFBmM3RIOUwxd2ZMTktIWnB3Ym1rYUhRY1h5WlRZV0N1T3k0djlYb1VVdGVieUFndGpSSS1GWUdGMnhZYW1vQzV6X2c?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOZThkaXRzdjBwMUZ2dHZwSHJIbXJtOHNiYnc5OTBnNTk0S0lVcmZFS2xnQk9PUHYyaXZVLXN6VGY0c1VMWUc0MFBmM3RIOUwxd2ZMTktIWnB3Ym1rYUhRY1h5WlRZV0N1T3k0djlYb1VVdGVieUFndGpSSS1GWUdGMnhZYW1vQzV6X2c?oc=5\" target=\"_blank\">Transfer-Hammer? FC ",
-   "source": "sport.de",
-   "date": "2026-12-13T12:48:00.000Z",
+   "title": "Gerüchte um England-Reise: Bayern-Boss Eberl direkt mit Fragen zu Liverpool-Star konfrontiert",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUG5YZnRrOWFydjhMcEZzZHZ0N3JnSjhCTTF0OExBMlE4UWtmY21vVEZwN1lHYmYzUDBtb1B3NFA3ZGM2N3dHUHRFeXJaWHRLMkdDNWh5MXhZYU1HMUhGZVZBSVVuZTRwdFdFaUdnSGZGWGhmVEQ3MXo1TGpDVDZzamJTWWl6MzNnSzFEWUZvSzRDUDA4aW1pWFBqV0kxaHpleGp3dGZwcXlIR2NhbUpRQ1p4T3hidlk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNUG5YZnRrOWFydjhMcEZzZHZ0N3JnSjhCTTF0OExBMlE4UWtmY21vVEZwN1lHYmYzUDBtb1B3NFA3ZGM2N3dHUHRFeXJaWHRLMkdDNWh5MXhZYU1HMUhGZVZBSVVuZTRwdFdFaUdnSGZGWGhmVEQ3MXo1TGpDVDZzamJTWWl6MzNnSzFEWUZvSzRDUDA4aW1pWFBqV0kxaHpleGp3dGZwcXlIR2",
+   "source": "Merkur",
+   "date": "2026-12-13T21:13:16.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Vier heiße Stürmer-Gerüchte beim BVB",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVJLN1NoNzd3X1VQUnVDVWoxazhBX2tQdVBoNVBtTEF3bi1IeGhqZ2RnVHhoR3hpaWc0R01zR1FZWW1ieGZod29CVU80OTAydFRDOHMxYzl0d3lrLXBDOHhrenpQcUZjT0Y5VG43dVhudkJfd2MtN0RfUmhCZnBvZ2V1Q3dpbjVFbmpFNnNsaHZUWjY1Qy1GZ0VB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVJLN1NoNzd3X1VQUnVDVWoxazhBX2tQdVBoNVBtTEF3bi1IeGhqZ2RnVHhoR3hpaWc0R01zR1FZWW1ieGZod29CVU80OTAydFRDOHMxYzl0d3lrLXBDOHhrenpQcUZjT0Y5VG43dVhudkJfd2MtN0RfUmhCZnBvZ2V1Q3dpbjVFbmpFNnNsaHZUWjY1Qy1GZ0VB?oc=5\" target=\"_blank\"",
+   "source": "Fussball Transfers",
+   "date": "2026-12-13T16:41:46.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Donnarumma im Bayern-Trikot – ein verrücktes Transferszenario",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnhjT2FHRWxxdE1kbENyVl92ZktodDNPZ0xNRGlTM1haWnZpYWlhMFRUZ3REU0VmQzJtc3ZXVm1HNnFTVU1LTzMtMDZ3YkU1aHMwdEtUZS01Mk1GLThVUjl3M1Z3RVdYWUV4VVdIMFJ3anAzOUR5RDN0ZjFTekFGSnhiN3BQTExlR2pYbFo0NjNHZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQbnhjT2FHRWxxdE1kbENyVl92ZktodDNPZ0xNRGlTM1haWnZpYWlhMFRUZ3REU0VmQzJtc3ZXVm1HNnFTVU1LTzMtMDZ3YkU1aHMwdEtUZS01Mk1GLThVUjl3M1Z3RVdYWUV4VVdIMFJ3anAzOUR5RDN0ZjFTekFGSnhiN3BQTExlR2pYbFo0NjNHZw?oc=5\" target=\"_blank\">Donnarumm",
+   "source": "fussballdaten.de",
+   "date": "2026-12-13T15:46:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: Real heiß auf Weltmeister - Barça findet namhafte Haaland-Alternativen",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVmNQWUwyOV83ZXBZWWNjbWFIeDRRVmFGakJDY1RYb0V5Y2p6ei1ub09XRVhtTy1VMEVPaDFSdk8tSHVSN3ROcTJ3SzFKMEZFVGRlNkNseHN3VnE3MUJYMGwtQVZUTlZSb3d2blFsMW4?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE8zVmNQWUwyOV83ZXBZWWNjbWFIeDRRVmFGakJDY1RYb0V5Y2p6ei1ub09XRVhtTy1VMEVPaDFSdk8tSHVSN3ROcTJ3SzFKMEZFVGRlNkNseHN3VnE3MUJYMGwtQVZUTlZSb3d2blFsMW4?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Real heiß auf Weltmeiste",
+   "source": "90min.de",
+   "date": "2026-12-13T11:11:56.000Z",
+   "fee": null,
+   "clubs": [
+    "Barça"
    ],
    "tags": [
     "Gerücht"
@@ -86,21 +129,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Inter Mailand bestraft DFB-Spieler Yann Bisseck nach Autounfall",
-   "link": "https://www.transfermarkt.de/nach-autounfall-inter-streicht-bisseck-aus-kader-empfindliche-geldstrafe-droht/view/news/492264",
-   "summary": "Dieser Artikel erschien auf Transfermarkt in seiner ersten Fassung am 12.12. um 16:17 Uhr und wurde mit weiteren Informationen aktualisiert. Mit seinem n&auml;chtlichen Autounfall hat der deutsche...",
-   "source": "Transfermarkt",
-   "date": "2026-12-13T10:33:10.000Z",
-   "fee": null,
-   "clubs": [
-    "Inter Mailand",
-    "Inter"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Bayern Münchens Transfer-Kandidat Pio Esposito offenbar unverkäuflich",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNTFpX094dk5XaHM5TDc3UGRxNWZsazczLVA3ZW1vTzQwY0FodlQzUGNnZWpNV01TY1NqdGllYWtsdlNXQjRiWjRldUxXNXBfbWhLbkk4YkN1dmVmS1BPQTVRLWRGVk9KOTBaeTJTbGl0S1JySTRoNUhiaHhsWDBRMUdwTWtFYjU1RDJnZUFNMHVkWnRua0pSbFJDc3RVcGFpbXl3MGJfTnJwdjYweWk3c3o5em1wVGFlZDhVby1aamYxcTBZM1E4NUQ5ZTNMYW94ZTZaOTZNenR5cXZsTm9MenVPQjdKMkFGRGc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNTFpX094dk5XaHM5TDc3UGRxNWZsazczLVA3ZW1vTzQwY0FodlQzUGNnZWpNV01TY1NqdGllYWtsdlNXQjRiWjRldUxXNXBfbWhLbkk4YkN1dmVmS1BPQTVRLWRGVk9KOTBaeTJTbGl0S1JySTRoNUhiaHhsWDBRMUdwTWtFYjU1RDJnZUFNMHVkWnRua0pSbFJDc3RVcGFpbXl3MGJfTnJwdj",
@@ -126,20 +154,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Baumann treibt Neuer vor sich her",
-   "link": "https://www.kicker.de/baumann-treibt-neuer-vor-sich-her-1280597/artikel#omrss",
-   "summary": "Mit dem heutigen Duell gegen den FC Bayern (LIVE! ab 17.30 Uhr bei kicker) kommt Hoffenheims Oliver Baumann seinen Rekordzielen näher. Konkurrent Manuel Neuer, für den er das WM-Tor räumen musste, fehlt weiterhin verletzt. Pikanterweise wird der Routinier auch als Zugang in Münch",
-   "source": "kicker",
-   "date": "2026-12-13T08:14:34.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Personal"
    ]
   },
   {
@@ -271,34 +285,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Juventus und Atalanta interessiert an Freiburgs Matanovic: Ablöse bis zu 60 Millionen Euro",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RRnN6ZmQxd1VDUHlnODE2WE9taV9ZVDBqdFhBS2piZ1Zack94QnM5aElGb3hjcXh6Nk90Uk1NenZudmpRMEd5TDNQeUxQclk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RRnN6ZmQxd1VDUHlnODE2WE9taV9ZVDBqdFhBS2piZ1Zack94QnM5aElGb3hjcXh6Nk90Uk1NenZudmpRMEd5TDNQeUxQclk?oc=5\" target=\"_blank\">Juventus und Atalanta interessiert an Freiburgs Matanovic: Ablöse bis zu 60 Millionen Euro</a>&nbsp;",
-   "source": "懂球帝",
-   "date": "2026-12-11T21:32:00.000Z",
-   "fee": 60,
-   "clubs": [
-    "Juventus"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Ajax bringt sich bei Barcelona-Stürmer in Stellung - 150-Millionen-Klausel",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY09EMW5BdFl2MDBvTHBtdDhpc1Exc1AzaVlNU29jQXJzTmNwMzU1UEItTUlVWGhCWDVGUEJFWHNvTWpqaG95M3RHRHEwSWpIUldhY0RJZ05uWVNjeXpVSnlJeHlodmppWkpFaE9Ua0tiZndSMzZGVk5IQXd3Vy1kT0FIUXZva3ExcGR0VE1nLXFPd1hJNXd0MXpiVS1Idng0LVl3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOY09EMW5BdFl2MDBvTHBtdDhpc1Exc1AzaVlNU29jQXJzTmNwMzU1UEItTUlVWGhCWDVGUEJFWHNvTWpqaG95M3RHRHEwSWpIUldhY0RJZ05uWVNjeXpVSnlJeHlodmppWkpFaE9Ua0tiZndSMzZGVk5IQXd3Vy1kT0FIUXZva3ExcGR0VE1nLXFPd1hJNXd0MXpiVS1Idng0LVl3?oc=5\" tar",
-   "source": "fussballdaten.de",
-   "date": "2026-12-11T18:48:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
    "title": "Leipzig an Dalipi interessiert – Wechselrochade entscheidet",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdjRNbmJIRUhyX2tqR1g4VG5Ob0NMQUdtSy1Uc3o0T1NuMVJvMkpLUFhVREI3TWtkeWotekZCeHoyWm82dUd4RjdiSXoybV9hR21pd0F2THJib2trME4tZ2VOakkwLUl3d01FemhKRGVSWWFLY1RKZFlpOXlSc0l2LVlySjZpT0ZkeGppYXNuaUlzYzA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNdjRNbmJIRUhyX2tqR1g4VG5Ob0NMQUdtSy1Uc3o0T1NuMVJvMkpLUFhVREI3TWtkeWotekZCeHoyWm82dUd4RjdiSXoybV9hR21pd0F2THJib2trME4tZ2VOakkwLUl3d01FemhKRGVSWWFLY1RKZFlpOXlSc0l2LVlySjZpT0ZkeGppYXNuaUlzYzA?oc=5\" target=\"_blank\">Leipzig ",
@@ -379,6 +365,20 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Arsenal"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Tresoldi kann sich wohl Bayern-Wechsel vorstellen – doch es gibt Hindernisse",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOci10b1VCYUtYeG0xbk1SQjI2d1l0d1k1NnFvU1JzNEp3Z2UxZm5OS21fQ3Rfb3hpQTZaZHlwbnUzM1Q5aXFZallOeGxBRVlMaDVMS2VFTWlRSnZtV2N0R1RYR2dSbGtVYnVud1V3ZFpGc0NFVUt5M0NZdXU1eC15NHJMQmRvTFN1WllzQXNMYzZjdjVnXzNkbkhKVktTZ2VwSUJBVkNR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOci10b1VCYUtYeG0xbk1SQjI2d1l0d1k1NnFvU1JzNEp3Z2UxZm5OS21fQ3Rfb3hpQTZaZHlwbnUzM1Q5aXFZallOeGxBRVlMaDVMS2VFTWlRSnZtV2N0R1RYR2dSbGtVYnVud1V3ZFpGc0NFVUt5M0NZdXU1eC15NHJMQmRvTFN1WllzQXNMYzZjdjVnXzNkbkhKVktTZ2VwSUJBVkNR?oc=5\"",
+   "source": "WEB.DE",
+   "date": "2026-12-11T11:50:26.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
    ],
    "tags": [
     "Gerücht"

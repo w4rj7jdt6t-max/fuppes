@@ -1,7 +1,27 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-13T13:41:16.883Z",
+ "updated": "2026-12-14T05:06:32.334Z",
  "items": [
+  {
+   "title": "Transfergerücht: Interessiert sich der FC Bayern für Mikey Moore?",
+   "link": "https://geissblog.koeln/2026/12/transfergeruecht-interessiert-sich-der-fc-bayern-fuer-mikey-moore/",
+   "summary": "Mikey Moore beginnt beim 1. FC Köln in Fahrt zu kommen. Nun taucht ein Transfergerücht auf, wonach der FC Bayern München die Entwicklung des Engländers... Der Beitrag Transfergerücht: Interessiert sich der FC Bayern für Mikey Moore? erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-13T18:48:00.000Z",
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Auch mit neuem Trainer: Fortuna Kölns Talfahrt geht weiter",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX2FUYnpxVzVCUk5pbkFaY3NnMFctcUFrNWxBTkt6RkUyUDdvOXVPc3RNaml1R0tSYmdLQnpjTVhmVUhXWGFicThlUUNqcWlTVzlKMTFVUXFLT2lsNHBNSWFndVh1LXl5ODFYY01UTTlvUjZBOEtEd1Y0U2o0QXF1NElQcFI3RW43U0pnWlZTSVJZNGZlY09xMlFPZHBLVzRFcnI1N3diNW9kM2Nuc2tmVWxxbTE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNX2FUYnpxVzVCUk5pbkFaY3NnMFctcUFrNWxBTkt6RkUyUDdvOXVPc3RNaml1R0tSYmdLQnpjTVhmVUhXWGFicThlUUNqcWlTVzlKMTFVUXFLT2lsNHBNSWFndVh1LXl5ODFYY01UTTlvUjZBOEtEd1Y0U2o0QXF1NElQcFI3RW43U0pnWlZTSVJZNGZlY09xMlFPZHBLVzRFcnI1N3diNW9kM2",
+   "source": "Express",
+   "date": "2026-12-13T17:50:32.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "„Muss ich ausblenden“: Eine solche Trainer-Stimmung gab es in Köln noch nie",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUZXYTRkWWFQQ0pjbGtVZ01QWjhhMDhGTDlBWFNTVlQ2bm1ERlFXZ1ZVb2I5QWhBN0VfVUJRcFlRR29vZ01Qd1NEUzNZLW9uSnpmb0V0Mmpoa2IyUTZpWkE1c0N3am5xUWx0QnZjcmVxc1p1ZmtWR0tyUWdXb19xbjk4eDJyb3pCS2ZGVnJsQmJzUG1Ud3FpbDRMUTZMRGV5MVZ6UEtfcEVhd0JtX2dzS3hVcUNuX1gxVEVmdDZnRWI?oc=5",
@@ -80,26 +100,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-12T19:16:55.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "Newsticker 1. FC Köln: Autounfall nachts um vier! Inter schmeißt Bisseck aus Kader",
-   "link": "https://geissblog.koeln/2026/12/newsticker-1-fc-koeln-alle-nachrichten-zum-effzeh-im-newsticker-4/",
-   "summary": "Hier gibt es alle News zum 1. FC Köln: Bundesliga, Frauen-Bundesliga, die U21 in der Regionalliga West, die U19 und die U17 in den DFB-Nachwuchsligen.... Der Beitrag Newsticker 1. FC Köln: Autounfall nachts um vier! Inter schmeißt Bisseck aus Kader erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-12T13:54:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "„Man sieht, was passieren kann“: FC mit Bayern-Rezept und zwei Wechseln?",
-   "link": "https://geissblog.koeln/2026/12/man-sieht-was-passieren-kann-fc-mit-bayern-rezept-und-zwei-wechseln/",
-   "summary": "Setzt der 1. FC Köln im letzten Heimspiel des Jahres auf die Taktik des besten Auswärtsspiels? Gegen RB Leipzig könnte der 1. FC Köln mit... Der Beitrag „Man sieht, was passieren kann“: FC mit Bayern-Rezept und zwei Wechseln? erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-12T10:00:00.000Z",
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -183,16 +183,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Vom Wechselkandidaten zum Leistungsträger: Maina will beim 1. FC Köln weiter überzeugen",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDZjd3ZjSDFYekd2RTVsUzZLYl8zX3JRUmZYLXZrbFFIcXVwQjVuek8yUTQtX0hXMGlDWXhZQW1kSHB3NmN0bTF4ang1LUI5ZUhlU3ZZblQ4T1RyMk1ZcmVSdGYwZVo0YzVfbmJFc1NQUlFDZlpJcjFDd0UtNmNNcVlIRnN3eUhhSjh2TGZxT1JoYTFBZUVabTlxOG9WRXJhT3c3bkgySTVZcTVYVEwtX3BiWmV2b1NFckVUbWdlMU5XLU9RUmhIcdIByAFBVV95cUxNVDZjd3ZjSDFYekd2RTVsUzZLYl8zX3JRUmZYLXZrbFFIcXVwQjVuek8yUTQtX0hXMGlDWXhZQW1kSHB3NmN0bTF4ang1LUI5ZUhlU3ZZblQ4T1RyMk1ZcmVSdGYwZVo0YzVfbmJFc1NQUlFDZlpJcjFDd0UtNmNNcVlIRnN3eUhhSjh2TGZxT1JoYTFBZUVabTlxOG9WRXJhT3c3bkgySTVZcTVYVEwtX3BiWmV2b1NFckVUbWdlMU5XLU9RUmhIcQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDZjd3ZjSDFYekd2RTVsUzZLYl8zX3JRUmZYLXZrbFFIcXVwQjVuek8yUTQtX0hXMGlDWXhZQW1kSHB3NmN0bTF4ang1LUI5ZUhlU3ZZblQ4T1RyMk1ZcmVSdGYwZVo0YzVfbmJFc1NQUlFDZlpJcjFDd0UtNmNNcVlIRnN3eUhhSjh2TGZxT1JoYTFBZUVabTlxOG9WRXJhT3c3bkgySTVZcT",
-   "source": "Tribuna.com",
-   "date": "2026-12-09T22:57:44.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Nach Fan-Protesten: Linton Maina stellt sich demonstrativ hinter Köln-Trainer Wagner",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd2JnOWNtODA4MWhwYlZkMmhNUjVJakhGZ3k4Z0dJNVBibnhkNFN3NmpzWXJBQWNINmF3dGFCVDZQdkctQ2hZeHo2VS1QdmhTRkFEVEQzWWJOLXpzdWd5SnQwSE5KZTlya1lxbHNzQ2xMeWFDX3lCM29zbnc1MkF5bFJYOTU2UzlGbHp5M1QxTjMwOEE3Y24zWTAtSlpfdHh4d2FXckxaNVRPX0VsMTFmdThPUFBvNy1vRE1FX0130gHDAUFVX3lxTE9XZW5icVlOVVJaY0tNN1NjNlZRSUpmWk5aMWtrX2tmYzI0VjQxTk5nVGtVUy1pdUczb1IzWXVBSGgxU2twME9KaGxZOXNrQXdTU2M2MkFKSUtJNU83SEhuQjhtd0xpMFprMU9NZnRoc3ZOVVNweDdDQmQtcjhBVjVhQWgwWHN0eFpYMnBWLU10QldibTdjUWpDSlRJcmxDc3ZPeXgydkJhQ0tkRV9aR0paOU1Wa2Q4aVZ2aWVwZEJWZ3dVUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPd2JnOWNtODA4MWhwYlZkMmhNUjVJakhGZ3k4Z0dJNVBibnhkNFN3NmpzWXJBQWNINmF3dGFCVDZQdkctQ2hZeHo2VS1QdmhTRkFEVEQzWWJOLXpzdWd5SnQwSE5KZTlya1lxbHNzQ2xMeWFDX3lCM29zbnc1MkF5bFJYOTU2UzlGbHp5M1QxTjMwOEE3Y24zWTAtSlpfdHh4d2FXckxaNVRPX0",
@@ -200,6 +190,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-09T22:28:00.000Z",
    "tags": [
     "Verein"
+   ]
+  },
+  {
+   "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
+   "link": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel#omrss",
+   "summary": "Zum Wochenstart meldet der 1. FC Köln zwei positive Nachrichten beim Personal. Doch Torhüter Marvin Schwäbe tritt wieder kürzer.",
+   "source": "kicker",
+   "date": "2026-12-08T09:48:34.000Z",
+   "tags": [
+    "Personal"
    ]
   }
  ]

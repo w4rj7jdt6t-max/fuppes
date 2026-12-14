@@ -1,52 +1,7 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-13T13:41:18.938Z",
+ "updated": "2026-12-14T05:06:34.940Z",
  "fc": [
-  {
-   "start": "2025-12-13T17:30:00.000Z",
-   "title": "Bayer Leverkusen 2:0 (0:0) KOE",
-   "result": "Bayer Leverkusen 2:0 (0:0) 1. FC Köln",
-   "stadium": "BayArena",
-   "city": "Leverkusen",
-   "lineups": [
-    {
-     "team": "Bayer Leverkusen",
-     "players": [
-      "Flekken",
-      "Quansah",
-      "Hofmann (62. Terrier)",
-      "Andrich",
-      "Tillman (86. Belocian)",
-      "Tapsoba",
-      "Arthur",
-      "Poku (62. Tella)",
-      "Aleix García (77. Badé)",
-      "Maza",
-      "Kofane (77. Sarco)"
-     ]
-    },
-    {
-     "team": "1. FC Köln",
-     "players": [
-      "Schwäbe",
-      "Krauß",
-      "Martel (80. Jóhannesson)",
-      "Waldschmidt (46. Maina)",
-      "Huseinbašić (46. Özkaçar)",
-      "El Mala (73. Lund)",
-      "Kamiński",
-      "Sebulonsen",
-      "Thielmann",
-      "Bülter (46. Ache)",
-      "van den Berg"
-     ]
-    }
-   ],
-   "goals": [
-    "1:0 Terrier (66.)",
-    "2:0 Andrich (72.)"
-   ]
-  },
   {
    "start": "2025-12-20T14:30:00.000Z",
    "title": "KOE 0:1 (0:0) 1. FC Union Berlin",
@@ -1957,5 +1912,20 @@ window.FUPPES_DATA["spielinfo"] = {
    "quotes": []
   }
  ],
- "referees": []
+ "referees": [
+  {
+   "title": "Die Schiedsrichter-Ansetzungen am 13. Spieltag",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG1KVnAzSFJwVTdJTHFCbEFsUWZrQmtkZXh3UUJNWm1nNW81dXF1NGFrNWN0bkdMLVkxSHJaaHZDeFRPcG11M2xveGNzS2F3T3Z2UXI5cnBhWjBvU3RNcXlReHNrYjJYWkZXek1FVDVJb2pxRG1hQ2FzVTVMQTFGTktGUXFOdS1CbVRFZ3NoSzVObnNpcVhXRGVCNA?oc=5",
+   "source": "Bundesliga | official website",
+   "date": "2026-12-05T08:00:00.000Z",
+   "matchday": 13
+  },
+  {
+   "title": "Die Schiedsrichter-Ansetzungen am 15. Spieltag",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGh2RkFDSUF6YnNNQkRIOWRLLVVtQzZuTDVoa1VELWNIbVV2V2tZdS1iTUVfcW1tckdwbU1hY18xM01mc3g3TzFRTWFDVkdrXzR1MzgwTm95cGJPWEgzUGRPOXdKeFdwMy1TZHhMV3k4NXd6MkZnZ2duQ2hCSmlWM09vaEpaNzdYTldfcUVlR0hCSmRFOTNuT0huZUtFX0It?oc=5",
+   "source": "Bundesliga | official website",
+   "date": "2026-12-05T08:00:00.000Z",
+   "matchday": 15
+  }
+ ]
 };
