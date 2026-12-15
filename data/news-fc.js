@@ -1,7 +1,189 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-14T05:06:32.334Z",
+ "updated": "2026-12-15T01:48:49.947Z",
  "items": [
+  {
+   "title": "Punkte-Ziel erfüllt: Darum beantwortet Kessler die Trainerfrage nicht",
+   "link": "https://geissblog.koeln/2026/12/punkte-ziel-erfuellt-darum-beantwortet-kessler-die-trainerfrage-nicht/",
+   "summary": "Mit dem 4:1-Sieg gegen RB Leipzig hat René Wagner das interne Punkte-Ziel für Weihnachten erreicht. Warum Thomas Kessler die Trainerfrage nach dem wohl eindrucksvollsten Saisonsieg... Der Beitrag Punkte-Ziel erfüllt: Darum beantwortet Kessler die Trainerfrage nicht erschien zuers",
+   "source": "GEISSBLOG",
+   "date": "2026-12-14T23:01:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Völlig unzufrieden: FC-Profi bereitet Abgang vor: Trennung von Berater",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0lIaHBlT1VuNHJ1NE9FZjl6RnJZa0p3RHAwSGcxUlk3RVZIWTRXNjA3emZsTmdCT2ROYUNoeVpua09JQ2Q3aGs0YlhnMndFb1hqSTFIUU9FRUZDSXZESmRQR193TE1DSmtpS3BTTEpJc1M5SjkwcDk2NFd6aGJXMzUyTEdaa1V5cGlUZ1lRZEFkbUJLS3Z1VFVEYjFLeDZuOFd0T3NKZ1hXX2FwUk5aWWRJX1RUQQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0lIaHBlT1VuNHJ1NE9FZjl6RnJZa0p3RHAwSGcxUlk3RVZIWTRXNjA3emZsTmdCT2ROYUNoeVpua09JQ2Q3aGs0YlhnMndFb1hqSTFIUU9FRUZDSXZESmRQR193TE1DSmtpS3BTTEpJc1M5SjkwcDk2NFd6aGJXMzUyTEdaa1V5cGlUZ1lRZEFkbUJLS3Z1VFVEYjFLeDZuOFd0T3NKZ1hXX2",
+   "source": "Express",
+   "date": "2026-12-14T22:47:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Schlechte Nachrichten für den 1. FC Köln: Comeback verzögert sich weiter",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXZKb3NhOTJwYXpwOUtwUGdnamRpc2NPdUV3TEk0OVpMaTZzLUU0VDViQ0wxTC1GdWp5WnVibGEyT0ZJRmNDMnE1OGM5S0lyOHpSek9lbTN0NzI3WEhvSnk5NmdRd1VYR2NGcG9Kd1hvRVJ2ZU1aNkhyTVd1SC1BQ3luVExvUlhOUm81a2JyZDdBZWJNZXFyV1RMYmQ4MXVIYnNTNQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXZKb3NhOTJwYXpwOUtwUGdnamRpc2NPdUV3TEk0OVpMaTZzLUU0VDViQ0wxTC1GdWp5WnVibGEyT0ZJRmNDMnE1OGM5S0lyOHpSek9lbTN0NzI3WEhvSnk5NmdRd1VYR2NGcG9Kd1hvRVJ2ZU1aNkhyTVd1SC1BQ3luVExvUlhOUm81a2JyZDdBZWJNZXFyV1RMYmQ4MXVIYnNTNQ?oc=5\" t",
+   "source": "DerWesten",
+   "date": "2026-12-14T21:36:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Köln: Schwäbe verletzt, Zieler bleibt gegen Mainz im Kasten",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmpNcUtWZ18xNnp0UTFRUDFyWU96WVJPSU9sRV9hZnctRGpFX1hmWkJhcnhSbGRkUlVYTnlnc085Z09BRERVVGc2bVY0VncwbHZfWTVRSkw5SDlEeHBLcGNJUnZldFVhdzBvQkRGejBQMVpYem1nUWpsTU8wMXg1c2hvZVJTLTUtbE52THVaTzg5MUVpMFE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmpNcUtWZ18xNnp0UTFRUDFyWU96WVJPSU9sRV9hZnctRGpFX1hmWkJhcnhSbGRkUlVYTnlnc085Z09BRERVVGc2bVY0VncwbHZfWTVRSkw5SDlEeHBLcGNJUnZldFVhdzBvQkRGejBQMVpYem1nUWpsTU8wMXg1c2hvZVJTLTUtbE52THVaTzg5MUVpMFE?oc=5\" target=\"_blank\">Köln",
+   "source": "fussballdaten.de",
+   "date": "2026-12-14T21:23:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Schwäbe fällt bis Jahresende aus! FC-Kapitän winkt bei Transferanfrage ab",
+   "link": "https://geissblog.koeln/2026/12/schwaebe-faellt-bis-jahresende-aus-fc-kapitaen-winkt-bei-transferanfrage-ab/",
+   "summary": "Der 1. FC Köln muss im letzten Bundesliga-Spiel des Jahres 2026 auf Kapitän Marvin Schwäbe verzichten. Der GEISSBLOG kann einen Sky-Bericht bestätigen. Zum Glück hat... Der Beitrag Schwäbe fällt bis Jahresende aus! FC-Kapitän winkt bei Transferanfrage ab erschien zuerst auf GEISS",
+   "source": "GEISSBLOG",
+   "date": "2026-12-14T18:19:11.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Vorsichtsmaßnahme nach Rückenproblemen: Schwäbe fehlt Köln auch gegen Mainz",
+   "link": "https://www.kicker.de/vorsichtsmassnahme-nach-rueckenproblemen-schwaebe-fehlt-koeln-auch-gegen-mainz-1281179/artikel#omrss",
+   "summary": "Torhüter Marvin Schwäbe wird dem 1. FC Köln auch beim letzten Heimspiel des Jahres fehlen. Der 31-Jährige kuriert seine Rückenprobleme aus.",
+   "source": "kicker",
+   "date": "2026-12-14T18:05:17.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Marvin Schwäbe fehlt in Mainz: Wirbelfraktur beim 1. FC Köln",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVpoMGdVeUF0dmhCUDl6WGhDMlkxdUlPMnNVcUM5TjlqMlZ0VmtTd2VYdkxib0xhWnVrb21RR05kSTgtQnNPN2tUcWF2Qktfbl9TWU4zdUFPa1JhbllQZ1I5LUZya2t4WXBsSHhEYmtDQndhQjY1UVZ3VU5vSjRZdjhjbkRfRDVrWkdMVVhUNGhmS2hLR3BtTHJhbG1ocXZwTEU4aEE0NE4yeEpY?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVpoMGdVeUF0dmhCUDl6WGhDMlkxdUlPMnNVcUM5TjlqMlZ0VmtTd2VYdkxib0xhWnVrb21RR05kSTgtQnNPN2tUcWF2Qktfbl9TWU4zdUFPa1JhbllQZ1I5LUZya2t4WXBsSHhEYmtDQndhQjY1UVZ3VU5vSjRZdjhjbkRfRDVrWkdMVVhUNGhmS2hLR3BtTHJhbG1ocXZwTEU4aEE0NE4yeE",
+   "source": "Tu Futbolero",
+   "date": "2026-12-14T17:57:48.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Zwei Dornfortsätze gebrochen! Für Kölns Kapitän ist das Jahr gelaufen",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcVdkaTJSbmdPZ3hvSTliZmJORVB5M3VZaGxFZlI0TGJQcHQyUHY4cmxvXzc3YkNsdy0yRFBuS29pUW1Kb0ZCandnQ2dTU3N0S0gyMDZUbHdyb0F3UUotaVlEcV9teld1OWZzdWNxQ0RNRE42aTFIZXNHUi1TWUp2RkZYVG1aV1JaQTdlaXhwYUhkalRscmZ0blBPT2dPZHRyczNkQWhJNlVyNjMyN1hfZ1NrZVFaUDEybWlvd2hOSm1TRVRyYzhTVm9aOVp0dTJrME9HZnJTWUN4UFdfU2hlMS1BOHFiSWxMbWJ5YTZVZW1sdUVieU42M0NueE91Wk9iWHo1TQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxPcVdkaTJSbmdPZ3hvSTliZmJORVB5M3VZaGxFZlI0TGJQcHQyUHY4cmxvXzc3YkNsdy0yRFBuS29pUW1Kb0ZCandnQ2dTU3N0S0gyMDZUbHdyb0F3UUotaVlEcV9teld1OWZzdWNxQ0RNRE42aTFIZXNHUi1TWUp2RkZYVG1aV1JaQTdlaXhwYUhkalRscmZ0blBPT2dPZHRyczNkQWhJNlVyNj",
+   "source": "n-tv.de",
+   "date": "2026-12-14T17:45:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Vertrag läuft im Sommer aus: Holt Bayern den nächsten Torwart aus Köln?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWnBVS1hlcFEyVHJ6UEpMSWpXbWZWdTgtS3VDOHd3VE5iZUthN3BZYkc3OWhSRzVMaUwwVUxRSXdlSzVqcW1NOXNTMDRqWWg5bnFCYW40WWhneTVsUkZUcWlEZW9rODhEOTZicXJfU1JKemdIY1pRSklUdUM0WkxvY0ptZFNYN0g1RnhKbjBDLTlTTWxYRGwzX1NzOGx4WU92US1jSGRCeFY?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWnBVS1hlcFEyVHJ6UEpMSWpXbWZWdTgtS3VDOHd3VE5iZUthN3BZYkc3OWhSRzVMaUwwVUxRSXdlSzVqcW1NOXNTMDRqWWg5bnFCYW40WWhneTVsUkZUcWlEZW9rODhEOTZicXJfU1JKemdIY1pRSklUdUM0WkxvY0ptZFNYN0g1RnhKbjBDLTlTTWxYRGwzX1NzOGx4WU92US1jSGRCeFY?oc",
+   "source": "FCBinside",
+   "date": "2026-12-14T17:30:13.000Z",
+   "tags": [
+    "Gerücht",
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Zwei Dornfortsätze gebrochen! Köln-Kapitän Schwäbe fällt auch zum Jahresabschluss aus",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU0VzX2FHUVV0MnAxODUxM0JIVzl1dUswZGtfR0Y1Q3VoTVlFTXIxdlhHN3VTSENEanB5MjRNZFYtM1BxYUdiODFJZGVXdXhVZFJrRkwxMHRPdXppSE9uekUzbmVpZEFCWW0wdjRWcm9lUU8xV2JEVW5OX0p3MHZ0REJaREVzbEVLZk40UjU2STNQQ3dFYzg0YmdvRXdlQTV3UVVkdDBLT3ZvWW1IR1RoRU44djhraUphUDRlbjdTT2JQcGJUenNSWEVEMGtlcDNTMHIxVEthS2VVdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU0VzX2FHUVV0MnAxODUxM0JIVzl1dUswZGtfR0Y1Q3VoTVlFTXIxdlhHN3VTSENEanB5MjRNZFYtM1BxYUdiODFJZGVXdXhVZFJrRkwxMHRPdXppSE9uekUzbmVpZEFCWW0wdjRWcm9lUU8xV2JEVW5OX0p3MHZ0REJaREVzbEVLZk40UjU2STNQQ3dFYzg0YmdvRXdlQTV3UVVkdDBLT3ZvWW",
+   "source": "Sky.de",
+   "date": "2026-12-14T17:04:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Ex-Trainer feiert „Hochgeschwindigkeitszug“: FC-Trio begeistert alle Experten",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmp5MUtKZWE0RWNDVUhnSVFMd094bVlmVHZpSUdKYUtuU0JJVktVS3pHWEpyU2cxa25BYWZrTElwV1EyTmxWTC0xVEdsNW1vNVktUmlQYUkyY05vM3E3VmVtMHZZUEpMSWs4Zk1HeTRQVEtacDRyakdPVlRRU3E1cE1LWlhKcno4a1NibngtZ1U3SDJnRHBtbmVqOWFwaVN0Zms1M2Y1STJuSTZ4eENfaHBINWZxZ25jVnc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmp5MUtKZWE0RWNDVUhnSVFMd094bVlmVHZpSUdKYUtuU0JJVktVS3pHWEpyU2cxa25BYWZrTElwV1EyTmxWTC0xVEdsNW1vNVktUmlQYUkyY05vM3E3VmVtMHZZUEpMSWs4Zk1HeTRQVEtacDRyakdPVlRRU3E1cE1LWlhKcno4a1NibngtZ1U3SDJnRHBtbmVqOWFwaVN0Zms1M2Y1STJuST",
+   "source": "Express",
+   "date": "2026-12-14T16:31:21.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "„Falls ich nicht mehr die Chance bekomme“: Wagner spricht ungefragt über Neuzugang",
+   "link": "https://geissblog.koeln/2026/12/falls-ich-nicht-mehr-die-chance-bekomme-wagner-spricht-ungefragt-ueber-neuzugang/",
+   "summary": "Mit seiner Einwechslung gegen Leipzig endete für Gideon Mensah eine fast dreimonatige Durststrecke. Der Neuzugang des 1. FC Köln stand in der Bundesliga seit dem... Der Beitrag „Falls ich nicht mehr die Chance bekomme“: Wagner spricht ungefragt über Neuzugang erschien zuerst auf ",
+   "source": "GEISSBLOG",
+   "date": "2026-12-14T13:30:00.000Z",
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Köln würde Luca Waldschmidt im Winter ablösefrei ziehen lassen - Medien",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVk2T0FzMVFZbFA4cG5uM1NneWtSdVdlZnE4WDJhLVB1cUJFajNxa0ZzVXJac3c5eW1RRkFXX3p0azRmMm9zZC15b0ZaN0Vpd3NmUmtyWGtMVnpxSWdKYXkyZThUTjk1WFl0dk53WEt6Y1JoZUc5WkkyTjQ2aTFWZTliMU9Yang5OG1ORnViTzk4akNjM0Z6Y2NZWFVSU1FjTnlnUHh3T3hZRENFREHSAbMBQVVfeXFMTnVFVFRtNnFzUVFmSzRDR0lGdkZuQ2YzNDhfNWFsMDgwdzB6dGlrX2JPdU1Wd2cxY2NHN3VIR0gzalZrY2dycm9YTkl1WUFyem1QRkt0YmdoTkFCV05YVmMzT0JnMDg2czI2TXl6bXBLRE5vU2I2YU9yRHBZTGZnTHRKaXhzc3pmU05zVXBOc1h2SGFFeE10Rk5fa2Y3QTdXMzZVMmJhczBhTXJrd19JdjNXVkU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVk2T0FzMVFZbFA4cG5uM1NneWtSdVdlZnE4WDJhLVB1cUJFajNxa0ZzVXJac3c5eW1RRkFXX3p0azRmMm9zZC15b0ZaN0Vpd3NmUmtyWGtMVnpxSWdKYXkyZThUTjk1WFl0dk53WEt6Y1JoZUc5WkkyTjQ2aTFWZTliMU9Yang5OG1ORnViTzk4akNjM0Z6Y2NZWFVSU1FjTnlnUHh3T3hZRE",
+   "source": "Tribuna.com",
+   "date": "2026-12-14T12:23:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Dämpfer für Stürmer-Klausel – und Berater-Wechsel als Transfer-Vorbote?",
+   "link": "https://geissblog.koeln/2026/12/daempfer-fuer-stuermer-klausel-und-berater-trennung-als-transfer-vorbote/",
+   "summary": "Zwei Routiniers erlebten die Galavorstellung des 1. FC Köln gegen RB Leipzig nur von der Seitenlinie: Marius Bülter erhielt zwei Wochen nach seinem Hattrick ebenso... Der Beitrag Dämpfer für Stürmer-Klausel – und Berater-Wechsel als Transfer-Vorbote? erschien zuerst auf GEISSBLOG",
+   "source": "GEISSBLOG",
+   "date": "2026-12-14T11:30:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Ablösefrei: 1. FC Köln forciert Waldschmidt-Wechsel",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzlpdFJOMGpDcnhfWlQ2d004TUdBZTJzVjc5ZDNDVVZiN3IwcGFQQmY0Y2lFT0hVdkFWbF9yeHFnRXBVajhRTWtXZ1Frd25BMUZGMERUUDdzdmdmSjFKSTdQMFNoeEtCT25jdGNMejMtb0R0bWItVm1UanJDTm9WaFVHUk05aUNEWE9ERjRrclZFVGdnWWRHNFl3UjRCdkVfZUNrWFhUNA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzlpdFJOMGpDcnhfWlQ2d004TUdBZTJzVjc5ZDNDVVZiN3IwcGFQQmY0Y2lFT0hVdkFWbF9yeHFnRXBVajhRTWtXZ1Frd25BMUZGMERUUDdzdmdmSjFKSTdQMFNoeEtCT25jdGNMejMtb0R0bWItVm1UanJDTm9WaFVHUk05aUNEWE9ERjRrclZFVGdnWWRHNFl3UjRCdkVfZUNrWFhUNA?oc=",
+   "source": "Fussball Transfers",
+   "date": "2026-12-14T10:56:24.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Zweiter Debütant: Darum durfte U21-Torjäger trotz Sperre mitjubeln",
+   "link": "https://geissblog.koeln/2026/12/zweiter-debuetant-darum-durfte-u21-torjaeger-trotz-sperre-mitjubeln/",
+   "summary": "Nilas Yacobi hat am Samstag für den 1. FC Köln gegen RB Leipzig sein Profi-Debüt gefeiert. Der Torjäger der U21 kam in der Schlussminute zum... Der Beitrag Zweiter Debütant: Darum durfte U21-Torjäger trotz Sperre mitjubeln erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-14T09:00:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Wagner über FC-Matchwinner Moore: Ablöse stemmen wäre „wahrscheinlich schwer für uns“",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1BIcHkyNlNQU204c25ZcTNTaHRoSzh2RGdCWHN3c0tGUUxiNl9MUTcxc2RZVThNV0NqRkJYV0h3SWNNelY3cUJIOVVZT2dHV2hkUzhkVjhWMGQ0eVMtdHVLbzEyS01rZ0hOXzVVbktuR0Etd202S0g2SlV4N0NXV3c1U0NtU1pzY2wyNnpuRVBpeGszRmEweVk3X3ZHZjk4YXVqX1ZUYnN1RjhoNzlFUkxNNEpEcVRmMHYtTk1URW1FQ2lkQjdxTHBWXzQ5NWs?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1BIcHkyNlNQU204c25ZcTNTaHRoSzh2RGdCWHN3c0tGUUxiNl9MUTcxc2RZVThNV0NqRkJYV0h3SWNNelY3cUJIOVVZT2dHV2hkUzhkVjhWMGQ0eVMtdHVLbzEyS01rZ0hOXzVVbktuR0Etd202S0g2SlV4N0NXV3c1U0NtU1pzY2wyNnpuRVBpeGszRmEweVk3X3ZHZjk4YXVqX1ZUYnN1Rj",
+   "source": "Transfermarkt",
+   "date": "2026-12-14T07:57:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern heiß auf Köln-Leihe Mikey Moore",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUhHaE1VcnRvdUM3dy1saW5Wel81RkhYeDNndDVMTVJmUm5pOXJLanZDRno0dWhXMVBvSHZ1RFVmcUg1cnlxeG13OFpBTEZKekdfd3FmTV8zTGwwYXVSdS1OcjhtZUdsbEh6NTVXTGFoREsxT2MxbHk2d1RMZTJCbm1GajZJalNScDZrS3lOVQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUhHaE1VcnRvdUM3dy1saW5Wel81RkhYeDNndDVMTVJmUm5pOXJLanZDRno0dWhXMVBvSHZ1RFVmcUg1cnlxeG13OFpBTEZKekdfd3FmTV8zTGwwYXVSdS1OcjhtZUdsbEh6NTVXTGFoREsxT2MxbHk2d1RMZTJCbm1GajZJalNScDZrS3lOVQ?oc=5\" target=\"_blank\">FC Bayern hei",
+   "source": "Fussball Europa",
+   "date": "2026-12-14T07:38:01.000Z",
+   "tags": [
+    "Leihe"
+   ]
+  },
   {
    "title": "Transfergerücht: Interessiert sich der FC Bayern für Mikey Moore?",
    "link": "https://geissblog.koeln/2026/12/transfergeruecht-interessiert-sich-der-fc-bayern-fuer-mikey-moore/",
@@ -20,186 +202,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-13T17:50:32.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "„Muss ich ausblenden“: Eine solche Trainer-Stimmung gab es in Köln noch nie",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUZXYTRkWWFQQ0pjbGtVZ01QWjhhMDhGTDlBWFNTVlQ2bm1ERlFXZ1ZVb2I5QWhBN0VfVUJRcFlRR29vZ01Qd1NEUzNZLW9uSnpmb0V0Mmpoa2IyUTZpWkE1c0N3am5xUWx0QnZjcmVxc1p1ZmtWR0tyUWdXb19xbjk4eDJyb3pCS2ZGVnJsQmJzUG1Ud3FpbDRMUTZMRGV5MVZ6UEtfcEVhd0JtX2dzS3hVcUNuX1gxVEVmdDZnRWI?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUZXYTRkWWFQQ0pjbGtVZ01QWjhhMDhGTDlBWFNTVlQ2bm1ERlFXZ1ZVb2I5QWhBN0VfVUJRcFlRR29vZ01Qd1NEUzNZLW9uSnpmb0V0Mmpoa2IyUTZpWkE1c0N3am5xUWx0QnZjcmVxc1p1ZmtWR0tyUWdXb19xbjk4eDJyb3pCS2ZGVnJsQmJzUG1Ud3FpbDRMUTZMRGV5MVZ6UEtfcEVhd0",
-   "source": "Express",
-   "date": "2026-12-13T13:01:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "FC Bayern: Bayern-Gerüchte um Juwel des 1. FC Köln",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXpLNnJNaTM2U3U5OWRjLXFodzV4U0NOOTZFTHgwTmZlTEtiQlF6dTI1SEhfckZha0VaRlVYRjJnVWVGM29RRXR6UnBISGU1V2RQamxQdU9aajduTTAtd3l4Y3RjTzkzOVVLYmRCSjBiOF94bUpSU2FzaXowdUVaUHJvNTgyNFI4V0RxbWpDakh1UQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXpLNnJNaTM2U3U5OWRjLXFodzV4U0NOOTZFTHgwTmZlTEtiQlF6dTI1SEhfckZha0VaRlVYRjJnVWVGM29RRXR6UnBISGU1V2RQamxQdU9aajduTTAtd3l4Y3RjTzkzOVVLYmRCSjBiOF94bUpSU2FzaXowdUVaUHJvNTgyNFI4V0RxbWpDakh1UQ?oc=5\" target=\"_blank\">FC Bayern",
-   "source": "sport.de",
-   "date": "2026-12-13T10:53:00.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Einzelkritik: Eins mit Sternchen! Zwei FC-Stars überragen gegen Leipzig",
-   "link": "https://geissblog.koeln/2026/12/einzelkritik-eins-mit-sternchen-zwei-fc-stars-ueberragen-gegen-leipzig/",
-   "summary": "Der 1. FC Köln glänzt zuhause gegen RB Leipzig. Vorne wie hinten hat der FC Matchwinner in seinem Kader. Die Noten und Zeugnisse in der... Der Beitrag Einzelkritik: Eins mit Sternchen! Zwei FC-Stars überragen gegen Leipzig erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-12T23:01:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Sieg verschafft Trainer René Wagner Luft",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEdFaTlqWVJNZHBraG11WEpYckhTRU1EbEZhdExtcmU0NjUzVjh4ekx5ZXJ2V0hKWThxRmtrczlfTFdxVElQR29SLS1LeWwwNjJSZFhqZ1c0MU1LQlJjSTFzR0V2ZlV2UHpQUnFucHRSdTkzMVUyTFRMWkM2MUFmTllURXc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEdFaTlqWVJNZHBraG11WEpYckhTRU1EbEZhdExtcmU0NjUzVjh4ekx5ZXJ2V0hKWThxRmtrczlfTFdxVElQR29SLS1LeWwwNjJSZFhqZ1c0MU1LQlJjSTFzR0V2ZlV2UHpQUnFucHRSdTkzMVUyTFRMWkM2MUFmTllURXc?oc=5\" target=\"_blank\">1. FC Köln: Sieg verschafft ",
-   "source": "Lindweiler.de",
-   "date": "2026-12-12T21:05:24.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "„Die Jungs sollen feiern – und die Fans sollen die Kneipen auseinander nehmen“",
-   "link": "https://geissblog.koeln/2026/12/pressekonferenz-1-fc-koeln-rb-leipzig-die-jungs-sollen-feiern/",
-   "summary": "René Wagner zeigt sich nach dem Sieg gegen RB Leipzig erleichtert. Der Trainer des 1. FC Köln erteilt den Fans einen Feier-Befehl. Die Pressekonferenz nach... Der Beitrag „Die Jungs sollen feiern – und die Fans sollen die Kneipen auseinander nehmen“ erschien zuerst auf GEISSBLOG ",
-   "source": "GEISSBLOG",
-   "date": "2026-12-12T20:36:38.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Party-Befehl vom Köln-Trainer: „Nehmt die Kneipen auseinander!“",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQjZxeWd3TENqQVItYXpsd2Q2Uzhia0d6RmtWV01pZVI0cW9BY1BUaUtYeFdjMnVhZDlaV0hxSm55V2hEU2pvQUtMRGo2anZ2bExmTm9kTVR1LU9oM2NMMEtZd2ZLSmgyMlVkQklzVVlIZ1hRSndKUkJlOEdscjJQTXQ0UmVmNS13VjFLV3JrNmdOZWJvbkc4bExsaUJlWTFZZjViQ0hUNDBHelp3SXlFam1fT0N4UG1vS3Excw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOQjZxeWd3TENqQVItYXpsd2Q2Uzhia0d6RmtWV01pZVI0cW9BY1BUaUtYeFdjMnVhZDlaV0hxSm55V2hEU2pvQUtMRGo2anZ2bExmTm9kTVR1LU9oM2NMMEtZd2ZLSmgyMlVkQklzVVlIZ1hRSndKUkJlOEdscjJQTXQ0UmVmNS13VjFLV3JrNmdOZWJvbkc4bExsaUJlWTFZZjViQ0hUNDBHel",
-   "source": "BILD",
-   "date": "2026-12-12T20:16:41.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Nordrhein-Westfalen: Kritik an FC-Trainer: Eine Kölner Gala, die auch Wagner guttut",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkt6TkhQNEVyWFplbmlaNEwxX3NrV0d6S2M1RXJrcktLMTNCd2ZOSXRXemZqa2xmR3g1eWtBbEFkMDhkZndid0RuZTNMWmQ5X25rcmNsd2dCYjNINWxreDdmMHl4VEwzWVB6QWJuZ2lTV09CMTRFcTJRQmxWNDkxbFlUM2F4WngwWm5fYUNWVUxxUjdPNll4ZlR2RXA0Q21NNDB2YndWeGJNbjVjSlFkMHFKMkRjS2FvUnJfck8zY1RWRWpXOVZtc1NSNWRVbGNM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkt6TkhQNEVyWFplbmlaNEwxX3NrV0d6S2M1RXJrcktLMTNCd2ZOSXRXemZqa2xmR3g1eWtBbEFkMDhkZndid0RuZTNMWmQ5X25rcmNsd2dCYjNINWxreDdmMHl4VEwzWVB6QWJuZ2lTV09CMTRFcTJRQmxWNDkxbFlUM2F4WngwWm5fYUNWVUxxUjdPNll4ZlR2RXA0Q21NNDB2YndWeGJNbj",
-   "source": "tagesschau.de",
-   "date": "2026-12-12T20:03:45.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "„Das Spiel ist für uns Gold wert“: Glücklicher FC dankt Zieler und Moore",
-   "link": "https://geissblog.koeln/2026/12/das-spiel-ist-fuer-uns-gold-wert-gluecklicher-fc-dankt-zieler-und-moore/",
-   "summary": "Der 1. FC Köln zeigt gegen RB Leipzig eine starke Reaktion, bezwingt den Favoriten deutlich mit 4:1 (3:1). Spieler und Trainer sind nach dem Sieg... Der Beitrag „Das Spiel ist für uns Gold wert“: Glücklicher FC dankt Zieler und Moore erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-12T19:16:55.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "„Nachteil für mich“: Leipzig-Trainer hat eine Sorge vor FC-Duell",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWZpZ2tQclg4dVdqMllYcUlkNVNtZHZGMXNFcHM4TmhwMGdGOHEzR0J4LUhudU51Rnp3MkxYTHNDY1NjSzE3NnFGaTM5ak1Kblllb2w5SmhaZnh3dnZuaG15cmJ2NDFIY0hPbXM0TkJrNWlLZFBMNG1WMTdhTG9JSWdhc1plTjFxeGpXRm1PTmF1VGdkZ0RxY0NaZDlwa3lFdm4tVktmejBYQTBCQ3JGMmZRbWZEZ0IxYmNZ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWZpZ2tQclg4dVdqMllYcUlkNVNtZHZGMXNFcHM4TmhwMGdGOHEzR0J4LUhudU51Rnp3MkxYTHNDY1NjSzE3NnFGaTM5ak1Kblllb2w5SmhaZnh3dnZuaG15cmJ2NDFIY0hPbXM0TkJrNWlLZFBMNG1WMTdhTG9JSWdhc1plTjFxeGpXRm1PTmF1VGdkZ0RxY0NaZDlwa3lFdm4tVktmejBYQT",
-   "source": "Express",
-   "date": "2026-12-11T14:52:49.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "„Kein gutes Bild“: FC-Edelfan leidet – und äußert sich zur Trainer-Debatte",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN29VcUNONHpsdzM3cnQ0NHpMUERSZ1RZMWEyS19VZ3FTTXNNbGZYbGVlQXJpYkdVZUNWZ0FVWVdEdFZCVDZPTGdwR3pqNjJFcWZwVHRGWlZmWjQxNUVoaFk4b2F3a0dndUJEUXV5UEZZM0JHNkNRcGVFaVJrUE40a0phNWZIeUI3SzFlWFdJV09MNE1KZ29SYjJSZi03RWdZMVZIWHM2QlM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN29VcUNONHpsdzM3cnQ0NHpMUERSZ1RZMWEyS19VZ3FTTXNNbGZYbGVlQXJpYkdVZUNWZ0FVWVdEdFZCVDZPTGdwR3pqNjJFcWZwVHRGWlZmWjQxNUVoaFk4b2F3a0dndUJEUXV5UEZZM0JHNkNRcGVFaVJrUE40a0phNWZIeUI3SzFlWFdJV09MNE1KZ29SYjJSZi03RWdZMVZIWHM2QlM?oc",
-   "source": "Express",
-   "date": "2026-12-11T14:26:59.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Wagner über Kölner Stimmungs-Achterbahn: \"Das kennen wir\"",
-   "link": "https://www.kicker.de/wagner-ueber-koelner-stimmungs-achterbahn-das-kennen-wir-1280165/video#omrss",
-   "summary": "In Köln werden nach Niederlagen schnell kritische Stimmen spürbar und nach Siegen genauso schnell euphorische. Wie es René Wagner aktuell verspürt erklärte der Effzeh-Trainer auf der Pressekonferenz.",
-   "source": "kicker",
-   "date": "2026-12-11T14:08:46.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "\"Etwas, das ihn stört\": Köln-Kapitän Schwäbe ist weiter fraglich",
-   "link": "https://www.kicker.de/etwas-das-ihn-stoert-koeln-kapitaen-schwaebe-ist-weiter-fraglich-1280134/artikel#omrss",
-   "summary": "Seit zwei Wochen wird Torhüter Marvin Schwäbe von Rückenproblemen geplagt. Die sind auch vor dem Heimspiel gegen RB Leipzig noch nicht vollends überwunden.",
-   "source": "kicker",
-   "date": "2026-12-11T13:14:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "1. FC Köln zu Hause \"bombenstark\" - Trainer Wagner will gegen RB Leipzig die Stimmungswende",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWTJiS1dyRjZsLXFMZUtQemJiRXlnNjVYd0NMbEhoYk9FTW1yTXFxM2dDN0NvMnRRZUVQWnRIR3pXWU1OZU5uNkl2THduYnhGbzlhNFpjNmdmMWR1RGRFSHBXVkk4UkhrQlBKblJiMUtvaE5nVTE2U1FielRSU0tWclRFNTVhZkpvQXd0TnBzTXN0R05FVHlkR0gyM01PT1ROZHEyTHVlMnRPY1A4QTVxaTdKNkhaTWpzTGZQNnM1enE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWTJiS1dyRjZsLXFMZUtQemJiRXlnNjVYd0NMbEhoYk9FTW1yTXFxM2dDN0NvMnRRZUVQWnRIR3pXWU1OZU5uNkl2THduYnhGbzlhNFpjNmdmMWR1RGRFSHBXVkk4UkhrQlBKblJiMUtvaE5nVTE2U1FielRSU0tWclRFNTVhZkpvQXd0TnBzTXN0R05FVHlkR0gyM01PT1ROZHEyTHVlMnRPY1",
-   "source": "Ligaportal",
-   "date": "2026-12-11T13:03:05.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Nicht schon wieder: Transfer-Gerücht lässt 1. FC Köln zittern",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeUxuOG9lSlFKODlCSE5wbW5BcnlVUFF3NThGaHVzOVRXZzl1S1FhazJ2Q2hZLU5WNnBWUDdKbmhLRzkxMzFqQTNxT3k4R19vYmp6cHZMOVYyVkhEUW5tVHJQaEo3clpnaExKUEZuOHJVaVd1UGZqOF9Zd2N5a2t6cDVENTg5cE9nOVFUNUVxcUNnQlNXY0l3U0dmRWRfR1dFazIxZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPeUxuOG9lSlFKODlCSE5wbW5BcnlVUFF3NThGaHVzOVRXZzl1S1FhazJ2Q2hZLU5WNnBWUDdKbmhLRzkxMzFqQTNxT3k4R19vYmp6cHZMOVYyVkhEUW5tVHJQaEo3clpnaExKUEZuOHJVaVd1UGZqOF9Zd2N5a2t6cDVENTg5cE9nOVFUNUVxcUNnQlNXY0l3U0dmRWRfR1dFazIxZw?oc=5\" t",
-   "source": "DerWesten",
-   "date": "2026-12-10T20:33:01.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "„Tolles Gefühl“: Verletzter FC-Star jubelt über kölschen Jungen",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0VOUzZ1cVF1TnJ1bnpleEN5Mmx3UmNIX0djdjhRWnJjWDZocTZoUFZmZkY0cHlRYnZtbTRKMFQ0cndncl8tMFRUQm8xWlFuR1FOa3F6Y25kQVJjdkxrdG9LVnNGNEZHNmJ1dHBFa3FKbGhkNERHNUkzUTZqSVk2Ry1YU28tekJvS0ZtVkpJVndtanpOTndOQWpFcEdxUlpsOS1hRU5vRWhkQVdfRmJlbFVLTzhzRFBoU2c?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0VOUzZ1cVF1TnJ1bnpleEN5Mmx3UmNIX0djdjhRWnJjWDZocTZoUFZmZkY0cHlRYnZtbTRKMFQ0cndncl8tMFRUQm8xWlFuR1FOa3F6Y25kQVJjdkxrdG9LVnNGNEZHNmJ1dHBFa3FKbGhkNERHNUkzUTZqSVk2Ry1YU28tekJvS0ZtVkpJVndtanpOTndOQWpFcEdxUlpsOS1hRU5vRWhkQV",
-   "source": "Express",
-   "date": "2026-12-10T18:36:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Trainer zeigte ihm Kinder im Rollstuhl – dreimal Bruch im Rücken: Ex-FC-Profi packt aus",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHNuNVZ0MEF0RV9seWFrOTZSbHBhd290QWJZSERSNVl5QzMxcTRXdmNvSmgzZlJGWk42ZkFHR1QydmYtbTNWd2VsY21Wc1V4YXJTcHAtTkc2VGJzSUVfZl92MHJMRF9yZENiX3g5UXMtUi1sUFQ5R2p4eGVGYmMxTi13TDB6MUdWS0Y3aUMyT2JDeGF4TkF0Xzgwbk9wWW1sSHFlZDVsbDRBejA0MGNXeThoUWhFdXdu?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHNuNVZ0MEF0RV9seWFrOTZSbHBhd290QWJZSERSNVl5QzMxcTRXdmNvSmgzZlJGWk42ZkFHR1QydmYtbTNWd2VsY21Wc1V4YXJTcHAtTkc2VGJzSUVfZl92MHJMRF9yZENiX3g5UXMtUi1sUFQ5R2p4eGVGYmMxTi13TDB6MUdWS0Y3aUMyT2JDeGF4TkF0Xzgwbk9wWW1sSHFlZDVsbDRBej",
-   "source": "Express",
-   "date": "2026-12-10T12:59:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Nach Fan-Protesten: Linton Maina stellt sich demonstrativ hinter Köln-Trainer Wagner",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd2JnOWNtODA4MWhwYlZkMmhNUjVJakhGZ3k4Z0dJNVBibnhkNFN3NmpzWXJBQWNINmF3dGFCVDZQdkctQ2hZeHo2VS1QdmhTRkFEVEQzWWJOLXpzdWd5SnQwSE5KZTlya1lxbHNzQ2xMeWFDX3lCM29zbnc1MkF5bFJYOTU2UzlGbHp5M1QxTjMwOEE3Y24zWTAtSlpfdHh4d2FXckxaNVRPX0VsMTFmdThPUFBvNy1vRE1FX0130gHDAUFVX3lxTE9XZW5icVlOVVJaY0tNN1NjNlZRSUpmWk5aMWtrX2tmYzI0VjQxTk5nVGtVUy1pdUczb1IzWXVBSGgxU2twME9KaGxZOXNrQXdTU2M2MkFKSUtJNU83SEhuQjhtd0xpMFprMU9NZnRoc3ZOVVNweDdDQmQtcjhBVjVhQWgwWHN0eFpYMnBWLU10QldibTdjUWpDSlRJcmxDc3ZPeXgydkJhQ0tkRV9aR0paOU1Wa2Q4aVZ2aWVwZEJWZ3dVUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPd2JnOWNtODA4MWhwYlZkMmhNUjVJakhGZ3k4Z0dJNVBibnhkNFN3NmpzWXJBQWNINmF3dGFCVDZQdkctQ2hZeHo2VS1QdmhTRkFEVEQzWWJOLXpzdWd5SnQwSE5KZTlya1lxbHNzQ2xMeWFDX3lCM29zbnc1MkF5bFJYOTU2UzlGbHp5M1QxTjMwOEE3Y24zWTAtSlpfdHh4d2FXckxaNVRPX0",
-   "source": "Tribuna.com",
-   "date": "2026-12-09T22:28:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
-   "link": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel#omrss",
-   "summary": "Zum Wochenstart meldet der 1. FC Köln zwei positive Nachrichten beim Personal. Doch Torhüter Marvin Schwäbe tritt wieder kürzer.",
-   "source": "kicker",
-   "date": "2026-12-08T09:48:34.000Z",
-   "tags": [
-    "Personal"
    ]
   }
  ]

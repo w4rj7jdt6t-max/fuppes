@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-14T05:06:34.940Z",
+ "updated": "2026-12-15T01:48:52.126Z",
  "fc": [
   {
    "start": "2025-12-20T14:30:00.000Z",
@@ -1901,15 +1901,6 @@ window.FUPPES_DATA["spielinfo"] = {
    "quotes": [
     "Uns hat die Griffigkeit gefehlt"
    ]
-  },
-  {
-   "who": "fc",
-   "id": "6KvmBNCVrPA",
-   "title": "Pressekonferenz vor Kiel | 1. FC Köln",
-   "date": "2026-11-30T09:19:24+00:00",
-   "url": "https://www.youtube.com/watch?v=6KvmBNCVrPA",
-   "summary": "Der 1. FC Köln trifft im DFB-Pokal-Achtelfinale auf Holstein Kiel. Das Spiel findet am Dienstag, 01. Dezember 2026, um 18.00 Uhr im Holstein Stadion statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Montag, 30. November 2026, um 10.00 Uhr die Fragen der Presse. Der PK-Livestream",
-   "quotes": []
   }
  ],
  "referees": [
