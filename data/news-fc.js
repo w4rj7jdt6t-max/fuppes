@@ -1,15 +1,86 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-15T01:48:49.947Z",
+ "updated": "2026-12-15T21:42:44.223Z",
  "items": [
   {
-   "title": "Punkte-Ziel erfüllt: Darum beantwortet Kessler die Trainerfrage nicht",
-   "link": "https://geissblog.koeln/2026/12/punkte-ziel-erfuellt-darum-beantwortet-kessler-die-trainerfrage-nicht/",
-   "summary": "Mit dem 4:1-Sieg gegen RB Leipzig hat René Wagner das interne Punkte-Ziel für Weihnachten erreicht. Warum Thomas Kessler die Trainerfrage nach dem wohl eindrucksvollsten Saisonsieg... Der Beitrag Punkte-Ziel erfüllt: Darum beantwortet Kessler die Trainerfrage nicht erschien zuers",
-   "source": "GEISSBLOG",
-   "date": "2026-12-14T23:01:00.000Z",
+   "title": "1. FC Köln und Trainer Kwasniok einigen sich außergerichtlich – Erneute KSC-Gerüchte",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjB3a3BNVXc3VFNENVZudno3WWQ4ZUVudFVzSlFZVHhFRTZsRHBCRjBSZDBvWHFoeVZyTEJ4T1A1alUyOVFfY3pkSmRxN2JvMjJSUE4tWk9HdFV6cDkteldYd1VtRzNrejFTZW1WWDFqNl9fX2E2a24tb3RUOTFFalNjXzBnaGlnZEFIS09WbzhKT1pkNWtBN1hGRFVuTmpwUzdlQmZLc1Q3bjZYSnF4anBwOF9YdXdQc014ZS02NUxWZWI5UGdz?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjB3a3BNVXc3VFNENVZudno3WWQ4ZUVudFVzSlFZVHhFRTZsRHBCRjBSZDBvWHFoeVZyTEJ4T1A1alUyOVFfY3pkSmRxN2JvMjJSUE4tWk9HdFV6cDkteldYd1VtRzNrejFTZW1WWDFqNl9fX2E2a24tb3RUOTFFalNjXzBnaGlnZEFIS09WbzhKT1pkNWtBN1hGRFVuTmpwUzdlQmZLc1Q3bj",
+   "source": "Transfermarkt",
+   "date": "2026-12-15T20:36:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Verein"
+   ]
+  },
+  {
+   "title": "Kwasniok und Köln legen Rechtsstreit vorzeitig bei",
+   "link": "https://www.kicker.de/kwasniok-und-koeln-legen-rechtsstreit-vorzeitig-bei-1281499/artikel#omrss",
+   "summary": "Nach seiner Freistellung im März hatten sich Trainer Lukas Kwasniok und der 1. FC Köln zuletzt vor Gericht wiedergesehen. Dieser Konflikt wurde nun beigelegt.",
+   "source": "kicker",
+   "date": "2026-12-15T20:11:16.000Z",
    "tags": [
     "Verein"
+   ]
+  },
+  {
+   "title": "1. FC Köln: Gerichts-Termin aufgehoben: Köln einigt sich mit Ex-Trainer Lukas Kwasniok",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV2ZCZ3h2OWFmZExMTDBsY2FpTDQtSHdQd3VMaGRVWEVaSm0zSTlja1dwSWYyVTFNZHVSak5uRFNadFJfc2RRUF9UWTE1TGRXcG5JV3NkZWZwX1JnaVRfRHZpOXZTN1REUWszZG1ycGZOaXVURmRlYVJoNEItcHFtMXFPNmI5N2Q1eGZEMmRGVVJGZXNJbDhMRFN0S0xBMGRkV1lMT0hfU3VwbGhFS0d5Q1F5dDBJdlh2OHlzV0xKeEtFZXdlaVB3MjhHblE5UFhhZGJJbmJ2NkRad2NtR1E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV2ZCZ3h2OWFmZExMTDBsY2FpTDQtSHdQd3VMaGRVWEVaSm0zSTlja1dwSWYyVTFNZHVSak5uRFNadFJfc2RRUF9UWTE1TGRXcG5JV3NkZWZwX1JnaVRfRHZpOXZTN1REUWszZG1ycGZOaXVURmRlYVJoNEItcHFtMXFPNmI5N2Q1eGZEMmRGVVJGZXNJbDhMRFN0S0xBMGRkV1lMT0hfU3VwbG",
+   "source": "BILD",
+   "date": "2026-12-15T18:18:33.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "FC hielt Schwäbe-Diagnose geheim: Köln-Kapitän lehnt Auslands-Angebot ab",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb19Yc2JwbkVvVWhQU09UR2JudHNlQWZvRUtuLThSU3ViWF9Db1hzdHZGU2djS1l5MFBPWnZLSDdRbzRyZkxPRkNPeDhNQnYxeVJrRjZMUFN1Q2xTS2U2NGtZY2Q1WmtyRll3RzJMT01QNFctdVRrUEZjREdaekY1dThPZE84V3ZiNDFMNVFGQzJ1cVNkakZnREZLdXdCcDNEZFJ5bXVn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNb19Yc2JwbkVvVWhQU09UR2JudHNlQWZvRUtuLThSU3ViWF9Db1hzdHZGU2djS1l5MFBPWnZLSDdRbzRyZkxPRkNPeDhNQnYxeVJrRjZMUFN1Q2xTS2U2NGtZY2Q1WmtyRll3RzJMT01QNFctdVRrUEZjREdaekY1dThPZE84V3ZiNDFMNVFGQzJ1cVNkakZnREZLdXdCcDNEZFJ5bXVn?oc=5\"",
+   "source": "Express",
+   "date": "2026-12-15T14:24:14.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "1. FC Köln: Ex-Berater fordert Geld, Streit um El Malas Vertrag bis 2031",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFhqYV80YWFEQ1N4UER4a0VwbjlQM1d5bUwxVkJ0ZGVnUkowR0d4TGltX3hIZ2w0SGM4RnZvZVhXS1FmODVlOVc0dkttQXo1Wk0xQnl2ZFR4TDExODVHaUJLUjNDS1QxTUVhWkM4eWppYy1MYmVPbklfYll1WHA0MXBYQmJGdFBLNmpiWWFIZ05XMTN3QnFZNlVJajM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFhqYV80YWFEQ1N4UER4a0VwbjlQM1d5bUwxVkJ0ZGVnUkowR0d4TGltX3hIZ2w0SGM4RnZvZVhXS1FmODVlOVc0dkttQXo1Wk0xQnl2ZFR4TDExODVHaUJLUjNDS1QxTUVhWkM4eWppYy1MYmVPbklfYll1WHA0MXBYQmJGdFBLNmpiWWFIZ05XMTN3QnFZNlVJajM?oc=5\" target=\"_bla",
+   "source": "News zur deutschen Nationalmannschaft",
+   "date": "2026-12-15T11:53:00.000Z",
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "1. FC Köln: Stürmer dreht auf: Ragnar Aches Kampfansage vor Transfer-Entscheidung",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSTgzSzFBTXgxSC1Zb0ZEc05YMWtSajZHR3d3YzlBNmxIY3l3UEZvRkh5OUFZSHBpbmJ5eXFwMHNhREttVDRXOXctcGhZSk5QVlc0ZFpab2VDN1FQWUxyNWxPYXBNazZzbERQb0xFeXp5WGFEMDljTkg2VG9XdzhFVUFwTjFXQjEzLXJaRjMzamlkdTA2NE9kNzQ1TkZ3Z20xU3RhVTZwaEZZLTBMOC10b0c2NGFKSG5mRHNKaERtQjF6RktmeW0wRGlJaWxtano2WUJiT253dw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSTgzSzFBTXgxSC1Zb0ZEc05YMWtSajZHR3d3YzlBNmxIY3l3UEZvRkh5OUFZSHBpbmJ5eXFwMHNhREttVDRXOXctcGhZSk5QVlc0ZFpab2VDN1FQWUxyNWxPYXBNazZzbERQb0xFeXp5WGFEMDljTkg2VG9XdzhFVUFwTjFXQjEzLXJaRjMzamlkdTA2NE9kNzQ1TkZ3Z20xU3RhVTZwaEZZLT",
+   "source": "BILD",
+   "date": "2026-12-15T09:23:26.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Spektakuläres FC-Bayern-Gerücht Transfer-Experte nennt es im Kerner-Podcast „kompletten Quatsch“",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQV9qbmV5dVVtV0M1OUo4dzNNYzA5YnhUVURBOGVoOVNOaTRWV25RLVNid2thUEVPeWNMYldPU2g5eW14Mjc4cl9Za3ZVSnJlVGg0QjJoa19ZTkJXbFMwUHV1bmRmMTBGQklqam8zd2MyMXpkUkVJNmNUYkxfTFBXdnlpU3RIUVpoMVd0eFZuSHk2SU9sRFZEaThxS0toNExiRVJRYl91WElUY2JGX1EzTmVNZXZSTU5kQUlGRlh1VElGU1NMTXFudXozR1doRGNkajFvdGlPUy1PSDZSdWotMU9lQmQ1X1F1Q1EtcmZDaw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQV9qbmV5dVVtV0M1OUo4dzNNYzA5YnhUVURBOGVoOVNOaTRWV25RLVNid2thUEVPeWNMYldPU2g5eW14Mjc4cl9Za3ZVSnJlVGg0QjJoa19ZTkJXbFMwUHV1bmRmMTBGQklqam8zd2MyMXpkUkVJNmNUYkxfTFBXdnlpU3RIUVpoMVd0eFZuSHk2SU9sRFZEaThxS0toNExiRVJRYl91WElUY2",
+   "source": "Express",
+   "date": "2026-12-15T09:10:25.000Z",
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Neuer Name auf der Transferliste: Bayern nimmt Köln-Star ins Visier",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkc0cEg2cnFHb1h1dElUQ01GS1FWTU1rUFVTRE8ycVFHZ3VGVV9CT0lESjZjV2ItWXNPa3EtZ2NBWkJRY3R2dmdsQzlpbXREVG9VOHhHcExoVHhuQkIwalJvdW1GenAyU1pwalRva1VtVllaekxmeTVNWFZob1VyQ3NYSWtma2lFbG5XZ1JBV1BSVV9SUURJV216Mmw0TTJpdXc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkc0cEg2cnFHb1h1dElUQ01GS1FWTU1rUFVTRE8ycVFHZ3VGVV9CT0lESjZjV2ItWXNPa3EtZ2NBWkJRY3R2dmdsQzlpbXREVG9VOHhHcExoVHhuQkIwalJvdW1GenAyU1pwalRva1VtVllaekxmeTVNWFZob1VyQ3NYSWtma2lFbG5XZ1JBV1BSVV9SUURJV216Mmw0TTJpdXc?oc=5\" targ",
+   "source": "FCBinside",
+   "date": "2026-12-15T08:00:26.000Z",
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -43,19 +114,9 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Schwäbe fällt bis Jahresende aus! FC-Kapitän winkt bei Transferanfrage ab",
-   "link": "https://geissblog.koeln/2026/12/schwaebe-faellt-bis-jahresende-aus-fc-kapitaen-winkt-bei-transferanfrage-ab/",
-   "summary": "Der 1. FC Köln muss im letzten Bundesliga-Spiel des Jahres 2026 auf Kapitän Marvin Schwäbe verzichten. Der GEISSBLOG kann einen Sky-Bericht bestätigen. Zum Glück hat... Der Beitrag Schwäbe fällt bis Jahresende aus! FC-Kapitän winkt bei Transferanfrage ab erschien zuerst auf GEISS",
-   "source": "GEISSBLOG",
-   "date": "2026-12-14T18:19:11.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Vorsichtsmaßnahme nach Rückenproblemen: Schwäbe fehlt Köln auch gegen Mainz",
    "link": "https://www.kicker.de/vorsichtsmassnahme-nach-rueckenproblemen-schwaebe-fehlt-koeln-auch-gegen-mainz-1281179/artikel#omrss",
-   "summary": "Torhüter Marvin Schwäbe wird dem 1. FC Köln auch beim letzten Heimspiel des Jahres fehlen. Der 31-Jährige kuriert seine Rückenprobleme aus.",
+   "summary": "Torhüter Marvin Schwäbe wird dem 1. FC Köln auch beim letzten Spiel des Jahres fehlen. Der 31-Jährige kuriert seine Rückenprobleme aus.",
    "source": "kicker",
    "date": "2026-12-14T18:05:17.000Z",
    "tags": [
@@ -114,37 +175,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "„Falls ich nicht mehr die Chance bekomme“: Wagner spricht ungefragt über Neuzugang",
-   "link": "https://geissblog.koeln/2026/12/falls-ich-nicht-mehr-die-chance-bekomme-wagner-spricht-ungefragt-ueber-neuzugang/",
-   "summary": "Mit seiner Einwechslung gegen Leipzig endete für Gideon Mensah eine fast dreimonatige Durststrecke. Der Neuzugang des 1. FC Köln stand in der Bundesliga seit dem... Der Beitrag „Falls ich nicht mehr die Chance bekomme“: Wagner spricht ungefragt über Neuzugang erschien zuerst auf ",
-   "source": "GEISSBLOG",
-   "date": "2026-12-14T13:30:00.000Z",
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Köln würde Luca Waldschmidt im Winter ablösefrei ziehen lassen - Medien",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVk2T0FzMVFZbFA4cG5uM1NneWtSdVdlZnE4WDJhLVB1cUJFajNxa0ZzVXJac3c5eW1RRkFXX3p0azRmMm9zZC15b0ZaN0Vpd3NmUmtyWGtMVnpxSWdKYXkyZThUTjk1WFl0dk53WEt6Y1JoZUc5WkkyTjQ2aTFWZTliMU9Yang5OG1ORnViTzk4akNjM0Z6Y2NZWFVSU1FjTnlnUHh3T3hZRENFREHSAbMBQVVfeXFMTnVFVFRtNnFzUVFmSzRDR0lGdkZuQ2YzNDhfNWFsMDgwdzB6dGlrX2JPdU1Wd2cxY2NHN3VIR0gzalZrY2dycm9YTkl1WUFyem1QRkt0YmdoTkFCV05YVmMzT0JnMDg2czI2TXl6bXBLRE5vU2I2YU9yRHBZTGZnTHRKaXhzc3pmU05zVXBOc1h2SGFFeE10Rk5fa2Y3QTdXMzZVMmJhczBhTXJrd19JdjNXVkU?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVk2T0FzMVFZbFA4cG5uM1NneWtSdVdlZnE4WDJhLVB1cUJFajNxa0ZzVXJac3c5eW1RRkFXX3p0azRmMm9zZC15b0ZaN0Vpd3NmUmtyWGtMVnpxSWdKYXkyZThUTjk1WFl0dk53WEt6Y1JoZUc5WkkyTjQ2aTFWZTliMU9Yang5OG1ORnViTzk4akNjM0Z6Y2NZWFVSU1FjTnlnUHh3T3hZRE",
-   "source": "Tribuna.com",
-   "date": "2026-12-14T12:23:00.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Dämpfer für Stürmer-Klausel – und Berater-Wechsel als Transfer-Vorbote?",
-   "link": "https://geissblog.koeln/2026/12/daempfer-fuer-stuermer-klausel-und-berater-trennung-als-transfer-vorbote/",
-   "summary": "Zwei Routiniers erlebten die Galavorstellung des 1. FC Köln gegen RB Leipzig nur von der Seitenlinie: Marius Bülter erhielt zwei Wochen nach seinem Hattrick ebenso... Der Beitrag Dämpfer für Stürmer-Klausel – und Berater-Wechsel als Transfer-Vorbote? erschien zuerst auf GEISSBLOG",
-   "source": "GEISSBLOG",
-   "date": "2026-12-14T11:30:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Vertrag"
-   ]
-  },
-  {
    "title": "Ablösefrei: 1. FC Köln forciert Waldschmidt-Wechsel",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzlpdFJOMGpDcnhfWlQ2d004TUdBZTJzVjc5ZDNDVVZiN3IwcGFQQmY0Y2lFT0hVdkFWbF9yeHFnRXBVajhRTWtXZ1Frd25BMUZGMERUUDdzdmdmSjFKSTdQMFNoeEtCT25jdGNMejMtb0R0bWItVm1UanJDTm9WaFVHUk05aUNEWE9ERjRrclZFVGdnWWRHNFl3UjRCdkVfZUNrWFhUNA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzlpdFJOMGpDcnhfWlQ2d004TUdBZTJzVjc5ZDNDVVZiN3IwcGFQQmY0Y2lFT0hVdkFWbF9yeHFnRXBVajhRTWtXZ1Frd25BMUZGMERUUDdzdmdmSjFKSTdQMFNoeEtCT25jdGNMejMtb0R0bWItVm1UanJDTm9WaFVHUk05aUNEWE9ERjRrclZFVGdnWWRHNFl3UjRCdkVfZUNrWFhUNA?oc=",
@@ -152,16 +182,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-14T10:56:24.000Z",
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Zweiter Debütant: Darum durfte U21-Torjäger trotz Sperre mitjubeln",
-   "link": "https://geissblog.koeln/2026/12/zweiter-debuetant-darum-durfte-u21-torjaeger-trotz-sperre-mitjubeln/",
-   "summary": "Nilas Yacobi hat am Samstag für den 1. FC Köln gegen RB Leipzig sein Profi-Debüt gefeiert. Der Torjäger der U21 kam in der Schlussminute zum... Der Beitrag Zweiter Debütant: Darum durfte U21-Torjäger trotz Sperre mitjubeln erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-14T09:00:00.000Z",
-   "tags": [
-    "Personal"
    ]
   },
   {
@@ -182,26 +202,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-14T07:38:01.000Z",
    "tags": [
     "Leihe"
-   ]
-  },
-  {
-   "title": "Transfergerücht: Interessiert sich der FC Bayern für Mikey Moore?",
-   "link": "https://geissblog.koeln/2026/12/transfergeruecht-interessiert-sich-der-fc-bayern-fuer-mikey-moore/",
-   "summary": "Mikey Moore beginnt beim 1. FC Köln in Fahrt zu kommen. Nun taucht ein Transfergerücht auf, wonach der FC Bayern München die Entwicklung des Engländers... Der Beitrag Transfergerücht: Interessiert sich der FC Bayern für Mikey Moore? erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-13T18:48:00.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Auch mit neuem Trainer: Fortuna Kölns Talfahrt geht weiter",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX2FUYnpxVzVCUk5pbkFaY3NnMFctcUFrNWxBTkt6RkUyUDdvOXVPc3RNaml1R0tSYmdLQnpjTVhmVUhXWGFicThlUUNqcWlTVzlKMTFVUXFLT2lsNHBNSWFndVh1LXl5ODFYY01UTTlvUjZBOEtEd1Y0U2o0QXF1NElQcFI3RW43U0pnWlZTSVJZNGZlY09xMlFPZHBLVzRFcnI1N3diNW9kM2Nuc2tmVWxxbTE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNX2FUYnpxVzVCUk5pbkFaY3NnMFctcUFrNWxBTkt6RkUyUDdvOXVPc3RNaml1R0tSYmdLQnpjTVhmVUhXWGFicThlUUNqcWlTVzlKMTFVUXFLT2lsNHBNSWFndVh1LXl5ODFYY01UTTlvUjZBOEtEd1Y0U2o0QXF1NElQcFI3RW43U0pnWlZTSVJZNGZlY09xMlFPZHBLVzRFcnI1N3diNW9kM2",
-   "source": "Express",
-   "date": "2026-12-13T17:50:32.000Z",
-   "tags": [
-    "Verein"
    ]
   }
  ]
