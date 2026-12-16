@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:51:38.023Z",
+ "updated": "2026-12-16T19:55:46.468Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,33 +43,144 @@
  },
  "items": [
   {
-   "title": "FC Liverpool vor Schnäppchen-Transfer?",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS010VjlJMnIyaWdZM2hNLVRzQTBENi1ZRm9IUDZERUNaZTBTQUpjbFZPTk4tbVU5bUlad1ZPcVVCenhTWjdlS2ZfblFqSWVfWFI4S1VCTlZmcFN6TkRwbUNEd1RSRWptN1FvLTRGX000ZndyQ1F1VmZhU25YdGRSYkgxdHBscmdLTDZXZEFBVmFlX2Nf?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPS010VjlJMnIyaWdZM2hNLVRzQTBENi1ZRm9IUDZERUNaZTBTQUpjbFZPTk4tbVU5bUlad1ZPcVVCenhTWjdlS2ZfblFqSWVfWFI4S1VCTlZmcFN6TkRwbUNEd1RSRWptN1FvLTRGX000ZndyQ1F1VmZhU25YdGRSYkgxdHBscmdLTDZXZEFBVmFlX2Nf?oc=5\" target=\"_blank\">FC Live",
-   "source": "Fussball Transfers",
-   "date": "2026-12-16T09:39:42.000Z",
+   "title": "Transfer-Hammer im Revier! Schalke mit BVB-Talent Ritter einig: Jetzt geht es um die Ablöse",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYURidVVJRHhFdnEtdkRseFFUSHpsUGZFdDVISGZuQjBNYzd6cTJiVWxFUmdUSzFfd19DRkxXeEYtQV9SeDg0dUJCUVpEY29vbG9jNkVadWZhYVFBMEYyTGR1S2F4emlUUnptUUtXbjNDTUhDUW5HODRyb29NbFd3UjlFUVVKTVloY19qQkE0ZGJLTjRrMDNaU1h5U0lRMkt0ek5JOGJYVFRRM1JPRnRDU09TcUMxSVJzS3VSNDZiNFBmNDVlektJNHRxS3NDcVRiM3hQN252MA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYURidVVJRHhFdnEtdkRseFFUSHpsUGZFdDVISGZuQjBNYzd6cTJiVWxFUmdUSzFfd19DRkxXeEYtQV9SeDg0dUJCUVpEY29vbG9jNkVadWZhYVFBMEYyTGR1S2F4emlUUnptUUtXbjNDTUhDUW5HODRyb29NbFd3UjlFUVVKTVloY19qQkE0ZGJLTjRrMDNaU1h5U0lRMkt0ek5JOGJYVFRRM1",
+   "source": "Sky.de",
+   "date": "2026-12-16T19:54:00.000Z",
    "fee": null,
    "clubs": [
-    "Liverpool"
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Spekulationen um einen Transfer zum FC Bayern: Oliver Baumann reagiert mit einem Scherz",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSUZtUngwaFF0dWRwSW4yTkw1eVNDamhfamlMenhYSnRIeGM1T2k2SGFnbGhsZC1Gb2tocVhES09sek45RDNEQ05IejdITEY5OHpqYVNYX0lmNjlwUC1wSDFOeFdpSXAyWjJUYmtRYnQyQmIxNDBzWktpQXMyblZDV2NmZDVFdmExSFo3aE9NTVZ1M3NMUlZmS3Qwb3NsNk1uak0waGx2RDZKZXV3UTB1dHRlT1dVVzVVR29HSllRRmROWXdfcnEtUjRDcnFFN3d4OTN5bGREOF8?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSUZtUngwaFF0dWRwSW4yTkw1eVNDamhfamlMenhYSnRIeGM1T2k2SGFnbGhsZC1Gb2tocVhES09sek45RDNEQ05IejdITEY5OHpqYVNYX0lmNjlwUC1wSDFOeFdpSXAyWjJUYmtRYnQyQmIxNDBzWktpQXMyblZDV2NmZDVFdmExSFo3aE9NTVZ1M3NMUlZmS3Qwb3NsNk1uak0waGx2RDZKZX",
+   "source": "SPOX",
+   "date": "2026-12-16T18:45:57.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Eigner verlängert in Eltersdorf und könnte Vereinsgeschichte schreiben",
+   "link": "https://www.kicker.de/eigner-verlaengert-in-eltersdorf-und-koennte-vereinsgeschichte-schreiben-1281747/artikel#omrss",
+   "summary": "Bernd Eigner rangiert mit Aufsteiger SC Eltersdorf in der Regionalliga Bayern knapp über dem Strich. Doch die Verbindung zwischen dem Ex-Profi und dem Klub geht tiefer, was in der erneuten Vertragsverlängerung mündete.",
+   "source": "kicker",
+   "date": "2026-12-16T16:19:57.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Winter-Transfer: Foden beim FC Bayern angeboten",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYTYtU1JyYzJnaE9RQ0gzcHh1OGJaZWVZbmpHYTBfS3B3MkVWTUpQNGhUNVlKeE9Iam5Gc2FyX3JKM0QwS0JGVnlYcXNQek5WYTVMcUtjZmYxVUdYNHRDX0FldS1UNkVzaEVhRVVRdUphRkt0cDRVRHRPVkZiRGtSZHlZZlE5cVpJNlJlbUY2VTduYmFnemU5ZE9INlJpaUoyYTQxanNrUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNYTYtU1JyYzJnaE9RQ0gzcHh1OGJaZWVZbmpHYTBfS3B3MkVWTUpQNGhUNVlKeE9Iam5Gc2FyX3JKM0QwS0JGVnlYcXNQek5WYTVMcUtjZmYxVUdYNHRDX0FldS1UNkVzaEVhRVVRdUphRkt0cDRVRHRPVkZiRGtSZHlZZlE5cVpJNlJlbUY2VTduYmFnemU5ZE9INlJpaUoyYTQxanNrUQ?oc=",
+   "source": "Fussball Transfers",
+   "date": "2026-12-16T15:53:19.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "ManCity-Star offenbar beim FC Bayern angeboten",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFdWYUxYTDM2RGdmM0lxMkUyMkJRZ2ptTmh4NTlwZHAwcG5SdW5MUEVJc21ITmRBNGc1R2Z2cThzZGEzZzZPZG5USURnUkZ2eEQ0bl9BNlowNDVQa3dKNXlOY3drWElWV1N3NFFTRXRIX3cxVE9FN2tTT2ZsZWN3SmUyU2VQeHRKVmRDag?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxORFdWYUxYTDM2RGdmM0lxMkUyMkJRZ2ptTmh4NTlwZHAwcG5SdW5MUEVJc21ITmRBNGc1R2Z2cThzZGEzZzZPZG5USURnUkZ2eEQ0bl9BNlowNDVQa3dKNXlOY3drWElWV1N3NFFTRXRIX3cxVE9FN2tTT2ZsZWN3SmUyU2VQeHRKVmRDag?oc=5\" target=\"_blank\">ManCity-Star offe",
+   "source": "sport.de",
+   "date": "2026-12-16T15:11:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
    ],
    "tags": [
     "Gerücht"
    ]
   },
   {
-   "title": "Fußball-Transfergerüchte heute: Atletico denkt an BVB-Leihe – Sané vor Tigers-Wechsel?",
+   "title": "Großes Leistungsgefälle in der Eintracht-Abwehr: Winter-Transfers als Chance und Verpflichtung",
+   "link": "https://www.kicker.de/grosses-leistungsgefaelle-in-der-eintracht-abwehr-winter-transfers-als-chance-und-verpflichtung-1281587/artikel#omrss",
+   "summary": "Die Eintracht-Abwehr steht weiterhin nicht sattelfest, in Leverkusen kommt es einmal mehr zur Reifeprüfung. Danach ist Sportvorstand Joti Chatzialexiou gefordert: Wie viele neue Verteidiger sollte er im Winter an Land ziehen?",
+   "source": "kicker",
+   "date": "2026-12-16T15:02:46.000Z",
+   "fee": null,
+   "clubs": [
+    "Leverkusen"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Überraschender Transfer-Vorschlag für Bayern: Wildert Kompany bei Real?",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTU03cEFwd1NKZVpWMnU1OE9CVmhZaHBXbWYyUU5kWGgxcUFsYUo2N1dkVFNBNi1ZdlJLV3QxNFJqRTVGeVdJZlEzX1JQQmNyR1JsdzFYYU11NnlMeXc3MnR0aFRDb3pjcXhqRDR3bGdmbXp1U2JLS3V5dW1TOWMyRWlIUENpaVFfOXA2dnBmTzZDVDZS?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNTU03cEFwd1NKZVpWMnU1OE9CVmhZaHBXbWYyUU5kWGgxcUFsYUo2N1dkVFNBNi1ZdlJLV3QxNFJqRTVGeVdJZlEzX1JQQmNyR1JsdzFYYU11NnlMeXc3MnR0aFRDb3pjcXhqRDR3bGdmbXp1U2JLS3V5dW1TOWMyRWlIUENpaVFfOXA2dnBmTzZDVDZS?oc=5\" target=\"_blank\">Überras",
+   "source": "90min.de",
+   "date": "2026-12-16T12:54:21.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Arsenal verlängert mit Timber",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPall6VTBZVTRXYnRKM0xVLUFFX2xyRlF5Xzc3bS0waWp4VkU0dlBGLUpRc19DMnZHRVV5S2pmMnk4cjRncnVpejNPSkVxbkFiSy0wbmZLU25rSW0xUmpaQ0tFR0NBc0N6ZTdSZDJ0ZUpPNFF1enNpMDJsMTM1OWxtWDg5RUs0aG5CdHc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPall6VTBZVTRXYnRKM0xVLUFFX2xyRlF5Xzc3bS0waWp4VkU0dlBGLUpRc19DMnZHRVV5S2pmMnk4cjRncnVpejNPSkVxbkFiSy0wbmZLU25rSW0xUmpaQ0tFR0NBc0N6ZTdSZDJ0ZUpPNFF1enNpMDJsMTM1OWxtWDg5RUs0aG5CdHc?oc=5\" target=\"_blank\">Arsenal verlängert m",
+   "source": "Kicker",
+   "date": "2026-12-16T11:38:28.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Offiziell: Nach Rice verlängert auch Timber beim FC Arsenal",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQU9FVzRzN2RRdmcySFQ3NEFKTmtra3RfdkFBQ0ZKLU1ObjA1LVk2VWNkQ1FpSTB4QnZyam0zYjZ0TlBWU0ZvNWo3Z1lTNmU2YzBuRGc3bFA3X3pSMEZGeGRmMHZ4emRfeUNmelQ5bElhNjhadE9QZldueUF3SWo5T2ZXWFRuMkc4QVhWaF9STU5wN1dtNEFYMmZscGtuQU44eURBd3lvNk5nZHhmN3lkMDk3aW1obkRyVXlISHFFTzYxZUM2Q2dHWExZcXFmY3NPajJROHI4MWZ5MW1Ha2x3MjgtRkk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQU9FVzRzN2RRdmcySFQ3NEFKTmtra3RfdkFBQ0ZKLU1ObjA1LVk2VWNkQ1FpSTB4QnZyam0zYjZ0TlBWU0ZvNWo3Z1lTNmU2YzBuRGc3bFA3X3pSMEZGeGRmMHZ4emRfeUNmelQ5bElhNjhadE9QZldueUF3SWo5T2ZXWFRuMkc4QVhWaF9STU5wN1dtNEFYMmZscGtuQU44eURBd3lvNk5nZH",
+   "source": "n-tv.de",
+   "date": "2026-12-16T10:00:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: Atletico denkt an BVB-Leihspieler – Sané vor Tigers-Wechsel?",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpdFRvV1pwM2R2YTFJa2pGNG9haXRUZXZTbTZRMUt1ZU1sMFZHN1hfMW5EUkJjR0hyMWNabGpwZndMNHB6My1ESXNtTjBuWTZiX3Z2Y0JZRHVwcnhZeThPdkFlUmpRb0NRZ0R2dEQ0OUM?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBpdFRvV1pwM2R2YTFJa2pGNG9haXRUZXZTbTZRMUt1ZU1sMFZHN1hfMW5EUkJjR0hyMWNabGpwZndMNHB6My1ESXNtTjBuWTZiX3Z2Y0JZRHVwcnhZeThPdkFlUmpRb0NRZ0R2dEQ0OUM?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Atletico denkt an BVB-Le",
    "source": "90min.de",
-   "date": "2026-12-16T09:30:06.000Z",
+   "date": "2026-12-16T09:30:07.000Z",
    "fee": null,
    "clubs": [
     "BVB",
     "Atletico"
    ],
    "tags": [
-    "Gerücht",
-    "Leihe"
+    "Gerücht"
    ]
   },
   {
@@ -96,20 +207,6 @@
    "clubs": [],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Neuer, Ulreich, Neuzugang: So plant der FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNG4wcncweHBBWXJ0VXlLRU81dXFaaHZvNnZJVU1XY3ZEckdCcU9KZmlyNzRlbElUZmlTV3dVeGxfU1FmTWkwTGZJdW9jbURoUWhleERVRW40ajVNZTlmYU5vdGVtdVFCdWs1WjNDck1zaVQwb1k0cGtXYlNISzNvQ1pDc3V3cDl4UUV0WA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNNG4wcncweHBBWXJ0VXlLRU81dXFaaHZvNnZJVU1XY3ZEckdCcU9KZmlyNzRlbElUZmlTV3dVeGxfU1FmTWkwTGZJdW9jbURoUWhleERVRW40ajVNZTlmYU5vdGVtdVFCdWs1WjNDck1zaVQwb1k0cGtXYlNISzNvQ1pDc3V3cDl4UUV0WA?oc=5\" target=\"_blank\">Neuer, Ulreich, N",
-   "source": "sport.de",
-   "date": "2026-12-16T08:11:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Fix"
    ]
   },
   {
@@ -141,20 +238,6 @@
    ]
   },
   {
-   "title": "Drei Assists und Platzverweis: Joao Cancelo erlebt kuriosen Pokalabend",
-   "link": "https://www.kicker.de/drei-assists-und-platzverweis-joao-cancelo-erlebt-kuriosen-pokalabend-1281521/video#omrss",
-   "summary": "Der FC Barcelona hat seine Pflichtaufgabe bei Real Saragossa souverän gelöst und den Einzug ins Achtelfinale der Copa del Rey perfekt gemacht. Joao Cancelo avancierte mit drei Torvorlagen zum entscheidenden Mann, sah allerdings auch die Rote Karte.",
-   "source": "kicker",
-   "date": "2026-12-15T23:00:07.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
    "title": "BVB jagt Bayern-Flirt: Eine Bedingung für den Transfer",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0F4Q1FKdVRtZEF2cWpLM0dXdFFpdjZGa01SSlE3Mm9OaVZyTVBWLUh4dDA4SXBNM2FHX2RWTUhMbW42Ymkxd2lPVzBIWWVBa3FTTFFXclJIWnN6UTVhN01STFlVbWlQNHhfMUJ3MkY3Yk5WVmh3SHFXdE40YXV1OQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0F4Q1FKdVRtZEF2cWpLM0dXdFFpdjZGa01SSlE3Mm9OaVZyTVBWLUh4dDA4SXBNM2FHX2RWTUhMbW42Ymkxd2lPVzBIWWVBa3FTTFFXclJIWnN6UTVhN01STFlVbWlQNHhfMUJ3MkY3Yk5WVmh3SHFXdE40YXV1OQ?oc=5\" target=\"_blank\">BVB jagt Bayern-Flirt: Eine Bedin",
@@ -164,20 +247,6 @@
    "clubs": [
     "Bayern",
     "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transferpläne des FC Bayern sorgen für Unverständnis",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2o1NEdPVFNhSVVKOWlQMXZyYWVib0thQkdYWjlvb0hSYWQtandMOVRnTFV2RFFaSWo1ajhZOWc5M0IwLXh5enBXVGhRWkVvR0sweW9UN3hGUFoyT3pMS0plczItN3h0SFVHT0RRTHZGZ1lMTEJrZXFrcUdOcXA0NGNDQ0lvbHZJV2U4ZTVGSURtV2k3Y3JuTg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2o1NEdPVFNhSVVKOWlQMXZyYWVib0thQkdYWjlvb0hSYWQtandMOVRnTFV2RFFaSWo1ajhZOWc5M0IwLXh5enBXVGhRWkVvR0sweW9UN3hGUFoyT3pMS0plczItN3h0SFVHT0RRTHZGZ1lMTEJrZXFrcUdOcXA0NGNDQ0lvbHZJV2U4ZTVGSURtV2k3Y3JuTg?oc=5\" target=\"_blank\">T",
-   "source": "sport.de",
-   "date": "2026-12-15T20:09:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Transfer"
@@ -241,20 +310,6 @@
    ]
   },
   {
-   "title": "FC Bayern: Der Transfer-Wunsch von Kompany",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1d3dDVWcWR6WUFKNTRKN05PNF8yemNFUHZta3EtbWhYZ25ESDNhMUg1TWE1aElDMVpMSTFTUUVBWTVlYl9LVVBWcDBPazlhTWs4UzlYUy1PcWNwR052TlpzOFFqRU11ZTlmRDMta0RwMEpuZ0FUU3lkSnRnR2lBV29MTHdwZVVrb0hBbFhQMnNNbGdsWmVfSmVjcmVtYmc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1d3dDVWcWR6WUFKNTRKN05PNF8yemNFUHZta3EtbWhYZ25ESDNhMUg1TWE1aElDMVpMSTFTUUVBWTVlYl9LVVBWcDBPazlhTWs4UzlYUy1PcWNwR052TlpzOFFqRU11ZTlmRDMta0RwMEpuZ0FUU3lkSnRnR2lBV29MTHdwZVVrb0hBbFhQMnNNbGdsWmVfSmVjcmVtYmc?oc=5\" target=\"",
-   "source": "Fussball Transfers",
-   "date": "2026-12-15T17:42:01.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Transferduell mit dem HSV? BVB hat Torschützenkönig im Visier",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWTZZVWx6Y0d6cUhOLXVFa3BxRENVRGVMcWhQcDJWYmNGa0JxU21YdTlFa3cxSzgyZVM5ejBSOTNuZy04MW9LM2VVY0NFWUxVR0RqdnB1V0dYQ0VjU2tCdmlIQVVTOHNDS0phcGplUkJmX09VcTNqemhWTjdhUjZLSXRYNi1PU2tYRVE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOWTZZVWx6Y0d6cUhOLXVFa3BxRENVRGVMcWhQcDJWYmNGa0JxU21YdTlFa3cxSzgyZVM5ejBSOTNuZy04MW9LM2VVY0NFWUxVR0RqdnB1V0dYQ0VjU2tCdmlIQVVTOHNDS0phcGplUkJmX09VcTNqemhWTjdhUjZLSXRYNi1PU2tYRVE?oc=5\" target=\"_blank\">Transferduell mit de",
@@ -283,24 +338,10 @@
    ]
   },
   {
-   "title": "Bayer Leverkusen: Oermanns Transfer zum VfL Wolfsburg auf Zielgeraden",
-   "link": "https://www.transfermarkt.de/oermanns-wolfsburg-transfer-auf-der-zielgeraden-poker-um-letzte-details/view/news/492450",
-   "summary": "Der VfL Wolfsburg holt f&uuml;r das Projekt direkter Wiederaufstieg offenbar Verst&auml;rkung aus der Bundesliga. Wie der &bdquo;Kicker&ldquo; berichtet, befindet sich die Verpflichtung von Bayer...",
-   "source": "Transfermarkt",
-   "date": "2026-12-15T15:58:54.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
    "title": "Osimhen schwärmt vom FC Bayern: Top-Stürmer bot sich in München an – doch Eberl lehnt Wechsel ab",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUNCb2tqSHRoXzRQREJUREhfeGVncVdBeTV2SVFxanh6TE01LTJYdDVqalZPRzRxT1VEcU5MSmI4aFNOY0hHdGpBM3U4MmxJMnJIaGtQZGRmbWE3VmoxRHZIelppUlgzdnhhTkpRWEc1MmdFLThGQ2V1Sk9HbFVCMU1maVhMclNFUTNVeExBRHQ1VXE4ZFJmMjN5ZFVfQWYtU3E3b1lHR3lHVXdsdGJLamZYZw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUNCb2tqSHRoXzRQREJUREhfeGVncVdBeTV2SVFxanh6TE01LTJYdDVqalZPRzRxT1VEcU5MSmI4aFNOY0hHdGpBM3U4MmxJMnJIaGtQZGRmbWE3VmoxRHZIelppUlgzdnhhTkpRWEc1MmdFLThGQ2V1Sk9HbFVCMU1maVhMclNFUTNVeExBRHQ1VXE4ZFJmMjN5ZFVfQWYtU3E3b1lHR3lHVX",
-   "source": "Merkur",
+   "source": "Merkur.de",
    "date": "2026-12-15T15:06:07.000Z",
    "fee": null,
    "clubs": [
@@ -336,48 +377,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Osimhen dem FC Bayern angeboten – Eberl musste nicht lange überlegen",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcllXWlZmejRZZ3dvNi1xOVZPVGNFc2VJQWhzd1Q2WEw5cjYwVzNlYUFSNUp4VmpiUkx3MjQ0Yjd4VjRCc0lvY1Y5R3VDekRtVWxYeWhmVndYTGYtdTktNlhnV19ZOUVOTVVzT0ptWWl5NjV6UC12U0pfeEhGQjhndUtUOWRRalNXbDRhcmEwMHh4TFRpQWRZ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQcllXWlZmejRZZ3dvNi1xOVZPVGNFc2VJQWhzd1Q2WEw5cjYwVzNlYUFSNUp4VmpiUkx3MjQ0Yjd4VjRCc0lvY1Y5R3VDekRtVWxYeWhmVndYTGYtdTktNlhnV19ZOUVOTVVzT0ptWWl5NjV6UC12U0pfeEhGQjhndUtUOWRRalNXbDRhcmEwMHh4TFRpQWRZ?oc=5\" target=\"_blank\">Osi",
-   "source": "fussballdaten.de",
-   "date": "2026-12-15T13:42:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Gerücht: FC Bayern erkundigt sich nach Belgien-Juwel",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObW13eEJqcDBXTTl2X2pPdEUzQklPWndKMHBNWEZ0bE5DaDhiSHRJR1BfQl9PcnM0dUJ0aHdQZTVKRzI3YURYTExmMGFoSEhQZ0o4enlteEJlSVNmY2JfMnZ4czRDTlo5REFsbExXVndIZ0JMOUNaZkdpWmVQM3ZyNmlabFkxdXBfWm9HVi02ZTc4UmVzSm95dDR2cF9SSTk2?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxObW13eEJqcDBXTTl2X2pPdEUzQklPWndKMHBNWEZ0bE5DaDhiSHRJR1BfQl9PcnM0dUJ0aHdQZTVKRzI3YURYTExmMGFoSEhQZ0o4enlteEJlSVNmY2JfMnZ4czRDTlo5REFsbExXVndIZ0JMOUNaZkdpWmVQM3ZyNmlabFkxdXBfWm9HVi02ZTc4UmVzSm95dDR2cF9SSTk2?oc=5\" target=",
-   "source": "sport.de",
-   "date": "2026-12-15T13:26:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Bayern verlängert mit Dallmann: Zukunft anderer Stars weiter offen",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTnEwb3JSZ1dOelBMeThSZXBFVzlzS2ljdG1GTFU5M1owVURfcGhoa0lPVk1tWDU3MkdFUjJISHA1NjUxVC1XTEhLYVhhRFpuSHRXWFJoNFZ6NHF0VnJEcldOTDh0T0h5QU4xc1RKMU05VXlZX3BrOUEwWkJNZXVmX1Rnd0NCQTR0RkVHc1NlSU1fVHRmckY3ZGN0RGZDTnhBSXI3a0M3TWZQTzJNUXBVTGxnOWlkcFh3RUZr?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTnEwb3JSZ1dOelBMeThSZXBFVzlzS2ljdG1GTFU5M1owVURfcGhoa0lPVk1tWDU3MkdFUjJISHA1NjUxVC1XTEhLYVhhRFpuSHRXWFJoNFZ6NHF0VnJEcldOTDh0T0h5QU4xc1RKMU05VXlZX3BrOUEwWkJNZXVmX1Rnd0NCQTR0RkVHc1NlSU1fVHRmckY3ZGN0RGZDTnhBSXI3a0M3TWZQTz",
-   "source": "Sky.de",
-   "date": "2026-12-15T10:46:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   }
  ]
