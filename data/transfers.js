@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-15T21:42:45.464Z",
+ "updated": "2026-12-16T09:51:38.023Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,17 +44,115 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Entscheidung gefallen? Michael Olise will FC Bayern angeblich verlassen - Wechsel wohl \"das große Ziel\"",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVl9qT21RNEpwamNfMTRqUGZyMHZlVFoyd096eXZpS0hNT3V5eDNIazd1UllrNVk3UUR3TVVrVDJPVV8zd19vRnh1ek5aVGNKX1pUSExid3BwbTdWMkd5Z2lBc3JMVWlZLWI2emFpdDNWajlGeUFtUmNnZl93X1haVTRja3RlNS1LNGZpX3hncURvRFZHM3oxSUJES3pHUTdObWFEaDVzb1ZfU0JncUlvWEhjQTU1UndRcUNYNTIxU2lDakJEVk5qSmtoVTZyVFZqYkpsNWN3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVl9qT21RNEpwamNfMTRqUGZyMHZlVFoyd096eXZpS0hNT3V5eDNIazd1UllrNVk3UUR3TVVrVDJPVV8zd19vRnh1ek5aVGNKX1pUSExid3BwbTdWMkd5Z2lBc3JMVWlZLWI2emFpdDNWajlGeUFtUmNnZl93X1haVTRja3RlNS1LNGZpX3hncURvRFZHM3oxSUJES3pHUTdObWFEaDVzb1ZfU0",
+   "title": "FC Liverpool vor Schnäppchen-Transfer?",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS010VjlJMnIyaWdZM2hNLVRzQTBENi1ZRm9IUDZERUNaZTBTQUpjbFZPTk4tbVU5bUlad1ZPcVVCenhTWjdlS2ZfblFqSWVfWFI4S1VCTlZmcFN6TkRwbUNEd1RSRWptN1FvLTRGX000ZndyQ1F1VmZhU25YdGRSYkgxdHBscmdLTDZXZEFBVmFlX2Nf?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPS010VjlJMnIyaWdZM2hNLVRzQTBENi1ZRm9IUDZERUNaZTBTQUpjbFZPTk4tbVU5bUlad1ZPcVVCenhTWjdlS2ZfblFqSWVfWFI4S1VCTlZmcFN6TkRwbUNEd1RSRWptN1FvLTRGX000ZndyQ1F1VmZhU25YdGRSYkgxdHBscmdLTDZXZEFBVmFlX2Nf?oc=5\" target=\"_blank\">FC Live",
+   "source": "Fussball Transfers",
+   "date": "2026-12-16T09:39:42.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Fußball-Transfergerüchte heute: Atletico denkt an BVB-Leihe – Sané vor Tigers-Wechsel?",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpdFRvV1pwM2R2YTFJa2pGNG9haXRUZXZTbTZRMUt1ZU1sMFZHN1hfMW5EUkJjR0hyMWNabGpwZndMNHB6My1ESXNtTjBuWTZiX3Z2Y0JZRHVwcnhZeThPdkFlUmpRb0NRZ0R2dEQ0OUM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBpdFRvV1pwM2R2YTFJa2pGNG9haXRUZXZTbTZRMUt1ZU1sMFZHN1hfMW5EUkJjR0hyMWNabGpwZndMNHB6My1ESXNtTjBuWTZiX3Z2Y0JZRHVwcnhZeThPdkFlUmpRb0NRZ0R2dEQ0OUM?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Atletico denkt an BVB-Le",
+   "source": "90min.de",
+   "date": "2026-12-16T09:30:06.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Atletico"
+   ],
+   "tags": [
+    "Gerücht",
+    "Leihe"
+   ]
+  },
+  {
+   "title": "BVB-Transferziel Reguła – neue Gesprächsdetails enthüllt",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWZlUFBQWmZTY0VLalJMbHJsM2RFZTJiNE15bXppcEhqLVRodXl3TUlQYzBGTnZQdnR3ZDNHRkhHRTlyVjZaVFJRclNEN2h3ZkdycmFxRXhaUGFWNlJuejU2b296UGI1TjRpSHZueW1VcUJwbHpMeWxMbVZRLWtERlRxdW1teVd1UnhRbXJnN3RDaTlDY1E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWZlUFBQWmZTY0VLalJMbHJsM2RFZTJiNE15bXppcEhqLVRodXl3TUlQYzBGTnZQdnR3ZDNHRkhHRTlyVjZaVFJRclNEN2h3ZkdycmFxRXhaUGFWNlJuejU2b296UGI1TjRpSHZueW1VcUJwbHpMeWxMbVZRLWtERlRxdW1teVd1UnhRbXJnN3RDaTlDY1E?oc=5\" target=\"_blank\">BVB-",
+   "source": "fussballdaten.de",
+   "date": "2026-12-16T09:27:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "35 Millionen: Uzun-Wechsel „sehr wahrscheinlich“",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVUxeVlmcmd4a3ZLanB5TlBWOUE4SzhON0JpMlNLWFR0aGRKU3QwY0tZSXNkU3o2a3ZlSkVibFBWQWxkaWlpeG92c25NYWNKMlN6VWJwT2xrQzk4SHJ4Ui02SVIxd0FuTy1FdUlsVnhQR2lwdWNfLWxIazRiNjdyRnBuNTc0dWNlUUF2ejFRUjNfWngzTjBlNUFmNnZUdDkw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVUxeVlmcmd4a3ZLanB5TlBWOUE4SzhON0JpMlNLWFR0aGRKU3QwY0tZSXNkU3o2a3ZlSkVibFBWQWxkaWlpeG92c25NYWNKMlN6VWJwT2xrQzk4SHJ4Ui02SVIxd0FuTy1FdUlsVnhQR2lwdWNfLWxIazRiNjdyRnBuNTc0dWNlUUF2ejFRUjNfWngzTjBlNUFmNnZUdDkw?oc=5\" target=",
+   "source": "Fussball Transfers",
+   "date": "2026-12-16T09:02:06.000Z",
+   "fee": 35,
+   "clubs": [],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Neuer, Ulreich, Neuzugang: So plant der FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNG4wcncweHBBWXJ0VXlLRU81dXFaaHZvNnZJVU1XY3ZEckdCcU9KZmlyNzRlbElUZmlTV3dVeGxfU1FmTWkwTGZJdW9jbURoUWhleERVRW40ajVNZTlmYU5vdGVtdVFCdWs1WjNDck1zaVQwb1k0cGtXYlNISzNvQ1pDc3V3cDl4UUV0WA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNNG4wcncweHBBWXJ0VXlLRU81dXFaaHZvNnZJVU1XY3ZEckdCcU9KZmlyNzRlbElUZmlTV3dVeGxfU1FmTWkwTGZJdW9jbURoUWhleERVRW40ajVNZTlmYU5vdGVtdVFCdWs1WjNDck1zaVQwb1k0cGtXYlNISzNvQ1pDc3V3cDl4UUV0WA?oc=5\" target=\"_blank\">Neuer, Ulreich, N",
    "source": "sport.de",
-   "date": "2026-12-15T21:20:00.000Z",
+   "date": "2026-12-16T08:11:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Transfer-Hammer? FC Bayern offenbar bei Lennart Karl zu Verkauf bereit",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb2NNMXBEcXBYaUh6TUg2YU1lUlh6Y2dqRnMtUFhIT1lnYkhvaDEyVkV4aF9CZlhKWmdyN0h3OF9WSjBZSVloOVQzOHRYT0JxVzN1YjViZ3JWRkJvdFdKRzlyc1NBMGhYOWt5cVVDRm5vaGt6SU92WENTUDVmNGNNMFktYmpKREpuMGpxS19kRnZFanJidnMyR244MUo3Qk5BaGdaZ2NFSGxuYXFkbmhlQWtrMnBrb3BLcWliM0s1M2pKZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb2NNMXBEcXBYaUh6TUg2YU1lUlh6Y2dqRnMtUFhIT1lnYkhvaDEyVkV4aF9CZlhKWmdyN0h3OF9WSjBZSVloOVQzOHRYT0JxVzN1YjViZ3JWRkJvdFdKRzlyc1NBMGhYOWt5cVVDRm5vaGt6SU92WENTUDVmNGNNMFktYmpKREpuMGpxS19kRnZFanJidnMyR244MUo3Qk5BaGdaZ2NFSGxuYX",
+   "source": "SPOX",
+   "date": "2026-12-16T06:49:51.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Der Sport-Tag: FC Bayern droht Transfer-Knall um Michael Olise",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOEktZldPYWtZRUl1dC1VOWY1OGdTbExfM2dYQzNIRjBYa1JubnlIQnRIN0haOVRhb2Z1eEo4emVMTTNhN2VLN3h3Vi1tS3pxMEdQWGY0VWVzbF8wdlpqVXhUdUZhMU5RS004LTA2RE9kam52aVBURHdnOFQ5QTMtTTNiaW5INTVQYTdmbVBxeW9lb29sbkhpVmhWdlV6VFQxWmNVVUtB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQOEktZldPYWtZRUl1dC1VOWY1OGdTbExfM2dYQzNIRjBYa1JubnlIQnRIN0haOVRhb2Z1eEo4emVMTTNhN2VLN3h3Vi1tS3pxMEdQWGY0VWVzbF8wdlpqVXhUdUZhMU5RS004LTA2RE9kam52aVBURHdnOFQ5QTMtTTNiaW5INTVQYTdmbVBxeW9lb29sbkhpVmhWdlV6VFQxWmNVVUtB?oc=5\"",
+   "source": "n-tv.de",
+   "date": "2026-12-16T04:46:22.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Drei Assists und Platzverweis: Joao Cancelo erlebt kuriosen Pokalabend",
+   "link": "https://www.kicker.de/drei-assists-und-platzverweis-joao-cancelo-erlebt-kuriosen-pokalabend-1281521/video#omrss",
+   "summary": "Der FC Barcelona hat seine Pflichtaufgabe bei Real Saragossa souverän gelöst und den Einzug ins Achtelfinale der Copa del Rey perfekt gemacht. Joao Cancelo avancierte mit drei Torvorlagen zum entscheidenden Mann, sah allerdings auch die Rote Karte.",
+   "source": "kicker",
+   "date": "2026-12-15T23:00:07.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona"
+   ],
+   "tags": [
+    "Fix"
    ]
   },
   {
@@ -130,6 +228,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Doppelter Transfer-Hammer? Diese Stürmer werden mit Bayern in Verbindung gebracht",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU1nUGJPX0VRTlJfVUtiR1ZkQk5KMEpjT1p4S214WHhJTVU3NThZOEtaa25kQkRBMXIyTGI0RUVHdTJhMk00Yk5Id184MUxWeVJvemIyYmRNRGhPa2d6dlhyeGZqTnk1UjQxSjBKMVBocWNnMFlUVHJGRGktZVE4SVVyRTZVem5WM0VFeTBuZ2x3cGQybFVhWWxvT0NuUXR1aHBvVnV4QzJXMlUwUmc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU1nUGJPX0VRTlJfVUtiR1ZkQk5KMEpjT1p4S214WHhJTVU3NThZOEtaa25kQkRBMXIyTGI0RUVHdTJhMk00Yk5Id184MUxWeVJvemIyYmRNRGhPa2d6dlhyeGZqTnk1UjQxSjBKMVBocWNnMFlUVHJGRGktZVE4SVVyRTZVem5WM0VFeTBuZ2x3cGQybFVhWWxvT0NuUXR1aHBvVnV4QzJXMl",
+   "source": "TZ",
+   "date": "2026-12-15T17:42:56.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "FC Bayern: Der Transfer-Wunsch von Kompany",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1d3dDVWcWR6WUFKNTRKN05PNF8yemNFUHZta3EtbWhYZ25ESDNhMUg1TWE1aElDMVpMSTFTUUVBWTVlYl9LVVBWcDBPazlhTWs4UzlYUy1PcWNwR052TlpzOFFqRU11ZTlmRDMta0RwMEpuZ0FUU3lkSnRnR2lBV29MTHdwZVVrb0hBbFhQMnNNbGdsWmVfSmVjcmVtYmc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1d3dDVWcWR6WUFKNTRKN05PNF8yemNFUHZta3EtbWhYZ25ESDNhMUg1TWE1aElDMVpMSTFTUUVBWTVlYl9LVVBWcDBPazlhTWs4UzlYUy1PcWNwR052TlpzOFFqRU11ZTlmRDMta0RwMEpuZ0FUU3lkSnRnR2lBV29MTHdwZVVrb0hBbFhQMnNNbGdsWmVfSmVjcmVtYmc?oc=5\" target=\"",
@@ -141,20 +253,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Bayern-Abgang ein Fehler? Jackson jagt jetzt Haaland",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXF4VVlpSTVtT25lSFpiRW5tUkZlOTNMNHRIdUVJam5iYndablczc0lwNksxYkxOa1dIUWRSR01YNWtUMWxNeXFaX1hOS3hLaFYtQy05eEJBYURPeC1OZEw5RHhuejZ2N1lfYnhZMGVueUt4d2JDRXlCSzhQQ0c5LXA4eEcwUUFBeU9IOW5HTW5UazNXeUNHeEEtWjFpQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOaXF4VVlpSTVtT25lSFpiRW5tUkZlOTNMNHRIdUVJam5iYndablczc0lwNksxYkxOa1dIUWRSR01YNWtUMWxNeXFaX1hOS3hLaFYtQy05eEJBYURPeC1OZEw5RHhuejZ2N1lfYnhZMGVueUt4d2JDRXlCSzhQQ0c5LXA4eEcwUUFBeU9IOW5HTW5UazNXeUNHeEEtWjFpQQ?oc=5\" target=\"_",
-   "source": "fussballdaten.de",
-   "date": "2026-12-15T17:23:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -214,33 +312,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Lamine Yamal setzt neuen Meilenstein: Die Entwicklung der Rekordmarktwerte",
-   "link": "https://www.transfermarkt.de/lamine-yamal-setzt-neuen-meilenstein-die-entwicklung-der-rekordmarktwerte/view/news/492318",
-   "summary": "45 Millionen Euro &ndash; was im Oktober 2004 bei der Einf&uuml;hrung der Marktwerte bei Transfermarkt die erste Rekordmarke war, reicht heute nicht mehr f&uuml;r einen Platz unter den wertvollsten...",
-   "source": "Transfermarkt",
-   "date": "2026-12-15T15:01:37.000Z",
-   "fee": 45,
-   "clubs": [],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Verstärkung für die Abwehr: Oermann-Deal nach Wolfsburg auf der Zielgeraden",
-   "link": "https://www.kicker.de/verstaerkung-fuer-die-abwehr-oermann-deal-nach-wolfsburg-auf-der-zielgeraden-1281348/artikel#omrss",
-   "summary": "Der VfL Wolfsburg steht unmittelbar vor seinem ersten Wintertransfer: Abwehrmann Tim Oermann soll per Leihe von Bayer 04 Leverkusen kommen - es sind nach kicker-Informationen nur noch letzte Formalitäten zu klären.",
-   "source": "kicker",
-   "date": "2026-12-15T14:59:40.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen",
-    "Bayer 04"
-   ],
-   "tags": [
-    "Leihe"
-   ]
-  },
-  {
    "title": "Transferoffensive für die Meisterschaft? So plant der BVB im Winter",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS1NsN0pvVzZQWUYtZTZNc0Y0RkFsLTR1d0xtSzFacXpuQzd1TlFfc0hSaFA3eGFLYnN0Q3ZQTzYxVGtVanJlX0RTYnQ0eUYyMGdiUXNLRlh0TUZYY1lsWHpSV2d0SXZPV2ZuX0VLRW1QNkJrdWoxM3VqMmZjcUkzdkg4eHJYQlptX3dDeE5VSQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQS1NsN0pvVzZQWUYtZTZNc0Y0RkFsLTR1d0xtSzFacXpuQzd1TlFfc0hSaFA3eGFLYnN0Q3ZQTzYxVGtVanJlX0RTYnQ0eUYyMGdiUXNLRlh0TUZYY1lsWHpSV2d0SXZPV2ZuX0VLRW1QNkJrdWoxM3VqMmZjcUkzdkg4eHJYQlptX3dDeE5VSQ?oc=5\" target=\"_blank\">Transferoffen",
@@ -294,81 +365,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Leroy Sane: Spannendes Transfer-Gerücht um ehemaligen Bayern-Star - Premier-League-Rückkehr?",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZWpDeGR0dlJzYnd0Y2pFZVV2VTRielJ4T2l3bWxncDNtdzFtRnJ6Yjh1dGNnazh5UXRsOUZWR0ppS3ZscEI1OFBfSERTUjJtZmV1WmZEM0JZRGNmenZwaVNKT3l6TEtCdFl4b3lhb1NSNkRaMkYwcGYzbllsVEZTcFpsT1czOGtLOWdrbWh2bWFDOExlM0Zvbi1Ja0NBOTBZWkl3Tlhpd00tZEMtOGw0VUlvRUdDRWd4Q1lXLVV1ZHExZTAxcHVGYjRvRl80ODI0MDk4RkxZa280aFJvNjROYWRHVUdiTE0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZWpDeGR0dlJzYnd0Y2pFZVV2VTRielJ4T2l3bWxncDNtdzFtRnJ6Yjh1dGNnazh5UXRsOUZWR0ppS3ZscEI1OFBfSERTUjJtZmV1WmZEM0JZRGNmenZwaVNKT3l6TEtCdFl4b3lhb1NSNkRaMkYwcGYzbllsVEZTcFpsT1czOGtLOWdrbWh2bWFDOExlM0Zvbi1Ja0NBOTBZWkl3Tlhpd00tZE",
-   "source": "Joyn",
-   "date": "2026-12-15T13:16:45.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht",
-    "Personal"
-   ]
-  },
-  {
-   "title": "Doppelter Transfer-Hammer? Diese Stürmer werden mit Bayern in Verbindung gebracht",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU1nUGJPX0VRTlJfVUtiR1ZkQk5KMEpjT1p4S214WHhJTVU3NThZOEtaa25kQkRBMXIyTGI0RUVHdTJhMk00Yk5Id184MUxWeVJvemIyYmRNRGhPa2d6dlhyeGZqTnk1UjQxSjBKMVBocWNnMFlUVHJGRGktZVE4SVVyRTZVem5WM0VFeTBuZ2x3cGQybFVhWWxvT0NuUXR1aHBvVnV4QzJXMlUwUmc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNdU1nUGJPX0VRTlJfVUtiR1ZkQk5KMEpjT1p4S214WHhJTVU3NThZOEtaa25kQkRBMXIyTGI0RUVHdTJhMk00Yk5Id184MUxWeVJvemIyYmRNRGhPa2d6dlhyeGZqTnk1UjQxSjBKMVBocWNnMFlUVHJGRGktZVE4SVVyRTZVem5WM0VFeTBuZ2x3cGQybFVhWWxvT0NuUXR1aHBvVnV4QzJXMl",
-   "source": "TZ",
-   "date": "2026-12-15T13:02:53.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Kreuzer wird Sportdirektor beim FC Basel",
-   "link": "https://www.kicker.de/kreuzer-wird-sportdirektor-beim-fc-basel-1281358/artikel#omrss",
-   "summary": "Der FC Basel stellt die sportliche Führung neu auf und verpflichtet einen alten Bekannten. Ab dem 1. Januar 2027 übernimmt der frühere FCB-Kapitän Oliver Kreuzer als Sportdirektor die Gesamtverantwortung für die Profi-Männerabteilung.",
-   "source": "kicker",
-   "date": "2026-12-15T13:00:20.000Z",
-   "fee": null,
-   "clubs": [
-    "FCB"
-   ],
-   "tags": [
-    "Fix",
-    "Verein"
-   ]
-  },
-  {
-   "title": "Erster Winter-Neuzugang: Leipzig holt Marcussen aus Trondheim",
-   "link": "https://www.kicker.de/erster-winter-neuzugang-leipzig-holt-marcussen-aus-trondheim-1281347/artikel#omrss",
-   "summary": "RB Leipzig hat am Dienstag den ersten Winter-Neuzugang vorgestellt: Beate Marcussen wechselt von Club Rosenborg aus Trondheim zu den RB-Frauen. Sie verstärkt das zentrale Mittelfeld.",
-   "source": "kicker",
-   "date": "2026-12-15T12:25:41.000Z",
-   "fee": null,
-   "clubs": [
-    "RB Leipzig",
-    "Leipzig"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Marktwerte Spanien: Weltrekord für Lamine Yamal – Barça nähert sich Real Madrid",
-   "link": "https://www.transfermarkt.de/lamine-yamal-mit-2-marktwert-weltrekord-in-5-monaten-bellingham-machts-wie-olise/view/news/492216",
-   "summary": "Lamine Yamal hat als erster Spieler in der Geschichte der Transfermarkt-Marktwerte die Marke von 250 Millionen Euro erreicht. Der Youngster des FC Barcelona ist im Marktwert-Update von LaLiga einer...",
-   "source": "Transfermarkt",
-   "date": "2026-12-15T12:00:00.000Z",
-   "fee": 250,
-   "clubs": [
-    "Real Madrid",
-    "Barcelona",
-    "Barça"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {

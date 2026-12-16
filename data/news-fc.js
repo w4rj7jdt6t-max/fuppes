@@ -1,15 +1,36 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-15T21:42:44.223Z",
+ "updated": "2026-12-16T09:51:36.818Z",
  "items": [
   {
-   "title": "1. FC Köln und Trainer Kwasniok einigen sich außergerichtlich – Erneute KSC-Gerüchte",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjB3a3BNVXc3VFNENVZudno3WWQ4ZUVudFVzSlFZVHhFRTZsRHBCRjBSZDBvWHFoeVZyTEJ4T1A1alUyOVFfY3pkSmRxN2JvMjJSUE4tWk9HdFV6cDkteldYd1VtRzNrejFTZW1WWDFqNl9fX2E2a24tb3RUOTFFalNjXzBnaGlnZEFIS09WbzhKT1pkNWtBN1hGRFVuTmpwUzdlQmZLc1Q3bjZYSnF4anBwOF9YdXdQc014ZS02NUxWZWI5UGdz?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjB3a3BNVXc3VFNENVZudno3WWQ4ZUVudFVzSlFZVHhFRTZsRHBCRjBSZDBvWHFoeVZyTEJ4T1A1alUyOVFfY3pkSmRxN2JvMjJSUE4tWk9HdFV6cDkteldYd1VtRzNrejFTZW1WWDFqNl9fX2E2a24tb3RUOTFFalNjXzBnaGlnZEFIS09WbzhKT1pkNWtBN1hGRFVuTmpwUzdlQmZLc1Q3bj",
-   "source": "Transfermarkt",
-   "date": "2026-12-15T20:36:00.000Z",
+   "title": "Ex-Trainer Kwasniok und 1. FC Köln legen Rechtsstreit bei",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaGxBNkdib0wwSXBpaDJ5TkZHYUVtbFhLT0ZFNk1td0hPYjAtNVZ5T21IdlYtZ19lOGg3TWRFb3JRcWlUb1hTT0NmWkhyalRqYnRKY004eWEtZ3ZRVlFVWHVJZGVNRnJHb3k3UEhQbEJqZ2tOb2hGd0l3S0NmQTBvNGZISnZDeWF3R3hOSEtrdHNxMGtFZTJVbTBIdGVqekI5MXZXdkRIUFE3aEtCYVNZUmRpUzB3YnBXVGdsNzUxdnJpdnk1cjNXcg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaGxBNkdib0wwSXBpaDJ5TkZHYUVtbFhLT0ZFNk1td0hPYjAtNVZ5T21IdlYtZ19lOGg3TWRFb3JRcWlUb1hTT0NmWkhyalRqYnRKY004eWEtZ3ZRVlFVWHVJZGVNRnJHb3k3UEhQbEJqZ2tOb2hGd0l3S0NmQTBvNGZISnZDeWF3R3hOSEtrdHNxMGtFZTJVbTBIdGVqekI5MXZXdkRIUFE3aE",
+   "source": "WELT",
+   "date": "2026-12-16T09:43:24.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "„Bestand kein Interesse“: BVB-Juwel wurde dem FC angeboten",
+   "link": "https://geissblog.koeln/2026/12/bestand-kein-interesse-bvb-juwel-wurde-dem-fc-angeboten/",
+   "summary": "Klangvoller geht es kaum: Im Revierderby gegen Schalke 04 und in der Champions League gegen Inter Mailand hat Jan-Luca Riedl seine ersten Profispiele für Borussia... Der Beitrag „Bestand kein Interesse“: BVB-Juwel wurde dem FC angeboten erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-16T08:30:00.000Z",
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Neuer Berater und Gerüchte: Kwasniok und FC erzielen Einigung nach Trennung",
+   "link": "https://geissblog.koeln/2026/12/neuer-berater-und-geruechte-kwasniok-und-fc-erzielen-einigung-nach-trennung/",
+   "summary": "Der 1. FC Köln und Lukas Kwasniok haben sich außergerichtlich geeinigt. Der Vertrag des ehemaligen Cheftrainers wurde in beiderseitigem Einvernehmen aufgelöst. Damit ist das anhängige... Der Beitrag Neuer Berater und Gerüchte: Kwasniok und FC erzielen Einigung nach Trennung ersch",
+   "source": "GEISSBLOG",
+   "date": "2026-12-15T23:01:00.000Z",
    "tags": [
     "Gerücht",
+    "Vertrag",
     "Verein"
    ]
   },
@@ -84,6 +105,16 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "Punkte-Ziel erfüllt: Darum beantwortet Kessler die Trainerfrage nicht",
+   "link": "https://geissblog.koeln/2026/12/punkte-ziel-erfuellt-darum-beantwortet-kessler-die-trainerfrage-nicht/",
+   "summary": "Mit dem 4:1-Sieg gegen RB Leipzig hat René Wagner das interne Punkte-Ziel für Weihnachten erreicht. Warum Thomas Kessler die Trainerfrage nach dem wohl eindrucksvollsten Saisonsieg... Der Beitrag Punkte-Ziel erfüllt: Darum beantwortet Kessler die Trainerfrage nicht erschien zuers",
+   "source": "GEISSBLOG",
+   "date": "2026-12-14T23:01:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
    "title": "Völlig unzufrieden: FC-Profi bereitet Abgang vor: Trennung von Berater",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0lIaHBlT1VuNHJ1NE9FZjl6RnJZa0p3RHAwSGcxUlk3RVZIWTRXNjA3emZsTmdCT2ROYUNoeVpua09JQ2Q3aGs0YlhnMndFb1hqSTFIUU9FRUZDSXZESmRQR193TE1DSmtpS3BTTEpJc1M5SjkwcDk2NFd6aGJXMzUyTEdaa1V5cGlUZ1lRZEFkbUJLS3Z1VFVEYjFLeDZuOFd0T3NKZ1hXX2FwUk5aWWRJX1RUQQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0lIaHBlT1VuNHJ1NE9FZjl6RnJZa0p3RHAwSGcxUlk3RVZIWTRXNjA3emZsTmdCT2ROYUNoeVpua09JQ2Q3aGs0YlhnMndFb1hqSTFIUU9FRUZDSXZESmRQR193TE1DSmtpS3BTTEpJc1M5SjkwcDk2NFd6aGJXMzUyTEdaa1V5cGlUZ1lRZEFkbUJLS3Z1VFVEYjFLeDZuOFd0T3NKZ1hXX2",
@@ -111,6 +142,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-14T21:23:00.000Z",
    "tags": [
     "Personal"
+   ]
+  },
+  {
+   "title": "Schwäbe fällt bis Jahresende aus! FC-Kapitän winkt bei Transferanfrage ab",
+   "link": "https://geissblog.koeln/2026/12/schwaebe-faellt-bis-jahresende-aus-fc-kapitaen-winkt-bei-transferanfrage-ab/",
+   "summary": "Der 1. FC Köln muss im letzten Bundesliga-Spiel des Jahres 2026 auf Kapitän Marvin Schwäbe verzichten. Der GEISSBLOG kann einen Sky-Bericht bestätigen. Zum Glück hat... Der Beitrag Schwäbe fällt bis Jahresende aus! FC-Kapitän winkt bei Transferanfrage ab erschien zuerst auf GEISS",
+   "source": "GEISSBLOG",
+   "date": "2026-12-14T18:19:11.000Z",
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -162,46 +203,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-14T17:04:00.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "Ex-Trainer feiert „Hochgeschwindigkeitszug“: FC-Trio begeistert alle Experten",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmp5MUtKZWE0RWNDVUhnSVFMd094bVlmVHZpSUdKYUtuU0JJVktVS3pHWEpyU2cxa25BYWZrTElwV1EyTmxWTC0xVEdsNW1vNVktUmlQYUkyY05vM3E3VmVtMHZZUEpMSWs4Zk1HeTRQVEtacDRyakdPVlRRU3E1cE1LWlhKcno4a1NibngtZ1U3SDJnRHBtbmVqOWFwaVN0Zms1M2Y1STJuSTZ4eENfaHBINWZxZ25jVnc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmp5MUtKZWE0RWNDVUhnSVFMd094bVlmVHZpSUdKYUtuU0JJVktVS3pHWEpyU2cxa25BYWZrTElwV1EyTmxWTC0xVEdsNW1vNVktUmlQYUkyY05vM3E3VmVtMHZZUEpMSWs4Zk1HeTRQVEtacDRyakdPVlRRU3E1cE1LWlhKcno4a1NibngtZ1U3SDJnRHBtbmVqOWFwaVN0Zms1M2Y1STJuST",
-   "source": "Express",
-   "date": "2026-12-14T16:31:21.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Ablösefrei: 1. FC Köln forciert Waldschmidt-Wechsel",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzlpdFJOMGpDcnhfWlQ2d004TUdBZTJzVjc5ZDNDVVZiN3IwcGFQQmY0Y2lFT0hVdkFWbF9yeHFnRXBVajhRTWtXZ1Frd25BMUZGMERUUDdzdmdmSjFKSTdQMFNoeEtCT25jdGNMejMtb0R0bWItVm1UanJDTm9WaFVHUk05aUNEWE9ERjRrclZFVGdnWWRHNFl3UjRCdkVfZUNrWFhUNA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzlpdFJOMGpDcnhfWlQ2d004TUdBZTJzVjc5ZDNDVVZiN3IwcGFQQmY0Y2lFT0hVdkFWbF9yeHFnRXBVajhRTWtXZ1Frd25BMUZGMERUUDdzdmdmSjFKSTdQMFNoeEtCT25jdGNMejMtb0R0bWItVm1UanJDTm9WaFVHUk05aUNEWE9ERjRrclZFVGdnWWRHNFl3UjRCdkVfZUNrWFhUNA?oc=",
-   "source": "Fussball Transfers",
-   "date": "2026-12-14T10:56:24.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Wagner über FC-Matchwinner Moore: Ablöse stemmen wäre „wahrscheinlich schwer für uns“",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1BIcHkyNlNQU204c25ZcTNTaHRoSzh2RGdCWHN3c0tGUUxiNl9MUTcxc2RZVThNV0NqRkJYV0h3SWNNelY3cUJIOVVZT2dHV2hkUzhkVjhWMGQ0eVMtdHVLbzEyS01rZ0hOXzVVbktuR0Etd202S0g2SlV4N0NXV3c1U0NtU1pzY2wyNnpuRVBpeGszRmEweVk3X3ZHZjk4YXVqX1ZUYnN1RjhoNzlFUkxNNEpEcVRmMHYtTk1URW1FQ2lkQjdxTHBWXzQ5NWs?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1BIcHkyNlNQU204c25ZcTNTaHRoSzh2RGdCWHN3c0tGUUxiNl9MUTcxc2RZVThNV0NqRkJYV0h3SWNNelY3cUJIOVVZT2dHV2hkUzhkVjhWMGQ0eVMtdHVLbzEyS01rZ0hOXzVVbktuR0Etd202S0g2SlV4N0NXV3c1U0NtU1pzY2wyNnpuRVBpeGszRmEweVk3X3ZHZjk4YXVqX1ZUYnN1Rj",
-   "source": "Transfermarkt",
-   "date": "2026-12-14T07:57:00.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern heiß auf Köln-Leihe Mikey Moore",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUhHaE1VcnRvdUM3dy1saW5Wel81RkhYeDNndDVMTVJmUm5pOXJLanZDRno0dWhXMVBvSHZ1RFVmcUg1cnlxeG13OFpBTEZKekdfd3FmTV8zTGwwYXVSdS1OcjhtZUdsbEh6NTVXTGFoREsxT2MxbHk2d1RMZTJCbm1GajZJalNScDZrS3lOVQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUhHaE1VcnRvdUM3dy1saW5Wel81RkhYeDNndDVMTVJmUm5pOXJLanZDRno0dWhXMVBvSHZ1RFVmcUg1cnlxeG13OFpBTEZKekdfd3FmTV8zTGwwYXVSdS1OcjhtZUdsbEh6NTVXTGFoREsxT2MxbHk2d1RMZTJCbm1GajZJalNScDZrS3lOVQ?oc=5\" target=\"_blank\">FC Bayern hei",
-   "source": "Fussball Europa",
-   "date": "2026-12-14T07:38:01.000Z",
-   "tags": [
-    "Leihe"
    ]
   }
  ]
