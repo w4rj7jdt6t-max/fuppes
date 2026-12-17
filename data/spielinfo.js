@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-17T08:28:46.365Z",
+ "updated": "2026-12-17T16:37:24.306Z",
  "fc": [
   {
    "start": "2025-12-20T14:30:00.000Z",
@@ -1864,7 +1864,7 @@ window.FUPPES_DATA["spielinfo"] = {
    "who": "fc",
    "id": "F4-9ud-62gs",
    "title": "Pressekonferenz vor Mainz | 1. FC Köln",
-   "date": "2026-12-15T09:21:41+00:00",
+   "date": "2026-12-17T12:47:41+00:00",
    "url": "https://www.youtube.com/watch?v=F4-9ud-62gs",
    "summary": "Der 1. FC Köln trifft am 14. Spieltag der Bundesliga-Saison 2026/27 auf den 1. FSV Mainz 05. Das Spiel findet am Samstag, 19. Dezember 2026, um 15.30 Uhr in der MEWA ARENA statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Donnerstag, 17. Dezember 2026, um 13.30 Uhr die Fragen de",
    "quotes": []
@@ -1890,5 +1890,13 @@ window.FUPPES_DATA["spielinfo"] = {
    "quotes": []
   }
  ],
- "referees": []
+ "referees": [
+  {
+   "title": "Voraussichtliche Aufstellungen und Ausfälle am 10. Spieltag",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVk4aDdyU3QwRlF0ZklFd3ZCRVhZRVQ4MmdvYlM5U3hDLXpqNmNjLURFM1E5aFdvaVBiNkpCT0NrWHdLbEhwTzg1N1BjME5VTnBuRjJkY2xidjZDZ3BaNXMxbnB1U1lMdkFsQ0RneHJVajBRUm04dHpwcXhybUlibF9vNDA1VER5ckw3aDZIRldnMlU4SDQ0Yy1kbGpwaUN6S0dWdWVZUU5JRG55R3lkbUtzQ2NzdFBkdHUxWUM2VllQdw?oc=5",
+   "source": "Bundesliga | official website",
+   "date": "2026-11-20T08:00:00.000Z",
+   "matchday": 10
+  }
+ ]
 };

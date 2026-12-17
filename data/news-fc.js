@@ -1,15 +1,76 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-17T08:28:44.022Z",
+ "updated": "2026-12-17T16:37:21.902Z",
  "items": [
   {
-   "title": "1. FC Köln verlängert den Vertrag mit U19-Spieler Emanuele Esposito langfristig - OFFIZIELL",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObFFyNGJMTlZudmVhMFFIUUFadjVQY19vNzY1dS04UGE5U3Y5d3RHeUtkTWdIYmY2ZWdFUHJMaXY2akI4dTYwUnNPZDlkN1pLTnZ6Q1RsZU5LVkJibmZqSEU3T3hMQ09fd0M4X0JOUjcyaEpWRmFPUGc1NDUtQnBFZVBPbXBPeEdENjFjLVR6MnFCWlBFWF9yaXlvMWY0TXVvS0RhVXlVcnAxMnpwSVJva3lmWF9mQTRubkwzRmJEOEluczdBN1HSAcsBQVVfeXFMT1NvajdRRzhGZ2VIeHMxT041bHZWT3l1SXc0dXplRjUxNlZxMWlWUFRhYXkxelNXUWhUY0dUV19WNUpwV3Z1cUd2U3FIc3NEeUJYZFN5d1l4LUxuWVZJODlDaXBIM0x1RlFoSnFVZHJYUzdCQk44NXRQbWpiMjE2VGZqWjZOTnZzeUpPMUpTbnozaUVDWllVN0cwalZfRG1hOHZ6b1BFemFQdGxHcHVrQ2lrZGFmQkt6Z05kdTVpcFN1UXJNd0RUaFQyRm8?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxObFFyNGJMTlZudmVhMFFIUUFadjVQY19vNzY1dS04UGE5U3Y5d3RHeUtkTWdIYmY2ZWdFUHJMaXY2akI4dTYwUnNPZDlkN1pLTnZ6Q1RsZU5LVkJibmZqSEU3T3hMQ09fd0M4X0JOUjcyaEpWRmFPUGc1NDUtQnBFZVBPbXBPeEdENjFjLVR6MnFCWlBFWF9yaXlvMWY0TXVvS0RhVXlVcnAxMn",
-   "source": "Tribuna.com",
-   "date": "2026-12-16T21:15:00.000Z",
+   "title": "Kwasniok wird nicht KSC-Trainer - Steffen neuer Top-Kandidat",
+   "link": "https://www.kicker.de/kwasniok-wird-nicht-ksc-trainer-steffen-neuer-top-kandidat-1276765/artikel#omrss",
+   "summary": "Maximilian Senft steht vor seinem persönlichen \"Endspiel\" als Trainer des Karlsruher SC. Dessen Verantwortlichen haben nicht nur mit einem potenziellen Nachfolger gesprochen.",
+   "source": "kicker",
+   "date": "2026-12-17T16:19:49.000Z",
    "tags": [
-    "Vertrag"
+    "Verein"
+   ]
+  },
+  {
+   "title": "Wagner: \"Für mich hat sich das Jahr etwas wilder angefühlt\"",
+   "link": "https://www.kicker.de/wagner-fuer-mich-hat-sich-das-jahr-etwas-wilder-angefuehlt-1282077/video#omrss",
+   "summary": "Vor dem letzten Spiel des Jahres blickt Köln-Coach René Wagner zurück auf sein erstes Jahr als Cheftrainer. Außerdem beantwortet er eine Kinderfrage, ob er im Training gerne öfter mitspielen möchte.",
+   "source": "kicker",
+   "date": "2026-12-17T15:53:56.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Erster Neuzugang für 2027/28: 1. FC Köln holt Abwehrtalent aus Hamburg",
+   "link": "https://geissblog.koeln/2026/12/erster-neuzugang-fuer-2027-28-1-fc-koeln-holt-abwehrtalent-aus-hamburg/",
+   "summary": "Der mannschaftsübergreifend erste Neuzugang für die Saison 2027/28 steht frühzeitig fest: Elias Denis wechselt vom Eimsbüttler TV zum 1. FC Köln und verstärkt ab der... Der Beitrag Erster Neuzugang für 2027/28: 1. FC Köln holt Abwehrtalent aus Hamburg erschien zuerst auf GEISSBLO",
+   "source": "GEISSBLOG",
+   "date": "2026-12-17T15:30:00.000Z",
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "\"Nicht alles ganz so einfach\": FC-Trainer Wagner gewährt bemerkenswerte Einblicke",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPekxuUE1nbWxnUEtZQmtnMjJnNTRxOW9KbWNmOW5xc3pGT0RORTVwYlhza2pXXzF2dDh4ZHMzWlRUZVhfVWZRWTViZFN4bVdBLTR1TmNMNG9CczFXTVhwN2dzdjRFSWtURVFpVTU3Y1lJeEU3VDJXUVlhX0pIZ0k1QV91VmpGSzVFMHVUWGFFMkh5QXJFekFJWVdEXzJMV0Rh?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPekxuUE1nbWxnUEtZQmtnMjJnNTRxOW9KbWNmOW5xc3pGT0RORTVwYlhza2pXXzF2dDh4ZHMzWlRUZVhfVWZRWTViZFN4bVdBLTR1TmNMNG9CczFXTVhwN2dzdjRFSWtURVFpVTU3Y1lJeEU3VDJXUVlhX0pIZ0k1QV91VmpGSzVFMHVUWGFFMkh5QXJFekFJWVdEXzJMV0Rh?oc=5\" target=",
+   "source": "90min.de",
+   "date": "2026-12-17T15:03:22.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Kader-Aus: So plant Wagner mit Transfer-Kandidat van den Berg",
+   "link": "https://geissblog.koeln/2026/12/kader-aus-so-plant-wagner-mit-transfer-kandidat-van-den-berg/",
+   "summary": "Der 1. FC Köln hat beim FSV Mainz 05 nur zwei nominelle Innenverteidiger im Aufgebot. Rav van den Berg ist trotzdem keine Option für Trainer... Der Beitrag Kader-Aus: So plant Wagner mit Transfer-Kandidat van den Berg erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-17T13:30:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Trainer vor neuem Job: Im Sommer FC-Kandidat, jetzt zu Europapokal-Klub?",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVVExR0o0VlRBMEl0R01iVlkxSXpubXFhcEVBeWdvZ19QU1BDZE9VaWhLU1BQa1dTRkVReUtCWUV2RFQ0TkZHT3hDckdfcThPeXZ2T1hhOWl0QTZFcVUzSmFLcW9uME1VVWpJR3Z3Z2FoU3hsZ1dJbUZTV29FTW93aVJzV3JsMjMxS2RXSUxXSXdvMWdkcjVVWTlRLUdzTlBzY0ZJ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNVVExR0o0VlRBMEl0R01iVlkxSXpubXFhcEVBeWdvZ19QU1BDZE9VaWhLU1BQa1dTRkVReUtCWUV2RFQ0TkZHT3hDckdfcThPeXZ2T1hhOWl0QTZFcVUzSmFLcW9uME1VVWpJR3Z3Z2FoU3hsZ1dJbUZTV29FTW93aVJzV3JsMjMxS2RXSUxXSXdvMWdkcjVVWTlRLUdzTlBzY0ZJ?oc=5\" tar",
+   "source": "Express",
+   "date": "2026-12-17T11:43:49.000Z",
+   "tags": [
+    "Gerücht",
+    "Verein"
+   ]
+  },
+  {
+   "title": "„Hat mir sehr weitergeholfen“: FC-Star El Mala schwärmt von seinem Ex-Trainer",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW11azhYQmczMW5iRnR2Q2FOYmhOQnFMZzdXYWdvRUQxQUJYaDQwWTVaT0NZSzhTV2VFVjFvZjJFWVZlalpXNzJuZ2J0NjhYdU05N1BRU2NfemRORmNyam9JaUFLeEhoeXFVc2RaLVFRVnljOFFrNGlXMURkdzJIbnFUQ21nSnpNTV82ZUlOd1JGUFVrcGJGR1RqUENOTVZ3U29oZzlOSGpkTE1aWlZqeWFmRQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW11azhYQmczMW5iRnR2Q2FOYmhOQnFMZzdXYWdvRUQxQUJYaDQwWTVaT0NZSzhTV2VFVjFvZjJFWVZlalpXNzJuZ2J0NjhYdU05N1BRU2NfemRORmNyam9JaUFLeEhoeXFVc2RaLVFRVnljOFFrNGlXMURkdzJIbnFUQ21nSnpNTV82ZUlOd1JGUFVrcGJGR1RqUENOTVZ3U29oZzlOSGpkTE",
+   "source": "Express",
+   "date": "2026-12-17T09:00:00.000Z",
+   "tags": [
+    "Verein"
    ]
   },
   {
@@ -28,9 +89,20 @@ window.FUPPES_DATA["news-fc"] = {
    "link": "https://geissblog.koeln/2026/12/fc-verabschiedet-kwasniok-erneut-verbessertes-angebot-aus-der-2-liga/",
    "summary": "Der 1. FC Köln hat das Ende des Rechtsstreits mit Lukas Kwasniok offiziell bestätigt. Parallel läuft Kwasnioks Poker mit dem Karlsruher SC offenbar weiter. Am... Der Beitrag FC verabschiedet Kwasniok erneut – verbessertes Angebot aus der 2. Liga? erschien zuerst auf GEISSBLOG .",
    "source": "GEISSBLOG",
-   "date": "2026-12-16T16:30:00.000Z",
+   "date": "2026-12-16T17:30:00.000Z",
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "FC statt Atalanta! Offensivtalent unterschreibt bis 2029",
+   "link": "https://geissblog.koeln/2026/12/fc-koeln-statt-atalanta-bergamo-offensivtalent-unterschreibt-bis-2029/",
+   "summary": "Der 1. FC Köln bindet eines seiner Offensivtalente langfristig: Emanuele Esposito hat am Geißbockheim einen Profivertrag bis 2029 unterschrieben. Dabei buhlte bis zuletzt ein italienischer... Der Beitrag FC statt Atalanta! Offensivtalent unterschreibt bis 2029 erschien zuerst auf",
+   "source": "GEISSBLOG",
+   "date": "2026-12-16T16:45:28.000Z",
+   "tags": [
+    "Vertrag",
+    "Fix"
    ]
   },
   {
@@ -51,17 +123,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-16T15:10:43.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "FC statt Atalanta! Offensivtalent unterschreibt bis 2029",
-   "link": "https://geissblog.koeln/2026/12/fc-koeln-statt-atalanta-bergamo-offensivtalent-unterschreibt-bis-2029/",
-   "summary": "Der 1. FC Köln bindet eines seiner Offensivtalente langfristig: Emanuele Esposito hat am Geißbockheim einen Profivertrag bis 2029 unterschrieben. Dabei buhlte bis zuletzt ein italienischer... Der Beitrag FC statt Atalanta! Offensivtalent unterschreibt bis 2029 erschien zuerst auf",
-   "source": "GEISSBLOG",
-   "date": "2026-12-16T14:45:28.000Z",
-   "tags": [
-    "Vertrag",
-    "Fix"
    ]
   },
   {
@@ -116,28 +177,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "„Bestand kein Interesse“: BVB-Juwel wurde dem FC angeboten",
-   "link": "https://geissblog.koeln/2026/12/bestand-kein-interesse-bvb-juwel-wurde-dem-fc-angeboten/",
-   "summary": "Klangvoller geht es kaum: Im Revierderby gegen Schalke 04 und in der Champions League gegen Inter Mailand hat Jan-Luca Riedl seine ersten Profispiele für Borussia... Der Beitrag „Bestand kein Interesse“: BVB-Juwel wurde dem FC angeboten erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-16T08:30:00.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Neuer Berater und Gerüchte: Kwasniok und FC erzielen Einigung nach Trennung",
-   "link": "https://geissblog.koeln/2026/12/neuer-berater-und-geruechte-kwasniok-und-fc-erzielen-einigung-nach-trennung/",
-   "summary": "Der 1. FC Köln und Lukas Kwasniok haben sich außergerichtlich geeinigt. Der Vertrag des ehemaligen Cheftrainers wurde in beiderseitigem Einvernehmen aufgelöst. Damit ist das anhängige... Der Beitrag Neuer Berater und Gerüchte: Kwasniok und FC erzielen Einigung nach Trennung ersch",
-   "source": "GEISSBLOG",
-   "date": "2026-12-15T23:01:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Vertrag",
-    "Verein"
-   ]
-  },
-  {
    "title": "Kwasniok und Köln legen Rechtsstreit vorzeitig bei",
    "link": "https://www.kicker.de/kwasniok-und-koeln-legen-rechtsstreit-vorzeitig-bei-1281499/artikel#omrss",
    "summary": "Nach seiner Freistellung im März hatten sich Trainer Lukas Kwasniok und der 1. FC Köln zuletzt vor Gericht wiedergesehen. Dieser Konflikt wurde nun beigelegt.",
@@ -163,46 +202,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNb19Yc2JwbkVvVWhQU09UR2JudHNlQWZvRUtuLThSU3ViWF9Db1hzdHZGU2djS1l5MFBPWnZLSDdRbzRyZkxPRkNPeDhNQnYxeVJrRjZMUFN1Q2xTS2U2NGtZY2Q1WmtyRll3RzJMT01QNFctdVRrUEZjREdaekY1dThPZE84V3ZiNDFMNVFGQzJ1cVNkakZnREZLdXdCcDNEZFJ5bXVn?oc=5\"",
    "source": "Express",
    "date": "2026-12-15T14:24:14.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Ex-Berater fordert Geld, Streit um El Malas Vertrag bis 2031",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFhqYV80YWFEQ1N4UER4a0VwbjlQM1d5bUwxVkJ0ZGVnUkowR0d4TGltX3hIZ2w0SGM4RnZvZVhXS1FmODVlOVc0dkttQXo1Wk0xQnl2ZFR4TDExODVHaUJLUjNDS1QxTUVhWkM4eWppYy1MYmVPbklfYll1WHA0MXBYQmJGdFBLNmpiWWFIZ05XMTN3QnFZNlVJajM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFhqYV80YWFEQ1N4UER4a0VwbjlQM1d5bUwxVkJ0ZGVnUkowR0d4TGltX3hIZ2w0SGM4RnZvZVhXS1FmODVlOVc0dkttQXo1Wk0xQnl2ZFR4TDExODVHaUJLUjNDS1QxTUVhWkM4eWppYy1MYmVPbklfYll1WHA0MXBYQmJGdFBLNmpiWWFIZ05XMTN3QnFZNlVJajM?oc=5\" target=\"_bla",
-   "source": "News zur deutschen Nationalmannschaft",
-   "date": "2026-12-15T11:53:00.000Z",
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Stürmer dreht auf: Ragnar Aches Kampfansage vor Transfer-Entscheidung",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSTgzSzFBTXgxSC1Zb0ZEc05YMWtSajZHR3d3YzlBNmxIY3l3UEZvRkh5OUFZSHBpbmJ5eXFwMHNhREttVDRXOXctcGhZSk5QVlc0ZFpab2VDN1FQWUxyNWxPYXBNazZzbERQb0xFeXp5WGFEMDljTkg2VG9XdzhFVUFwTjFXQjEzLXJaRjMzamlkdTA2NE9kNzQ1TkZ3Z20xU3RhVTZwaEZZLTBMOC10b0c2NGFKSG5mRHNKaERtQjF6RktmeW0wRGlJaWxtano2WUJiT253dw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSTgzSzFBTXgxSC1Zb0ZEc05YMWtSajZHR3d3YzlBNmxIY3l3UEZvRkh5OUFZSHBpbmJ5eXFwMHNhREttVDRXOXctcGhZSk5QVlc0ZFpab2VDN1FQWUxyNWxPYXBNazZzbERQb0xFeXp5WGFEMDljTkg2VG9XdzhFVUFwTjFXQjEzLXJaRjMzamlkdTA2NE9kNzQ1TkZ3Z20xU3RhVTZwaEZZLT",
-   "source": "BILD",
-   "date": "2026-12-15T09:23:26.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Neuer Name auf der Transferliste: Bayern nimmt Köln-Star ins Visier",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkc0cEg2cnFHb1h1dElUQ01GS1FWTU1rUFVTRE8ycVFHZ3VGVV9CT0lESjZjV2ItWXNPa3EtZ2NBWkJRY3R2dmdsQzlpbXREVG9VOHhHcExoVHhuQkIwalJvdW1GenAyU1pwalRva1VtVllaekxmeTVNWFZob1VyQ3NYSWtma2lFbG5XZ1JBV1BSVV9SUURJV216Mmw0TTJpdXc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkc0cEg2cnFHb1h1dElUQ01GS1FWTU1rUFVTRE8ycVFHZ3VGVV9CT0lESjZjV2ItWXNPa3EtZ2NBWkJRY3R2dmdsQzlpbXREVG9VOHhHcExoVHhuQkIwalJvdW1GenAyU1pwalRva1VtVllaekxmeTVNWFZob1VyQ3NYSWtma2lFbG5XZ1JBV1BSVV9SUURJV216Mmw0TTJpdXc?oc=5\" targ",
-   "source": "FCBinside",
-   "date": "2026-12-15T08:00:26.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Völlig unzufrieden: FC-Profi bereitet Abgang vor: Trennung von Berater",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0lIaHBlT1VuNHJ1NE9FZjl6RnJZa0p3RHAwSGcxUlk3RVZIWTRXNjA3emZsTmdCT2ROYUNoeVpua09JQ2Q3aGs0YlhnMndFb1hqSTFIUU9FRUZDSXZESmRQR193TE1DSmtpS3BTTEpJc1M5SjkwcDk2NFd6aGJXMzUyTEdaa1V5cGlUZ1lRZEFkbUJLS3Z1VFVEYjFLeDZuOFd0T3NKZ1hXX2FwUk5aWWRJX1RUQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0lIaHBlT1VuNHJ1NE9FZjl6RnJZa0p3RHAwSGcxUlk3RVZIWTRXNjA3emZsTmdCT2ROYUNoeVpua09JQ2Q3aGs0YlhnMndFb1hqSTFIUU9FRUZDSXZESmRQR193TE1DSmtpS3BTTEpJc1M5SjkwcDk2NFd6aGJXMzUyTEdaa1V5cGlUZ1lRZEFkbUJLS3Z1VFVEYjFLeDZuOFd0T3NKZ1hXX2",
-   "source": "Express",
-   "date": "2026-12-14T22:47:00.000Z",
    "tags": [
     "Transfer"
    ]
