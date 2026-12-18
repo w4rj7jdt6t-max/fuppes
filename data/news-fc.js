@@ -1,7 +1,77 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-18T08:18:34.029Z",
+ "updated": "2026-12-18T16:16:17.062Z",
  "items": [
+  {
+   "title": "Keine Hasler-Millionen für Köln: Wollte der FC dieses Sturm-Talent?",
+   "link": "https://geissblog.koeln/2026/12/keine-hasler-millionen-fuer-koeln-wollte-der-fc-dieses-sturm-talent/",
+   "summary": "Einst war der 1. FC Köln auf der Suche nach den Häßler-Millionen. Nun hätten es Hasler-Millionen werden können. Doch das Talent von Sparta Prag wechselt... Der Beitrag Keine Hasler-Millionen für Köln: Wollte der FC dieses Sturm-Talent? erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-18T15:45:06.000Z",
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Noch keine Köln-Transfers in Planung? Pikante Wagner-Worte lassen aufhorchen",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdG5JTDZFRFpldEdBbGxvazdHTzd1VFFjUFJ4bERiN1EyZ1JtUEd6X0ZZaVBqZmU4QmZ0V3dJb0Z4dE5BTEpTeUZzMFE5OVhJc2x5WDBxZG12dGd3MlVtV1BKcGFGc3NjNTdIUWZ6eTFZV0RaallHWUJkYmNOY2hqSEM2d2U4dHdxSXlhT21WUEpjczQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQdG5JTDZFRFpldEdBbGxvazdHTzd1VFFjUFJ4bERiN1EyZ1JtUEd6X0ZZaVBqZmU4QmZ0V3dJb0Z4dE5BTEpTeUZzMFE5OVhJc2x5WDBxZG12dGd3MlVtV1BKcGFGc3NjNTdIUWZ6eTFZV0RaallHWUJkYmNOY2hqSEM2d2U4dHdxSXlhT21WUEpjczQ?oc=5\" target=\"_blank\">Noch kei",
+   "source": "DerWesten",
+   "date": "2026-12-18T15:37:37.000Z",
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Waldschmidt muss Youngster weichen: Kader-Ansage vor Transfer-Winter",
+   "link": "https://geissblog.koeln/2026/12/waldschmidt-muss-youngster-weichen-kader-ansage-vor-transfer-winter/",
+   "summary": "René Wagner verzichtet im letzten Bundesliga-Spiel des Jahres auf Luca Waldschmidt. Der Routinier muss für einen Youngster weichen. Ein deutlicher Fingerzeig für den Transfer-Winter. Der... Der Beitrag Waldschmidt muss Youngster weichen: Kader-Ansage vor Transfer-Winter erschien ",
+   "source": "GEISSBLOG",
+   "date": "2026-12-18T14:41:07.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Jahresabschluss des 1. FC Köln: Was sich FC-Trainer René Wagner jetzt wünscht",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkk2N2xOMGlKeHg5YktYblkzNWtLQmptOEliQVNnN01wejA5OExwRUgzaFJYeUQtOXZfX1ZDbHZyWGR6bmQ1a3lSWWx5MkNZbFV2a2xRN1NOeHFqTWJQcng3djFTZThnZURvb0JNSU11RGJHaGhMalkxcXBIbThlNkd3ZmtiRUlzek5iaGhsSnhRVWJxbHhCbw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkk2N2xOMGlKeHg5YktYblkzNWtLQmptOEliQVNnN01wejA5OExwRUgzaFJYeUQtOXZfX1ZDbHZyWGR6bmQ1a3lSWWx5MkNZbFV2a2xRN1NOeHFqTWJQcng3djFTZThnZURvb0JNSU11RGJHaGhMalkxcXBIbThlNkd3ZmtiRUlzek5iaGhsSnhRVWJxbHhCbw?oc=5\" target=\"_blank\">J",
+   "source": "General-Anzeiger Bonn",
+   "date": "2026-12-18T12:42:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Kaishu Sano fehlt Mainz gegen Köln nach Augenverletzung",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWGxzUFBaMFMwb0xsVUtXUXhEX1VfNEN0UHZaeG92X21MMUVQbUg2dzFYazg4bml3eDJwRV9qLV9HUFRNWVlBeEk3RlFNdEl5S2hxSlhxbS1xNTdDbjdpT3d6dkZWcllTa0F1dktGVnh4OWEzQTRVT1hNMDY3TDdGcmw2eE11Mk5vQVotM1ZDX29ZenJxaXJEYlFiamhxcDFXUDNSblJ3MGE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWGxzUFBaMFMwb0xsVUtXUXhEX1VfNEN0UHZaeG92X21MMUVQbUg2dzFYazg4bml3eDJwRV9qLV9HUFRNWVlBeEk3RlFNdEl5S2hxSlhxbS1xNTdDbjdpT3d6dkZWcllTa0F1dktGVnh4OWEzQTRVT1hNMDY3TDdGcmw2eE11Mk5vQVotM1ZDX29ZenJxaXJEYlFiamhxcDFXUDNSblJ3MGE?oc",
+   "source": "Tu Futbolero",
+   "date": "2026-12-18T11:40:07.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Wie einst Dimitris Limnios: Blickt der FC erneut auf ein PAOK-Talent?",
+   "link": "https://geissblog.koeln/2026/12/wie-einst-dimitris-limnios-blickt-der-fc-erneut-auf-ein-paok-talent/",
+   "summary": "Der 1. FC Köln hält schon die Augen offen für den Transfersommer 2027. Dann muss der FC womöglich Said El Mala UND Mikey Moore ersetzen.... Der Beitrag Wie einst Dimitris Limnios: Blickt der FC erneut auf ein PAOK-Talent? erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-18T11:34:17.000Z",
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Wagner deutet Startelf-Wechsel an: „Kann uns in Mainz sehr viel helfen“",
+   "link": "https://geissblog.koeln/2026/12/wagner-deutet-startelf-wechsel-an-kann-uns-in-mainz-sehr-viel-helfen/",
+   "summary": "René Wagner wird die Startelf des 1. FC Köln beim 1. FSV Mainz 05 wohl mindestens auf einer Position verändern. Denn Ragnar Ache brennt auf... Der Beitrag Wagner deutet Startelf-Wechsel an: „Kann uns in Mainz sehr viel helfen“ erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-18T09:00:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "Wagners Wunschzettel: FC-Trainer vertagt Transfer-Frage",
    "link": "https://geissblog.koeln/2026/12/wagners-wunschzettel-fc-trainer-vertagt-transfer-frage/",
@@ -94,16 +164,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Kader-Aus: So plant Wagner mit Transfer-Kandidat van den Berg",
-   "link": "https://geissblog.koeln/2026/12/kader-aus-so-plant-wagner-mit-transfer-kandidat-van-den-berg/",
-   "summary": "Der 1. FC Köln hat beim FSV Mainz 05 nur zwei nominelle Innenverteidiger im Aufgebot. Rav van den Berg ist trotzdem keine Option für Trainer... Der Beitrag Kader-Aus: So plant Wagner mit Transfer-Kandidat van den Berg erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-17T13:30:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "Trainer vor neuem Job: Im Sommer FC-Kandidat, jetzt zu Europapokal-Klub?",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVVExR0o0VlRBMEl0R01iVlkxSXpubXFhcEVBeWdvZ19QU1BDZE9VaWhLU1BQa1dTRkVReUtCWUV2RFQ0TkZHT3hDckdfcThPeXZ2T1hhOWl0QTZFcVUzSmFLcW9uME1VVWpJR3Z3Z2FoU3hsZ1dJbUZTV29FTW93aVJzV3JsMjMxS2RXSUxXSXdvMWdkcjVVWTlRLUdzTlBzY0ZJ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNVVExR0o0VlRBMEl0R01iVlkxSXpubXFhcEVBeWdvZ19QU1BDZE9VaWhLU1BQa1dTRkVReUtCWUV2RFQ0TkZHT3hDckdfcThPeXZ2T1hhOWl0QTZFcVUzSmFLcW9uME1VVWpJR3Z3Z2FoU3hsZ1dJbUZTV29FTW93aVJzV3JsMjMxS2RXSUxXSXdvMWdkcjVVWTlRLUdzTlBzY0ZJ?oc=5\" tar",
@@ -125,24 +185,13 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Moore-Update nach Verletzungsschock: Reicht es für das Kölner Jahresfinale?",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXlPaXlZNHkxdEI3U2ZXNlRMOHdVZ1lJRDhkRUVnQjNjbVFnbWxqTFRFYm1kZXZYMmxfU0pLd2xsUlM3WWhJSVlmQ2I2VDl6SlBuaEtCRVZBNkVlTWtURmNiV093WDVfQ2prSFVPNnRaOExab3N3cFlLelBidXVURVdfb3lGTnliV0duRlNaeTFZbmtEUGlfVjV3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXlPaXlZNHkxdEI3U2ZXNlRMOHdVZ1lJRDhkRUVnQjNjbVFnbWxqTFRFYm1kZXZYMmxfU0pLd2xsUlM3WWhJSVlmQ2I2VDl6SlBuaEtCRVZBNkVlTWtURmNiV093WDVfQ2prSFVPNnRaOExab3N3cFlLelBidXVURVdfb3lGTnliV0duRlNaeTFZbmtEUGlfVjV3?oc=5\" target=\"_blank\"",
-   "source": "90min.de",
-   "date": "2026-12-16T17:34:14.000Z",
+   "title": "1. FC Köln verlängert den Vertrag mit U19-Spieler Emanuele Esposito langfristig - OFFIZIELL",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObFFyNGJMTlZudmVhMFFIUUFadjVQY19vNzY1dS04UGE5U3Y5d3RHeUtkTWdIYmY2ZWdFUHJMaXY2akI4dTYwUnNPZDlkN1pLTnZ6Q1RsZU5LVkJibmZqSEU3T3hMQ09fd0M4X0JOUjcyaEpWRmFPUGc1NDUtQnBFZVBPbXBPeEdENjFjLVR6MnFCWlBFWF9yaXlvMWY0TXVvS0RhVXlVcnAxMnpwSVJva3lmWF9mQTRubkwzRmJEOEluczdBN1HSAcsBQVVfeXFMT1NvajdRRzhGZ2VIeHMxT041bHZWT3l1SXc0dXplRjUxNlZxMWlWUFRhYXkxelNXUWhUY0dUV19WNUpwV3Z1cUd2U3FIc3NEeUJYZFN5d1l4LUxuWVZJODlDaXBIM0x1RlFoSnFVZHJYUzdCQk44NXRQbWpiMjE2VGZqWjZOTnZzeUpPMUpTbnozaUVDWllVN0cwalZfRG1hOHZ6b1BFemFQdGxHcHVrQ2lrZGFmQkt6Z05kdTVpcFN1UXJNd0RUaFQyRm8?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxObFFyNGJMTlZudmVhMFFIUUFadjVQY19vNzY1dS04UGE5U3Y5d3RHeUtkTWdIYmY2ZWdFUHJMaXY2akI4dTYwUnNPZDlkN1pLTnZ6Q1RsZU5LVkJibmZqSEU3T3hMQ09fd0M4X0JOUjcyaEpWRmFPUGc1NDUtQnBFZVBPbXBPeEdENjFjLVR6MnFCWlBFWF9yaXlvMWY0TXVvS0RhVXlVcnAxMn",
+   "source": "Tribuna.com",
+   "date": "2026-12-16T21:15:00.000Z",
    "tags": [
-    "Gerücht",
-    "Personal"
-   ]
-  },
-  {
-   "title": "FC verabschiedet Kwasniok erneut – verbessertes Angebot aus der 2. Liga?",
-   "link": "https://geissblog.koeln/2026/12/fc-verabschiedet-kwasniok-erneut-verbessertes-angebot-aus-der-2-liga/",
-   "summary": "Der 1. FC Köln hat das Ende des Rechtsstreits mit Lukas Kwasniok offiziell bestätigt. Parallel läuft Kwasnioks Poker mit dem Karlsruher SC offenbar weiter. Am... Der Beitrag FC verabschiedet Kwasniok erneut – verbessertes Angebot aus der 2. Liga? erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-16T17:30:00.000Z",
-   "tags": [
-    "Gerücht"
+    "Vertrag"
    ]
   },
   {
@@ -153,57 +202,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-16T15:10:43.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "El Mala scherzt bei Moore-Frage: \"Eigentlich hassen wir uns\"",
-   "link": "https://www.kicker.de/el-mala-scherzt-bei-moore-frage-eigentlich-hassen-wir-uns-1281695/video#omrss",
-   "summary": "Nachdem Said El Mala bereits online deutlich mit Gerüchten aufräumte, es könnte atmosphärische Störungen zwischen ihm und Mikey Moore geben, griff er diese nun scherzhaft nochmals auf.",
-   "source": "kicker",
-   "date": "2026-12-16T13:20:28.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Köln-Talent unterschreibt Profivertrag: FC sticht italienische Topklubs aus",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDlBMjVSazRfM1FQWi1fR0w1RXpWU1NBZkxrbk8zNV9FSzdQOWpDOUxDWUJzaDMydW9FY0dxWjFaT2s2bnRaWjlWS0J4NTJUNkRGNHpqS3NMcGF5U0pzSlVWeVN1UjI5R2t6OEJDeW51WHQ0SVFvRWw3SFg0dnZ0YWNpM3d1bHE5TzAxbU9ld0pSaXJqalNGWUVmSWlKYk9aRmo0MzdTMm95a3ZwOWlnSFNR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDlBMjVSazRfM1FQWi1fR0w1RXpWU1NBZkxrbk8zNV9FSzdQOWpDOUxDWUJzaDMydW9FY0dxWjFaT2s2bnRaWjlWS0J4NTJUNkRGNHpqS3NMcGF5U0pzSlVWeVN1UjI5R2t6OEJDeW51WHQ0SVFvRWw3SFg0dnZ0YWNpM3d1bHE5TzAxbU9ld0pSaXJqalNGWUVmSWlKYk9aRmo0MzdTMm95a3",
-   "source": "Express",
-   "date": "2026-12-16T12:38:42.000Z",
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Köln und Ex-Trainer Kwasniok legen Rechtsstreit bei",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlVyU1R4QmlpT0Z6Smg5OUVFS1pMWFUyUkxBOGdxQXpfdzlwR21zVC1sQ3pZOWd6NHNXRjg2RjNhV01ac1lXOHdfUlFSMWJGc3Q1d2duT2hVVm9halozQ05IYkctRWxxVURhdzZ4c1BaSlJSSXNzMzhMWE94bHhrTEluUTRWNXBzV2tKb1Y3T1pwQk5nN2JSbW9hNHdfRk5FelFoXw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlVyU1R4QmlpT0Z6Smg5OUVFS1pMWFUyUkxBOGdxQXpfdzlwR21zVC1sQ3pZOWd6NHNXRjg2RjNhV01ac1lXOHdfUlFSMWJGc3Q1d2duT2hVVm9halozQ05IYkctRWxxVURhdzZ4c1BaSlJSSXNzMzhMWE94bHhrTEluUTRWNXBzV2tKb1Y3T1pwQk5nN2JSbW9hNHdfRk5FelFoXw?oc=5\" t",
-   "source": "GMX",
-   "date": "2026-12-16T11:39:57.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Unerwartete Wende im Rechtsstreit mit Ex-Trainer Kwasniok - wegen Zweitligist?",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWXI1LVYzVGszdC1nUThWQnRDc0QydGotZW1rZ2hycldYbmZtNWJ5R0JoV1VBN3dxY2F5cWJvV1lDVE0xaVFJLVBmbVFESnpmLW4tWDFZNlBSX1RtUEZiWkUxb0cxYzFuV0JUNWl5cldBTmYxRzB1Yno4Tm9BaFRTekRINjBCaTE0V1JTNDZ2aXA0VU0yeEcyOFJ0MVY4YkxqSHNNengzMndQbmdnX2NtQ2lfWndxa0FrSlZYM3U0NUtSOHloWDlwdl9qQUlLMi1uQ0Q1U3VnZlphbUExeWdpcFFR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWXI1LVYzVGszdC1nUThWQnRDc0QydGotZW1rZ2hycldYbmZtNWJ5R0JoV1VBN3dxY2F5cWJvV1lDVE0xaVFJLVBmbVFESnpmLW4tWDFZNlBSX1RtUEZiWkUxb0cxYzFuV0JUNWl5cldBTmYxRzB1Yno4Tm9BaFRTekRINjBCaTE0V1JTNDZ2aXA0VU0yeEcyOFJ0MVY4YkxqSHNNengzMndQbm",
-   "source": "TAG24",
-   "date": "2026-12-16T10:12:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Verein"
-   ]
-  },
-  {
-   "title": "Ex-Trainer Kwasniok und 1. FC Köln legen Rechtsstreit bei",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWEpTNDBjZGZhUGZDQWVfT1ZoVjNjMkY0d0k3Z1E4aWhBeGczdHg4b3B0cEttUE1nYzJlbDEtaXFnc2FxR2pjWVJIdWo5M0FZUTk1RVNaZWIxN3F0TTVwOWE5dlJ3QThkNF9vRXpfOFFUVjBBcm1vcDVPY0RkMllLZkFHcDVUSUhjN1RxY1FyNWFlWE9GZ3l0bS01VnE5dVpISUdCSmlrN1hqRUJvckdVa0dNNC0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPWEpTNDBjZGZhUGZDQWVfT1ZoVjNjMkY0d0k3Z1E4aWhBeGczdHg4b3B0cEttUE1nYzJlbDEtaXFnc2FxR2pjWVJIdWo5M0FZUTk1RVNaZWIxN3F0TTVwOWE5dlJ3QThkNF9vRXpfOFFUVjBBcm1vcDVPY0RkMllLZkFHcDVUSUhjN1RxY1FyNWFlWE9GZ3l0bS01VnE5dVpISUdCSmlrN1hqRU",
-   "source": "Vodafone live",
-   "date": "2026-12-16T09:42:00.000Z",
-   "tags": [
-    "Verein"
    ]
   }
  ]
