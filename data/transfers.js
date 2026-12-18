@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-18T16:16:18.615Z",
+ "updated": "2026-12-18T20:36:45.465Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,80 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "60 Millionen Euro für Torjäger? Leverkusen lehnt Mega-Angebot ab",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0k2UklVUWd4NDNkeXR6eWZSMGR5R0JzOXM5dnRRTnZGZl9EemswVWFxZHoxUUozMklPQjBfOXJ2aDVsSERJXzFWVk5XZFdJNWd5dXB2YUFaSjJSUklaODFnWHA2bW5Kb3dsblpTNE4zOFhqZW5qczhibExtUko5OFlIX2dEYTRZSlVrLTJWSDlwdmJXdkxJ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0k2UklVUWd4NDNkeXR6eWZSMGR5R0JzOXM5dnRRTnZGZl9EemswVWFxZHoxUUozMklPQjBfOXJ2aDVsSERJXzFWVk5XZFdJNWd5dXB2YUFaSjJSUklaODFnWHA2bW5Kb3dsblpTNE4zOFhqZW5qczhibExtUko5OFlIX2dEYTRZSlVrLTJWSDlwdmJXdkxJ?oc=5\" target=\"_blank\">60 ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-18T18:30:00.000Z",
+   "fee": 60,
+   "clubs": [
+    "Leverkusen"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Leihe mit Luft nach oben: Alfa-Ruprecht klickt bei Hertha noch nicht",
+   "link": "https://www.kicker.de/leihe-mit-luft-nach-oben-alfa-ruprecht-klickt-bei-hertha-noch-nicht-1281728/artikel#omrss",
+   "summary": "Viel Tempo, aber erst ein Tor: Leverkusen-Leihgabe Farid Alfa-Ruprecht wartet bei Hertha BSC noch auf den Klick-Moment.",
+   "source": "kicker",
+   "date": "2026-12-18T18:14:21.000Z",
+   "fee": null,
+   "clubs": [
+    "Leverkusen"
+   ],
+   "tags": [
+    "Leihe"
+   ]
+  },
+  {
+   "title": "Man United: Verhandlung mit Real Madrid über höhere Ablöse für JJ Gabriel",
+   "link": "https://www.transfermarkt.de/man-utd-konnte-doch-million-fur-gabriel-von-real-kassieren-keine-halben-sachen-bei-zugangen/view/news/492672",
+   "summary": "Manchester United winken beim bevorstehenden Wechsel von Sturmtalent JJ Gabriel zu Real Madrid wohl doch h&ouml;here Einnahmen als bef&uuml;rchtet. Zwar k&ouml;nnten die Spanier den...",
+   "source": "Transfermarkt",
+   "date": "2026-12-18T18:07:23.000Z",
+   "fee": null,
+   "clubs": [
+    "Real Madrid",
+    "Manchester United",
+    "Man United"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Bayern besitzt Klausel: Ex-Juwel spricht über mögliche Rückkehr",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNG45bzA4VF9yS1l0cENldC1zcUlIbEhzeE9Wckl4N0xCQXl4ZXdpT3hNZGl6aThvdG1LX1g2WXdmNWZFcWI3dkFEdDJBcnl3WTBFT3BJNTFYNUdqS0ZoRGpFajQ3cnJPdHAtMHBidWdWemdBQW4yaU15ekVYX2FLdkFZY0V5b2NvNERWYzNCSW4xRmFzbXQyZnIzamNZY2xNajlGREVB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQNG45bzA4VF9yS1l0cENldC1zcUlIbEhzeE9Wckl4N0xCQXl4ZXdpT3hNZGl6aThvdG1LX1g2WXdmNWZFcWI3dkFEdDJBcnl3WTBFT3BJNTFYNUdqS0ZoRGpFajQ3cnJPdHAtMHBidWdWemdBQW4yaU15ekVYX2FLdkFZY0V5b2NvNERWYzNCSW4xRmFzbXQyZnIzamNZY2xNajlGREVB?oc=5\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-18T17:50:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Vertrag",
+    "Personal"
+   ]
+  },
+  {
+   "title": "BVB: Anton-Verlängerung „starkes Zeichen“ – Ricken über Wintertransfers",
+   "link": "https://www.transfermarkt.de/ricken-anton-deal-starkes-zeichen-quot-augen-auf-im-winter-aber-vertrauen-in-den-kader/view/news/492666",
+   "summary": "Gesch&auml;ftsf&uuml;hrer Lars Ricken wertet die Vertragsverl&auml;ngerung von Verteidiger Waldemar Anton (30) bei Borussia Dortmund als &bdquo;starkes Zeichen&ldquo;. &bdquo;Ich denke, wir haben...",
+   "source": "Transfermarkt",
+   "date": "2026-12-18T16:33:24.000Z",
+   "fee": null,
+   "clubs": [
+    "Dortmund",
+    "BVB"
+   ],
+   "tags": [
+    "Vertrag"
+   ]
+  },
   {
    "title": "Schalke jagt BVB-Juwel: Brisantes Vertragsdetail enthüllt",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1JGMUpGQ1A3R3dDaG90NEJqZXNLX0VyLUt1aEE1T01hYXBYeUVFTXVCMFNwRVFKVzRQbm1DdU0wSy13eG9HcUc5cXhKOU0wZmhFMXVTRTdBMlU3cTlmR24xSHN4SkF5bVlrRWVINlZxeVpGYzBNOWgxNWlPX1NGaHN5cjhKRVBwVHhxOWdfZ1dNVDZrZHdR?oc=5",
@@ -131,6 +205,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Hoeneß und Co. greifen durch! Bayern-Bosse treffen brisante Transfer-Entscheidung",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWxCY0ZKVE1jaEU2clRTOXV3N0ljdG1aUEtuSzBISHBqcGFhcWMwUnZWdmlyT0NiclhvaGdpcEF3ckVpRFlkakNZbmY4S3RPaURoTlhZenNnNlFjdnFTVXF5Zk4tT3VqRDhyNG0xdkptZTF3RnNFVEptMGVVSG9QYXFMSTZudkgtYWhPNWkzdzdNYld5dVA5a1R5N3lFNy1zeU5EX204emJjaU03SHhPTXU3NA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWxCY0ZKVE1jaEU2clRTOXV3N0ljdG1aUEtuSzBISHBqcGFhcWMwUnZWdmlyT0NiclhvaGdpcEF3ckVpRFlkakNZbmY4S3RPaURoTlhZenNnNlFjdnFTVXF5Zk4tT3VqRDhyNG0xdkptZTF3RnNFVEptMGVVSG9QYXFMSTZudkgtYWhPNWkzdzdNYld5dVA5a1R5N3lFNy1zeU5EX204emJjaU",
+   "source": "FCBinside",
+   "date": "2026-12-18T14:00:39.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "FC Bayern in Vertragsgesprächen mit Michael Olise – Real Madrid und PSG beobachten Situation",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1pEOGdQX0dTM1lwdkE4akg3NmFiZGJIMFZ6QURRblVqVXBZNS1fN2tsNXhzN25PMDJHcmJicmE4X2lyMERlVzVXN1Voal9NUzJFcXA3VUJPZGU3ODFzc0dNNzhhbmZablI2X0lTTlNWdDVHa2RrM1dnc1lBQnNDMVBIbVhWd2M2dTRIa0piZWVIWGtXWUl6SEZjX1ZURm45M3pvWg?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1pEOGdQX0dTM1lwdkE4akg3NmFiZGJIMFZ6QURRblVqVXBZNS1fN2tsNXhzN25PMDJHcmJicmE4X2lyMERlVzVXN1Voal9NUzJFcXA3VUJPZGU3ODFzc0dNNzhhbmZablI2X0lTTlNWdDVHa2RrM1dnc1lBQnNDMVBIbVhWd2M2dTRIa0piZWVIWGtXWUl6SEZjX1ZURm45M3pvWg?oc=5\" t",
@@ -148,25 +236,11 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Endrick: \"Ich will gehen\"",
-   "link": "https://www.kicker.de/endrick-ich-will-gehen-1282295/artikel#omrss",
-   "summary": "Nach einer zuletzt sogar öffentlichen Ansage José Mourinhos in Richtung seines Beraters hat sich Real Madrids Sturmtalent Endrick nun selbst geäußert - mit einem Abgangswunsch. Freuen sich Markus Krösche und die AC Mailand?",
-   "source": "kicker",
-   "date": "2026-12-18T13:25:24.000Z",
-   "fee": null,
-   "clubs": [
-    "AC Mailand"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "\"Aussicht auf Wechsel ist für ihn reizvoll!\" Kai Havertz scheint wohl offen für Transfer zum FC Bayern München",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPejZCWExPa3Fxd08xUWFNSHFBUzR0aERlXzF1cVRTWkQ3dkFneFVvWnpfQmF5WVJaajRnN3R1aEI3RDJmTkRYU1VncXlhUUFnWkNvc0MzRXB6TGhsSkdHam0yWXpvM25Fd1prdGlqcmdOemY3M19XV0lLZjdYUHE4NkN3U1g4TG9fRDhFOFBOa3NzS0hsclQxQ3VNb1BVaDU5QVg0ckxSblpTZ0s2Q1ViWS1nWXJ1QTR6bXpUU25vVU1oajRQb2dSV0xEajZacDF1aHFiNFZYSV9pSGVKM3hfeDFOaFE5RHp2bkhRTDZvZDN4dW91RWJF?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxPejZCWExPa3Fxd08xUWFNSHFBUzR0aERlXzF1cVRTWkQ3dkFneFVvWnpfQmF5WVJaajRnN3R1aEI3RDJmTkRYU1VncXlhUUFnWkNvc0MzRXB6TGhsSkdHam0yWXpvM25Fd1prdGlqcmdOemY3M19XV0lLZjdYUHE4NkN3U1g4TG9fRDhFOFBOa3NzS0hsclQxQ3VNb1BVaDU5QVg0ckxSblpTZ0",
-   "source": "Goal.com",
-   "date": "2026-12-18T12:49:18.000Z",
+   "title": "Nach Transfergerüchten: Kai Havertz soll sich Wechsel zum FC Bayern München vorstellen können",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRFlGaXBmdklleEllRzExNmUyaHM4bUw3UUZrYnl1Q2FlX3ZDWFRzQzItR0hfZFd6ZHpIUWkyWHgzX0F0ZEtKOUNuNmJpaGQ0NDV0Zjg3Q0I5NGZCTVZfZTN2SHBYNUtaVFdmZGdJMk9mOFBSaDE1c2JHV2tpd0U4amVKdkZiaGNaUi1iU3VkaW5WV2pxQXRzWFpwMERZbGhwRTFWY3k4clMxRVZ4czR4ODE2bGp6OHBOSFd4MXFzZXRFSjlrVU5aNmZiZUpOVjRSdmU3QWFXM0NNS1hQY3ZLQ05URGhMTXE5OFlIaVF4WHV6RF9yci02THJ1VEc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRFlGaXBmdklleEllRzExNmUyaHM4bUw3UUZrYnl1Q2FlX3ZDWFRzQzItR0hfZFd6ZHpIUWkyWHgzX0F0ZEtKOUNuNmJpaGQ0NDV0Zjg3Q0I5NGZCTVZfZTN2SHBYNUtaVFdmZGdJMk9mOFBSaDE1c2JHV2tpd0U4amVKdkZiaGNaUi1iU3VkaW5WV2pxQXRzWFpwMERZbGhwRTFWY3k4clMxRV",
+   "source": "SPOX",
+   "date": "2026-12-18T12:33:32.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -219,6 +293,21 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "FC Bayern: Kai Havertz offen für Wechsel | FCB",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlBkMkpCLUxJdVhULVZ2ejFLNndNYVo1RWdCTG1yOEpZeklpaHhZR2d6WjNRU1I2aVF5aHcxNXdDZHV0Q2l6SzEtUEtEdTNoMDBQUWM1NUVBcmZpT0tOZldBQ3pnZlhVWDExS3lsUTlaLThaQWtkZ255QUQ1RnY2QmVxY2dkc0VkYWctQnlGUl9pMEplYmY3eHA0cm8?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlBkMkpCLUxJdVhULVZ2ejFLNndNYVo1RWdCTG1yOEpZeklpaHhZR2d6WjNRU1I2aVF5aHcxNXdDZHV0Q2l6SzEtUEtEdTNoMDBQUWM1NUVBcmZpT0tOZldBQ3pnZlhVWDExS3lsUTlaLThaQWtkZ255QUQ1RnY2QmVxY2dkc0VkYWctQnlGUl9pMEplYmY3eHA0cm8?oc=5\" target=\"_bla",
+   "source": "Fussball Transfers",
+   "date": "2026-12-18T11:26:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "FCB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Transfer-Kehrtwende beim BVB",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjVmaTFfb18wbWZVTjcyRFRHVThNQ1lVcjV6T0FMQ3VUUmlNX1h3UE81NEVYbHB4Y2VlbU01aVNnVUdNOUJqN05WVENrRl9KdDZ5cFpKbW41X1h5Tlk3MHc5YlI3bmNXbUE5Y2NNb2t2VE5ISk9rUFZ2SUdXbmI3ZUFrODNKcVdScW1SMHRXNUR5M29kVTh3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjVmaTFfb18wbWZVTjcyRFRHVThNQ1lVcjV6T0FMQ3VUUmlNX1h3UE81NEVYbHB4Y2VlbU01aVNnVUdNOUJqN05WVENrRl9KdDZ5cFpKbW41X1h5Tlk3MHc5YlI3bmNXbUE5Y2NNb2t2VE5ISk9rUFZ2SUdXbmI3ZUFrODNKcVdScW1SMHRXNUR5M29kVTh3?oc=5\" target=\"_blank\">Tra",
@@ -240,21 +329,6 @@ window.FUPPES_DATA["transfers"] = {
    "date": "2026-12-18T10:21:01.000Z",
    "fee": null,
    "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "BVB verlängert mit Waldemar Anton – – Künftig unter Bestverdienern",
-   "link": "https://www.transfermarkt.de/erstes-von-drei-puzzleteilen-bvb-verlangert-mit-anton-kunftig-unter-bestverdienern/view/news/492620",
-   "summary": "Waldemar Anton hat seinen bis 2028 g&uuml;ltigen Vertrag bei Borussia Dortmund um zwei weitere Jahre verl&auml;ngert. Der 30 Jahre alte Verteidiger ist damit k&uuml;nftig bis 2030 an die...",
-   "source": "Transfermarkt",
-   "date": "2026-12-18T10:17:12.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
     "BVB"
    ],
    "tags": [
@@ -293,21 +367,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "BVB: 3 Deals vor dem Abschluss | Borussia Dortmund",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWC1BakRkY1JqOEFRTmQwVjc2VkpOdzhkQUVYdmhGbTN5VFppM0lhNWRuTlE4OGNLcXIwaVZ6WHg5a1drcUhSaDhxa2hac05KQi0tSjQxYXRGZUNrTnRvX2U0bWQ2MDdickRMX3NoRjZZY3RYRGg1cGpSUWZSWlotdHdpOENMNUpxbE9pbHV2aw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOWC1BakRkY1JqOEFRTmQwVjc2VkpOdzhkQUVYdmhGbTN5VFppM0lhNWRuTlE4OGNLcXIwaVZ6WHg5a1drcUhSaDhxa2hac05KQi0tSjQxYXRGZUNrTnRvX2U0bWQ2MDdickRMX3NoRjZZY3RYRGg1cGpSUWZSWlotdHdpOENMNUpxbE9pbHV2aw?oc=5\" target=\"_blank\">BVB: 3 Deals ",
-   "source": "Fussball Transfers",
-   "date": "2026-12-18T09:51:45.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Insider: Bayern-Bosse wegen Transfer-Kandidat in England",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkhFRVc2NDIxSlpwZ2dGdHlTRDFlU2R2ckZJbGxaRVFVNlJOWFg3bTA2X201SGUyYlkxVmpIZTFiV2EtVmYxRW9XQjVKdXhtYU1XLWZLRkxCVmNTY2VnUkhEUUdoNmh0X19SSW1pbXZrNWx3N0lVWDk0aXoyS2txcWtHYXM0Z2JaNG1haVNkWUU0bkZ3YlByWUtR?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkhFRVc2NDIxSlpwZ2dGdHlTRDFlU2R2ckZJbGxaRVFVNlJOWFg3bTA2X201SGUyYlkxVmpIZTFiV2EtVmYxRW9XQjVKdXhtYU1XLWZLRkxCVmNTY2VnUkhEUUdoNmh0X19SSW1pbXZrNWx3N0lVWDk0aXoyS2txcWtHYXM0Z2JaNG1haVNkWUU0bkZ3YlByWUtR?oc=5\" target=\"_blank\"",
@@ -330,64 +389,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Der Sport-Tag: Matthäus rät FC Bayern von spektakulärem Transfer ab",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTFdHYjhoVUE4aXpma20xSkVIMmJ0dEZfWmd3NDBJbVN3RlFnQ3NRMHpXdnNzYnl2a2oycDQ1Z1RLMXJsS0w3VXJxTzNHVEE3MjhuNE14VEtVV0pTVnYtSFNvbzF4dlhwRkRSUElEcHFIbEd1UnlVUjBYRXRoTWFQTkJhSmlia3U4eFdYTGFBSkg0WlZVc2FMc0dTSkhPQXZrbzlwRVBhdzBBMlF3U3JxbQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNTFdHYjhoVUE4aXpma20xSkVIMmJ0dEZfWmd3NDBJbVN3RlFnQ3NRMHpXdnNzYnl2a2oycDQ1Z1RLMXJsS0w3VXJxTzNHVEE3MjhuNE14VEtVV0pTVnYtSFNvbzF4dlhwRkRSUElEcHFIbEd1UnlVUjBYRXRoTWFQTkJhSmlia3U4eFdYTGFBSkg0WlZVc2FMc0dTSkhPQXZrbzlwRVBhdzBBMl",
-   "source": "n-tv.de",
-   "date": "2026-12-18T09:34:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Ticker: BVB, VfB Stuttgart und RB Leipzig an Nationalspieler dran",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXJsSkVUdlVMbnZ0Vk5KQ21FdF9LTnhsaGM3Ulh2S2xZX3ppRm9hZDBOYUJKeWhMMTRqMlBCTDJMNy00ODUwa2VyXzRWWHM4bmJBT3ZmTkwySnVEVjBzMTh0XzVpaVI3NXVWMVRLVG1VTGlWWm41NHFoOVZQbDIxekJ3OFNiRndFMXFoLTJmREVfaGc4NmdtSmFRYmxhZnc0SWdHRFVfbHY0UEhKeUVv?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXJsSkVUdlVMbnZ0Vk5KQ21FdF9LTnhsaGM3Ulh2S2xZX3ppRm9hZDBOYUJKeWhMMTRqMlBCTDJMNy00ODUwa2VyXzRWWHM4bmJBT3ZmTkwySnVEVjBzMTh0XzVpaVI3NXVWMVRLVG1VTGlWWm41NHFoOVZQbDIxekJ3OFNiRndFMXFoLTJmREVfaGc4NmdtSmFRYmxhZnc0SWdHRFVfbHY0UE",
-   "source": "sport.de",
-   "date": "2026-12-18T08:51:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "RB Leipzig",
-    "Leipzig",
-    "Stuttgart",
-    "VfB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Mega-Deal ist perfekt - 4 Mrd. Euro! Streamingriese sichert sich WM-Rechte",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzSmZMN05vZDFHTXpreFBVWWd0V3lqbm9mWVdweDhqYXFKV0R3M3c3RmN5Z1hZTWhtM1k3cDZrUEp2UQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzSmZMN05vZDFHTXpreFBVWWd0V3lqbm9mWVdweDhqYXFKV0R3M3c3RmN5Z1hZTWhtM1k3cDZrUEp2UQ?oc=5\" target=\"_blank\">Mega-Deal ist perfekt - 4 Mrd. Euro! Streamingriese sichert sich WM-Rechte</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Krone",
-   "source": "Kronen Zeitung",
-   "date": "2026-12-18T08:36:00.000Z",
-   "fee": 4000,
-   "clubs": [],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Transfer oder Luftnummer? So heiß ist die Bayern-Spur bei Havertz",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzRsT2VFS1RIXzFneW1FX3BpQ1lieVhjV21qNlpqWmdPTTFvNmlaVUxLWXFIbnZiMjFiY1hQWGtqOUJtT0dlZERzZVFDT2x6UXIxR1FfclJ6WHNBcmc5NEdsR1o1OXBvYk0xWmJxaUZsSlNKQnlFNzk2NzlnNUp6dlJ0YTZpRWR3a0dGaExUOGJxQzh5NnNKbVB0dmdxTzRCaVdVTVdELURaN1RQN0E?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzRsT2VFS1RIXzFneW1FX3BpQ1lieVhjV21qNlpqWmdPTTFvNmlaVUxLWXFIbnZiMjFiY1hQWGtqOUJtT0dlZERzZVFDT2x6UXIxR1FfclJ6WHNBcmc5NEdsR1o1OXBvYk0xWmJxaUZsSlNKQnlFNzk2NzlnNUp6dlJ0YTZpRWR3a0dGaExUOGJxQzh5NnNKbVB0dmdxTzRCaVdVTVdELURaN1",
-   "source": "Fussball Europa",
-   "date": "2026-12-18T08:09:01.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Gerücht"

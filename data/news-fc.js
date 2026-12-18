@@ -1,7 +1,27 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-18T16:16:17.062Z",
+ "updated": "2026-12-18T20:36:44.053Z",
  "items": [
+  {
+   "title": "„Ein bisschen verzockt“: El Mala witzelt über Moore-Gerüchte",
+   "link": "https://geissblog.koeln/2026/12/eigentlich-hassen-wir-uns-darum-witzelt-el-mala-ueber-moore/",
+   "summary": "Said El Mala, Mikey Moore und Linton Maina sind in der Offensive des 1. FC Köln aktuell gesetzt. El Mala erklärt, warum es zwischen den... Der Beitrag „Ein bisschen verzockt“: El Mala witzelt über Moore-Gerüchte erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-18T18:48:00.000Z",
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Zwei neue Köln-Gerüchte: Kommt ein 10-Millionen-Mann?",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2tiNUl1N1EwdTdlaGNON0VOWDJjWVU0dklvZ3Y0MF9KWnN2VVp1NmZoMmxUSlI5VnFfM2ZTNGRfa0t3ZTVfNHpsMmo3anZZM3hKZGx6OG42WkVJWlkyWEUybmtFbVFkVXJiT0ROM1ZnUHlhUG9wNG5TLW1NeHBpWVhQQ01TZkg0ODBXRkxLa29tM2tKSERPVGx4OXZTdHV5TGlqa19oUDZmUWdL?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2tiNUl1N1EwdTdlaGNON0VOWDJjWVU0dklvZ3Y0MF9KWnN2VVp1NmZoMmxUSlI5VnFfM2ZTNGRfa0t3ZTVfNHpsMmo3anZZM3hKZGx6OG42WkVJWlkyWEUybmtFbVFkVXJiT0ROM1ZnUHlhUG9wNG5TLW1NeHBpWVhQQ01TZkg0ODBXRkxLa29tM2tKSERPVGx4OXZTdHV5TGlqa19oUDZmUW",
+   "source": "Fussball Transfers",
+   "date": "2026-12-18T18:16:00.000Z",
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "Keine Hasler-Millionen für Köln: Wollte der FC dieses Sturm-Talent?",
    "link": "https://geissblog.koeln/2026/12/keine-hasler-millionen-fuer-koeln-wollte-der-fc-dieses-sturm-talent/",
@@ -182,26 +202,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-17T09:00:00.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln verlängert den Vertrag mit U19-Spieler Emanuele Esposito langfristig - OFFIZIELL",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObFFyNGJMTlZudmVhMFFIUUFadjVQY19vNzY1dS04UGE5U3Y5d3RHeUtkTWdIYmY2ZWdFUHJMaXY2akI4dTYwUnNPZDlkN1pLTnZ6Q1RsZU5LVkJibmZqSEU3T3hMQ09fd0M4X0JOUjcyaEpWRmFPUGc1NDUtQnBFZVBPbXBPeEdENjFjLVR6MnFCWlBFWF9yaXlvMWY0TXVvS0RhVXlVcnAxMnpwSVJva3lmWF9mQTRubkwzRmJEOEluczdBN1HSAcsBQVVfeXFMT1NvajdRRzhGZ2VIeHMxT041bHZWT3l1SXc0dXplRjUxNlZxMWlWUFRhYXkxelNXUWhUY0dUV19WNUpwV3Z1cUd2U3FIc3NEeUJYZFN5d1l4LUxuWVZJODlDaXBIM0x1RlFoSnFVZHJYUzdCQk44NXRQbWpiMjE2VGZqWjZOTnZzeUpPMUpTbnozaUVDWllVN0cwalZfRG1hOHZ6b1BFemFQdGxHcHVrQ2lrZGFmQkt6Z05kdTVpcFN1UXJNd0RUaFQyRm8?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxObFFyNGJMTlZudmVhMFFIUUFadjVQY19vNzY1dS04UGE5U3Y5d3RHeUtkTWdIYmY2ZWdFUHJMaXY2akI4dTYwUnNPZDlkN1pLTnZ6Q1RsZU5LVkJibmZqSEU3T3hMQ09fd0M4X0JOUjcyaEpWRmFPUGc1NDUtQnBFZVBPbXBPeEdENjFjLVR6MnFCWlBFWF9yaXlvMWY0TXVvS0RhVXlVcnAxMn",
-   "source": "Tribuna.com",
-   "date": "2026-12-16T21:15:00.000Z",
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Gouweleeuw vor dem Abschied: Die Bundesliga-Rekordspieler der 18 Erstligisten",
-   "link": "https://www.kicker.de/gouweleeuw-vor-dem-abschied-die-bundesliga-rekordspieler-der-18-erstligisten-1009243/slideshow#omrss",
-   "summary": "Jeffrey Gouweleeuw beendet am Samstag seine Karriere als amtierender Rekordspieler des FC Augsburg in der Bundesliga. Aber wer hat bei den anderen 17 Bundesligisten die Nase vorn? Ein Überblick.",
-   "source": "kicker",
-   "date": "2026-12-16T15:10:43.000Z",
-   "tags": [
-    "Personal"
    ]
   }
  ]
