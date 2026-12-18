@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-18T01:29:56.130Z",
+ "updated": "2026-12-18T08:18:35.362Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,11 +44,99 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Havertz zu Bayern? Neues zu Lewandowski | Transfer Update Fan Club",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnhhVEoyMmQzdm44b19nZXlEU2R6ZlRCSkJxNUtpTEgtR2I4MVQ0S2c5bWNmNHdfWWlET1MtQzlhckpoem1HMmw0bndPcE03R1VxVWY3QUx4dFJJWV9CX3M0NHFIcGcyTlZMMGp5NEEwWmFkLTg5OEpGT3BJN25JUmF6dGVFWk5sREhaYzk5akFhLVpiV2Z2S3VEdHQ2c1JIWDFQbXV1cl9kUnBGODdIck1TVERRTXM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnhhVEoyMmQzdm44b19nZXlEU2R6ZlRCSkJxNUtpTEgtR2I4MVQ0S2c5bWNmNHdfWWlET1MtQzlhckpoem1HMmw0bndPcE03R1VxVWY3QUx4dFJJWV9CX3M0NHFIcGcyTlZMMGp5NEEwWmFkLTg5OEpGT3BJN25JUmF6dGVFWk5sREhaYzk5akFhLVpiV2Z2S3VEdHQ2c1JIWDFQbXV1cl9kUn",
-   "source": "Sky.de",
-   "date": "2026-12-17T22:03:00.000Z",
+   "title": "Transfer oder Luftnummer? So heiß ist die Bayern-Spur bei Havertz",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzRsT2VFS1RIXzFneW1FX3BpQ1lieVhjV21qNlpqWmdPTTFvNmlaVUxLWXFIbnZiMjFiY1hQWGtqOUJtT0dlZERzZVFDT2x6UXIxR1FfclJ6WHNBcmc5NEdsR1o1OXBvYk0xWmJxaUZsSlNKQnlFNzk2NzlnNUp6dlJ0YTZpRWR3a0dGaExUOGJxQzh5NnNKbVB0dmdxTzRCaVdVTVdELURaN1RQN0E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzRsT2VFS1RIXzFneW1FX3BpQ1lieVhjV21qNlpqWmdPTTFvNmlaVUxLWXFIbnZiMjFiY1hQWGtqOUJtT0dlZERzZVFDT2x6UXIxR1FfclJ6WHNBcmc5NEdsR1o1OXBvYk0xWmJxaUZsSlNKQnlFNzk2NzlnNUp6dlJ0YTZpRWR3a0dGaExUOGJxQzh5NnNKbVB0dmdxTzRCaVdVTVdELURaN1",
+   "source": "Fussball Europa",
+   "date": "2026-12-18T08:09:01.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Torwart-Plan des FC Bayern: Ein Kandidat fliegt von der Transfer-Liste",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSXhHOE1nWFhtLVpmRFhHOHp4TmxDTWFla0NJVDBpeTdWdnlkcXhKUVhwTVlVaGdaOUdfazdnV185b1NEeTlaZWROcElFalZPejVPN2NneTUzOEJ5c0MtQ2tRZk5MQWFUVjByVmpsSXh1ZVM1bzVLS01KNnFNNkJnQ1J0Ry1qWTI3ZDFvblZXVExJWERRRmNHd3JkbTUxUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPSXhHOE1nWFhtLVpmRFhHOHp4TmxDTWFla0NJVDBpeTdWdnlkcXhKUVhwTVlVaGdaOUdfazdnV185b1NEeTlaZWROcElFalZPejVPN2NneTUzOEJ5c0MtQ2tRZk5MQWFUVjByVmpsSXh1ZVM1bzVLS01KNnFNNkJnQ1J0Ry1qWTI3ZDFvblZXVExJWERRRmNHd3JkbTUxUQ?oc=5\" target=\"_",
+   "source": "FCBinside",
+   "date": "2026-12-18T07:30:57.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer-Ticker: BVB, VfB Stuttgart und RB Leipzig an Nationalspieler dran",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXJsSkVUdlVMbnZ0Vk5KQ21FdF9LTnhsaGM3Ulh2S2xZX3ppRm9hZDBOYUJKeWhMMTRqMlBCTDJMNy00ODUwa2VyXzRWWHM4bmJBT3ZmTkwySnVEVjBzMTh0XzVpaVI3NXVWMVRLVG1VTGlWWm41NHFoOVZQbDIxekJ3OFNiRndFMXFoLTJmREVfaGc4NmdtSmFRYmxhZnc0SWdHRFVfbHY0UEhKeUVv?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXJsSkVUdlVMbnZ0Vk5KQ21FdF9LTnhsaGM3Ulh2S2xZX3ppRm9hZDBOYUJKeWhMMTRqMlBCTDJMNy00ODUwa2VyXzRWWHM4bmJBT3ZmTkwySnVEVjBzMTh0XzVpaVI3NXVWMVRLVG1VTGlWWm41NHFoOVZQbDIxekJ3OFNiRndFMXFoLTJmREVfaGc4NmdtSmFRYmxhZnc0SWdHRFVfbHY0UE",
+   "source": "sport.de",
+   "date": "2026-12-18T06:01:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "RB Leipzig",
+    "Leipzig",
+    "Stuttgart",
+    "VfB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Mega-Angebot liegt vor: Michael Olise lässt den FC Bayern zappeln",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHRxVzNpeGk0Mzh5NldhYm5RWjRtQndoektzUlBWS0J3RVAtWVJ6Vk5BOTNNQVFGTVJGZ2ZBMEFzWldab2pTYjhuMDRvVmFDRG1hRDdVc3pTX1lPSGl4WHVJcUZIYTE3TVI5bFRPdXhwazhUU3M0WUZLVUVpRnhqZzRHT2hGZy1mY1lERDFrWk02akM5TlNXTjM4Zmt2UHc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHRxVzNpeGk0Mzh5NldhYm5RWjRtQndoektzUlBWS0J3RVAtWVJ6Vk5BOTNNQVFGTVJGZ2ZBMEFzWldab2pTYjhuMDRvVmFDRG1hRDdVc3pTX1lPSGl4WHVJcUZIYTE3TVI5bFRPdXhwazhUU3M0WUZLVUVpRnhqZzRHT2hGZy1mY1lERDFrWk02akM5TlNXTjM4Zmt2UHc?oc=5\" target=\"",
+   "source": "FCBinside",
+   "date": "2026-12-18T06:00:43.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Schlotterbeck-Transfer würde Manchester United nicht reichen…",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHl1eUlhcm5zaXhYb19lWEFJWnRJSFBJMEF3aHdOSUQ3MDF1ZHk5S1Bsd0tuSVhzZl9sbHlwNUdxQUlRa2oyR0VnbFNJQWZ2UVZXbDFPdmxmaUhUOE8yTW4xcDdaU1VCYm9zM0NzRUdiVDRQTnNIU1NNT3FDeFFacDJmRl91T1E2UjdjSmtR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxONHl1eUlhcm5zaXhYb19lWEFJWnRJSFBJMEF3aHdOSUQ3MDF1ZHk5S1Bsd0tuSVhzZl9sbHlwNUdxQUlRa2oyR0VnbFNJQWZ2UVZXbDFPdmxmaUhUOE8yTW4xcDdaU1VCYm9zM0NzRUdiVDRQTnNIU1NNT3FDeFFacDJmRl91T1E2UjdjSmtR?oc=5\" target=\"_blank\">Schlotterbeck-T",
+   "source": "fussballdaten.de",
+   "date": "2026-12-18T06:00:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Manchester United"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Winter-Transfers beim FC Bayern? Matthäus lässt aufhorchen",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1NHc3dLNzlGUXRUMmIxYnplSTBxTnIxMlh5ODlYMG5BZHV4dUU5ekEtTnRmQlc2N2pKc1R1Nm51V2kzRWdzSjNGdldpaHNoRUVrSXF1bmR0aUxwS2Y0VXBxSlNGMUNmaFBjbm9qOTh6SjFQX3JuTmE4QTVJZHFfajE3alJTZUlBaW50ZkswZjRPcl9kQk9yLUlVSU9YblZVUjhmRG1RRQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1NHc3dLNzlGUXRUMmIxYnplSTBxTnIxMlh5ODlYMG5BZHV4dUU5ekEtTnRmQlc2N2pKc1R1Nm51V2kzRWdzSjNGdldpaHNoRUVrSXF1bmR0aUxwS2Y0VXBxSlNGMUNmaFBjbm9qOTh6SjFQX3JuTmE4QTVJZHFfajE3alJTZUlBaW50ZkswZjRPcl9kQk9yLUlVSU9YblZVUjhmRG1RRQ?oc=",
+   "source": "sport.de",
+   "date": "2026-12-18T04:39:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "FC Bayern trifft offenbar Entscheidung um Transfer-Flop Boey",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEhMR19jaVFoMVFaMzJzQ2ZIallMck5GNWVnVVYxMG50djdzMkdCeWkzd05wNVQ3OUdybFJMamZWc2hObWU3OEx1R1VJNVp2YlVaUnpFb0owOHJlYms5MEZzLVQtSHpIaV9zaUNxaXBIel9DSGQ1OUVoTXVXTUFKMFlJUFRLcFhHYVBVSWJLaEVqcWVIMWN1ZjNhd0RDSWRJRkdsa3hTck82OWRMNUgzNjZnbw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEhMR19jaVFoMVFaMzJzQ2ZIallMck5GNWVnVVYxMG50djdzMkdCeWkzd05wNVQ3OUdybFJMamZWc2hObWU3OEx1R1VJNVp2YlVaUnpFb0owOHJlYms5MEZzLVQtSHpIaV9zaUNxaXBIel9DSGQ1OUVoTXVXTUFKMFlJUFRLcFhHYVBVSWJLaEVqcWVIMWN1ZjNhd0RDSWRJRkdsa3hTck82OW",
+   "source": "Merkur.de",
+   "date": "2026-12-18T04:30:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -145,7 +233,7 @@ window.FUPPES_DATA["transfers"] = {
   },
   {
    "title": "Nusa mit Arsenal einig – RB Leipzig schließt Winter-Wechsel aus",
-   "link": "https://www.transfermarkt.de/-sky-quot-nusa-mit-arsenal-grundsatzlich-einig-leipzig-schliesst-winter-wechsel-aus/view/news/492584",
+   "link": "https://www.transfermarkt.de/-sky-quot-nusa-grundsatzlich-mit-arsenal-einig-leipzig-schliesst-wechsel-im-winter-aus/view/news/492584",
    "summary": "Zuletzt galt Antonio Nusa auch als Kandidat bei Paris Saint-Germain, der Fl&uuml;gelst&uuml;rmer von RB Leipzig soll sich aber mit einem anderen Klub grunds&auml;tzlich einig sein. Dabei handelt es...",
    "source": "Transfermarkt",
    "date": "2026-12-17T17:55:20.000Z",
@@ -259,35 +347,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Bundesliga: Oppie tippt auf BVB-Sieg im Topspiel & Schalkes 1. Heimtor",
-   "link": "https://www.transfermarkt.de/oppie-tippt-auf-bvb-sieg-im-topspiel-amp-schalkes-erstes-heimtor-befreiungsschlag-fur-union/view/news/492556",
-   "summary": "Linksverteidiger Louis Oppie vom FC St. Pauli hat f&uuml;r Transfermarkt den 14. Bundesliga-Spieltag getippt und tritt gegen die TM-Community an. Der 24-J&auml;hrige glaubt an einen...",
-   "source": "Transfermarkt",
-   "date": "2026-12-17T16:00:03.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Manchester United arbeitet an Simakan-Transfer – BVB-Profi Schlotterbeck im Fokus",
-   "link": "https://www.transfermarkt.de/man-uniteds-vivell-arbeitet-an-simakan-transfer-auch-schlotterbeck-im-fokus/view/news/492565",
-   "summary": "Manchester United will personell nachr&uuml;sten, um gewappnet f&uuml;r den Abstiegskampf in der Premier League zu sein. Als hilfreich erweisen k&ouml;nnte sich f&uuml;r die schwer gezeichneten Red...",
-   "source": "Transfermarkt",
-   "date": "2026-12-17T14:28:01.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Manchester United"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Millionen-Abgang bei Inter Mailand",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTmN0Qm9kdXRNalRQaC1rMGI0VUU0NVpsYUFzaUlzZDVvcGVMa2NNaVRxOFhrN3BUVzdEYmpKQWpnYTNSQ1BPdDYxS0ZUeDB0SllyWmU1SUNCaG9EQTNKcWk3VmtqaWhuOWFYVmVtZjBzbFl5c091elE0VC1rNExRMEdHQU11QjRJ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTmN0Qm9kdXRNalRQaC1rMGI0VUU0NVpsYUFzaUlzZDVvcGVMa2NNaVRxOFhrN3BUVzdEYmpKQWpnYTNSQ1BPdDYxS0ZUeDB0SllyWmU1SUNCaG9EQTNKcWk3VmtqaWhuOWFYVmVtZjBzbFl5c091elE0VC1rNExRMEdHQU11QjRJ?oc=5\" target=\"_blank\">Millionen-Abgang bei In",
@@ -326,67 +385,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Spektakuläre Leihe im Winter? Real-Star wird beim FC Bayern gehandelt",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHhFRnB4aUtwNWQ3LWYwOVNSMy1yVi12eFBoYWJlS05VVkR4UDltcXlwOUJpMzFBcEFvYUxkTnBsQ01DODRjX2NSb2ZFdElSQjBKM2RoN2VGbTdvMkI2dGxOUDlaaVVGTnFZVDMyMklQXy1CLVlqUDJWSjZvSUs1eEI1TnBhd3BaajZlb2JtWHhiaFcxTmFyZzNXSUI5eVNWdEJIUw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxORHhFRnB4aUtwNWQ3LWYwOVNSMy1yVi12eFBoYWJlS05VVkR4UDltcXlwOUJpMzFBcEFvYUxkTnBsQ01DODRjX2NSb2ZFdElSQjBKM2RoN2VGbTdvMkI2dGxOUDlaaVVGTnFZVDMyMklQXy1CLVlqUDJWSjZvSUs1eEI1TnBhd3BaajZlb2JtWHhiaFcxTmFyZzNXSUI5eVNWdEJIUw?oc=5\" t",
-   "source": "FCBinside",
-   "date": "2026-12-17T11:00:48.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht",
-    "Leihe"
-   ]
-  },
-  {
-   "title": "AC Mailand baggert intensiv an Endrick: Real Madrid trifft finale Transfer-Entscheidung",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWtGakxNNUdELXpCZXZWY29wSUxuX3lLUnJYRXFnV2xRYU1IaWZPNTRsMU01cDRnWGhjWDloTk41WHR3MGhub29lVzJaUjRJOGsyLU9USTVJMi03aUNnZUFsekN2Z0F3MzJUZG5PaVpsVy1wT2lMVER3U19iSG5CSzN3UzgyNHdNVjJMNmo4WkRTS3hXZnR3VFVrbHJudlc0OE9WMFZqeVFOR2JCVG5aa0dlYlUyT3JjVGR6VzhGU3dLNzZJSVJ6Mkt3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWtGakxNNUdELXpCZXZWY29wSUxuX3lLUnJYRXFnV2xRYU1IaWZPNTRsMU01cDRnWGhjWDloTk41WHR3MGhub29lVzJaUjRJOGsyLU9USTVJMi03aUNnZUFsekN2Z0F3MzJUZG5PaVpsVy1wT2lMVER3U19iSG5CSzN3UzgyNHdNVjJMNmo4WkRTS3hXZnR3VFVrbHJudlc0OE9WMFZqeVFOR2",
-   "source": "Fussball Europa",
-   "date": "2026-12-17T09:27:01.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid",
-    "AC Mailand"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "72 Millionen Euro: Transferhammer im Winter um Nico Schlotterbeck vom BVB?",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcExYQ2w4VzNKRGR4a1hiZG02LUpkbzBlRkVzQV9aUm1xV1ZZdXV0MU9PZDRmMGZCeUxSZUhEdjNTamItMzJfbVBad29tbWltWDY1c2RUUWhORzM3cUpOc2t1cHVmM1NNaUNIWW4yanA4T0N4c3ZPRFpNdlNzUWhXN2dEb0hsMXk1NmMwRXVGZVZKX01aRlA2OTNKeU40Mm9UclZlSkZXS2JuN1I0Q1haeTVsOHNBMHg5d2I0c2IxR2UydTJCeVVyN3hCaUFJQnBFNm13?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcExYQ2w4VzNKRGR4a1hiZG02LUpkbzBlRkVzQV9aUm1xV1ZZdXV0MU9PZDRmMGZCeUxSZUhEdjNTamItMzJfbVBad29tbWltWDY1c2RUUWhORzM3cUpOc2t1cHVmM1NNaUNIWW4yanA4T0N4c3ZPRFpNdlNzUWhXN2dEb0hsMXk1NmMwRXVGZVZKX01aRlA2OTNKeU40Mm9UclZlSkZXS2JuN1",
-   "source": "SPOX",
-   "date": "2026-12-17T09:15:40.000Z",
-   "fee": 72,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Fußball-Transfergerüchte heute: Real Madrid an zwei Bayern-Stars dran – Man United mit Vorstoß bei BVB-Säule?",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BYVM5cXA1bVpkb0t2MThndmt5M2xQWk9uR3p1M1E5em9SRkFCUWtGWjBnSlliME42VEpmYmJlbkRXc3dDWHdtWEhTTEdvT0J0RzJaOHB0dG5iaWVUTVRBR1VaaGRBa0U0aDJSQnNyZko?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1BYVM5cXA1bVpkb0t2MThndmt5M2xQWk9uR3p1M1E5em9SRkFCUWtGWjBnSlliME42VEpmYmJlbkRXc3dDWHdtWEhTTEdvT0J0RzJaOHB0dG5iaWVUTVRBR1VaaGRBa0U0aDJSQnNyZko?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Real Madrid an zwei Baye",
-   "source": "90min.de",
-   "date": "2026-12-17T09:08:17.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB",
-    "Real Madrid",
-    "Man United"
    ],
    "tags": [
     "Gerücht"

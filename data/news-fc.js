@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-18T01:29:54.790Z",
+ "updated": "2026-12-18T08:18:34.029Z",
  "items": [
   {
    "title": "Wagners Wunschzettel: FC-Trainer vertagt Transfer-Frage",
