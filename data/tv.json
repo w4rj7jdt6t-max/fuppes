@@ -1,21 +1,13 @@
 {
- "updated": "2026-12-19T07:56:33.022Z",
+ "updated": "2026-12-19T14:13:37.884Z",
  "matches": [
   {
    "matchID": 83278,
    "kick": "2026-12-19T14:30:00Z",
    "team1": "1. FSV Mainz 05",
    "team2": "1. FC Köln",
-   "channels": [
-    "Sky"
-   ],
-   "evidence": [
-    {
-     "title": "Fußball heute: Mainz 05 gegen 1. FC Köln live im TV und Stream bei Sky",
-     "source": "News zur deutschen Nationalmannschaft",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUhDRTNlM3E0R05zc2oxSU9zMnZhMEo3c0dhWnhKYWdXLUlyVVU1TE9CWEdLUGtYWWpCR0RnRFZkSnNJWHdJNkw4YVNFSzlCZ1BBaEN0dTRHeDY2R3VtcTUxNVh0U3Y1T3RpN29JM1B3amxIbmZ6NGVvSlVMdXJ0dW9MT29ybGRTTTNHTm5kZE1Na0FPVUpvbHBZWVg0NTdHLWRWX0VNWDNVOUxW?oc=5"
-    }
-   ],
+   "channels": [],
+   "evidence": [],
    "kicker": null
   },
   {

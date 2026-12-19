@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-19T07:56:31.982Z",
+ "updated": "2026-12-19T14:13:36.750Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,11 +44,82 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Transfer-Ticker: Rückholaktion um BVB-Youngster",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFdvQkNISkl5YVdBVTd6UU1NVm5sZFd6NU9UdG9WYmlBaEJqWlZ2VVljVm1MeUN3cncyd1BtUEluU3ROX1dtNTVSU1pFMHpHVHJ0dlR3UlBfcEE3anA5TGlxTUtqaGNOa0wzd0ctLTR5YUoyWE1kMnNrWlFrcVlkZ3VNUEpjYkQtRXZLdHdn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFdvQkNISkl5YVdBVTd6UU1NVm5sZFd6NU9UdG9WYmlBaEJqWlZ2VVljVm1MeUN3cncyd1BtUEluU3ROX1dtNTVSU1pFMHpHVHJ0dlR3UlBfcEE3anA5TGlxTUtqaGNOa0wzd0ctLTR5YUoyWE1kMnNrWlFrcVlkZ3VNUEpjYkQtRXZLdHdn?oc=5\" target=\"_blank\">Transfer-Ticker",
-   "source": "sport.de",
-   "date": "2026-12-19T06:18:00.000Z",
+   "title": "Fußball-Transfergerüchte heute: Topklub nimmt Karl ins Visier - BVB will neuen Haaland - Man Utd heiß auf BL-Flop",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0NFI4aVBBcWhqa1RSQWpWUktTZkM4R1JBaHZUNE9PM2JZaDQ4bGFDbHlGV2cwWGlYNWlDVTg4TzJtQlQxNnlvUVVYSElaakNPM0ZPbXVHbEFpMmVvTllaOWNwZzNfVGk4cW9NN1VITzQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFB0NFI4aVBBcWhqa1RSQWpWUktTZkM4R1JBaHZUNE9PM2JZaDQ4bGFDbHlGV2cwWGlYNWlDVTg4TzJtQlQxNnlvUVVYSElaakNPM0ZPbXVHbEFpMmVvTllaOWNwZzNfVGk4cW9NN1VITzQ?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Topklub nimmt Karl ins V",
+   "source": "90min.de",
+   "date": "2026-12-19T13:19:45.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Borussia Dortmund - Transfer-News: Schlotterbeck-Gerücht sorgt für Wirbel ++ Juwel vor Schalke-Wechsel",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlRNy1KMWJkX2NZLUh3Wjc1Q2R1cXowa0pXdFI2YmJSaXF6Mkt2MDljZmZ1VHAtRjJidDRzb3NqLUJPQXZLLU9rTGZfZGxBMnFTcW82by1FNF9TMXpOQVRIWjVpX0FuRGwtMjF1SG83ekVQQzFqUmJKR2RnV2d2ckNTcS1qUmpzREJ1SDk5RDVSM0RlZTVVcUEtN3o4QjVURGhpUFRQMDFFYlV3VUxmVy1zdnY?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlRNy1KMWJkX2NZLUh3Wjc1Q2R1cXowa0pXdFI2YmJSaXF6Mkt2MDljZmZ1VHAtRjJidDRzb3NqLUJPQXZLLU9rTGZfZGxBMnFTcW82by1FNF9TMXpOQVRIWjVpX0FuRGwtMjF1SG83ekVQQzFqUmJKR2RnV2d2ckNTcS1qUmpzREJ1SDk5RDVSM0RlZTVVcUEtN3o4QjVURGhpUFRQMDFFYl",
+   "source": "DerWesten",
+   "date": "2026-12-19T13:11:03.000Z",
+   "fee": null,
+   "clubs": [
+    "Dortmund"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "FC Bayern: Fünf Erkenntnisse nach Werder-Sieg - Upamecano glänzt, Transfer-Tür bleibt offen",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ2JYaHB3UW5MNm5ycVhyajNkZkUzV0dkTWpvQmRlNEYtZjQyTHV6dG13X0RZMkNITVJETzRJclYzV29Pal9QSDFDQlNjNDlpc0FLWjk5Rm5mMFZlNmJ4Z2FZanJ6QkJOZExEOFJpZzFMX1JFQTRiZExSSGxuR2ZpUm83RmNLY2QzY3I5T1pLQ0Rpb004bkM0ekF6eXY1RFZrVGUwc3hfdmpSTUptbUthMW5IQjhrd0N1NVpvZ29iYUFSeDFqV2ZQaUhLQlMyRDBlaTJqM1dyOWFPT1k?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ2JYaHB3UW5MNm5ycVhyajNkZkUzV0dkTWpvQmRlNEYtZjQyTHV6dG13X0RZMkNITVJETzRJclYzV29Pal9QSDFDQlNjNDlpc0FLWjk5Rm5mMFZlNmJ4Z2FZanJ6QkJOZExEOFJpZzFMX1JFQTRiZExSSGxuR2ZpUm83RmNLY2QzY3I5T1pLQ0Rpb004bkM0ekF6eXY1RFZrVGUwc3hfdmpSTU",
+   "source": "Sky.de",
+   "date": "2026-12-19T11:28:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer-Pleite für Bayern: BVB schnappt sich begehrte Stürmer",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUdkS2NlWl9BZzVtSmJrSWdfZ2YxOGg1YktEeTR6U3A5czUzOHJ2N3JJdkhvVW1QeDBGS2lVelNlVjA4bW5pa3l2b2tCemlrai1DZFBnNnBSaVh5eWtlUHRpR01FSkFTbm51Ulc2bk96eGtoZUpsek1VNl9EUVRfUFpEbmlldF81QmYtVU82bFYxbFYtR043akdWSk4?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUdkS2NlWl9BZzVtSmJrSWdfZ2YxOGg1YktEeTR6U3A5czUzOHJ2N3JJdkhvVW1QeDBGS2lVelNlVjA4bW5pa3l2b2tCemlrai1DZFBnNnBSaVh5eWtlUHRpR01FSkFTbm51Ulc2bk96eGtoZUpsek1VNl9EUVRfUFpEbmlldF81QmYtVU82bFYxbFYtR043akdWSk4?oc=5\" target=\"_bla",
+   "source": "FCBinside",
+   "date": "2026-12-19T08:00:20.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Leverkusen winkt irrer Transfer-Gewinn für Edeljoker – Entscheidung schon gefallen",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3lDVVh0emg1SWxrX19YSEpZOF9BblY4ZHdWWk44QU5xWTBDQmNocC1oRkhtbVlsUHZFVm1iMmU0eEI0bnZTeEk1VkRJSzdNMi1DMXB3SWFNZXJIS3VxTlItMVIzWkJFeTlBcHdoejE2N0g3bTF2OFZJVzdIR0ZXbkkxS2ZaeG1kWktlaWVqTFNEOW1SVW1kZnVaR04?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3lDVVh0emg1SWxrX19YSEpZOF9BblY4ZHdWWk44QU5xWTBDQmNocC1oRkhtbVlsUHZFVm1iMmU0eEI0bnZTeEk1VkRJSzdNMi1DMXB3SWFNZXJIS3VxTlItMVIzWkJFeTlBcHdoejE2N0g3bTF2OFZJVzdIR0ZXbkkxS2ZaeG1kWktlaWVqTFNEOW1SVW1kZnVaR04?oc=5\" target=\"_bla",
+   "source": "Fussball Europa",
+   "date": "2026-12-19T07:47:01.000Z",
+   "fee": null,
+   "clubs": [
+    "Leverkusen"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "BVB im Meistermodus: Doch diese Transfer-Ansage von Ricken enttäuscht viele Fans",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVJ2QXV0UzZJVGY4YklyN3NtZ0kzaFBWOGpoR213QXhMQm9xX2t1N2NRRXBEbTBON0ViZE9XQllWMHA3MG1yWTdUeGp2dGtzQWJNVEhYS1Y2R0R5MkxTbHpBTTBEdFJrUGlzSDZ3bzFPeURZNUlEYWZUWTQybnFHeHI4THNsWTRtOVd4Q2lKWTkwdUZYT283bGxGNzdkWWVz?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVJ2QXV0UzZJVGY4YklyN3NtZ0kzaFBWOGpoR213QXhMQm9xX2t1N2NRRXBEbTBON0ViZE9XQllWMHA3MG1yWTdUeGp2dGtzQWJNVEhYS1Y2R0R5MkxTbHpBTTBEdFJrUGlzSDZ3bzFPeURZNUlEYWZUWTQybnFHeHI4THNsWTRtOVd4Q2lKWTkwdUZYT283bGxGNzdkWWVz?oc=5\" target=",
+   "source": "DerWesten",
+   "date": "2026-12-19T06:28:59.000Z",
    "fee": null,
    "clubs": [
     "BVB"
@@ -58,48 +129,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "60 Millionen Euro für Torjäger? Leverkusen lehnt Mega-Angebot ab",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0k2UklVUWd4NDNkeXR6eWZSMGR5R0JzOXM5dnRRTnZGZl9EemswVWFxZHoxUUozMklPQjBfOXJ2aDVsSERJXzFWVk5XZFdJNWd5dXB2YUFaSjJSUklaODFnWHA2bW5Kb3dsblpTNE4zOFhqZW5qczhibExtUko5OFlIX2dEYTRZSlVrLTJWSDlwdmJXdkxJ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0k2UklVUWd4NDNkeXR6eWZSMGR5R0JzOXM5dnRRTnZGZl9EemswVWFxZHoxUUozMklPQjBfOXJ2aDVsSERJXzFWVk5XZFdJNWd5dXB2YUFaSjJSUklaODFnWHA2bW5Kb3dsblpTNE4zOFhqZW5qczhibExtUko5OFlIX2dEYTRZSlVrLTJWSDlwdmJXdkxJ?oc=5\" target=\"_blank\">60 ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-18T18:30:00.000Z",
-   "fee": 60,
-   "clubs": [
-    "Leverkusen"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Man United: Verhandlung mit Real Madrid über höhere Ablöse für JJ Gabriel",
-   "link": "https://www.transfermarkt.de/man-utd-konnte-doch-million-fur-gabriel-von-real-kassieren-keine-halben-sachen-bei-zugangen/view/news/492672",
-   "summary": "Manchester United winken beim bevorstehenden Wechsel von Sturmtalent JJ Gabriel zu Real Madrid wohl doch h&ouml;here Einnahmen als bef&uuml;rchtet. Zwar k&ouml;nnten die Spanier den...",
-   "source": "Transfermarkt",
-   "date": "2026-12-18T18:07:23.000Z",
+   "title": "Transfer-Ticker: Rückholaktion um BVB-Youngster",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFdvQkNISkl5YVdBVTd6UU1NVm5sZFd6NU9UdG9WYmlBaEJqWlZ2VVljVm1MeUN3cncyd1BtUEluU3ROX1dtNTVSU1pFMHpHVHJ0dlR3UlBfcEE3anA5TGlxTUtqaGNOa0wzd0ctLTR5YUoyWE1kMnNrWlFrcVlkZ3VNUEpjYkQtRXZLdHdn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFdvQkNISkl5YVdBVTd6UU1NVm5sZFd6NU9UdG9WYmlBaEJqWlZ2VVljVm1MeUN3cncyd1BtUEluU3ROX1dtNTVSU1pFMHpHVHJ0dlR3UlBfcEE3anA5TGlxTUtqaGNOa0wzd0ctLTR5YUoyWE1kMnNrWlFrcVlkZ3VNUEpjYkQtRXZLdHdn?oc=5\" target=\"_blank\">Transfer-Ticker",
+   "source": "Sport.de",
+   "date": "2026-12-19T06:18:00.000Z",
    "fee": null,
    "clubs": [
-    "Real Madrid",
-    "Manchester United",
-    "Man United"
+    "BVB"
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern besitzt Klausel: Ex-Juwel spricht über mögliche Rückkehr",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNG45bzA4VF9yS1l0cENldC1zcUlIbEhzeE9Wckl4N0xCQXl4ZXdpT3hNZGl6aThvdG1LX1g2WXdmNWZFcWI3dkFEdDJBcnl3WTBFT3BJNTFYNUdqS0ZoRGpFajQ3cnJPdHAtMHBidWdWemdBQW4yaU15ekVYX2FLdkFZY0V5b2NvNERWYzNCSW4xRmFzbXQyZnIzamNZY2xNajlGREVB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQNG45bzA4VF9yS1l0cENldC1zcUlIbEhzeE9Wckl4N0xCQXl4ZXdpT3hNZGl6aThvdG1LX1g2WXdmNWZFcWI3dkFEdDJBcnl3WTBFT3BJNTFYNUdqS0ZoRGpFajQ3cnJPdHAtMHBidWdWemdBQW4yaU15ekVYX2FLdkFZY0V5b2NvNERWYzNCSW4xRmFzbXQyZnIzamNZY2xNajlGREVB?oc=5\"",
-   "source": "fussballdaten.de",
-   "date": "2026-12-18T17:50:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Vertrag",
-    "Personal"
    ]
   },
   {
@@ -114,21 +154,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "BVB: Anton-Verlängerung „starkes Zeichen“ – Ricken über Wintertransfers",
-   "link": "https://www.transfermarkt.de/ricken-anton-deal-starkes-zeichen-quot-augen-auf-im-winter-aber-vertrauen-in-den-kader/view/news/492666",
-   "summary": "Gesch&auml;ftsf&uuml;hrer Lars Ricken wertet die Vertragsverl&auml;ngerung von Verteidiger Waldemar Anton (30) bei Borussia Dortmund als &bdquo;starkes Zeichen&ldquo;. &bdquo;Ich denke, wir haben...",
-   "source": "Transfermarkt",
-   "date": "2026-12-18T16:33:24.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   },
   {
@@ -157,20 +182,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Regionalliga-Marktwerte: Bayern-Talent Assomo auf Neuer-Level – Minus für Max Meyer",
-   "link": "https://www.transfermarkt.de/regionalliga-marktwerte-talente-assomo-und-soylu-legen-zu-minus-fur-gruger-und-meyer/view/news/492648",
-   "summary": "Transfermarkt hat die Marktwerte in den f&uuml;nf Regionalligen aktualisiert und dabei &uuml;ber 2.000 Spieler neu bewertet. Wertvollster Profi und gr&ouml;&szlig;ter Gewinner ist Bayern-Youngster...",
-   "source": "Transfermarkt",
-   "date": "2026-12-18T15:30:08.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -216,34 +227,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Fix"
-   ]
-  },
-  {
-   "title": "1. FC Heidenheim wirbt um Verteidiger Milojevic – Letzte Chance für Altach auf Ablöse",
-   "link": "https://www.transfermarkt.de/bericht-heidenheim-wirbt-um-verteidiger-milojevic-letzte-chance-fur-altach-auf-ablose/view/news/492647",
-   "summary": "Der 1. FC Heidenheim k&ouml;nnte im Winter seine Abwehr mit einem ehemaligen Talent von Bayer Leverkusen verst&auml;rken. Wie &bdquo;Sky Sport Austria&ldquo; berichtet, wirbt der Zweitligist um...",
-   "source": "Transfermarkt",
-   "date": "2026-12-18T14:01:09.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Hoeneß und Co. greifen durch! Bayern-Bosse treffen brisante Transfer-Entscheidung",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWxCY0ZKVE1jaEU2clRTOXV3N0ljdG1aUEtuSzBISHBqcGFhcWMwUnZWdmlyT0NiclhvaGdpcEF3ckVpRFlkakNZbmY4S3RPaURoTlhZenNnNlFjdnFTVXF5Zk4tT3VqRDhyNG0xdkptZTF3RnNFVEptMGVVSG9QYXFMSTZudkgtYWhPNWkzdzdNYld5dVA5a1R5N3lFNy1zeU5EX204emJjaU03SHhPTXU3NA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWxCY0ZKVE1jaEU2clRTOXV3N0ljdG1aUEtuSzBISHBqcGFhcWMwUnZWdmlyT0NiclhvaGdpcEF3ckVpRFlkakNZbmY4S3RPaURoTlhZenNnNlFjdnFTVXF5Zk4tT3VqRDhyNG0xdkptZTF3RnNFVEptMGVVSG9QYXFMSTZudkgtYWhPNWkzdzdNYld5dVA5a1R5N3lFNy1zeU5EX204emJjaU",
-   "source": "FCBinside",
-   "date": "2026-12-18T14:00:39.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -325,7 +308,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "Transfer-Kehrtwende beim BVB",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjVmaTFfb18wbWZVTjcyRFRHVThNQ1lVcjV6T0FMQ3VUUmlNX1h3UE81NEVYbHB4Y2VlbU01aVNnVUdNOUJqN05WVENrRl9KdDZ5cFpKbW41X1h5Tlk3MHc5YlI3bmNXbUE5Y2NNb2t2VE5ISk9rUFZ2SUdXbmI3ZUFrODNKcVdScW1SMHRXNUR5M29kVTh3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjVmaTFfb18wbWZVTjcyRFRHVThNQ1lVcjV6T0FMQ3VUUmlNX1h3UE81NEVYbHB4Y2VlbU01aVNnVUdNOUJqN05WVENrRl9KdDZ5cFpKbW41X1h5Tlk3MHc5YlI3bmNXbUE5Y2NNb2t2VE5ISk9rUFZ2SUdXbmI3ZUFrODNKcVdScW1SMHRXNUR5M29kVTh3?oc=5\" target=\"_blank\">Tra",
-   "source": "sport.de",
+   "source": "Sport.de",
    "date": "2026-12-18T10:54:00.000Z",
    "fee": null,
    "clubs": [
@@ -355,7 +338,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "Insider: Bayern-Bosse wegen Transfer-Kandidat in England",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkhFRVc2NDIxSlpwZ2dGdHlTRDFlU2R2ckZJbGxaRVFVNlJOWFg3bTA2X201SGUyYlkxVmpIZTFiV2EtVmYxRW9XQjVKdXhtYU1XLWZLRkxCVmNTY2VnUkhEUUdoNmh0X19SSW1pbXZrNWx3N0lVWDk0aXoyS2txcWtHYXM0Z2JaNG1haVNkWUU0bkZ3YlByWUtR?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkhFRVc2NDIxSlpwZ2dGdHlTRDFlU2R2ckZJbGxaRVFVNlJOWFg3bTA2X201SGUyYlkxVmpIZTFiV2EtVmYxRW9XQjVKdXhtYU1XLWZLRkxCVmNTY2VnUkhEUUdoNmh0X19SSW1pbXZrNWx3N0lVWDk0aXoyS2txcWtHYXM0Z2JaNG1haVNkWUU0bkZ3YlByWUtR?oc=5\" target=\"_blank\"",
-   "source": "sport.de",
+   "source": "Sport.de",
    "date": "2026-12-18T09:44:00.000Z",
    "fee": null,
    "clubs": [
@@ -388,6 +371,24 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer-Ticker: BVB, VfB Stuttgart und RB Leipzig an Nationalspieler dran",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXJsSkVUdlVMbnZ0Vk5KQ21FdF9LTnhsaGM3Ulh2S2xZX3ppRm9hZDBOYUJKeWhMMTRqMlBCTDJMNy00ODUwa2VyXzRWWHM4bmJBT3ZmTkwySnVEVjBzMTh0XzVpaVI3NXVWMVRLVG1VTGlWWm41NHFoOVZQbDIxekJ3OFNiRndFMXFoLTJmREVfaGc4NmdtSmFRYmxhZnc0SWdHRFVfbHY0UEhKeUVv?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXJsSkVUdlVMbnZ0Vk5KQ21FdF9LTnhsaGM3Ulh2S2xZX3ppRm9hZDBOYUJKeWhMMTRqMlBCTDJMNy00ODUwa2VyXzRWWHM4bmJBT3ZmTkwySnVEVjBzMTh0XzVpaVI3NXVWMVRLVG1VTGlWWm41NHFoOVZQbDIxekJ3OFNiRndFMXFoLTJmREVfaGc4NmdtSmFRYmxhZnc0SWdHRFVfbHY0UE",
+   "source": "Sport.de",
+   "date": "2026-12-18T08:51:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "RB Leipzig",
+    "Leipzig",
+    "Stuttgart",
+    "VfB"
    ],
    "tags": [
     "Transfer"

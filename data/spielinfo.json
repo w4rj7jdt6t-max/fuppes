@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:56:32.632Z",
+ "updated": "2026-12-19T14:13:37.515Z",
  "fc": [
   {
    "start": "2025-12-20T14:30:00.000Z",
@@ -1858,7 +1858,37 @@
    "goals": []
   }
  ],
- "press": [],
+ "press": [
+  {
+   "who": "fc",
+   "id": "F4-9ud-62gs",
+   "title": "Pressekonferenz vor Mainz | 1. FC Köln",
+   "date": "2026-12-17T12:47:41+00:00",
+   "url": "https://www.youtube.com/watch?v=F4-9ud-62gs",
+   "summary": "Der 1. FC Köln trifft am 14. Spieltag der Bundesliga-Saison 2026/27 auf den 1. FSV Mainz 05. Das Spiel findet am Samstag, 19. Dezember 2026, um 15.30 Uhr in der MEWA ARENA statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Donnerstag, 17. Dezember 2026, um 13.30 Uhr die Fragen de",
+   "quotes": []
+  },
+  {
+   "who": "fc",
+   "id": "ps3txPnD3d0",
+   "title": "„Freue mich für die Mannschaft“ - Pressekonferenz nach Leipzig | 1. FC Köln - RB Leipzig | 4:1",
+   "date": "2026-12-12T19:17:21+00:00",
+   "url": "https://www.youtube.com/watch?v=ps3txPnD3d0",
+   "summary": "Nach dem 4:1Sieg gegen Leipzig sprechen die beiden Cheftrainer René Wagner und Martín Demichelis mit der Presse.",
+   "quotes": [
+    "Freue mich für die Mannschaft"
+   ]
+  },
+  {
+   "who": "fc",
+   "id": "2IRnxbW5liY",
+   "title": "Pressekonferenz vor Leipzig | 1. FC Köln",
+   "date": "2026-12-11T12:47:20+00:00",
+   "url": "https://www.youtube.com/watch?v=2IRnxbW5liY",
+   "summary": "Der 1. FC Köln trifft am 13. Spieltag der Bundesliga-Saison 2026/27 auf RB Leipzig. Das Spiel findet am Samstag, 12. Dezember 2026, um 15.30 Uhr im RheinEnergieSTADION statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Freitag, 11. Dezember 2026, um 13.30 Uhr die Fragen der Press",
+   "quotes": []
+  }
+ ],
  "referees": [
   {
    "title": "Die Schiedsrichter-Ansetzungen am 14. Spieltag",

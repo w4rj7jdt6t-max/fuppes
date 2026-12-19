@@ -1,7 +1,48 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-19T07:56:30.735Z",
+ "updated": "2026-12-19T14:13:35.465Z",
  "items": [
+  {
+   "title": "Liveticker: Ache in der Startelf! Wagner mit einer Änderung in Mainz",
+   "link": "https://geissblog.koeln/2026/12/bundesliga-14-spieltag-liveticker-1-fsv-mainz-05-gegen-1-fc-koeln/",
+   "summary": "Der 1. FC Köln will beim 1. FSV Mainz 05 endlich wieder einen Auswärtssieg feiern. Es wäre der perfekte Jahresabschluss. Der GEISSBLOG tickert live aus... Der Beitrag Liveticker: Ache in der Startelf! Wagner mit einer Änderung in Mainz erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-19T13:15:00.000Z",
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Abschluss-Sieg dank Doppelschlag! Aber die nächste bittere Verletzung",
+   "link": "https://geissblog.koeln/2026/12/abschluss-sieg-dank-doppelschlag-aber-die-naechste-bittere-verletzung/",
+   "summary": "Der 1. FC Köln hat die Hinrunde in der Frauen-Bundesliga mit einem Heimsieg beendet. Beim 2:0 (2:0) gegen den VfB Stuttgart hielt jedoch auch das... Der Beitrag Abschluss-Sieg dank Doppelschlag! Aber die nächste bittere Verletzung erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-19T13:00:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Moore zurück zu Tottenham? Spurs-Coach: „Nicht die beste Lösung“",
+   "link": "https://geissblog.koeln/2026/12/moore-zurueck-zu-tottenham-spurs-coach-nicht-die-beste-loesung/",
+   "summary": "Während Mikey Moore beim 1. FC Köln in Fahrt kommt, strauchelt sein Heimatverein erneut. Eine vorzeitige Rückkehr zu Tottenham Hotspur ist jedoch kein Thema. Das... Der Beitrag Moore zurück zu Tottenham? Spurs-Coach: „Nicht die beste Lösung“ erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-19T12:00:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Personal"
+   ]
+  },
+  {
+   "title": "Verdammte Auswärtsserie: Wenn’s heute klappt, hat der FC alles in der Hand",
+   "link": "https://geissblog.koeln/2026/12/verdammte-auswaertsserie-wenns-heute-klappt-hat-der-fc-alles-in-der-hand/",
+   "summary": "Der 1. FC Köln will im letzten Auswärtsspiel des Jahres die Sieglos-Serie auf fremdem Platz beenden. Es wäre der perfekte Zeitpunkt. Denn dann hätten die... Der Beitrag Verdammte Auswärtsserie: Wenn’s heute klappt, hat der FC alles in der Hand erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-19T09:00:00.000Z",
+   "tags": [
+    "Fix"
+   ]
+  },
   {
    "title": "Großer Druck! Dieses Spiel veränderte Wagner: „War nicht alles einfach“",
    "link": "https://geissblog.koeln/2026/12/grosser-druck-dieses-spiel-veraenderte-wagner-war-nicht-alles-einfach/",
@@ -83,36 +124,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Wie einst Dimitris Limnios: Blickt der FC erneut auf ein PAOK-Talent?",
-   "link": "https://geissblog.koeln/2026/12/wie-einst-dimitris-limnios-blickt-der-fc-erneut-auf-ein-paok-talent/",
-   "summary": "Der 1. FC Köln hält schon die Augen offen für den Transfersommer 2027. Dann muss der FC womöglich Said El Mala UND Mikey Moore ersetzen.... Der Beitrag Wie einst Dimitris Limnios: Blickt der FC erneut auf ein PAOK-Talent? erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-18T11:34:17.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Wagner deutet Startelf-Wechsel an: „Kann uns in Mainz sehr viel helfen“",
-   "link": "https://geissblog.koeln/2026/12/wagner-deutet-startelf-wechsel-an-kann-uns-in-mainz-sehr-viel-helfen/",
-   "summary": "René Wagner wird die Startelf des 1. FC Köln beim 1. FSV Mainz 05 wohl mindestens auf einer Position verändern. Denn Ragnar Ache brennt auf... Der Beitrag Wagner deutet Startelf-Wechsel an: „Kann uns in Mainz sehr viel helfen“ erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-18T09:00:00.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Wagners Wunschzettel: FC-Trainer vertagt Transfer-Frage",
-   "link": "https://geissblog.koeln/2026/12/wagners-wunschzettel-fc-trainer-vertagt-transfer-frage/",
-   "summary": "Bevor es um mögliche Winter-Transfers geht, will René Wagner zunächst mal seinen ersten Auswärtssieg mit dem 1. FC Köln feiern. Das ist der Wunschzettel des... Der Beitrag Wagners Wunschzettel: FC-Trainer vertagt Transfer-Frage erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-17T23:01:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "1. FC Köln: Simpson-Pusey begründet Wechsel",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZVEzSF9RdWpyNWwzcnJQTC1rdklVS2NTZ1hpNGtPcGk0MmFXMkFwclpkUHQ2U1dHdVZlR2l2bHVtTFNPRWhzOTltTW5IdzZvUEFpdm1OMS1DVE1aVnVfeUFyNHJ4TEZmcEV2a0pGTnltOHNNaFR5UnZ6WmdBUUd0eGdDMzVuZFFqWW5OSDA2WUZ0Q2tHeEtVbA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZVEzSF9RdWpyNWwzcnJQTC1rdklVS2NTZ1hpNGtPcGk0MmFXMkFwclpkUHQ2U1dHdVZlR2l2bHVtTFNPRWhzOTltTW5IdzZvUEFpdm1OMS1DVE1aVnVfeUFyNHJ4TEZmcEV2a0pGTnltOHNNaFR5UnZ6WmdBUUd0eGdDMzVuZFFqWW5OSDA2WUZ0Q2tHeEtVbA?oc=5\" target=\"_blank\">1",
@@ -129,17 +140,6 @@ window.FUPPES_DATA["news-fc"] = {
    "source": "DIE ZEIT",
    "date": "2026-12-17T20:16:58.000Z",
    "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "PK-Frage an Wagner: „Was machst du, wenn Spieler keinen Bock haben?“",
-   "link": "https://geissblog.koeln/2026/12/pressekonferenz-1-fc-koeln-wagner-spricht-vor-spiel-bei-mainz-05/",
-   "summary": "Bei der letzten Pressekonferenz des 1. FC Köln vor Weihnachten stellen nicht nur die anwesenden Reporter Cheftrainer René Wagner Fragen zum Spiel gegen den 1.... Der Beitrag PK-Frage an Wagner: „Was machst du, wenn Spieler keinen Bock haben?“ erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-17T18:00:00.000Z",
-   "tags": [
-    "Gerücht",
     "Verein"
    ]
   },
