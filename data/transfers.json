@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:36:45.465Z",
+ "updated": "2026-12-19T01:19:35.336Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -57,20 +57,6 @@
    ]
   },
   {
-   "title": "Leihe mit Luft nach oben: Alfa-Ruprecht klickt bei Hertha noch nicht",
-   "link": "https://www.kicker.de/leihe-mit-luft-nach-oben-alfa-ruprecht-klickt-bei-hertha-noch-nicht-1281728/artikel#omrss",
-   "summary": "Viel Tempo, aber erst ein Tor: Leverkusen-Leihgabe Farid Alfa-Ruprecht wartet bei Hertha BSC noch auf den Klick-Moment.",
-   "source": "kicker",
-   "date": "2026-12-18T18:14:21.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen"
-   ],
-   "tags": [
-    "Leihe"
-   ]
-  },
-  {
    "title": "Man United: Verhandlung mit Real Madrid über höhere Ablöse für JJ Gabriel",
    "link": "https://www.transfermarkt.de/man-utd-konnte-doch-million-fur-gabriel-von-real-kassieren-keine-halben-sachen-bei-zugangen/view/news/492672",
    "summary": "Manchester United winken beim bevorstehenden Wechsel von Sturmtalent JJ Gabriel zu Real Madrid wohl doch h&ouml;here Einnahmen als bef&uuml;rchtet. Zwar k&ouml;nnten die Spanier den...",
@@ -99,6 +85,20 @@
    "tags": [
     "Vertrag",
     "Personal"
+   ]
+  },
+  {
+   "title": "Reaktion auf die sportliche Krise? Bayern steht vor einem Transfer-Dilemma",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbkZEUFZiMEZHWEhYY3ZSNms2bFBvckFZemtOTEhMMElPaGdGRDhob18yVnVUMGx3Y3N4OWFtbWNjc2hmZHhveTR5WnlqRkVnakdwSm1zVW0yYnY4MXVPZG9rOVlpbExkcFBxUGNGbGVpNGVndHc2SUlLR3ExanBEYmNJVUlKeVU0dzFDc0w5SzgzMVhXdG1WMk9ybU54Q0xJdjJkNWFwM05Gdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbkZEUFZiMEZHWEhYY3ZSNms2bFBvckFZemtOTEhMMElPaGdGRDhob18yVnVUMGx3Y3N4OWFtbWNjc2hmZHhveTR5WnlqRkVnakdwSm1zVW0yYnY4MXVPZG9rOVlpbExkcFBxUGNGbGVpNGVndHc2SUlLR3ExanBEYmNJVUlKeVU0dzFDc0w5SzgzMVhXdG1WMk9ybU54Q0xJdjJkNWFwM05Gdw",
+   "source": "FCBinside",
+   "date": "2026-12-18T17:00:13.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -198,20 +198,6 @@
    "fee": null,
    "clubs": [
     "Leverkusen"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Hoeneß und Co. greifen durch! Bayern-Bosse treffen brisante Transfer-Entscheidung",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWxCY0ZKVE1jaEU2clRTOXV3N0ljdG1aUEtuSzBISHBqcGFhcWMwUnZWdmlyT0NiclhvaGdpcEF3ckVpRFlkakNZbmY4S3RPaURoTlhZenNnNlFjdnFTVXF5Zk4tT3VqRDhyNG0xdkptZTF3RnNFVEptMGVVSG9QYXFMSTZudkgtYWhPNWkzdzdNYld5dVA5a1R5N3lFNy1zeU5EX204emJjaU03SHhPTXU3NA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWxCY0ZKVE1jaEU2clRTOXV3N0ljdG1aUEtuSzBISHBqcGFhcWMwUnZWdmlyT0NiclhvaGdpcEF3ckVpRFlkakNZbmY4S3RPaURoTlhZenNnNlFjdnFTVXF5Zk4tT3VqRDhyNG0xdkptZTF3RnNFVEptMGVVSG9QYXFMSTZudkgtYWhPNWkzdzdNYld5dVA5a1R5N3lFNy1zeU5EX204emJjaU",
-   "source": "FCBinside",
-   "date": "2026-12-18T14:00:39.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Transfer"
@@ -391,6 +377,20 @@
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Der Sport-Tag: Matthäus rät FC Bayern von spektakulärem Transfer ab",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTFdHYjhoVUE4aXpma20xSkVIMmJ0dEZfWmd3NDBJbVN3RlFnQ3NRMHpXdnNzYnl2a2oycDQ1Z1RLMXJsS0w3VXJxTzNHVEE3MjhuNE14VEtVV0pTVnYtSFNvbzF4dlhwRkRSUElEcHFIbEd1UnlVUjBYRXRoTWFQTkJhSmlia3U4eFdYTGFBSkg0WlZVc2FMc0dTSkhPQXZrbzlwRVBhdzBBMlF3U3JxbQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNTFdHYjhoVUE4aXpma20xSkVIMmJ0dEZfWmd3NDBJbVN3RlFnQ3NRMHpXdnNzYnl2a2oycDQ1Z1RLMXJsS0w3VXJxTzNHVEE3MjhuNE14VEtVV0pTVnYtSFNvbzF4dlhwRkRSUElEcHFIbEd1UnlVUjBYRXRoTWFQTkJhSmlia3U4eFdYTGFBSkg0WlZVc2FMc0dTSkhPQXZrbzlwRVBhdzBBMl",
+   "source": "n-tv.de",
+   "date": "2026-12-18T09:34:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
    ]
   }
  ]
