@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:19:35.336Z",
+ "updated": "2026-12-19T07:56:31.982Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -42,6 +42,20 @@
   ]
  },
  "items": [
+  {
+   "title": "Transfer-Ticker: Rückholaktion um BVB-Youngster",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFdvQkNISkl5YVdBVTd6UU1NVm5sZFd6NU9UdG9WYmlBaEJqWlZ2VVljVm1MeUN3cncyd1BtUEluU3ROX1dtNTVSU1pFMHpHVHJ0dlR3UlBfcEE3anA5TGlxTUtqaGNOa0wzd0ctLTR5YUoyWE1kMnNrWlFrcVlkZ3VNUEpjYkQtRXZLdHdn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFdvQkNISkl5YVdBVTd6UU1NVm5sZFd6NU9UdG9WYmlBaEJqWlZ2VVljVm1MeUN3cncyd1BtUEluU3ROX1dtNTVSU1pFMHpHVHJ0dlR3UlBfcEE3anA5TGlxTUtqaGNOa0wzd0ctLTR5YUoyWE1kMnNrWlFrcVlkZ3VNUEpjYkQtRXZLdHdn?oc=5\" target=\"_blank\">Transfer-Ticker",
+   "source": "sport.de",
+   "date": "2026-12-19T06:18:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "60 Millionen Euro für Torjäger? Leverkusen lehnt Mega-Angebot ab",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0k2UklVUWd4NDNkeXR6eWZSMGR5R0JzOXM5dnRRTnZGZl9EemswVWFxZHoxUUozMklPQjBfOXJ2aDVsSERJXzFWVk5XZFdJNWd5dXB2YUFaSjJSUklaODFnWHA2bW5Kb3dsblpTNE4zOFhqZW5qczhibExtUko5OFlIX2dEYTRZSlVrLTJWSDlwdmJXdkxJ?oc=5",
@@ -114,6 +128,20 @@
    ],
    "tags": [
     "Vertrag"
+   ]
+  },
+  {
+   "title": "Hamburger SV: Kommt Selke zurück? Transfer-Duell mit BVB!",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEJzVVh3czJUSVlXcENIVlBXUElRMUItNnhfcHFBbzVpSGd1NXBlRGo2by1xbVV3LXNfZE5Fa19CcGpyLXFhTXlLOHZiTWVkMHY2TFpXVzVrdVJLXzBIdmFUbzB3TGg0REJodFUybEVXOE9TMmQ0ZVphUVE0TjhLQXdXdEJmU2pTcElvZ25IaG14dTFHTF92d2xCelJwdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPeEJzVVh3czJUSVlXcENIVlBXUElRMUItNnhfcHFBbzVpSGd1NXBlRGo2by1xbVV3LXNfZE5Fa19CcGpyLXFhTXlLOHZiTWVkMHY2TFpXVzVrdVJLXzBIdmFUbzB3TGg0REJodFUybEVXOE9TMmQ0ZVphUVE0TjhLQXdXdEJmU2pTcElvZ25IaG14dTFHTF92d2xCelJwdw?oc=5\" target=\"_",
+   "source": "OneFootball",
+   "date": "2026-12-18T15:40:41.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -204,6 +232,20 @@
    ]
   },
   {
+   "title": "Hoeneß und Co. greifen durch! Bayern-Bosse treffen brisante Transfer-Entscheidung",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWxCY0ZKVE1jaEU2clRTOXV3N0ljdG1aUEtuSzBISHBqcGFhcWMwUnZWdmlyT0NiclhvaGdpcEF3ckVpRFlkakNZbmY4S3RPaURoTlhZenNnNlFjdnFTVXF5Zk4tT3VqRDhyNG0xdkptZTF3RnNFVEptMGVVSG9QYXFMSTZudkgtYWhPNWkzdzdNYld5dVA5a1R5N3lFNy1zeU5EX204emJjaU03SHhPTXU3NA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWxCY0ZKVE1jaEU2clRTOXV3N0ljdG1aUEtuSzBISHBqcGFhcWMwUnZWdmlyT0NiclhvaGdpcEF3ckVpRFlkakNZbmY4S3RPaURoTlhZenNnNlFjdnFTVXF5Zk4tT3VqRDhyNG0xdkptZTF3RnNFVEptMGVVSG9QYXFMSTZudkgtYWhPNWkzdzdNYld5dVA5a1R5N3lFNy1zeU5EX204emJjaU",
+   "source": "FCBinside",
+   "date": "2026-12-18T14:00:39.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "FC Bayern in Vertragsgesprächen mit Michael Olise – Real Madrid und PSG beobachten Situation",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1pEOGdQX0dTM1lwdkE4akg3NmFiZGJIMFZ6QURRblVqVXBZNS1fN2tsNXhzN25PMDJHcmJicmE4X2lyMERlVzVXN1Voal9NUzJFcXA3VUJPZGU3ODFzc0dNNzhhbmZablI2X0lTTlNWdDVHa2RrM1dnc1lBQnNDMVBIbVhWd2M2dTRIa0piZWVIWGtXWUl6SEZjX1ZURm45M3pvWg?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1pEOGdQX0dTM1lwdkE4akg3NmFiZGJIMFZ6QURRblVqVXBZNS1fN2tsNXhzN25PMDJHcmJicmE4X2lyMERlVzVXN1Voal9NUzJFcXA3VUJPZGU3ODFzc0dNNzhhbmZablI2X0lTTlNWdDVHa2RrM1dnc1lBQnNDMVBIbVhWd2M2dTRIa0piZWVIWGtXWUl6SEZjX1ZURm45M3pvWg?oc=5\" t",
@@ -264,20 +306,6 @@
    ]
   },
   {
-   "title": "Real Madrid bleibt trotz Endricks überraschendem Wechselwunsch ruhig – Berichte",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUhHUERhaGYzQ1ZaemQ0elBQMzdoMzY4Nzk1OE9Gb0NMbWxPVGFJTkVpXzM0bWZJSmQybnZfakZZZ2xuQk0tanhBclhKNW4zV2M4bFRQdV9Ka0FHWHFTcjlGbjBaYXMxTUV4ZFJsZGRaSHBaUW1TZDNKbHBoNmRia1RYU2ROOUNlUE95bVhWcFh1Q1hJdmhGQzRfQnpVUWkwR2R0TUt4MGRlbjl3Q2lLa1dpc3JkQy1t0gG-AUFVX3lxTFB2VmZRdTVHYTlfWTZVYkpWOWktbXRwSTN2bDljTXl2RmljRDdXUFFwc0E5dzYzLUU3VlhmVXNCYUtHUkxYcVhOWmJ3ZHZYcGdlNlBMV2lLNTA1RzlzWHR2ZXNmd2w4UE5sMUNPZVJQajZDMDlYZjJ2V3dJTFlvcGlQMngwWDhmbEd3M2dSX0VlVEFYUnk3TzAwUjlja3pqeFRaOXo1dzhEak5Od1VmMFo4NHlYVmQzS3Jkb1hySHc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUhHUERhaGYzQ1ZaemQ0elBQMzdoMzY4Nzk1OE9Gb0NMbWxPVGFJTkVpXzM0bWZJSmQybnZfakZZZ2xuQk0tanhBclhKNW4zV2M4bFRQdV9Ka0FHWHFTcjlGbjBaYXMxTUV4ZFJsZGRaSHBaUW1TZDNKbHBoNmRia1RYU2ROOUNlUE95bVhWcFh1Q1hJdmhGQzRfQnpVUWkwR2R0TUt4MGRlbj",
-   "source": "Tribuna.com",
-   "date": "2026-12-18T11:29:36.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "FC Bayern: Kai Havertz offen für Wechsel | FCB",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlBkMkpCLUxJdVhULVZ2ejFLNndNYVo1RWdCTG1yOEpZeklpaHhZR2d6WjNRU1I2aVF5aHcxNXdDZHV0Q2l6SzEtUEtEdTNoMDBQUWM1NUVBcmZpT0tOZldBQ3pnZlhVWDExS3lsUTlaLThaQWtkZ255QUQ1RnY2QmVxY2dkc0VkYWctQnlGUl9pMEplYmY3eHA0cm8?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlBkMkpCLUxJdVhULVZ2ejFLNndNYVo1RWdCTG1yOEpZeklpaHhZR2d6WjNRU1I2aVF5aHcxNXdDZHV0Q2l6SzEtUEtEdTNoMDBQUWM1NUVBcmZpT0tOZldBQ3pnZlhVWDExS3lsUTlaLThaQWtkZ255QUQ1RnY2QmVxY2dkc0VkYWctQnlGUl9pMEplYmY3eHA0cm8?oc=5\" target=\"_bla",
@@ -304,35 +332,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Die Vertragslaufzeiten der BVB-Profis",
-   "link": "https://www.kicker.de/die-vertragslaufzeiten-der-bvb-profis-769104/slideshow#omrss",
-   "summary": "Wie lange laufen die Verträge der BVB-Profis? Wer langfristig gebunden ist, wer nicht - die Übersicht.",
-   "source": "kicker",
-   "date": "2026-12-18T10:21:01.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Anton verlängert vorzeitig beim BVB: \"Absolute Säule\"",
-   "link": "https://www.kicker.de/anton-verlaengert-vorzeitig-beim-bvb-absolute-saeule-1281252/artikel#omrss",
-   "summary": "Es hatte sich bereits seit längerer Zeit angebahnt, nun ist die Tinte trocken: Waldemar Anton hat seinen Vertrag bei Borussia Dortmund über den Sommer 2028 hinaus verlängert.",
-   "source": "kicker",
-   "date": "2026-12-18T10:09:41.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   },
   {

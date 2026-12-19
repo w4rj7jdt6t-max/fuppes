@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-19T01:19:34.174Z",
+ "updated": "2026-12-19T07:56:30.735Z",
  "items": [
   {
    "title": "Großer Druck! Dieses Spiel veränderte Wagner: „War nicht alles einfach“",
