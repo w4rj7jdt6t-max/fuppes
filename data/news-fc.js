@@ -1,15 +1,15 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-19T18:28:52.740Z",
+ "updated": "2026-12-19T23:03:34.758Z",
  "items": [
   {
-   "title": "In der 54. rein, in der 84. raus: Wagner erklärt Thielmann-Wechsel – FC-Profi droht längere Pause",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVEUzRGtVN2JKbGtLMVdCZUliOU5mRVM0VlBTTFg1dXlSY0J1ZlFIRHJiX3BWS2pBcGg1amZ1aXJwSjNqY0c5emstY090eTI1TFdXQzI5NkVFaWZQZGJreTg3TkJPX1F6R2FzUGpKaGhabk0wNkgxckxlZEg3Q2JNSDBZcEJha2FkcWY2YW9qWlUtNmI5Y0QzQkRockF4dkRWV2czNjQxbk8wNzlyZXFBZA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQVEUzRGtVN2JKbGtLMVdCZUliOU5mRVM0VlBTTFg1dXlSY0J1ZlFIRHJiX3BWS2pBcGg1amZ1aXJwSjNqY0c5emstY090eTI1TFdXQzI5NkVFaWZQZGJreTg3TkJPX1F6R2FzUGpKaGhabk0wNkgxckxlZEg3Q2JNSDBZcEJha2FkcWY2YW9qWlUtNmI5Y0QzQkRockF4dkRWV2czNjQxbk8wNz",
-   "source": "Express",
-   "date": "2026-12-19T17:39:24.000Z",
+   "title": "Wagner: \"Dann können wir in der Liga echt jedem wehtun\"",
+   "link": "https://www.kicker.de/wagner-dann-koennen-wir-in-der-liga-echt-jedem-wehtun-1282666/video#omrss",
+   "summary": "René Wagner zeigt sich zufrieden mit den ersten 14 Bundesligaspielen der Saison. Gleichzeitig betont der FC-Trainer den gemeinsamen Weg und will im nächsten Jahr vor allem auswärts besser werden.",
+   "source": "kicker",
+   "date": "2026-12-19T19:49:46.000Z",
    "tags": [
-    "Transfer"
+    "Verein"
    ]
   },
   {

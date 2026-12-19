@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-19T18:28:54.672Z",
+ "updated": "2026-12-19T23:03:36.894Z",
  "fc": [
   {
    "start": "2025-12-20T14:30:00.000Z",
@@ -1860,6 +1860,17 @@ window.FUPPES_DATA["spielinfo"] = {
   }
  ],
  "press": [
+  {
+   "who": "fc",
+   "id": "Ns1NascmP-E",
+   "title": "„Nach dem Start müssen wir zufrieden sein“ - PK nach Mainz | 1. FSV Mainz 05 - 1. FC Köln | 2:2",
+   "date": "2026-12-19T19:13:16+00:00",
+   "url": "https://www.youtube.com/watch?v=Ns1NascmP-E",
+   "summary": "Nach dem Unenstchieden in Mainz sprechen die beiden Cheftrainer René Wagner und Urs Fischer mit der Presse.",
+   "quotes": [
+    "Nach dem Start müssen wir zufrieden sein"
+   ]
+  },
   {
    "who": "fc",
    "id": "F4-9ud-62gs",
