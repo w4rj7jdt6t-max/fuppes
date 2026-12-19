@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-19T14:13:36.750Z",
+ "updated": "2026-12-19T18:28:53.996Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,21 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "VfB-Angreifer als Kane-Ersatz? Spannende Transfer-Tipps für den FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHM3amlXQnZtZldJTjRKbTJ1dDBfMHJpeXN1Z3p1RUh3SkdwVk1ud0E5Rnp3RVpHTDV0YWQyQUtuZWVKN3JMSGZ3OFJ5c1hwSUFRb1NuZTZqZll0THRFMEM1UkZTS09Ud0stVGwyT0h4S3dJYVF1OEJZbzVCUHRpZllHY1dLRDVWRTlEWk5LM2hlZGtmUlBfS3ljY0tSUU9zX1RtQ29YQmdmOHhFVE1sZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHM3amlXQnZtZldJTjRKbTJ1dDBfMHJpeXN1Z3p1RUh3SkdwVk1ud0E5Rnp3RVpHTDV0YWQyQUtuZWVKN3JMSGZ3OFJ5c1hwSUFRb1NuZTZqZll0THRFMEM1UkZTS09Ud0stVGwyT0h4S3dJYVF1OEJZbzVCUHRpZllHY1dLRDVWRTlEWk5LM2hlZGtmUlBfS3ljY0tSUU9zX1RtQ29YQmdmOH",
+   "source": "Sport.de",
+   "date": "2026-12-19T14:52:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "VfB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Fußball-Transfergerüchte heute: Topklub nimmt Karl ins Visier - BVB will neuen Haaland - Man Utd heiß auf BL-Flop",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0NFI4aVBBcWhqa1RSQWpWUktTZkM4R1JBaHZUNE9PM2JZaDQ4bGFDbHlGV2cwWGlYNWlDVTg4TzJtQlQxNnlvUVVYSElaakNPM0ZPbXVHbEFpMmVvTllaOWNwZzNfVGk4cW9NN1VITzQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFB0NFI4aVBBcWhqa1RSQWpWUktTZkM4R1JBaHZUNE9PM2JZaDQ4bGFDbHlGV2cwWGlYNWlDVTg4TzJtQlQxNnlvUVVYSElaakNPM0ZPbXVHbEFpMmVvTllaOWNwZzNfVGk4cW9NN1VITzQ?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Topklub nimmt Karl ins V",
@@ -55,34 +70,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Borussia Dortmund - Transfer-News: Schlotterbeck-Gerücht sorgt für Wirbel ++ Juwel vor Schalke-Wechsel",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlRNy1KMWJkX2NZLUh3Wjc1Q2R1cXowa0pXdFI2YmJSaXF6Mkt2MDljZmZ1VHAtRjJidDRzb3NqLUJPQXZLLU9rTGZfZGxBMnFTcW82by1FNF9TMXpOQVRIWjVpX0FuRGwtMjF1SG83ekVQQzFqUmJKR2RnV2d2ckNTcS1qUmpzREJ1SDk5RDVSM0RlZTVVcUEtN3o4QjVURGhpUFRQMDFFYlV3VUxmVy1zdnY?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlRNy1KMWJkX2NZLUh3Wjc1Q2R1cXowa0pXdFI2YmJSaXF6Mkt2MDljZmZ1VHAtRjJidDRzb3NqLUJPQXZLLU9rTGZfZGxBMnFTcW82by1FNF9TMXpOQVRIWjVpX0FuRGwtMjF1SG83ekVQQzFqUmJKR2RnV2d2ckNTcS1qUmpzREJ1SDk5RDVSM0RlZTVVcUEtN3o4QjVURGhpUFRQMDFFYl",
-   "source": "DerWesten",
-   "date": "2026-12-19T13:11:03.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern: Fünf Erkenntnisse nach Werder-Sieg - Upamecano glänzt, Transfer-Tür bleibt offen",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ2JYaHB3UW5MNm5ycVhyajNkZkUzV0dkTWpvQmRlNEYtZjQyTHV6dG13X0RZMkNITVJETzRJclYzV29Pal9QSDFDQlNjNDlpc0FLWjk5Rm5mMFZlNmJ4Z2FZanJ6QkJOZExEOFJpZzFMX1JFQTRiZExSSGxuR2ZpUm83RmNLY2QzY3I5T1pLQ0Rpb004bkM0ekF6eXY1RFZrVGUwc3hfdmpSTUptbUthMW5IQjhrd0N1NVpvZ29iYUFSeDFqV2ZQaUhLQlMyRDBlaTJqM1dyOWFPT1k?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ2JYaHB3UW5MNm5ycVhyajNkZkUzV0dkTWpvQmRlNEYtZjQyTHV6dG13X0RZMkNITVJETzRJclYzV29Pal9QSDFDQlNjNDlpc0FLWjk5Rm5mMFZlNmJ4Z2FZanJ6QkJOZExEOFJpZzFMX1JFQTRiZExSSGxuR2ZpUm83RmNLY2QzY3I5T1pLQ0Rpb004bkM0ekF6eXY1RFZrVGUwc3hfdmpSTU",
-   "source": "Sky.de",
-   "date": "2026-12-19T11:28:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -143,17 +130,32 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Reaktion auf die sportliche Krise? Bayern steht vor einem Transfer-Dilemma",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbkZEUFZiMEZHWEhYY3ZSNms2bFBvckFZemtOTEhMMElPaGdGRDhob18yVnVUMGx3Y3N4OWFtbWNjc2hmZHhveTR5WnlqRkVnakdwSm1zVW0yYnY4MXVPZG9rOVlpbExkcFBxUGNGbGVpNGVndHc2SUlLR3ExanBEYmNJVUlKeVU0dzFDc0w5SzgzMVhXdG1WMk9ybU54Q0xJdjJkNWFwM05Gdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbkZEUFZiMEZHWEhYY3ZSNms2bFBvckFZemtOTEhMMElPaGdGRDhob18yVnVUMGx3Y3N4OWFtbWNjc2hmZHhveTR5WnlqRkVnakdwSm1zVW0yYnY4MXVPZG9rOVlpbExkcFBxUGNGbGVpNGVndHc2SUlLR3ExanBEYmNJVUlKeVU0dzFDc0w5SzgzMVhXdG1WMk9ybU54Q0xJdjJkNWFwM05Gdw",
-   "source": "FCBinside",
-   "date": "2026-12-18T17:00:13.000Z",
+   "title": "60 Millionen Euro für Torjäger? Leverkusen lehnt Mega-Angebot ab",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0k2UklVUWd4NDNkeXR6eWZSMGR5R0JzOXM5dnRRTnZGZl9EemswVWFxZHoxUUozMklPQjBfOXJ2aDVsSERJXzFWVk5XZFdJNWd5dXB2YUFaSjJSUklaODFnWHA2bW5Kb3dsblpTNE4zOFhqZW5qczhibExtUko5OFlIX2dEYTRZSlVrLTJWSDlwdmJXdkxJ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0k2UklVUWd4NDNkeXR6eWZSMGR5R0JzOXM5dnRRTnZGZl9EemswVWFxZHoxUUozMklPQjBfOXJ2aDVsSERJXzFWVk5XZFdJNWd5dXB2YUFaSjJSUklaODFnWHA2bW5Kb3dsblpTNE4zOFhqZW5qczhibExtUko5OFlIX2dEYTRZSlVrLTJWSDlwdmJXdkxJ?oc=5\" target=\"_blank\">60 ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-18T18:30:00.000Z",
+   "fee": 60,
+   "clubs": [
+    "Leverkusen"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "FC Bayern besitzt Klausel: Ex-Juwel spricht über mögliche Rückkehr",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNG45bzA4VF9yS1l0cENldC1zcUlIbEhzeE9Wckl4N0xCQXl4ZXdpT3hNZGl6aThvdG1LX1g2WXdmNWZFcWI3dkFEdDJBcnl3WTBFT3BJNTFYNUdqS0ZoRGpFajQ3cnJPdHAtMHBidWdWemdBQW4yaU15ekVYX2FLdkFZY0V5b2NvNERWYzNCSW4xRmFzbXQyZnIzamNZY2xNajlGREVB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQNG45bzA4VF9yS1l0cENldC1zcUlIbEhzeE9Wckl4N0xCQXl4ZXdpT3hNZGl6aThvdG1LX1g2WXdmNWZFcWI3dkFEdDJBcnl3WTBFT3BJNTFYNUdqS0ZoRGpFajQ3cnJPdHAtMHBidWdWemdBQW4yaU15ekVYX2FLdkFZY0V5b2NvNERWYzNCSW4xRmFzbXQyZnIzamNZY2xNajlGREVB?oc=5\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-18T17:50:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
    ],
    "tags": [
-    "Gerücht"
+    "Vertrag",
+    "Personal"
    ]
   },
   {
@@ -290,21 +292,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern: Kai Havertz offen für Wechsel | FCB",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlBkMkpCLUxJdVhULVZ2ejFLNndNYVo1RWdCTG1yOEpZeklpaHhZR2d6WjNRU1I2aVF5aHcxNXdDZHV0Q2l6SzEtUEtEdTNoMDBQUWM1NUVBcmZpT0tOZldBQ3pnZlhVWDExS3lsUTlaLThaQWtkZ255QUQ1RnY2QmVxY2dkc0VkYWctQnlGUl9pMEplYmY3eHA0cm8?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlBkMkpCLUxJdVhULVZ2ejFLNndNYVo1RWdCTG1yOEpZeklpaHhZR2d6WjNRU1I2aVF5aHcxNXdDZHV0Q2l6SzEtUEtEdTNoMDBQUWM1NUVBcmZpT0tOZldBQ3pnZlhVWDExS3lsUTlaLThaQWtkZ255QUQ1RnY2QmVxY2dkc0VkYWctQnlGUl9pMEplYmY3eHA0cm8?oc=5\" target=\"_bla",
-   "source": "Fussball Transfers",
-   "date": "2026-12-18T11:26:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "FCB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Transfer-Kehrtwende beim BVB",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjVmaTFfb18wbWZVTjcyRFRHVThNQ1lVcjV6T0FMQ3VUUmlNX1h3UE81NEVYbHB4Y2VlbU01aVNnVUdNOUJqN05WVENrRl9KdDZ5cFpKbW41X1h5Tlk3MHc5YlI3bmNXbUE5Y2NNb2t2VE5ISk9rUFZ2SUdXbmI3ZUFrODNKcVdScW1SMHRXNUR5M29kVTh3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjVmaTFfb18wbWZVTjcyRFRHVThNQ1lVcjV6T0FMQ3VUUmlNX1h3UE81NEVYbHB4Y2VlbU01aVNnVUdNOUJqN05WVENrRl9KdDZ5cFpKbW41X1h5Tlk3MHc5YlI3bmNXbUE5Y2NNb2t2VE5ISk9rUFZ2SUdXbmI3ZUFrODNKcVdScW1SMHRXNUR5M29kVTh3?oc=5\" target=\"_blank\">Tra",
@@ -392,6 +379,18 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Mega-Deal ist perfekt - 4 Mrd. Euro! Streamingriese sichert sich WM-Rechte",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzSmZMN05vZDFHTXpreFBVWWd0V3lqbm9mWVdweDhqYXFKV0R3M3c3RmN5Z1hZTWhtM1k3cDZrUEp2UQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzSmZMN05vZDFHTXpreFBVWWd0V3lqbm9mWVdweDhqYXFKV0R3M3c3RmN5Z1hZTWhtM1k3cDZrUEp2UQ?oc=5\" target=\"_blank\">Mega-Deal ist perfekt - 4 Mrd. Euro! Streamingriese sichert sich WM-Rechte</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Krone",
+   "source": "Kronen Zeitung",
+   "date": "2026-12-18T08:36:00.000Z",
+   "fee": 4000,
+   "clubs": [],
+   "tags": [
+    "Fix"
    ]
   }
  ]

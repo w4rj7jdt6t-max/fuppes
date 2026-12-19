@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-19T14:13:37.515Z",
+ "updated": "2026-12-19T18:28:54.672Z",
  "fc": [
   {
    "start": "2025-12-20T14:30:00.000Z",
@@ -1671,7 +1671,7 @@ window.FUPPES_DATA["spielinfo"] = {
   },
   {
    "start": "2026-12-19T14:30:00.000Z",
-   "title": "1. FSV Mainz 05 - 1. FC Köln",
+   "title": "1. FSV Mainz 05 2:2 1. FC Köln",
    "result": null,
    "stadium": "MEWA ARENA",
    "city": "Mainz",
