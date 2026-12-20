@@ -1,7 +1,38 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-20T18:25:19.678Z",
+ "updated": "2026-12-20T23:35:36.699Z",
  "items": [
+  {
+   "title": "Gewissheit nach MRT: FC-Verletzung hat Auswirkung auf Transfer-Plan",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTYwTU5IQVRWZS1USUVvY3ZKYmR5NU5TdWxoaXRoYXBELXd6ZlBqYllMUUpWdm96ZThxdEZpRHc0c3BRSnhoY1ltM09YM1RpT2RpS0pTRndINnFZd3ZXVEV3eGlKRHdGQU52aURYYlp3TVFqdjZSY3hHa0RqS1hxSENoWHJaRE5kdDA5LWJzSWRES3RYOW5sYXp4bklSQmFfNUYxSDRrSlp1WnhtWHo4Q2tyRGpySUFT?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTYwTU5IQVRWZS1USUVvY3ZKYmR5NU5TdWxoaXRoYXBELXd6ZlBqYllMUUpWdm96ZThxdEZpRHc0c3BRSnhoY1ltM09YM1RpT2RpS0pTRndINnFZd3ZXVEV3eGlKRHdGQU52aURYYlp3TVFqdjZSY3hHa0RqS1hxSENoWHJaRE5kdDA5LWJzSWRES3RYOW5sYXp4bklSQmFfNUYxSDRrSlp1Wn",
+   "source": "Express",
+   "date": "2026-12-20T22:19:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Kölner-Stürmersuche: Leihe von Max Moerstedt angedacht?",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQW5rWUJGeXN5OGpBeUxObjhkek9CTU94QXk2MF9aSGNkNHlQdUh3djZsaHg3bnBCMTJJOWhESlY2Zk5BMU1JU0RWRXVuMkU0UFpGTE5JUHpfRkVYLXJUeDBXY2U0X1ZuczByY0s3V3lHUzdEVlVWUk5BMjJvc1N1U3dQZHJmeWdXaWlqMzhuVQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQQW5rWUJGeXN5OGpBeUxObjhkek9CTU94QXk2MF9aSGNkNHlQdUh3djZsaHg3bnBCMTJJOWhESlY2Zk5BMU1JU0RWRXVuMkU0UFpGTE5JUHpfRkVYLXJUeDBXY2U0X1ZuczByY0s3V3lHUzdEVlVWUk5BMjJvc1N1U3dQZHJmeWdXaWlqMzhuVQ?oc=5\" target=\"_blank\">Kölner-Stürme",
+   "source": "fussballdaten.de",
+   "date": "2026-12-20T19:49:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Leihe"
+   ]
+  },
+  {
+   "title": "Es darf nicht sein! Pechvogel fehlt 1. FC Köln erneut wochenlang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMU1vSE1CdlF6VktWUE1jVkdKYlpnRS0xeU1meTZac3F2NmhxRlB0VHRyTkpWUDNKTmJNX0t6dHNpRnZ0Qk92RzBrNnZBdm5PZjNzbTFYZE5DTmVhaHpnVnd0ZG5qekdIVE1ZODc5U0E2WUlsaHRPUWZ3VEloY2w5blhGdUE4OEFGYURF?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMU1vSE1CdlF6VktWUE1jVkdKYlpnRS0xeU1meTZac3F2NmhxRlB0VHRyTkpWUDNKTmJNX0t6dHNpRnZ0Qk92RzBrNnZBdm5PZjNzbTFYZE5DTmVhaHpnVnd0ZG5qekdIVE1ZODc5U0E2WUlsaHRPUWZ3VEloY2w5blhGdUE4OEFGYURF?oc=5\" target=\"_blank\">Es darf nicht sein!",
+   "source": "DerWesten",
+   "date": "2026-12-20T18:32:43.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
   {
    "title": "1. FC Köln sortiert Luca Waldschmidt aus: Wechsel in Sicht?",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmN4SGUwMkZ2NE95Y3YzX2U1bWtWRUVwTnluSnpCNmdqWXphS3lKTnFMU3FHMWc5Vm1lN0pHS201VjczaGtUbkEwVXl6MHN4MHZ5YzNSS01kd09teWN4dU9BX0VQTW51TEpTRlRqRGtRV1V4elRsbTZfQnRKdVl3dEN1cUFvaU1HS2tNVW53WlZ3b2Z2alAtSHRYWXFxZ3VUdHRsR2xCY3lxQQ?oc=5",
@@ -68,16 +99,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3RaanBpYWJDWGRfaTltaWJNOVBxZ0VGcTFzYS1Ed1ZGemxoU2NCYjk5ZVZtRXZOTEU3Y2JpYlNvY29WU2pYQ0JEUFN5UG9lZFZ0bExOaTZwMlk1cmdrVC1jZ3Q1QTBNYnIwUnJLamh3anVWS1BnUUVtRHNHX3BWNFJYZVdzV3ZaS2FUMw?oc=5\" target=\"_blank\">1. FC Köln bestät",
    "source": "Fussball Transfers",
    "date": "2026-12-20T11:02:50.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Gewissheit nach MRT: FC-Verletzung hat Auswirkung auf Transfer-Plan",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTYwTU5IQVRWZS1USUVvY3ZKYmR5NU5TdWxoaXRoYXBELXd6ZlBqYllMUUpWdm96ZThxdEZpRHc0c3BRSnhoY1ltM09YM1RpT2RpS0pTRndINnFZd3ZXVEV3eGlKRHdGQU52aURYYlp3TVFqdjZSY3hHa0RqS1hxSENoWHJaRE5kdDA5LWJzSWRES3RYOW5sYXp4bklSQmFfNUYxSDRrSlp1WnhtWHo4Q2tyRGpySUFT?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTYwTU5IQVRWZS1USUVvY3ZKYmR5NU5TdWxoaXRoYXBELXd6ZlBqYllMUUpWdm96ZThxdEZpRHc0c3BRSnhoY1ltM09YM1RpT2RpS0pTRndINnFZd3ZXVEV3eGlKRHdGQU52aURYYlp3TVFqdjZSY3hHa0RqS1hxSENoWHJaRE5kdDA5LWJzSWRES3RYOW5sYXp4bklSQmFfNUYxSDRrSlp1Wn",
-   "source": "Express",
-   "date": "2026-12-20T11:00:11.000Z",
    "tags": [
     "Personal"
    ]
@@ -174,31 +195,11 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Liveticker-Nachlese: Zieler hält den Punkt nach Sebulonsen-Ausgleich fest",
-   "link": "https://geissblog.koeln/2026/12/bundesliga-14-spieltag-liveticker-1-fsv-mainz-05-gegen-1-fc-koeln/",
-   "summary": "Der 1. FC Köln will beim 1. FSV Mainz 05 endlich wieder einen Auswärtssieg feiern. Es wäre der perfekte Jahresabschluss. Der GEISSBLOG tickert live aus... Der Beitrag Liveticker-Nachlese: Zieler hält den Punkt nach Sebulonsen-Ausgleich fest erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-19T13:15:00.000Z",
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
    "title": "Zwei neue Köln-Gerüchte: Kommt ein 10-Millionen-Mann?",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2tiNUl1N1EwdTdlaGNON0VOWDJjWVU0dklvZ3Y0MF9KWnN2VVp1NmZoMmxUSlI5VnFfM2ZTNGRfa0t3ZTVfNHpsMmo3anZZM3hKZGx6OG42WkVJWlkyWEUybmtFbVFkVXJiT0ROM1ZnUHlhUG9wNG5TLW1NeHBpWVhQQ01TZkg0ODBXRkxLa29tM2tKSERPVGx4OXZTdHV5TGlqa19oUDZmUWdL?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2tiNUl1N1EwdTdlaGNON0VOWDJjWVU0dklvZ3Y0MF9KWnN2VVp1NmZoMmxUSlI5VnFfM2ZTNGRfa0t3ZTVfNHpsMmo3anZZM3hKZGx6OG42WkVJWlkyWEUybmtFbVFkVXJiT0ROM1ZnUHlhUG9wNG5TLW1NeHBpWVhQQ01TZkg0ODBXRkxLa29tM2tKSERPVGx4OXZTdHV5TGlqa19oUDZmUW",
    "source": "Fussball Transfers",
    "date": "2026-12-18T18:16:00.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Noch keine Köln-Transfers in Planung? Pikante Wagner-Worte lassen aufhorchen",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdG5JTDZFRFpldEdBbGxvazdHTzd1VFFjUFJ4bERiN1EyZ1JtUEd6X0ZZaVBqZmU4QmZ0V3dJb0Z4dE5BTEpTeUZzMFE5OVhJc2x5WDBxZG12dGd3MlVtV1BKcGFGc3NjNTdIUWZ6eTFZV0RaallHWUJkYmNOY2hqSEM2d2U4dHdxSXlhT21WUEpjczQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQdG5JTDZFRFpldEdBbGxvazdHTzd1VFFjUFJ4bERiN1EyZ1JtUEd6X0ZZaVBqZmU4QmZ0V3dJb0Z4dE5BTEpTeUZzMFE5OVhJc2x5WDBxZG12dGd3MlVtV1BKcGFGc3NjNTdIUWZ6eTFZV0RaallHWUJkYmNOY2hqSEM2d2U4dHdxSXlhT21WUEpjczQ?oc=5\" target=\"_blank\">Noch kei",
-   "source": "DerWesten",
-   "date": "2026-12-18T15:37:37.000Z",
    "tags": [
     "Gerücht"
    ]
