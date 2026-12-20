@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-20T12:20:31.585Z",
+ "updated": "2026-12-20T18:25:20.954Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,15 +44,142 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "LIVE! Heimspiel zum Jahresabschluss: Rückt Stuttgart II an Saarbrücken heran?",
-   "link": "https://www.kicker.de/vfb-ii-gegen-saarbruecken-2026-liga-5233388/spielbericht#omrss",
-   "summary": "Der VfB Stuttgart II empfängt am letzten Spieltag des Kalenderjahres den 1. FC Saarbrücken. Mit einem Sieg würden die Stuttgarter bis auf einen Punkt an den FCS heranrücken. Doch eine Heimmacht ist der VfB in dieser Saison nicht wirklich: Nur 10 seiner 22 Punkte holte er zu Hause",
-   "source": "kicker",
-   "date": "2026-12-20T12:06:12.000Z",
+   "title": "Bayern-Frauen gewinnen gegen Hamburger SV und machen makellose Hinrunde perfekt",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXR5OEtENVJDYlJ0TmVUWVZfeXZVUk9xTjdwcHVuNGhHWnVtUnI3X21tSFYyNHpvWTUxRmVyLXhFN3VvbTVnamRvYzA2YlE4TXItcDc2UDdCT1FOMzRCV1c3YjN4MWhEZllwRXBTa0RRMHZhRW1Ga2NLTGFjLUR5enFRTzNOakpiT3ZDMG1xbURJM0M1X3JDc3RNR2hrSkt3bmNONEpBMldKSG55SU4wMzdnS21xbVh2ZzhxVGJVMk9EZzhpbmp4OGNtNno?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXR5OEtENVJDYlJ0TmVUWVZfeXZVUk9xTjdwcHVuNGhHWnVtUnI3X21tSFYyNHpvWTUxRmVyLXhFN3VvbTVnamRvYzA2YlE4TXItcDc2UDdCT1FOMzRCV1c3YjN4MWhEZllwRXBTa0RRMHZhRW1Ga2NLTGFjLUR5enFRTzNOakpiT3ZDMG1xbURJM0M1X3JDc3RNR2hrSkt3bmNONEpBMldKSG",
+   "source": "Sky.de",
+   "date": "2026-12-20T17:53:00.000Z",
    "fee": null,
    "clubs": [
-    "Stuttgart",
-    "VfB"
+    "Bayern"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "„Das tut weh“: Welcher BVB-Transfer bei RB Leipzig noch immer für Ärger sorgt",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3ZtcXZTWDVEUkdhbjAtTHRZN2p1OENXdHNaRFpILUNfQnB6Tkh6MlBKd2gteXdJUG1ya1dpV2ZoSXRraElSd1pzd2lnemZ2a3JJQmVwWGJiNXE3Qk1tMmV6SlF1SUZ2TVAwb2dkRU1WN2prYkxIc3h2ZjdvWDdPbXVEVFNmWldCOHBPU1VsaHVRSURqQ2RrV09zVGpycFJvMDFCTGpaVEZyNUIteUplZzZ3RG9MS3pOLTZNbEF6eEk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3ZtcXZTWDVEUkdhbjAtTHRZN2p1OENXdHNaRFpILUNfQnB6Tkh6MlBKd2gteXdJUG1ya1dpV2ZoSXRraElSd1pzd2lnemZ2a3JJQmVwWGJiNXE3Qk1tMmV6SlF1SUZ2TVAwb2dkRU1WN2prYkxIc3h2ZjdvWDdPbXVEVFNmWldCOHBPU1VsaHVRSURqQ2RrV09zVGpycFJvMDFCTGpaVEZyNU",
+   "source": "WAZ",
+   "date": "2026-12-20T17:09:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "RB Leipzig",
+    "Leipzig"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Trabzonspor will Richarlison holen: Wechsel von Tottenham in die Türkei naht",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFV5SUZhVUhqWkF4M3RwU21aN0VsRWZCQlh4YUxTV19ZZE9aMS1saHJORE5VbFNGa3FocDJTS0lLT0ZsN09yT1M4TGQwaFJydk53M05VYl9GaENHQ0JmWTFVdmlsbkoxbF9VTHdGUHdka1RvMEtNYks5SnVyYUJiTXQ0Zk9GUklzdGZaQ0tRS3hjUk1aQjRfOWlXQ2dlbVZh?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFV5SUZhVUhqWkF4M3RwU21aN0VsRWZCQlh4YUxTV19ZZE9aMS1saHJORE5VbFNGa3FocDJTS0lLT0ZsN09yT1M4TGQwaFJydk53M05VYl9GaENHQ0JmWTFVdmlsbkoxbF9VTHdGUHdka1RvMEtNYks5SnVyYUJiTXQ0Zk9GUklzdGZaQ0tRS3hjUk1aQjRfOWlXQ2dlbVZh?oc=5\" target=",
+   "source": "News zur deutschen Nationalmannschaft",
+   "date": "2026-12-20T16:50:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Tottenham"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Fußballtransfers: Gerüchte und News im Transferticker - macht Bayern Ernst bei Reds-Star?",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
+   "source": "SPORT1",
+   "date": "2026-12-20T16:47:05.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Diesen Transfer dürfte der BVB bitter bereuen",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzRrcE04dlhPRHR3cFJQd1Y3dUZMRUNDTlB1aTNqbjJaMzBqYVhQRENBSVBGNWZWZk5RaUtCZVlObDJQOGU3dXJnZ1FzdGJGa2o4N1huOGpPWVZzSFFNWFE0QzlwanAyYWdzT1ZVRWNPUnAySzZDaC01Sm5wdzc2Q0dBb3hNZjV3dVY4bg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzRrcE04dlhPRHR3cFJQd1Y3dUZMRUNDTlB1aTNqbjJaMzBqYVhQRENBSVBGNWZWZk5RaUtCZVlObDJQOGU3dXJnZ1FzdGJGa2o4N1huOGpPWVZzSFFNWFE0QzlwanAyYWdzT1ZVRWNPUnAySzZDaC01Sm5wdzc2Q0dBb3hNZjV3dVY4bg?oc=5\" target=\"_blank\">Diesen Transfer d",
+   "source": "Sport.de",
+   "date": "2026-12-20T16:20:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Bericht: Bayern-Wunschspieler im Anflug? Eberl arbeitet an Transfer-Coup",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXREWGZjbWZZTnFfOUNpelhlOHR6Q0NuRGMxbnN5a1JFZGV6SGY5djkyQ2dQc3V2RmtSdkxFMVBYSW90UDBUdVNHMkFCS0dCVUUwYnFMRUpsTmxkc1RpYi1fN0FxalQ5dGZJVFA1b0FtQzQtQUU2amZOSm16dTd0cS1YUFFUYksxdlRtMjFmakJGbHI4blE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXREWGZjbWZZTnFfOUNpelhlOHR6Q0NuRGMxbnN5a1JFZGV6SGY5djkyQ2dQc3V2RmtSdkxFMVBYSW90UDBUdVNHMkFCS0dCVUUwYnFMRUpsTmxkc1RpYi1fN0FxalQ5dGZJVFA1b0FtQzQtQUU2amZOSm16dTd0cS1YUFFUYksxdlRtMjFmakJGbHI4blE?oc=5\" target=\"_blank\">Beri",
+   "source": "90min.de",
+   "date": "2026-12-20T15:56:18.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Richarlisons Trabzonspor-Wechsel naht – Sechster Zugang aus England seit 2024",
+   "link": "https://www.transfermarkt.de/bericht-richarlisons-trabzonspor-wechsel-naht-sechster-zugang-aus-england-seit-2024/view/news/492736",
+   "summary": "Richarlison k&ouml;nnte einen Ausweg aus seiner Tottenham-Misere gefunden haben. In der T&uuml;rkei ist von einem nahenden Wechsel zu Trabzonspor die Rede. In London ist der Brasilianer im August...",
+   "source": "Transfermarkt",
+   "date": "2026-12-20T15:31:32.000Z",
+   "fee": null,
+   "clubs": [
+    "Tottenham"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "BVB-Flirt trifft Transfer-Entscheidung",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1hQa2dvMnF2blBxUlZHcnBMaTQ0bzQwQzd0aW1PSEphT3hyN1ZUWXlJVTNuMjVSWVZWd2lmeW9kUWt5N0YzeTJoZ2JLSFptYTVFU2VGOC0xVC1Ha3BoVWM0LWxYMnplaFJ3U3c3OHlQUnRlMnVyRjRyQ0tibU9vY0FuSzhLbGJLc1dlMFhmblQzWVcyM2M2bA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1hQa2dvMnF2blBxUlZHcnBMaTQ0bzQwQzd0aW1PSEphT3hyN1ZUWXlJVTNuMjVSWVZWd2lmeW9kUWt5N0YzeTJoZ2JLSFptYTVFU2VGOC0xVC1Ha3BoVWM0LWxYMnplaFJ3U3c3OHlQUnRlMnVyRjRyQ0tibU9vY0FuSzhLbGJLc1dlMFhmblQzWVcyM2M2bA?oc=5\" target=\"_blank\">B",
+   "source": "Fussball Transfers",
+   "date": "2026-12-20T15:27:17.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Leverkusen trifft Transfer-Entscheidung bei Malik Tillman",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONF95bk5GRk9uSlh0c1p2TEljX0FkajRpaVRLSEZ6UDlSRXp1SDF6VU11eE13QVpya2RwMUhKdXluR2dLQWdTTHhpczN0NWZrbE50azJ0aS1KdEpjWlNmY25ZSlU0VXRlX1p5b2tWaFFSa0YybG1sRmg4RHV0QnlfLTJRcGFjdGxtbEc1RlpvTW5Ndw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxONF95bk5GRk9uSlh0c1p2TEljX0FkajRpaVRLSEZ6UDlSRXp1SDF6VU11eE13QVpya2RwMUhKdXluR2dLQWdTTHhpczN0NWZrbE50azJ0aS1KdEpjWlNmY25ZSlU0VXRlX1p5b2tWaFFSa0YybG1sRmg4RHV0QnlfLTJRcGFjdGxtbEc1RlpvTW5Ndw?oc=5\" target=\"_blank\">Leverkuse",
+   "source": "fussballdaten.de",
+   "date": "2026-12-20T13:54:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Leverkusen"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Bayern-Gerücht um Szoboszlai | Woltemade verändert Transferpläne",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnR6SFdod1BxOHl5Z2k3R2Q2a2I5TE1BSDBKUTI1aVBfOTNKZTRoUVdRN3BfUElZRzd1V2tJYkFqVktpZ1ZEUDdqd043Um1DRjJ6YjRBSUJKRFJyWTJTX044emswMjJPMjZZWXNlNVI1RWdDNTdRU2pmdERZN0tvRXpmdTRQMzBYdmQzUHB6VXA0QXFSeVN4QUZzd1M4Tzg5cURWUVlYalRpb1RLZTRQQkVkS1RzQVBjQ2xn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnR6SFdod1BxOHl5Z2k3R2Q2a2I5TE1BSDBKUTI1aVBfOTNKZTRoUVdRN3BfUElZRzd1V2tJYkFqVktpZ1ZEUDdqd043Um1DRjJ6YjRBSUJKRFJyWTJTX044emswMjJPMjZZWXNlNVI1RWdDNTdRU2pmdERZN0tvRXpmdTRQMzBYdmQzUHB6VXA0QXFSeVN4QUZzd1M4Tzg5cURWUVlYalRpb1",
+   "source": "Fussball Transfers",
+   "date": "2026-12-20T12:05:38.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
    ],
    "tags": [
     "Gerücht"
@@ -119,18 +246,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Raum-Entscheidung kurz nach Weihnachten: „Muss schauen, was die Ziele des Vereins sind“",
-   "link": "https://www.transfermarkt.de/raum-entscheidung-kurz-nach-weihnachten-muss-schauen-was-die-ziele-des-vereins-sind-quot-/view/news/492722",
-   "summary": "Im Vertragspoker zwischen RB Leipzig und Nationalspieler David Raum bahnt sich eine Entscheidung an. &bdquo;Ich werde mir meine Gedanken &uuml;ber Weihnachten machen und dann meine Entscheidung...",
-   "source": "Transfermarkt",
-   "date": "2026-12-20T09:06:29.000Z",
+   "title": "Bayern mit Interesse an Rückholaktion",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQaU1IMFdjb3QwYmM0YTNFVlMwanotLW9uYTJPX094Vl9CaEFTNUhxU0ZKOUk4OG5BSTF6Wk5vMVFQVWZldDJVaTRRbUt4VjBLM2luT1pMS3pGaTVtS0t1S1N2WGVlRFQ0Y1U4VEpBaTJZcmR6UzdraHNWSTZDZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBQaU1IMFdjb3QwYmM0YTNFVlMwanotLW9uYTJPX094Vl9CaEFTNUhxU0ZKOUk4OG5BSTF6Wk5vMVFQVWZldDJVaTRRbUt4VjBLM2luT1pMS3pGaTVtS0t1S1N2WGVlRFQ0Y1U4VEpBaTJZcmR6UzdraHNWSTZDZw?oc=5\" target=\"_blank\">Bayern mit Interesse an Rückholaktion",
+   "source": "fussballdaten.de",
+   "date": "2026-12-20T08:27:00.000Z",
    "fee": null,
    "clubs": [
-    "RB Leipzig",
-    "Leipzig"
+    "Bayern"
    ],
    "tags": [
-    "Vertrag"
+    "Gerücht"
    ]
   },
   {
@@ -145,22 +271,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Raum über Vertrag: \"Ich war im Austausch mit Roger Schmidt\"",
-   "link": "https://www.kicker.de/raum-ueber-vertrag-ich-war-im-austausch-mit-roger-schmidt-1282697/artikel#omrss",
-   "summary": "RB Leipzig hat den ehemaligen Tabellenführer Dortmund am Samstagabend über 90 Minuten dominiert. Auch Kapitän David Raum zeigte eine starke Vorstellung, aber bleibt er überhaupt in Leipzig?",
-   "source": "kicker",
-   "date": "2026-12-19T21:30:12.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "RB Leipzig",
-    "Leipzig"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   },
   {
@@ -186,21 +296,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "VfB-Angreifer als Kane-Ersatz? Spannende Transfer-Tipps für den FC Bayern",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHM3amlXQnZtZldJTjRKbTJ1dDBfMHJpeXN1Z3p1RUh3SkdwVk1ud0E5Rnp3RVpHTDV0YWQyQUtuZWVKN3JMSGZ3OFJ5c1hwSUFRb1NuZTZqZll0THRFMEM1UkZTS09Ud0stVGwyT0h4S3dJYVF1OEJZbzVCUHRpZllHY1dLRDVWRTlEWk5LM2hlZGtmUlBfS3ljY0tSUU9zX1RtQ29YQmdmOHhFVE1sZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHM3amlXQnZtZldJTjRKbTJ1dDBfMHJpeXN1Z3p1RUh3SkdwVk1ud0E5Rnp3RVpHTDV0YWQyQUtuZWVKN3JMSGZ3OFJ5c1hwSUFRb1NuZTZqZll0THRFMEM1UkZTS09Ud0stVGwyT0h4S3dJYVF1OEJZbzVCUHRpZllHY1dLRDVWRTlEWk5LM2hlZGtmUlBfS3ljY0tSUU9zX1RtQ29YQmdmOH",
-   "source": "Sport.de",
-   "date": "2026-12-19T18:37:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "VfB"
    ],
    "tags": [
     "Gerücht"
@@ -264,6 +359,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Tresoldi-Transfer: Bayern die „wahrscheinlichste Möglichkeit“",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQW9FOFVWUmhtUkNWV211cTl3ckxRNzVsZnBRTDRDRlZoQkE0NFR2Y0RySC1YZmpfRTBJdUpHc00zc1AtaUhOVWkteDgtUmhCOWttVGszelMyOVc1eXh2RWVqZWJQaDUyTDJsZTIyWEZXNzBnbEVUaHo1eTUxQzJBZ293Q2FWektzN1lUZVdIUks4RnRmUmFMYjdsVk1lODNaVXBBYWlpVnpyRGpaQ2VoRU0tZ1c?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNQW9FOFVWUmhtUkNWV211cTl3ckxRNzVsZnBRTDRDRlZoQkE0NFR2Y0RySC1YZmpfRTBJdUpHc00zc1AtaUhOVWkteDgtUmhCOWttVGszelMyOVc1eXh2RWVqZWJQaDUyTDJsZTIyWEZXNzBnbEVUaHo1eTUxQzJBZ293Q2FWektzN1lUZVdIUks4RnRmUmFMYjdsVk1lODNaVXBBYWlpVnpyRG",
+   "source": "Fussball Transfers",
+   "date": "2026-12-19T09:04:03.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Transfer-Pleite für Bayern: BVB schnappt sich begehrten Stürmer",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeHkyVG1weVM3REtmdHB1cTA3MG1yN3c2eTdLYWJibVFSQ0phMW5RMEc5Y2h3Uy1BSzBGQ2hpTVRjYkJRNnp0Q2FJc25SNHRZTDdzSnBXR1NmbFlhN0ZPZjlQUHNCcDdQS0JDQ25Xc1VuZFBWcUFJV2hwWmwyT0k3TDhLX2xIby1ZYlJjNm1aZmkxRmlLN3Y3eXFVRXhNQQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNeHkyVG1weVM3REtmdHB1cTA3MG1yN3c2eTdLYWJibVFSQ0phMW5RMEc5Y2h3Uy1BSzBGQ2hpTVRjYkJRNnp0Q2FJc25SNHRZTDdzSnBXR1NmbFlhN0ZPZjlQUHNCcDdQS0JDQ25Xc1VuZFBWcUFJV2hwWmwyT0k3TDhLX2xIby1ZYlJjNm1aZmkxRmlLN3Y3eXFVRXhNQQ?oc=5\" target=\"_",
@@ -276,121 +385,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Leverkusen winkt irrer Transfer-Gewinn für Edeljoker – Entscheidung schon gefallen",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3lDVVh0emg1SWxrX19YSEpZOF9BblY4ZHdWWk44QU5xWTBDQmNocC1oRkhtbVlsUHZFVm1iMmU0eEI0bnZTeEk1VkRJSzdNMi1DMXB3SWFNZXJIS3VxTlItMVIzWkJFeTlBcHdoejE2N0g3bTF2OFZJVzdIR0ZXbkkxS2ZaeG1kWktlaWVqTFNEOW1SVW1kZnVaR04?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3lDVVh0emg1SWxrX19YSEpZOF9BblY4ZHdWWk44QU5xWTBDQmNocC1oRkhtbVlsUHZFVm1iMmU0eEI0bnZTeEk1VkRJSzdNMi1DMXB3SWFNZXJIS3VxTlItMVIzWkJFeTlBcHdoejE2N0g3bTF2OFZJVzdIR0ZXbkkxS2ZaeG1kWktlaWVqTFNEOW1SVW1kZnVaR04?oc=5\" target=\"_bla",
-   "source": "Fussball Europa",
-   "date": "2026-12-19T07:47:01.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "BVB im Meistermodus: Doch diese Transfer-Ansage von Ricken enttäuscht viele Fans",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVJ2QXV0UzZJVGY4YklyN3NtZ0kzaFBWOGpoR213QXhMQm9xX2t1N2NRRXBEbTBON0ViZE9XQllWMHA3MG1yWTdUeGp2dGtzQWJNVEhYS1Y2R0R5MkxTbHpBTTBEdFJrUGlzSDZ3bzFPeURZNUlEYWZUWTQybnFHeHI4THNsWTRtOVd4Q2lKWTkwdUZYT283bGxGNzdkWWVz?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVJ2QXV0UzZJVGY4YklyN3NtZ0kzaFBWOGpoR213QXhMQm9xX2t1N2NRRXBEbTBON0ViZE9XQllWMHA3MG1yWTdUeGp2dGtzQWJNVEhYS1Y2R0R5MkxTbHpBTTBEdFJrUGlzSDZ3bzFPeURZNUlEYWZUWTQybnFHeHI4THNsWTRtOVd4Q2lKWTkwdUZYT283bGxGNzdkWWVz?oc=5\" target=",
-   "source": "DerWesten",
-   "date": "2026-12-19T06:28:59.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "60 Millionen Euro für Torjäger? Leverkusen lehnt Mega-Angebot ab",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0k2UklVUWd4NDNkeXR6eWZSMGR5R0JzOXM5dnRRTnZGZl9EemswVWFxZHoxUUozMklPQjBfOXJ2aDVsSERJXzFWVk5XZFdJNWd5dXB2YUFaSjJSUklaODFnWHA2bW5Kb3dsblpTNE4zOFhqZW5qczhibExtUko5OFlIX2dEYTRZSlVrLTJWSDlwdmJXdkxJ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0k2UklVUWd4NDNkeXR6eWZSMGR5R0JzOXM5dnRRTnZGZl9EemswVWFxZHoxUUozMklPQjBfOXJ2aDVsSERJXzFWVk5XZFdJNWd5dXB2YUFaSjJSUklaODFnWHA2bW5Kb3dsblpTNE4zOFhqZW5qczhibExtUko5OFlIX2dEYTRZSlVrLTJWSDlwdmJXdkxJ?oc=5\" target=\"_blank\">60 ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-18T18:30:00.000Z",
-   "fee": 60,
-   "clubs": [
-    "Leverkusen"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Hamburger SV: Kommt Selke zurück? Transfer-Duell mit BVB!",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEJzVVh3czJUSVlXcENIVlBXUElRMUItNnhfcHFBbzVpSGd1NXBlRGo2by1xbVV3LXNfZE5Fa19CcGpyLXFhTXlLOHZiTWVkMHY2TFpXVzVrdVJLXzBIdmFUbzB3TGg0REJodFUybEVXOE9TMmQ0ZVphUVE0TjhLQXdXdEJmU2pTcElvZ25IaG14dTFHTF92d2xCelJwdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPeEJzVVh3czJUSVlXcENIVlBXUElRMUItNnhfcHFBbzVpSGd1NXBlRGo2by1xbVV3LXNfZE5Fa19CcGpyLXFhTXlLOHZiTWVkMHY2TFpXVzVrdVJLXzBIdmFUbzB3TGg0REJodFUybEVXOE9TMmQ0ZVphUVE0TjhLQXdXdEJmU2pTcElvZ25IaG14dTFHTF92d2xCelJwdw?oc=5\" target=\"_",
-   "source": "OneFootball",
-   "date": "2026-12-18T15:40:05.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Schalke jagt BVB-Juwel: Brisantes Vertragsdetail enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1JGMUpGQ1A3R3dDaG90NEJqZXNLX0VyLUt1aEE1T01hYXBYeUVFTXVCMFNwRVFKVzRQbm1DdU0wSy13eG9HcUc5cXhKOU0wZmhFMXVTRTdBMlU3cTlmR24xSHN4SkF5bVlrRWVINlZxeVpGYzBNOWgxNWlPX1NGaHN5cjhKRVBwVHhxOWdfZ1dNVDZrZHdR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1JGMUpGQ1A3R3dDaG90NEJqZXNLX0VyLUt1aEE1T01hYXBYeUVFTXVCMFNwRVFKVzRQbm1DdU0wSy13eG9HcUc5cXhKOU0wZmhFMXVTRTdBMlU3cTlmR24xSHN4SkF5bVlrRWVINlZxeVpGYzBNOWgxNWlPX1NGaHN5cjhKRVBwVHhxOWdfZ1dNVDZrZHdR?oc=5\" target=\"_blank\">Sch",
-   "source": "fussballdaten.de",
-   "date": "2026-12-18T15:35:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "BVB sticht FC Bayern aus: Sturmjuwel kommt offenbar ablösefrei",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWS1NZHAydU9scVhjRWFBSjhtT2R5YnBCTUcxb0RSSlNjUG1EbnFnOUppd1BOTWdtbUNkWXB4eVdWRy1xVnZ5ZVFINFpuLXJyOUJlZWZ6WUxDM2lOZjc4R2FrQTNFMFpadEhTZjktQUd6OTV2Nnp4M0tJS3NDNy0wN05maHZzTU9OVy1vZ19TWUpIcUVGd0hvNndQUWRQQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPWS1NZHAydU9scVhjRWFBSjhtT2R5YnBCTUcxb0RSSlNjUG1EbnFnOUppd1BOTWdtbUNkWXB4eVdWRy1xVnZ5ZVFINFpuLXJyOUJlZWZ6WUxDM2lOZjc4R2FrQTNFMFpadEhTZjktQUd6OTV2Nnp4M0tJS3NDNy0wN05maHZzTU9OVy1vZ19TWUpIcUVGd0hvNndQUWRQQQ?oc=5\" target=\"_",
-   "source": "fussballdaten.de",
-   "date": "2026-12-18T15:15:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Bayer 04 Leverkusen lehnt 60-Millionen-Angebot ab",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTFEMi1aU280ZDRQbGFrbDhFT1E5cXhvWnB2cHRzZDFnbGpOZ3UzdXpTNmszRnM0OEw3Ni1MQmhsbzdjRjREdUo1VDltSXVOMmg4bWUydDN4R2lWTWY2WUdGOW1iMWdoMUl6OXZlX0xXbWJCTlNJczlCWDhyeWR2eXBHRkExS1NjQkd5eGI0V3htZ0wz?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTFEMi1aU280ZDRQbGFrbDhFT1E5cXhvWnB2cHRzZDFnbGpOZ3UzdXpTNmszRnM0OEw3Ni1MQmhsbzdjRjREdUo1VDltSXVOMmg4bWUydDN4R2lWTWY2WUdGOW1iMWdoMUl6OXZlX0xXbWJCTlNJczlCWDhyeWR2eXBHRkExS1NjQkd5eGI0V3htZ0wz?oc=5\" target=\"_blank\">Bayer 0",
-   "source": "Fussball Transfers",
-   "date": "2026-12-18T15:07:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Leverkusen",
-    "Bayer 04"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "EM-Held mit brisanter Transferempfehlung: FC Bayern soll BVB-Star verpflichten",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTjNBdTRzUENodzhNWmM4TXREWl95QVN4cGVYZl9ZTEdkYmJJS28yQnNiTzV4TmdHc214VVVjYTRvYVZwSHdFdWtlYTBPdmdkQnNoQzFPeUMtS2tMbF9mY0lMdzNZYVlHaC1nYVNGeGlPQmE5NXBpREZNWDFzYW1Xck1Ibjg5RS13dWhocW4zdkRwZE9XeF9reGNnYw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPTjNBdTRzUENodzhNWmM4TXREWl95QVN4cGVYZl9ZTEdkYmJJS28yQnNiTzV4TmdHc214VVVjYTRvYVZwSHdFdWtlYTBPdmdkQnNoQzFPeUMtS2tMbF9mY0lMdzNZYVlHaC1nYVNGeGlPQmE5NXBpREZNWDFzYW1Xck1Ibjg5RS13dWhocW4zdkRwZE9XeF9reGNnYw?oc=5\" target=\"_blan",
-   "source": "fussballdaten.de",
-   "date": "2026-12-18T14:30:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB"
-   ],
-   "tags": [
-    "Fix"
    ]
   }
  ]

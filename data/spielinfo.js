@@ -1,51 +1,7 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-20T12:20:32.377Z",
+ "updated": "2026-12-20T18:25:21.704Z",
  "fc": [
-  {
-   "start": "2025-12-20T14:30:00.000Z",
-   "title": "KOE 0:1 (0:0) 1. FC Union Berlin",
-   "result": "1. FC Köln 0:1 (0:0) 1. FC Union Berlin",
-   "stadium": "RheinEnergieStadion",
-   "city": "Köln",
-   "lineups": [
-    {
-     "team": "1. FC Köln",
-     "players": [
-      "Schwäbe",
-      "Heintz (86. Özkaçar)",
-      "Krauß (68. Huseinbašić)",
-      "Martel",
-      "Ache (58. Bülter)",
-      "Kamiński (86. Maina)",
-      "Jóhannesson",
-      "Sebulonsen",
-      "Thielmann (68. El Mala)",
-      "Lund",
-      "van den Berg"
-     ]
-    },
-    {
-     "team": "1. FC Union Berlin",
-     "players": [
-      "Rønnow",
-      "Diogo Leite",
-      "Doekhi",
-      "Kemlein (84. Schäfer)",
-      "Burke (72. Ilić)",
-      "Khedira",
-      "Ansah (72. Skarke)",
-      "Jeong (64. Burcu)",
-      "Querfeld",
-      "Trimmel (73. Juranović)",
-      "Köhn"
-     ]
-    }
-   ],
-   "goals": [
-    "0:1 Schäfer (90.)"
-   ]
-  },
   {
    "start": "2026-01-10T14:30:00.000Z",
    "title": "1. FC Heidenheim 1846 2:2 (2:1) KOE",
@@ -1904,7 +1860,7 @@ window.FUPPES_DATA["spielinfo"] = {
    "title": "„Nach dem Start müssen wir zufrieden sein“ - PK nach Mainz | 1. FSV Mainz 05 - 1. FC Köln | 2:2",
    "date": "2026-12-19T19:13:16+00:00",
    "url": "https://www.youtube.com/watch?v=Ns1NascmP-E",
-   "summary": "Nach dem Unenstchieden in Mainz sprechen die beiden Cheftrainer René Wagner und Urs Fischer mit der Presse.",
+   "summary": "Nach dem Unenstchieden in Mainz sprechen die beiden Cheftrainer René Wagner und Urs Fischer mit der Presse. #effzeh",
    "quotes": [
     "Nach dem Start müssen wir zufrieden sein"
    ]
