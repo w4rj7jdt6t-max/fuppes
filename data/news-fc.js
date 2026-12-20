@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-19T23:03:34.758Z",
+ "updated": "2026-12-20T05:04:20.645Z",
  "items": [
+  {
+   "title": "Einzelkritik: Rückkehrer schrammt an der Sechs vorbei – fünf Zweien",
+   "link": "https://geissblog.koeln/2026/12/einzelkritik-rueckkehrer-schrammt-an-der-sechs-vorbei-fuenf-zweien/",
+   "summary": "Wieder kein Auswärtssieg für den 1. FC Köln. Nach einem turbulenten Spiel, das auch von Fehlern lebte, verdienten sich fünf Profis die Note zwei. Ein... Der Beitrag Einzelkritik: Rückkehrer schrammt an der Sechs vorbei – fünf Zweien erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-19T23:01:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
   {
    "title": "Wagner: \"Dann können wir in der Liga echt jedem wehtun\"",
    "link": "https://www.kicker.de/wagner-dann-koennen-wir-in-der-liga-echt-jedem-wehtun-1282666/video#omrss",
@@ -20,16 +30,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-19T17:37:25.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "Fingerzeig vor dem Transfer-Winter: Wagner streicht FC-Star aus dem Kader",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbGJjVVUteVZUZE1tSDZ0NVF2bEhQUW9LRDFyU2hKMGZRaEcxNklxYWkyTUdrXzA3X3pQWURvX1NySV9IaThqU3N3THBDOUZQemtrVnFiOUZKaHlaRWVxNU5UUUMyRHlqRWhIbG41Y3V4WkhtX1lMX05IRnVmRU1TcUVBM2wyeEt2b1ZxTlhJWWE4YVE1ZVFXSA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNbGJjVVUteVZUZE1tSDZ0NVF2bEhQUW9LRDFyU2hKMGZRaEcxNklxYWkyTUdrXzA3X3pQWURvX1NySV9IaThqU3N3THBDOUZQemtrVnFiOUZKaHlaRWVxNU5UUUMyRHlqRWhIbG41Y3V4WkhtX1lMX05IRnVmRU1TcUVBM2wyeEt2b1ZxTlhJWWE4YVE1ZVFXSA?oc=5\" target=\"_blank\">F",
-   "source": "90min.de",
-   "date": "2026-12-19T13:21:55.000Z",
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -84,76 +84,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Wagner sägt Köln-Star endgültig ab: Winter-Abgang scheint besiegelt",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjRyaXVva2I4SUZpYlo4c1Q5VDFnWHRWdVVrMWF2VnJoRl9qRzNDVWtucjJCaVJNT3kzOE5nMHd4OERPRHFiWk9CWmhJMmN2c3piQ1BuUmJzVXg1RUZMM3RjWExXdE53VFJxd2IzeHg5am8tdmdYQ000VnZOWnFLMjVoSmZyc0ZWamNudHRpdGFXWUw4WkE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjRyaXVva2I4SUZpYlo4c1Q5VDFnWHRWdVVrMWF2VnJoRl9qRzNDVWtucjJCaVJNT3kzOE5nMHd4OERPRHFiWk9CWmhJMmN2c3piQ1BuUmJzVXg1RUZMM3RjWExXdE53VFJxd2IzeHg5am8tdmdYQ000VnZOWnFLMjVoSmZyc0ZWamNudHRpdGFXWUw4WkE?oc=5\" target=\"_blank\">Wagn",
-   "source": "DerWesten",
-   "date": "2026-12-18T20:36:49.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "„Ein bisschen verzockt“: El Mala witzelt über Moore-Gerüchte",
-   "link": "https://geissblog.koeln/2026/12/eigentlich-hassen-wir-uns-darum-witzelt-el-mala-ueber-moore/",
-   "summary": "Said El Mala, Mikey Moore und Linton Maina sind in der Offensive des 1. FC Köln aktuell gesetzt. El Mala erklärt, warum es zwischen den... Der Beitrag „Ein bisschen verzockt“: El Mala witzelt über Moore-Gerüchte erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-18T18:48:00.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Zwei neue Köln-Gerüchte: Kommt ein 10-Millionen-Mann?",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2tiNUl1N1EwdTdlaGNON0VOWDJjWVU0dklvZ3Y0MF9KWnN2VVp1NmZoMmxUSlI5VnFfM2ZTNGRfa0t3ZTVfNHpsMmo3anZZM3hKZGx6OG42WkVJWlkyWEUybmtFbVFkVXJiT0ROM1ZnUHlhUG9wNG5TLW1NeHBpWVhQQ01TZkg0ODBXRkxLa29tM2tKSERPVGx4OXZTdHV5TGlqa19oUDZmUWdL?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2tiNUl1N1EwdTdlaGNON0VOWDJjWVU0dklvZ3Y0MF9KWnN2VVp1NmZoMmxUSlI5VnFfM2ZTNGRfa0t3ZTVfNHpsMmo3anZZM3hKZGx6OG42WkVJWlkyWEUybmtFbVFkVXJiT0ROM1ZnUHlhUG9wNG5TLW1NeHBpWVhQQ01TZkg0ODBXRkxLa29tM2tKSERPVGx4OXZTdHV5TGlqa19oUDZmUW",
-   "source": "Fussball Transfers",
-   "date": "2026-12-18T18:16:00.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Noch keine Köln-Transfers in Planung? Pikante Wagner-Worte lassen aufhorchen",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdG5JTDZFRFpldEdBbGxvazdHTzd1VFFjUFJ4bERiN1EyZ1JtUEd6X0ZZaVBqZmU4QmZ0V3dJb0Z4dE5BTEpTeUZzMFE5OVhJc2x5WDBxZG12dGd3MlVtV1BKcGFGc3NjNTdIUWZ6eTFZV0RaallHWUJkYmNOY2hqSEM2d2U4dHdxSXlhT21WUEpjczQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQdG5JTDZFRFpldEdBbGxvazdHTzd1VFFjUFJ4bERiN1EyZ1JtUEd6X0ZZaVBqZmU4QmZ0V3dJb0Z4dE5BTEpTeUZzMFE5OVhJc2x5WDBxZG12dGd3MlVtV1BKcGFGc3NjNTdIUWZ6eTFZV0RaallHWUJkYmNOY2hqSEM2d2U4dHdxSXlhT21WUEpjczQ?oc=5\" target=\"_blank\">Noch kei",
-   "source": "DerWesten",
-   "date": "2026-12-18T15:37:37.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Jahresabschluss des 1. FC Köln: Was sich FC-Trainer René Wagner jetzt wünscht",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkk2N2xOMGlKeHg5YktYblkzNWtLQmptOEliQVNnN01wejA5OExwRUgzaFJYeUQtOXZfX1ZDbHZyWGR6bmQ1a3lSWWx5MkNZbFV2a2xRN1NOeHFqTWJQcng3djFTZThnZURvb0JNSU11RGJHaGhMalkxcXBIbThlNkd3ZmtiRUlzek5iaGhsSnhRVWJxbHhCbw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkk2N2xOMGlKeHg5YktYblkzNWtLQmptOEliQVNnN01wejA5OExwRUgzaFJYeUQtOXZfX1ZDbHZyWGR6bmQ1a3lSWWx5MkNZbFV2a2xRN1NOeHFqTWJQcng3djFTZThnZURvb0JNSU11RGJHaGhMalkxcXBIbThlNkd3ZmtiRUlzek5iaGhsSnhRVWJxbHhCbw?oc=5\" target=\"_blank\">J",
-   "source": "General-Anzeiger Bonn",
-   "date": "2026-12-18T12:42:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Simpson-Pusey begründet Wechsel",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZVEzSF9RdWpyNWwzcnJQTC1rdklVS2NTZ1hpNGtPcGk0MmFXMkFwclpkUHQ2U1dHdVZlR2l2bHVtTFNPRWhzOTltTW5IdzZvUEFpdm1OMS1DVE1aVnVfeUFyNHJ4TEZmcEV2a0pGTnltOHNNaFR5UnZ6WmdBUUd0eGdDMzVuZFFqWW5OSDA2WUZ0Q2tHeEtVbA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZVEzSF9RdWpyNWwzcnJQTC1rdklVS2NTZ1hpNGtPcGk0MmFXMkFwclpkUHQ2U1dHdVZlR2l2bHVtTFNPRWhzOTltTW5IdzZvUEFpdm1OMS1DVE1aVnVfeUFyNHJ4TEZmcEV2a0pGTnltOHNNaFR5UnZ6WmdBUUd0eGdDMzVuZFFqWW5OSDA2WUZ0Q2tHeEtVbA?oc=5\" target=\"_blank\">1",
-   "source": "Fussball Transfers",
-   "date": "2026-12-17T21:27:00.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "2. Fußball-Bundesliga: Bericht: Ex-Köln-Trainer Kwasniok sagt KSC ab",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlZTcTl5UmdRVzljdFhWTHVLUlBBS3MyZ3gwWHlMb0ZuQnVORjBJTXNfVFp6Q2U1Q2RMbW00OGZYRDVxbjY2R0NWV1k2UE1zWEx2VHpBdVRDZXdpLXFJaWlGd0ZTR0tCM0dpZUVKUE9hUkEzalNYTkhsRlIzYVNLNjRvWXFqSDBS?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlZTcTl5UmdRVzljdFhWTHVLUlBBS3MyZ3gwWHlMb0ZuQnVORjBJTXNfVFp6Q2U1Q2RMbW00OGZYRDVxbjY2R0NWV1k2UE1zWEx2VHpBdVRDZXdpLXFJaWlGd0ZTR0tCM0dpZUVKUE9hUkEzalNYTkhsRlIzYVNLNjRvWXFqSDBS?oc=5\" target=\"_blank\">2. Fußball-Bundesliga: ",
-   "source": "DIE ZEIT",
-   "date": "2026-12-17T20:16:58.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "Kwasniok wird nicht KSC-Trainer - Steffen neuer Top-Kandidat",
    "link": "https://www.kicker.de/kwasniok-wird-nicht-ksc-trainer-steffen-neuer-top-kandidat-1276765/artikel#omrss",
    "summary": "Maximilian Senft steht vor seinem persönlichen \"Endspiel\" als Trainer des Karlsruher SC. Dessen Verantwortlichen haben nicht nur mit einem potenziellen Nachfolger gesprochen.",
@@ -174,34 +104,63 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "\"Nicht alles ganz so einfach\": FC-Trainer Wagner gewährt bemerkenswerte Einblicke",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPekxuUE1nbWxnUEtZQmtnMjJnNTRxOW9KbWNmOW5xc3pGT0RORTVwYlhza2pXXzF2dDh4ZHMzWlRUZVhfVWZRWTViZFN4bVdBLTR1TmNMNG9CczFXTVhwN2dzdjRFSWtURVFpVTU3Y1lJeEU3VDJXUVlhX0pIZ0k1QV91VmpGSzVFMHVUWGFFMkh5QXJFekFJWVdEXzJMV0Rh?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPekxuUE1nbWxnUEtZQmtnMjJnNTRxOW9KbWNmOW5xc3pGT0RORTVwYlhza2pXXzF2dDh4ZHMzWlRUZVhfVWZRWTViZFN4bVdBLTR1TmNMNG9CczFXTVhwN2dzdjRFSWtURVFpVTU3Y1lJeEU3VDJXUVlhX0pIZ0k1QV91VmpGSzVFMHVUWGFFMkh5QXJFekFJWVdEXzJMV0Rh?oc=5\" target=",
-   "source": "90min.de",
-   "date": "2026-12-17T15:03:22.000Z",
+   "title": "Gouweleeuw vor dem Abschied: Die Bundesliga-Rekordspieler der 18 Erstligisten",
+   "link": "https://www.kicker.de/gouweleeuw-vor-dem-abschied-die-bundesliga-rekordspieler-der-18-erstligisten-1009243/slideshow#omrss",
+   "summary": "Jeffrey Gouweleeuw beendet am Samstag seine Karriere als amtierender Rekordspieler des FC Augsburg in der Bundesliga. Aber wer hat bei den anderen 17 Bundesligisten die Nase vorn? Ein Überblick.",
+   "source": "kicker",
+   "date": "2026-12-16T15:10:43.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "El Mala scherzt bei Moore-Frage: \"Eigentlich hassen wir uns\"",
+   "link": "https://www.kicker.de/el-mala-scherzt-bei-moore-frage-eigentlich-hassen-wir-uns-1281695/video#omrss",
+   "summary": "Nachdem Said El Mala bereits online deutlich mit Gerüchten aufräumte, es könnte atmosphärische Störungen zwischen ihm und Mikey Moore geben, griff er diese nun scherzhaft nochmals auf.",
+   "source": "kicker",
+   "date": "2026-12-16T13:20:28.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Kwasniok und Köln legen Rechtsstreit vorzeitig bei",
+   "link": "https://www.kicker.de/kwasniok-und-koeln-legen-rechtsstreit-vorzeitig-bei-1281499/artikel#omrss",
+   "summary": "Nach seiner Freistellung im März hatten sich Trainer Lukas Kwasniok und der 1. FC Köln zuletzt vor Gericht wiedergesehen. Dieser Konflikt wurde nun beigelegt.",
+   "source": "kicker",
+   "date": "2026-12-15T20:11:16.000Z",
    "tags": [
     "Verein"
    ]
   },
   {
-   "title": "Offiziell: 1. FC Köln holt Abwehrtalent aus Hamburg",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVEZObVNmOE9RTWo4TDJqNTB1LXhRQXdWSWVSeGpVNlh5emF4OFpHUXpsVDNwRllzaFg5QmZiZnRLRlFFTVB4V3FlMlVBcGgzaTdqb1RjSE5mRjd3SWg4bUdwVGd4cHBpYkZnX1E1bTFKWlgtci1SRnJxVkhCcU1LN3VEeng1ZzYyalNjS2s2c1VNTDZGUUZQUkxfbVdDWXJ5NWFDYXNJY2ZhQWVjWUtQTlltY3BlQ0RoeExsSloxZmRFdHpHSkVEQUhzTUFqYTJlNGE5OC02UnN1TmlKNVVIa1JITWs?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVEZObVNmOE9RTWo4TDJqNTB1LXhRQXdWSWVSeGpVNlh5emF4OFpHUXpsVDNwRllzaFg5QmZiZnRLRlFFTVB4V3FlMlVBcGgzaTdqb1RjSE5mRjd3SWg4bUdwVGd4cHBpYkZnX1E1bTFKWlgtci1SRnJxVkhCcU1LN3VEeng1ZzYyalNjS2s2c1VNTDZGUUZQUkxfbVdDWXJ5NWFDYXNJY2ZhQW",
-   "source": "n-tv.de",
-   "date": "2026-12-17T15:03:00.000Z",
+   "title": "Vorsichtsmaßnahme nach Rückenproblemen: Schwäbe fehlt Köln auch gegen Mainz",
+   "link": "https://www.kicker.de/vorsichtsmassnahme-nach-rueckenproblemen-schwaebe-fehlt-koeln-auch-gegen-mainz-1281179/artikel#omrss",
+   "summary": "Torhüter Marvin Schwäbe wird dem 1. FC Köln auch beim letzten Spiel des Jahres fehlen. Der 31-Jährige kuriert seine Rückenprobleme aus.",
+   "source": "kicker",
+   "date": "2026-12-14T18:05:17.000Z",
    "tags": [
-    "Fix"
+    "Personal"
    ]
   },
   {
-   "title": "Trainer vor neuem Job: Im Sommer FC-Kandidat, jetzt zu Europapokal-Klub?",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVVExR0o0VlRBMEl0R01iVlkxSXpubXFhcEVBeWdvZ19QU1BDZE9VaWhLU1BQa1dTRkVReUtCWUV2RFQ0TkZHT3hDckdfcThPeXZ2T1hhOWl0QTZFcVUzSmFLcW9uME1VVWpJR3Z3Z2FoU3hsZ1dJbUZTV29FTW93aVJzV3JsMjMxS2RXSUxXSXdvMWdkcjVVWTlRLUdzTlBzY0ZJ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNVVExR0o0VlRBMEl0R01iVlkxSXpubXFhcEVBeWdvZ19QU1BDZE9VaWhLU1BQa1dTRkVReUtCWUV2RFQ0TkZHT3hDckdfcThPeXZ2T1hhOWl0QTZFcVUzSmFLcW9uME1VVWpJR3Z3Z2FoU3hsZ1dJbUZTV29FTW93aVJzV3JsMjMxS2RXSUxXSXdvMWdkcjVVWTlRLUdzTlBzY0ZJ?oc=5\" tar",
-   "source": "Express",
-   "date": "2026-12-17T11:43:49.000Z",
+   "title": "Wagner über Kölner Stimmungs-Achterbahn: \"Das kennen wir\"",
+   "link": "https://www.kicker.de/wagner-ueber-koelner-stimmungs-achterbahn-das-kennen-wir-1280165/video#omrss",
+   "summary": "In Köln werden nach Niederlagen schnell kritische Stimmen spürbar und nach Siegen genauso schnell euphorische. Wie es René Wagner aktuell verspürt erklärte der Effzeh-Trainer auf der Pressekonferenz.",
+   "source": "kicker",
+   "date": "2026-12-11T14:08:46.000Z",
    "tags": [
-    "Gerücht",
     "Verein"
+   ]
+  },
+  {
+   "title": "\"Etwas, das ihn stört\": Köln-Kapitän Schwäbe ist weiter fraglich",
+   "link": "https://www.kicker.de/etwas-das-ihn-stoert-koeln-kapitaen-schwaebe-ist-weiter-fraglich-1280134/artikel#omrss",
+   "summary": "Seit zwei Wochen wird Torhüter Marvin Schwäbe von Rückenproblemen geplagt. Die sind auch vor dem Heimspiel gegen RB Leipzig noch nicht vollends überwunden.",
+   "source": "kicker",
+   "date": "2026-12-11T13:14:00.000Z",
+   "tags": [
+    "Personal"
    ]
   }
  ]
