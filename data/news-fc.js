@@ -1,7 +1,57 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-21T05:43:06.360Z",
+ "updated": "2026-12-21T15:27:30.257Z",
  "items": [
+  {
+   "title": "Keine Chance im Winter: Dieser Transfer-Traum ist ausgeträumt",
+   "link": "https://geissblog.koeln/2026/12/keine-chance-im-winter-dieser-transfer-traum-ist-ausgetraeumt/",
+   "summary": "Jakub Kaminski wurde aufgrund seiner enttäuschenden ersten Saisonhälfte bei Benfica Lissabon mehrfach mit dem 1. FC Köln in Verbindung gebracht. Doch die ohnehin äußerst geringen... Der Beitrag Keine Chance im Winter: Dieser Transfer-Traum ist ausgeträumt erschien zuerst auf GEIS",
+   "source": "GEISSBLOG",
+   "date": "2026-12-21T14:30:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC Köln plant Transfer-Dreierpack",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2My1Cc0V5MnVuTmc0RDFIUXlQbDlieS1XWDh0NktsMVpNM1RDYzltbnZoSFdETGJRWWNDZ3drZVN2ekZOZ0VoWmcyVU5fSVFZRzYxUjQ2X2p1YXloNjkwWWthZXlzNkVOVXIyOFZoMjViVVpwNERTUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFB2My1Cc0V5MnVuTmc0RDFIUXlQbDlieS1XWDh0NktsMVpNM1RDYzltbnZoSFdETGJRWWNDZ3drZVN2ekZOZ0VoWmcyVU5fSVFZRzYxUjQ2X2p1YXloNjkwWWthZXlzNkVOVXIyOFZoMjViVVpwNERTUQ?oc=5\" target=\"_blank\">FC Köln plant Transfer-Dreierpack</a>&nbsp;&n",
+   "source": "fussballdaten.de",
+   "date": "2026-12-21T13:35:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Newsticker 1. FC Köln: Nach 13,5 Jahren! Neuer Job für Ex-FC-Trainer",
+   "link": "https://geissblog.koeln/2026/12/newsticker-1-fc-koeln-alle-nachrichten-zum-effzeh-im-newsticker-4/",
+   "summary": "Hier gibt es alle News zum 1. FC Köln: Bundesliga, Frauen-Bundesliga, die U21 in der Regionalliga West, die U19 und die U17 in den DFB-Nachwuchsligen.... Der Beitrag Newsticker 1. FC Köln: Nach 13,5 Jahren! Neuer Job für Ex-FC-Trainer erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-21T12:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "13,5 Jahre nach FC-Abschied: Ex-Kölner Stanislawski kehrt auf Trainerbank zurück",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNm52d01YRng5eXRVc291YTQ0RkFTTXl4Z0ZTekdWVEpEa2Q2ODBIR0w3Nm9XZWJwcWE0N20zaUFBQ1VBV0JBaEt1LXRMQWd1bkRRQ3lrWHgwM1MtNWpSeTJ1ODFPT2xpdlRDeXdFUTVTTG9naGhiWm9aYlVUNWlrX1J2NkRuOHNKekxQLUlwbVl4OXM5QzQ2U1FaZ3pvaWd5ZXI3S1YtWQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQNm52d01YRng5eXRVc291YTQ0RkFTTXl4Z0ZTekdWVEpEa2Q2ODBIR0w3Nm9XZWJwcWE0N20zaUFBQ1VBV0JBaEt1LXRMQWd1bkRRQ3lrWHgwM1MtNWpSeTJ1ODFPT2xpdlRDeXdFUTVTTG9naGhiWm9aYlVUNWlrX1J2NkRuOHNKekxQLUlwbVl4OXM5QzQ2U1FaZ3pvaWd5ZXI3S1YtWQ?oc=",
+   "source": "Express",
+   "date": "2026-12-21T11:42:35.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Das sind Kölns Transferpläne: Kessler nicht besinnlich: „Zählen alle Schäfchen durch“",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX0cyQ3NFaFFwRm5RQTJpcEpXV3JSdGlWcG45ejVWODl4UW16cWtNRENoUERSSUVRdzFSejZ5eWY5cVg1am5rN3duVkdCdU53Y1hqQUt6bGx5Yk1NX0JtWTllUGtCQlA0dWppNmEwc1loQjdGdEUzZUhIUEhLRkxGYzRtdFV1Q1hZeUx6dDdzeGhvdS1nbEp3aWxPS1ZYRzhWOXdlVWd4QWZXOV9ta2ZkRHA2dzhFR0hPUWc2bm50SG5uVW5FZHpVWFAtOFV4MGsz?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX0cyQ3NFaFFwRm5RQTJpcEpXV3JSdGlWcG45ejVWODl4UW16cWtNRENoUERSSUVRdzFSejZ5eWY5cVg1am5rN3duVkdCdU53Y1hqQUt6bGx5Yk1NX0JtWTllUGtCQlA0dWppNmEwc1loQjdGdEUzZUhIUEhLRkxGYzRtdFV1Q1hZeUx6dDdzeGhvdS1nbEp3aWxPS1ZYRzhWOXdlVWd4QWZXOV",
+   "source": "Express",
+   "date": "2026-12-21T10:42:36.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "Gewissheit nach MRT: FC-Verletzung hat Auswirkung auf Transfer-Plan",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTYwTU5IQVRWZS1USUVvY3ZKYmR5NU5TdWxoaXRoYXBELXd6ZlBqYllMUUpWdm96ZThxdEZpRHc0c3BRSnhoY1ltM09YM1RpT2RpS0pTRndINnFZd3ZXVEV3eGlKRHdGQU52aURYYlp3TVFqdjZSY3hHa0RqS1hxSENoWHJaRE5kdDA5LWJzSWRES3RYOW5sYXp4bklSQmFfNUYxSDRrSlp1WnhtWHo4Q2tyRGpySUFT?oc=5",
@@ -152,56 +202,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-20T06:00:00.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "Einzelkritik: Rückkehrer schrammt an der Sechs vorbei – fünf Zweien",
-   "link": "https://geissblog.koeln/2026/12/einzelkritik-rueckkehrer-schrammt-an-der-sechs-vorbei-fuenf-zweien/",
-   "summary": "Wieder kein Auswärtssieg für den 1. FC Köln. Nach einem turbulenten Spiel, das auch von Fehlern lebte, verdienten sich fünf Profis die Note zwei. Ein... Der Beitrag Einzelkritik: Rückkehrer schrammt an der Sechs vorbei – fünf Zweien erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-19T23:01:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "Wagner: \"Dann können wir in der Liga echt jedem wehtun\"",
-   "link": "https://www.kicker.de/wagner-dann-koennen-wir-in-der-liga-echt-jedem-wehtun-1282666/video#omrss",
-   "summary": "René Wagner zeigt sich zufrieden mit den ersten 14 Bundesligaspielen der Saison. Gleichzeitig betont der FC-Trainer den gemeinsamen Weg und will im nächsten Jahr vor allem auswärts besser werden.",
-   "source": "kicker",
-   "date": "2026-12-19T19:49:46.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Klare Kritik und Lob von Kessler: „Das ist keine Selbstverständlichkeit“",
-   "link": "https://geissblog.koeln/2026/12/klare-kritik-und-lob-von-kessler-das-ist-keine-selbstverstaendlichkeit/",
-   "summary": "Der 1. FC Köln hat sich beim FSV Mainz 05 nach einem frühen 0:2-Rückstand ein 2:2 erkämpft. Von Sportchef Thomas Kessler gab es Kritik für... Der Beitrag Klare Kritik und Lob von Kessler: „Das ist keine Selbstverständlichkeit“ erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-19T17:37:25.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Fingerzeig vor dem Transfer-Winter: Wagner streicht FC-Star aus dem Kader",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbGJjVVUteVZUZE1tSDZ0NVF2bEhQUW9LRDFyU2hKMGZRaEcxNklxYWkyTUdrXzA3X3pQWURvX1NySV9IaThqU3N3THBDOUZQemtrVnFiOUZKaHlaRWVxNU5UUUMyRHlqRWhIbG41Y3V4WkhtX1lMX05IRnVmRU1TcUVBM2wyeEt2b1ZxTlhJWWE4YVE1ZVFXSA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNbGJjVVUteVZUZE1tSDZ0NVF2bEhQUW9LRDFyU2hKMGZRaEcxNklxYWkyTUdrXzA3X3pQWURvX1NySV9IaThqU3N3THBDOUZQemtrVnFiOUZKaHlaRWVxNU5UUUMyRHlqRWhIbG41Y3V4WkhtX1lMX05IRnVmRU1TcUVBM2wyeEt2b1ZxTlhJWWE4YVE1ZVFXSA?oc=5\" target=\"_blank\">F",
-   "source": "90min.de",
-   "date": "2026-12-19T13:21:55.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Zwei neue Köln-Gerüchte: Kommt ein 10-Millionen-Mann?",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2tiNUl1N1EwdTdlaGNON0VOWDJjWVU0dklvZ3Y0MF9KWnN2VVp1NmZoMmxUSlI5VnFfM2ZTNGRfa0t3ZTVfNHpsMmo3anZZM3hKZGx6OG42WkVJWlkyWEUybmtFbVFkVXJiT0ROM1ZnUHlhUG9wNG5TLW1NeHBpWVhQQ01TZkg0ODBXRkxLa29tM2tKSERPVGx4OXZTdHV5TGlqa19oUDZmUWdL?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2tiNUl1N1EwdTdlaGNON0VOWDJjWVU0dklvZ3Y0MF9KWnN2VVp1NmZoMmxUSlI5VnFfM2ZTNGRfa0t3ZTVfNHpsMmo3anZZM3hKZGx6OG42WkVJWlkyWEUybmtFbVFkVXJiT0ROM1ZnUHlhUG9wNG5TLW1NeHBpWVhQQ01TZkg0ODBXRkxLa29tM2tKSERPVGx4OXZTdHV5TGlqa19oUDZmUW",
-   "source": "Fussball Transfers",
-   "date": "2026-12-18T18:16:00.000Z",
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
