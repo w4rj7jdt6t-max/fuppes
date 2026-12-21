@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-20T23:35:37.517Z",
+ "updated": "2026-12-21T05:43:07.840Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -48,13 +48,29 @@ window.FUPPES_DATA["transfers"] = {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
    "source": "SPORT1",
-   "date": "2026-12-20T22:23:50.000Z",
+   "date": "2026-12-21T04:31:32.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "RB Leipzig: Es geht um einen BVB-Star! Oliver Mintzlaff gesteht Transfer-Fehler",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3N6ZktCYjFnTFpiM21ETm43TTUteXdfRDM4d1MySXJkTXE3NkNpVnI0X2ZEUlYxZHI2dV9pdjBuUEJYaVFqWFNyM3NmTmpkdFE5SDl6TW50SUN0Snhtb3pQTkxGU3g2dTd1S3M4ejEtRDFfQlR0ZW5fajlyVzlDbFJySndOYmZyb0dweWljLUdjbk5sTHlCZF9RSk9tRTViUEhMVXlxRkRGVkpXdDJWSFdHbktxNXVEdVVjc3gzanUzWDVHdFFCcWtQWnktMWhYeWRF?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3N6ZktCYjFnTFpiM21ETm43TTUteXdfRDM4d1MySXJkTXE3NkNpVnI0X2ZEUlYxZHI2dV9pdjBuUEJYaVFqWFNyM3NmTmpkdFE5SDl6TW50SUN0Snhtb3pQTkxGU3g2dTd1S3M4ejEtRDFfQlR0ZW5fajlyVzlDbFJySndOYmZyb0dweWljLUdjbk5sTHlCZF9RSk9tRTViUEhMVXlxRkRGVk",
+   "source": "BILD",
+   "date": "2026-12-21T04:07:34.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "RB Leipzig",
+    "Leipzig"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -256,20 +272,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Upamecanos cleverer Deal - und der Angriff nach vorne",
-   "link": "https://www.kicker.de/upamecanos-cleverer-deal-und-der-angriff-nach-vorne-1282556/artikel#omrss",
-   "summary": "Als Bank und Torjäger beendet Dayot Upamecano das Halbjahr beim FC Bayern. Und mit einem interpretierbaren Jubel.",
-   "source": "kicker",
-   "date": "2026-12-20T07:22:13.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {

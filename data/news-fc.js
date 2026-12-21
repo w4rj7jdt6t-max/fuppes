@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-20T23:35:36.699Z",
+ "updated": "2026-12-21T05:43:06.360Z",
  "items": [
   {
    "title": "Gewissheit nach MRT: FC-Verletzung hat Auswirkung auf Transfer-Plan",
