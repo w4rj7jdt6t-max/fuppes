@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-22T06:46:00.159Z",
+ "updated": "2026-12-22T15:53:48.557Z",
  "fc": [
   {
    "start": "2026-01-10T14:30:00.000Z",
@@ -1853,7 +1853,39 @@ window.FUPPES_DATA["spielinfo"] = {
    "goals": []
   }
  ],
- "press": [],
+ "press": [
+  {
+   "who": "fc",
+   "id": "Ns1NascmP-E",
+   "title": "„Nach dem Start müssen wir zufrieden sein“ - PK nach Mainz | 1. FSV Mainz 05 - 1. FC Köln | 2:2",
+   "date": "2026-12-19T19:13:16+00:00",
+   "url": "https://www.youtube.com/watch?v=Ns1NascmP-E",
+   "summary": "Nach dem Unenstchieden in Mainz sprechen die beiden Cheftrainer René Wagner und Urs Fischer mit der Presse. #effzeh",
+   "quotes": [
+    "Nach dem Start müssen wir zufrieden sein"
+   ]
+  },
+  {
+   "who": "fc",
+   "id": "F4-9ud-62gs",
+   "title": "Pressekonferenz vor Mainz | 1. FC Köln",
+   "date": "2026-12-17T12:47:41+00:00",
+   "url": "https://www.youtube.com/watch?v=F4-9ud-62gs",
+   "summary": "Der 1. FC Köln trifft am 14. Spieltag der Bundesliga-Saison 2026/27 auf den 1. FSV Mainz 05. Das Spiel findet am Samstag, 19. Dezember 2026, um 15.30 Uhr in der MEWA ARENA statt. Im Vorfeld der Partie beantwortet Cheftrainer René Wagner in der Pressekonferenz am Donnerstag, 17. Dezember 2026, um 13.30 Uhr die Fragen de",
+   "quotes": []
+  },
+  {
+   "who": "fc",
+   "id": "ps3txPnD3d0",
+   "title": "„Freue mich für die Mannschaft“ - Pressekonferenz nach Leipzig | 1. FC Köln - RB Leipzig | 4:1",
+   "date": "2026-12-12T19:17:21+00:00",
+   "url": "https://www.youtube.com/watch?v=ps3txPnD3d0",
+   "summary": "Nach dem 4:1Sieg gegen Leipzig sprechen die beiden Cheftrainer René Wagner und Martín Demichelis mit der Presse.",
+   "quotes": [
+    "Freue mich für die Mannschaft"
+   ]
+  }
+ ],
  "referees": [
   {
    "title": "Die Schiedsrichter-Ansetzungen am 14. Spieltag",
