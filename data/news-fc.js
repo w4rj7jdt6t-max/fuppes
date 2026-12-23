@@ -1,7 +1,57 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-23T02:23:38.216Z",
+ "updated": "2026-12-23T11:30:19.213Z",
  "items": [
+  {
+   "title": "„Sind vorbereitet“: Kessler will „klären, wie viel Budget übrig ist“ für Transfers",
+   "link": "https://geissblog.koeln/2026/12/sind-vorbereitet-kessler-will-klaeren-wie-viel-budget-uebrig-ist-fuer-transfers/",
+   "summary": "Der 1. FC Köln muss in den kommenden Wochen auf Ragnar Ache verzichten. Das verschärft die kritische Situation im Sturmzentrum. Deswegen muss Sportchef Thomas Kessler... Der Beitrag „Sind vorbereitet“: Kessler will „klären, wie viel Budget übrig ist“ für Transfers erschien zuerst",
+   "source": "GEISSBLOG",
+   "date": "2026-12-23T08:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "1. FC Köln: Justiz beendet Transferstreit um Potocnik - Stürmer wartet bei RWE auf Durchbruch",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb0ZYbHhfWWVrWmNSSWl2aUR6STFpWWZuTmZyZXFNaExaMVk4YUVmdXZLYlVHS3l0eEV2Ums5MUk5aFJtS2lGMjJITzJjM0FyN3VVZW5kVEFIa2I1Z3lEUjJ1MHRUX2FDbW5nbzRZN1VXNXRoSjFnWWR0MUZkMVVacjA4MU0weHRTRW1yUFhrMWVBNThJVm41bjM0RnJRRHFtUTdHUURmUXFPcjQ0X2tka1VIS2hFUkpZRUFFNFMtTmdOVmktTC1Ba2c3UGlqZWJyVTQ3VTRGd19mOWNicWRvclRrSW0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb0ZYbHhfWWVrWmNSSWl2aUR6STFpWWZuTmZyZXFNaExaMVk4YUVmdXZLYlVHS3l0eEV2Ums5MUk5aFJtS2lGMjJITzJjM0FyN3VVZW5kVEFIa2I1Z3lEUjJ1MHRUX2FDbW5nbzRZN1VXNXRoSjFnWWR0MUZkMVVacjA4MU0weHRTRW1yUFhrMWVBNThJVm41bjM0RnJRRHFtUTdHUURmUXFPcj",
+   "source": "RevierSport online",
+   "date": "2026-12-23T07:51:48.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Fall Potocnik: Staatsanwaltschaft stellt Verfahren ein",
+   "link": "https://www.kicker.de/fall-potocnik-staatsanwaltschaft-stellt-verfahren-ein-1283757/artikel#omrss",
+   "summary": "Der jahrelange Transferstreit zwischen Bundesligist 1. FC Köln und Olimpija Ljubljana um das slowenische Sturmtalent Jaka Cuber Potocnik ist endgültig beendet.",
+   "source": "kicker",
+   "date": "2026-12-23T06:20:44.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC-Transferpläne: Stürmer soll kommen – aber nicht um jeden Preis",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOThXb0l1OUIta0gyOTh0QWhtejY0TUpqc3Q5X0JkU25QVk4wVkxhdnJHMEVOSy0xQmRVNHdNTl80OEFSZkp0Vl93R0d5WUZQR1BpdWVrV2pEWmRtblVCSzZlVnYwZ1RPMlBhSldvQTlmUGI4cGk5Y3Q5UkJhbUltblUyTFpwQllUZXAydEJGUDRyMHY2LWlIZVhVeng2bjhJSDd5Z2FKUFMzNGM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOThXb0l1OUIta0gyOTh0QWhtejY0TUpqc3Q5X0JkU25QVk4wVkxhdnJHMEVOSy0xQmRVNHdNTl80OEFSZkp0Vl93R0d5WUZQR1BpdWVrV2pEWmRtblVCSzZlVnYwZ1RPMlBhSldvQTlmUGI4cGk5Y3Q5UkJhbUltblUyTFpwQllUZXAydEJGUDRyMHY2LWlIZVhVeng2bjhJSDd5Z2FKUFMzNG",
+   "source": "Express",
+   "date": "2026-12-23T06:00:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "FC-Transferskandal: Staatsanwaltschaft stellt Ermittlungen im Fall Potocnik ein",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNejk0R25IQjZLX0ZaRHRIcGJsZ1pzT2VwczNQSTl5MHVINXRYS2pjMUZjTU9kdFhMTXpqNXBkdms3YVhvSDg0WnlCMmV0Wm9tak4xRDNMNWVHLVM4UkU4aEFCbFk1VEpYRjNWN1dtWjZiWXUtVE5haTZMZU44T1JPaTZMa09BNXA4OVlILTIyb1RBeHQybmtSQ2YxWVpzMjhzYUh1V28xVGdHclQ2OXc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNejk0R25IQjZLX0ZaRHRIcGJsZ1pzT2VwczNQSTl5MHVINXRYS2pjMUZjTU9kdFhMTXpqNXBkdms3YVhvSDg0WnlCMmV0Wm9tak4xRDNMNWVHLVM4UkU4aEFCbFk1VEpYRjNWN1dtWjZiWXUtVE5haTZMZU44T1JPaTZMa09BNXA4OVlILTIyb1RBeHQybmtSQ2YxWVpzMjhzYUh1V28xVGdHcl",
+   "source": "Kölnische Rundschau",
+   "date": "2026-12-23T06:00:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "Millionen-Wette geht auf: Nur Lamine Yamal besser!",
    "link": "https://geissblog.koeln/2026/12/millionen-wette-geht-auf-nur-lamine-yamal-besser/",
@@ -130,7 +180,7 @@ window.FUPPES_DATA["news-fc"] = {
    "title": "1. FC Köln und FC Schalke 04 in Transfer-Duell um Monaco-Stürmer?",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2FtTFhhZ0RVZzF0czlZV1ZMc0dFSmdNZGdLcGl4ekNSNmV4R3Y0ZklXbmJYT0RQV092ZXJxMDRtNG9obXo2VG1nVUpycFBzLW0wWXkxZWZiWTM1SjVhUUxWQXp3dDI5ak5SWlotblZORElyeFN6ZWRwclotOEhzbjhKUE1rRkVnZDR6ancxVjlsbVh4QzRNQ1BNYkZES0Y2MjJHOWRn?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2FtTFhhZ0RVZzF0czlZV1ZMc0dFSmdNZGdLcGl4ekNSNmV4R3Y0ZklXbmJYT0RQV092ZXJxMDRtNG9obXo2VG1nVUpycFBzLW0wWXkxZWZiWTM1SjVhUUxWQXp3dDI5ak5SWlotblZORElyeFN6ZWRwclotOEhzbjhKUE1rRkVnZDR6ancxVjlsbVh4QzRNQ1BNYkZES0Y2MjJHOWRn?oc=5\"",
-   "source": "sport.de",
+   "source": "Sport.de",
    "date": "2026-12-21T19:55:00.000Z",
    "tags": [
     "Gerücht"
@@ -147,64 +197,13 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Kölner Transfer-Dreierpack? Effzeh-Bosse um Kessler planen Rückholaktion",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVNMcnB5VXl4VnUxdEJZekZzb2dmazhKdkF5TWptS2hmSUxvZXpDZDZueWFuSXh3ZW14YWc5RFJvSkxjWGwxbDRvNWZNY3VuTkpfQU1VbWhQVkE1UWIyQjNPT1RjbEVIeTRwV3BkWGk5eXI3VEh6UGpWM1lRU0MxN3AycVJ2VERjbFZELXQ2VTk0ZnJUMkFtZ2JXRkFEQWM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVNMcnB5VXl4VnUxdEJZekZzb2dmazhKdkF5TWptS2hmSUxvZXpDZDZueWFuSXh3ZW14YWc5RFJvSkxjWGwxbDRvNWZNY3VuTkpfQU1VbWhQVkE1UWIyQjNPT1RjbEVIeTRwV3BkWGk5eXI3VEh6UGpWM1lRU0MxN3AycVJ2VERjbFZELXQ2VTk0ZnJUMkFtZ2JXRkFEQWM?oc=5\" target=\"",
-   "source": "DerWesten",
-   "date": "2026-12-21T16:29:55.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Rückkehr nach Köln?: Neue Kaminski-Berichte dürften FC-Fans nicht gefallen",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2kwRjdxN09icDVaNGZYRXJiUHN4a3ZJTUFqcDVKUWFMSmlMVFJlR0ZxcjVBLTQ2cmx0eFBuelRJNE9QVnZIYXdTZ1FtbGkxTWZaLTZKLUh5VWp1ZmtadW1idUk0cUNkcTVuZUE1eUkzYk93YjJkSXFhVGdhLWQ4b29ETDNxVmNiaXN1S1FQdm9nVFZDczhsSk9yblFFSEU4eVFzS1pkTk05ZV9Zci1sb3FKRjVYZWU4dXF1MHprdXZFU2NIVmc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2kwRjdxN09icDVaNGZYRXJiUHN4a3ZJTUFqcDVKUWFMSmlMVFJlR0ZxcjVBLTQ2cmx0eFBuelRJNE9QVnZIYXdTZ1FtbGkxTWZaLTZKLUh5VWp1ZmtadW1idUk0cUNkcTVuZUE1eUkzYk93YjJkSXFhVGdhLWQ4b29ETDNxVmNiaXN1S1FQdm9nVFZDczhsSk9yblFFSEU4eVFzS1pkTk05ZV",
+   "title": "Im TV nicht zu sehen: Cooler FC-Trainer und hässlichster Baum der Saison",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTk1SVVfZUJ0UTFJY3VUdzNRem9Ya2k1LS1oM3A2bnh6NmNVR0lPWkRDYjJvaENSbkpMYkNOcHl5YXN3R3M5clZxa0duOFJDZWFUWFZLa3R5RVFXWDdhd2FiYjhIQWZ3VDd3bVdGa3VxVVIzMWhRYVE0dUx3M1RNbzhpX0hPdlpLZG9OTUJ0TWQyTmxtcjEzdGNCYjU5MWdHZnIweGdUbw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTk1SVVfZUJ0UTFJY3VUdzNRem9Ya2k1LS1oM3A2bnh6NmNVR0lPWkRDYjJvaENSbkpMYkNOcHl5YXN3R3M5clZxa0duOFJDZWFUWFZLa3R5RVFXWDdhd2FiYjhIQWZ3VDd3bVdGa3VxVVIzMWhRYVE0dUx3M1RNbzhpX0hPdlpLZG9OTUJ0TWQyTmxtcjEzdGNCYjU5MWdHZnIweGdUbw?oc=",
    "source": "Express",
-   "date": "2026-12-21T16:11:47.000Z",
-   "tags": [
-    "Gerücht",
-    "Personal"
-   ]
-  },
-  {
-   "title": "Keine Chance im Winter: Dieser Transfer-Traum ist ausgeträumt",
-   "link": "https://geissblog.koeln/2026/12/keine-chance-im-winter-dieser-transfer-traum-ist-ausgetraeumt/",
-   "summary": "Jakub Kaminski wurde aufgrund seiner enttäuschenden ersten Saisonhälfte bei Benfica Lissabon mehrfach mit dem 1. FC Köln in Verbindung gebracht. Doch die ohnehin äußerst geringen... Der Beitrag Keine Chance im Winter: Dieser Transfer-Traum ist ausgeträumt erschien zuerst auf GEIS",
-   "source": "GEISSBLOG",
-   "date": "2026-12-21T14:30:00.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "FC Köln plant Transfer-Dreierpack",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2My1Cc0V5MnVuTmc0RDFIUXlQbDlieS1XWDh0NktsMVpNM1RDYzltbnZoSFdETGJRWWNDZ3drZVN2ekZOZ0VoWmcyVU5fSVFZRzYxUjQ2X2p1YXloNjkwWWthZXlzNkVOVXIyOFZoMjViVVpwNERTUQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFB2My1Cc0V5MnVuTmc0RDFIUXlQbDlieS1XWDh0NktsMVpNM1RDYzltbnZoSFdETGJRWWNDZ3drZVN2ekZOZ0VoWmcyVU5fSVFZRzYxUjQ2X2p1YXloNjkwWWthZXlzNkVOVXIyOFZoMjViVVpwNERTUQ?oc=5\" target=\"_blank\">FC Köln plant Transfer-Dreierpack</a>&nbsp;&n",
-   "source": "fussballdaten.de",
-   "date": "2026-12-21T13:35:00.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "13,5 Jahre nach Köln-Abschied: Holger Stanislawski hat einen neuen Trainerjob",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOW5tM3FWY2xZVWtRM3VhZjBaNmFGNXRIZWhjOExLRmJveldaNWhlY3dFRWdWVjlOQmNZZEhUYmRjaHJnQkdLeGctTElwOUFvLUNmSXZmRHhXdTdta0lKeXNyOGhFU0tsUWtVYkRZbFowNXhveGlfRTZyNUU3Umg4dDFTQkc3ZmtnZ0lKaWo4VnoxMnN3UkxRRTZTX2dxb2JScmtGTVgtWmNvZU5JYWZENWs3Tl8xZGp2?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOW5tM3FWY2xZVWtRM3VhZjBaNmFGNXRIZWhjOExLRmJveldaNWhlY3dFRWdWVjlOQmNZZEhUYmRjaHJnQkdLeGctTElwOUFvLUNmSXZmRHhXdTdta0lKeXNyOGhFU0tsUWtVYkRZbFowNXhveGlfRTZyNUU3Umg4dDFTQkc3ZmtnZ0lKaWo4VnoxMnN3UkxRRTZTX2dxb2JScmtGTVgtWmNvZU",
-   "source": "Express",
-   "date": "2026-12-21T11:35:47.000Z",
+   "date": "2026-12-21T18:00:20.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "Das sind Kölns Transferpläne: Kessler nicht besinnlich: „Zählen alle Schäfchen durch“",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX0cyQ3NFaFFwRm5RQTJpcEpXV3JSdGlWcG45ejVWODl4UW16cWtNRENoUERSSUVRdzFSejZ5eWY5cVg1am5rN3duVkdCdU53Y1hqQUt6bGx5Yk1NX0JtWTllUGtCQlA0dWppNmEwc1loQjdGdEUzZUhIUEhLRkxGYzRtdFV1Q1hZeUx6dDdzeGhvdS1nbEp3aWxPS1ZYRzhWOXdlVWd4QWZXOV9ta2ZkRHA2dzhFR0hPUWc2bm50SG5uVW5FZHpVWFAtOFV4MGsz?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX0cyQ3NFaFFwRm5RQTJpcEpXV3JSdGlWcG45ejVWODl4UW16cWtNRENoUERSSUVRdzFSejZ5eWY5cVg1am5rN3duVkdCdU53Y1hqQUt6bGx5Yk1NX0JtWTllUGtCQlA0dWppNmEwc1loQjdGdEUzZUhIUEhLRkxGYzRtdFV1Q1hZeUx6dDdzeGhvdS1nbEp3aWxPS1ZYRzhWOXdlVWd4QWZXOV",
-   "source": "Express",
-   "date": "2026-12-21T10:42:36.000Z",
-   "tags": [
-    "Transfer"
    ]
   }
  ]
