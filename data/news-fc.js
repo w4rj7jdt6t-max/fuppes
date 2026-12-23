@@ -1,7 +1,147 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-23T11:30:19.213Z",
+ "updated": "2026-12-23T19:00:24.130Z",
  "items": [
+  {
+   "title": "Said El Mala: BVB-Boss äußert sich zu Transferpoker um Kölns Superstar",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQjE3UFFNdy05ZTlkYjVkUXJVRnZsbzl6UDB6UHlyelFvUnJQX1BoVUpBUXYtSXJSdVNZWnJFbElSRzZRWkFpTmE4Yk15QTZGaFVfUzBnNnlRTkpGeXN0Njh0Vm53dFR1Nzl0eDlmUzdvN2l2ZnJwamVGckZEaUZTeVhxTGtGS1ZzSFE2c25FREl3Yno3Vl9nRnZGY1c4cTJwMndrbUdkWGxnSUhiWlgyaEZhSUZFUmwxaVNn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQjE3UFFNdy05ZTlkYjVkUXJVRnZsbzl6UDB6UHlyelFvUnJQX1BoVUpBUXYtSXJSdVNZWnJFbElSRzZRWkFpTmE4Yk15QTZGaFVfUzBnNnlRTkpGeXN0Njh0Vm53dFR1Nzl0eDlmUzdvN2l2ZnJwamVGckZEaUZTeVhxTGtGS1ZzSFE2c25FREl3Yno3Vl9nRnZGY1c4cTJwMndrbUdkWGxnSU",
+   "source": "t-online – Köln",
+   "date": "2026-12-23T17:33:33.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Thijs Dallinga: 1. FC Köln zieht die Kaufoption nicht, Verbleib aber weiter möglich",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0g3ODNlTVBnWUlIazgxa2M0R3JXVXN0dFR1ZVhMOFpNeU1GTXhXTjFuOE5lNVZRdmthOWV6RVRFVUhKNmlRZTVVV2xOQW5zMEJTYUlGTDNPTmlaN0doOG1TNVFzMWFVWl9Mb1RGeDhuTE94ZVREWHRtTHBteldLeUI1QmdMU3ZWWWN4VjNpMnlscFd1ZzlxQlBB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0g3ODNlTVBnWUlIazgxa2M0R3JXVXN0dFR1ZVhMOFpNeU1GTXhXTjFuOE5lNVZRdmthOWV6RVRFVUhKNmlRZTVVV2xOQW5zMEJTYUlGTDNPTmlaN0doOG1TNVFzMWFVWl9Mb1RGeDhuTE94ZVREWHRtTHBteldLeUI1QmdMU3ZWWWN4VjNpMnlscFd1ZzlxQlBB?oc=5\" target=\"_blank\"",
+   "source": "News zur deutschen Nationalmannschaft",
+   "date": "2026-12-23T16:12:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "„Nicht zufällig da“: Was sich Kessler für Wagner gewünscht hätte",
+   "link": "https://geissblog.koeln/2026/12/nicht-zufaellig-da-was-sich-kessler-fuer-wagner-gewuenscht-haette/",
+   "summary": "René Wagner hat nicht nur den 1. FC Köln zu Weihnachten in eine neue Position geführt, sondern auch sich selbst. Sportchef Thomas Kessler wirbt um... Der Beitrag „Nicht zufällig da“: Was sich Kessler für Wagner gewünscht hätte erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-23T16:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Ermittlungen gegen vier Beschuldigte eingestellt: 1. FC Köln muss bitteres Transferfiasko abhaken",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVmh4a0pxdWduSW5fQ25NdHdvMmlEVXpkcnFINHhLbjMtTzFnZk1hUjBvUkcyeW03TUVDeHZKT0p3UnF3a0gtei1sdU1XbmhpQV9mNlJWd1Z6STRvY3hiODFjNnJ1R25ucDR1Ymc5akJ6R1pkcURZU0hNeGZJcEF4MEViUUE1UDBWRC00cG9JYzZULU9RVXM0NGF2am81VE5BR05LU05DNklacnE4Yms1WVVXVXUtSWw5eFNzajZKRHotcHI1b1ZuekRsWQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOVmh4a0pxdWduSW5fQ25NdHdvMmlEVXpkcnFINHhLbjMtTzFnZk1hUjBvUkcyeW03TUVDeHZKT0p3UnF3a0gtei1sdU1XbmhpQV9mNlJWd1Z6STRvY3hiODFjNnJ1R25ucDR1Ymc5akJ6R1pkcURZU0hNeGZJcEF4MEViUUE1UDBWRC00cG9JYzZULU9RVXM0NGF2am81VE5BR05LU05DNklacn",
+   "source": "Absolut Fussball",
+   "date": "2026-12-23T15:30:43.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "2. Liga: 1. FC Köln holt Leihspieler zurück, zwei Bochum-Konkurrenten legen nach",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHNPdXJ3OW5Sa3lwdHlScWJINUx5T1p6TExZdDN3bjVDeFdFb09SZkJaSnhkZDNGTEw0V3h6NEo1b3Z3RWJuNVZobEhneWlleHNyVzhDM1EwWW1jZzIyNHAzZzBJLWpLelg4UFdJdmM1c0xGOUxOcEJzRTRvUXExZ3FpMTI4d2lhOUdYUDloNGdyTTJ2dGZJZml2ZUV6UkxtVUhDLU9TQnM3Sjh4eWl2bk1sb2lUV0JaUDBEWFpPcXFfYzBWTHhIeTV1MENoU0xOOHc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHNPdXJ3OW5Sa3lwdHlScWJINUx5T1p6TExZdDN3bjVDeFdFb09SZkJaSnhkZDNGTEw0V3h6NEo1b3Z3RWJuNVZobEhneWlleHNyVzhDM1EwWW1jZzIyNHAzZzBJLWpLelg4UFdJdmM1c0xGOUxOcEJzRTRvUXExZ3FpMTI4d2lhOUdYUDloNGdyTTJ2dGZJZml2ZUV6UkxtVUhDLU9TQnM3Sj",
+   "source": "RevierSport online",
+   "date": "2026-12-23T15:18:46.000Z",
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Erste Transfer-Entscheidung: Abwehr-Talent kehrt zum FC zurück",
+   "link": "https://geissblog.koeln/2026/12/erste-transfer-entscheidung-abwehr-talent-kehrt-zum-fc-zurueck/",
+   "summary": "Der 1. FC Köln hat die Leihe von Elias Bakatukanda zum VfL Osnabrück abgebrochen. Der 22-Jährige hatte sich beim Zweitligisten nicht durchsetzen können. Wie es... Der Beitrag Erste Transfer-Entscheidung: Abwehr-Talent kehrt zum FC zurück erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-23T14:53:40.000Z",
+   "tags": [
+    "Leihe"
+   ]
+  },
+  {
+   "title": "Köln bricht Bakatukanda-Leihe ab",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbjRadGVHX1BEQ1Z5WWNxZ0JLaTNKd0VtWnUwanYta21DR1EtOFUyc2xKUDV0N0NOZmpaNHdBRHloQjFzcllrMm5MMTBaZERKbW11bnZ2TmNTZFRMOVN1Y1hJVE1IcXZsQkxIYmRob1p0ZWpRUUc4cWEzZ2dfX3U5dld4SkdYM1VYTGJ1akZSNUdhZzlPTE5r?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQbjRadGVHX1BEQ1Z5WWNxZ0JLaTNKd0VtWnUwanYta21DR1EtOFUyc2xKUDV0N0NOZmpaNHdBRHloQjFzcllrMm5MMTBaZERKbW11bnZ2TmNTZFRMOVN1Y1hJVE1IcXZsQkxIYmRob1p0ZWpRUUc4cWEzZ2dfX3U5dld4SkdYM1VYTGJ1akZSNUdhZzlPTE5r?oc=5\" target=\"_blank\">Köl",
+   "source": "LigaInsider",
+   "date": "2026-12-23T14:33:40.000Z",
+   "tags": [
+    "Leihe"
+   ]
+  },
+  {
+   "title": "Offiziell: 1. FC Köln bricht Leihe ab",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYzVqVEhqMm50bmhiMnozRFQ3NmxRa1RYQkZZV3YwQTZMUjBqM0NSVVNCbEpfQmJUTkJpU2R0M2VRS3VGcjdGb21uSEdvNnZxeFlkdmZ3QThSMHNqeG9jUVZWd1NYcVNmanA5R2RycUlHSEx5bHhLZWt0eDRHaDNIeGNB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNYzVqVEhqMm50bmhiMnozRFQ3NmxRa1RYQkZZV3YwQTZMUjBqM0NSVVNCbEpfQmJUTkJpU2R0M2VRS3VGcjdGb21uSEdvNnZxeFlkdmZ3QThSMHNqeG9jUVZWd1NYcVNmanA5R2RycUlHSEx5bHhLZWt0eDRHaDNIeGNB?oc=5\" target=\"_blank\">Offiziell: 1. FC Köln bricht Le",
+   "source": "Fussball Transfers",
+   "date": "2026-12-23T14:21:35.000Z",
+   "tags": [
+    "Leihe"
+   ]
+  },
+  {
+   "title": "1. FC Köln beendet Leihe von Bakatukanda zum VfL Osnabrück: Blieb ohne Einsatz",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU1cxWndoR2Y2Ymd0RVVwbDdLb1M3Q3c5VWh4LU02dUZfRm1UNFFUVnFCSmNFRnJCMnp4VXNYQ3c4RXlrRGtmSVRLOU1qOHdEazlWZUtmZjRSdFZfX1d1dDFaMVdVSTBDWVZ4enlnNTJEQ0xNWFJwZEVHMzZ0V1dTMFdxM3pDR1pxMnFXM2xfaG1HaGJwb3hzQ1doak9Kc3dWZ2ZKQmhDNGVobUJwMjFWYmt0aFZjRloyOGJ2T0pxYw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQU1cxWndoR2Y2Ymd0RVVwbDdLb1M3Q3c5VWh4LU02dUZfRm1UNFFUVnFCSmNFRnJCMnp4VXNYQ3c4RXlrRGtmSVRLOU1qOHdEazlWZUtmZjRSdFZfX1d1dDFaMVdVSTBDWVZ4enlnNTJEQ0xNWFJwZEVHMzZ0V1dTMFdxM3pDR1pxMnFXM2xfaG1HaGJwb3hzQ1doak9Kc3dWZ2ZKQmhDNGVobU",
+   "source": "Transfermarkt",
+   "date": "2026-12-23T14:18:00.000Z",
+   "tags": [
+    "Leihe"
+   ]
+  },
+  {
+   "title": "Offiziell: Keine einzige Spielminute – Köln bricht Leihe von Bakatukanda ab",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY1NtRnBidU9fMnpDS1BKUlF3VE50QU5ETzRjY20zSjV5ZEhNWnlaZ0xkcWNSMVFFLXBSS1Q2akpQaExpYTllaktqbDhKYjNja19OZjAxUURrMHVtaHdUNkRBU1p4aUZDZ0VEWGxTcVZ6cHdIUUpfRWpHRWtrNlFCN1BjSHlVQmVncXpMMXBRaVFXamMxMmJUUDRjTzlPUjdGckVmZnhYOEo5el9lMnVvTUp0MEFQWnlOa3FyQUVSUTJmY1VzZVd6TmF4Z1RqWC1ncnltTFRKMFdDWnI0ZHZ4MjlSQWNRZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY1NtRnBidU9fMnpDS1BKUlF3VE50QU5ETzRjY20zSjV5ZEhNWnlaZ0xkcWNSMVFFLXBSS1Q2akpQaExpYTllaktqbDhKYjNja19OZjAxUURrMHVtaHdUNkRBU1p4aUZDZ0VEWGxTcVZ6cHdIUUpfRWpHRWtrNlFCN1BjSHlVQmVncXpMMXBRaVFXamMxMmJUUDRjTzlPUjdGckVmZnhYOEo5el",
+   "source": "n-tv.de",
+   "date": "2026-12-23T14:05:00.000Z",
+   "tags": [
+    "Leihe"
+   ]
+  },
+  {
+   "title": "Er löste die Transfersperre des 1. FC Köln aus: Prozess um Potocnik-Wechsel beendet",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVUQ5SnJmeHBZWktnMnlkWmRTWEhERmpycFdNUUJfRUMyS3ltWGRjeGZGXzc5U3NWUXBST1JZemxhd00zVzFiZ2dsd0RXSnBHYlN1a3Y4WGxOY3NIbnBLejBKVVpGT2tLdkF0b09mcEs0bmpjZmZnTC1vR2lZR2VFeVVJcEhjb2lGc3NVVg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOVUQ5SnJmeHBZWktnMnlkWmRTWEhERmpycFdNUUJfRUMyS3ltWGRjeGZGXzc5U3NWUXBST1JZemxhd00zVzFiZ2dsd0RXSnBHYlN1a3Y4WGxOY3NIbnBLejBKVVpGT2tLdkF0b09mcEs0bmpjZmZnTC1vR2lZR2VFeVVJcEhjb2lGc3NVVg?oc=5\" target=\"_blank\">Er löste die Tran",
+   "source": "DerWesten",
+   "date": "2026-12-23T13:30:37.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Fußball-Bundesliga - Verfahren im Transferstreit um Kölns Potocnik beendet - Sport - SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbUdFNWxPQTJmVndnS2kyQnlVeGxGdHF5ZGhyY0NOcDlyMGdYeUFyejlaZThmbERPMmFjVUJjYUN3LWlLV2UtdFVTTF9TSmRlZTJiQWhnRmNLVk9JMUlxd1hSLWVIRUE3QS1iZzc3MzF5QWdSVkRvVHdHUDZrTDNPSmlNcDd5OWpoZlBveG9zT0Z1RzJYajNRRlUycmZ4RW1JTU1MY0kyblV6X1MxMFczV1BBeHZFQ1NZTl9jRDI1alBaaDVqcjh1Z2xzRzRXS0F3NmZYOW44LUNneWtEaTRwSUV0d0hmc0tONGhhaUNoQQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbUdFNWxPQTJmVndnS2kyQnlVeGxGdHF5ZGhyY0NOcDlyMGdYeUFyejlaZThmbERPMmFjVUJjYUN3LWlLV2UtdFVTTF9TSmRlZTJiQWhnRmNLVk9JMUlxd1hSLWVIRUE3QS1iZzc3MzF5QWdSVkRvVHdHUDZrTDNPSmlNcDd5OWpoZlBveG9zT0Z1RzJYajNRRlUycmZ4RW1JTU1MY0kyblV6X1",
+   "source": "SZ.de",
+   "date": "2026-12-23T12:40:19.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Wegen ihm handelten sich die Kölner eine Transfersperre ein: Verfahren im Streit um Potocnik beendet",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLUNXWWVFd0pXcW51ZXVYV0JydEpXMG5OcEtiY09xZlplZTgtQTlYMDBGMXJac21VX0s4ZFV0YnY0RXFmMG5iUGQ2dUUtY1VORm4yRzkwck0zcXVuTUNXTE1VN1ZPczkyZGZ4M3l2bHB1bGFJS2lwOFZkVXdHM1NsZGF6Y1VtVVIxT04xVjNleVFjaGY2ajVtX3dTWFRoQzFLMTFNcmVRWjM1SkR2dHBZa2NTQ3YtY0REUEFSZW1Fb3M1LTRLTU52SE1mUFlVWkFKOUFvRFl2dkVpcjBvTzdObGQwd1Q3eElUTlpncE5MU1UtVklV?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLUNXWWVFd0pXcW51ZXVYV0JydEpXMG5OcEtiY09xZlplZTgtQTlYMDBGMXJac21VX0s4ZFV0YnY0RXFmMG5iUGQ2dUUtY1VORm4yRzkwck0zcXVuTUNXTE1VN1ZPczkyZGZ4M3l2bHB1bGFJS2lwOFZkVXdHM1NsZGF6Y1VtVVIxT04xVjNleVFjaGY2ajVtX3dTWFRoQzFLMTFNcmVRWjM1Sk",
+   "source": "TAG24",
+   "date": "2026-12-23T12:34:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Verfahren im Transferstreit um Kölns Potocnik beendet",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTktBend6c0hLRDZSd3ZSeEE4LWxFQ2lnNWtVdTFiT1ZUYmdHazB0S1BZR3NrME9xcVpVLVFBSlhCM1NBWFl1TTRHVlFTdTlLYlZiMkFtWXQzRmYyeDhGNDM4TFEzbWdSdDBha2xIaldNYjJkZk5WYl83NVVsS0liakJfUmVaNDhaMlhCREs0UmRKa1R6UGhQZnN1Q0JHMThPY0h4Qnh2UlAtcFkwdlhfUw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNTktBend6c0hLRDZSd3ZSeEE4LWxFQ2lnNWtVdTFiT1ZUYmdHazB0S1BZR3NrME9xcVpVLVFBSlhCM1NBWFl1TTRHVlFTdTlLYlZiMkFtWXQzRmYyeDhGNDM4TFEzbWdSdDBha2xIaldNYjJkZk5WYl83NVVsS0liakJfUmVaNDhaMlhCREs0UmRKa1R6UGhQZnN1Q0JHMThPY0h4Qnh2UlAtcF",
+   "source": "Vodafone live",
+   "date": "2026-12-23T11:45:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "„Sind vorbereitet“: Kessler will „klären, wie viel Budget übrig ist“ für Transfers",
    "link": "https://geissblog.koeln/2026/12/sind-vorbereitet-kessler-will-klaeren-wie-viel-budget-uebrig-ist-fuer-transfers/",
@@ -60,150 +200,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-22T23:01:00.000Z",
    "tags": [
     "Vertrag"
-   ]
-  },
-  {
-   "title": "K.o.-Kriterium bei Bundesliga-Talent? Aber nicht bei Biereth",
-   "link": "https://geissblog.koeln/2026/12/k-o-kriterium-bei-bundesliga-talent-aber-nicht-bei-biereth/",
-   "summary": "Mal wieder befindet sich der 1. FC Köln im komplizierten Winter-Transferfenster auf Stürmer-Suche. Sollte eine Leihe von Monacos Mika Biereth gelingen, wäre eine Kaufoption im... Der Beitrag K.o.-Kriterium bei Bundesliga-Talent? Aber nicht bei Biereth erschien zuerst auf GEISSBLO",
-   "source": "GEISSBLOG",
-   "date": "2026-12-22T18:48:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Leihe"
-   ]
-  },
-  {
-   "title": "Rätselhaftes Dementi nach Waldschmidt-Ausbootung: „Transfer nicht der Hintergrund“",
-   "link": "https://geissblog.koeln/2026/12/raetselhaftes-dementi-nach-waldschmidt-ausbootung-transfer-nicht-der-hintergrund/",
-   "summary": "Das Signal war eindeutig: Ohne Luca Waldschmidt reiste der 1. FC Köln zum FSV Mainz 05. Ein Wechsel soll forciert werden – auch wenn Vizepräsident... Der Beitrag Rätselhaftes Dementi nach Waldschmidt-Ausbootung: „Transfer nicht der Hintergrund“ erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-22T15:30:00.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Nach Kader-Aus für Waldschmidt: Kölns Vizepräsident widerspricht Wechselgerüchten",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcXp0aFIyQVpGNUxVQUJ5MmFxZS1Od3Y5clllSVNEbTllNlhDWV9ESkM0Rk1BTjFrb0Vib3Uyd2NJYlJ4SDBFUFJONlRZLWllZ0Z4OVlMenBtaTJCR181cjBjWUtxUV9iTm1Md0dVbjU2eDNWVzktRk9yU1lOVktOcGFNcG5NWFRmM2REVHBrVkRtZVNzbW5qTHE2UHdSQUEtYUJzZ3F4cG1mUi1CS1hhQXJMeU14bmVDMS1FZHFIampHbENqdEJtQ0gxWDUxS1N4a0NzUElyNUJXQks4S0s0V3BoeUhnS1E3YWh4cHR1OA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcXp0aFIyQVpGNUxVQUJ5MmFxZS1Od3Y5clllSVNEbTllNlhDWV9ESkM0Rk1BTjFrb0Vib3Uyd2NJYlJ4SDBFUFJONlRZLWllZ0Z4OVlMenBtaTJCR181cjBjWUtxUV9iTm1Md0dVbjU2eDNWVzktRk9yU1lOVktOcGFNcG5NWFRmM2REVHBrVkRtZVNzbW5qTHE2UHdSQUEtYUJzZ3F4cG1mUi",
-   "source": "n-tv.de",
-   "date": "2026-12-22T15:30:00.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Neuer Vertrag zu Weihnachten: Julia Schiffarth bleibt dem 1. FC Köln treu",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzRfZ2xiNnpmeDM5V2pGaVBZS3AweFpaOW83Ynp4eHdBZkhlVGJMdmxLemVmR1N6VVQxWmhNQnVwQ05reFFTakF2eTVqcENVZGxiTTViZUl3SzJKSGFHdGk0MDZkVHZFMy1KOHZURDRMMFRVU3NVRzVTVDdmYV82ek9VV1A1ZjN6YkEwYUVFek5KMGVtczV3aDJLYVphVWt2LUZWWUFud0ZzdDQtV0EwNndyWQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzRfZ2xiNnpmeDM5V2pGaVBZS3AweFpaOW83Ynp4eHdBZkhlVGJMdmxLemVmR1N6VVQxWmhNQnVwQ05reFFTakF2eTVqcENVZGxiTTViZUl3SzJKSGFHdGk0MDZkVHZFMy1KOHZURDRMMFRVU3NVRzVTVDdmYV82ek9VV1A1ZjN6YkEwYUVFek5KMGVtczV3aDJLYVphVWt2LUZWWUFud0ZzdD",
-   "source": "Express",
-   "date": "2026-12-22T15:03:47.000Z",
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Kurz vor Weihnachten: FC verlängert mit Eigengewächs",
-   "link": "https://geissblog.koeln/2026/12/kurz-vor-weihnachten-fc-verlaengert-mit-eigengewaechs/",
-   "summary": "Der 1. FC Köln bindet eines seiner größten Talente des Frauen-Teams: Wie die Geißböcke kurz vor Weihnachten bekannt gaben, hat Julia Schiffarth einen neuen Vertrag... Der Beitrag Kurz vor Weihnachten: FC verlängert mit Eigengewächs erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-22T14:30:00.000Z",
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "Starkes Comeback im Köln-Tor: Pariert sich Zieler zum neuen Vertrag?",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVjIzbDh1cGZBVkkwc2RxRE8zMXpscUhuU0pIanVYbEN4RmpScTlWTmROVjEyYXhKOVVLR283bVBWbnBWNnlqT2J6bmsyYXg2RHJGcXhfYUVXZ1lxVnJzY2ZHa285VHRmZHJIVE45dUZFcU9OZXhJOTFUbzl2a2dRb010bnh4VWhTSmdobWFzeDg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQVjIzbDh1cGZBVkkwc2RxRE8zMXpscUhuU0pIanVYbEN4RmpScTlWTmROVjEyYXhKOVVLR283bVBWbnBWNnlqT2J6bmsyYXg2RHJGcXhfYUVXZ1lxVnJzY2ZHa285VHRmZHJIVE45dUZFcU9OZXhJOTFUbzl2a2dRb010bnh4VWhTSmdobWFzeDg?oc=5\" target=\"_blank\">Starkes Come",
-   "source": "90min.de",
-   "date": "2026-12-22T14:02:53.000Z",
-   "tags": [
-    "Gerücht",
-    "Vertrag",
-    "Personal"
-   ]
-  },
-  {
-   "title": "„Kann ich in keiner Weise teilen“: FC-Vize mit deutlichen Worten zu Trainer Wagner",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajdZbDJWN2t0dGt3Ymp4eWpIREx5WHF2MUMzck5KT0FMM1U4R3BfcHJZSUxZLXBhOE9oZFlFUXJxUDVKd095X09hSFdPdy04Y3JoQUJpbWxIZHJtNlRDM1otem9Wc0hhVUVaOU1BMV82Wk1uY2hLYjA3a0JuLUV1YnE3YjFiNVRzT3V1WjJZY09FTXZMTVZibWZUMnRGbDlCY3luM2tpWV9aLTB2N1VHUkJwMGlfdEE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPajdZbDJWN2t0dGt3Ymp4eWpIREx5WHF2MUMzck5KT0FMM1U4R3BfcHJZSUxZLXBhOE9oZFlFUXJxUDVKd095X09hSFdPdy04Y3JoQUJpbWxIZHJtNlRDM1otem9Wc0hhVUVaOU1BMV82Wk1uY2hLYjA3a0JuLUV1YnE3YjFiNVRzT3V1WjJZY09FTXZMTVZibWZUMnRGbDlCY3luM2tpWV9aLT",
-   "source": "Express",
-   "date": "2026-12-22T12:06:23.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Transfer-Duell mit S04 und dem HSV? FC Köln hat Monaco-Star im Visier",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbVBiQWRjNUJPYk5XbkhIdGRTZU1JRWJIelJpRHZaSlQ4NTFoNmJmbm15M2JyQUQ1bl9fRW80ejVaeUFtcmdaZS16VUkxd2dhRUFrWkxFcWIxNmxsNElhd25aSW9fWnlGaElCbDJLTVA2c3pPSk00YVZ1bjhSY0tiLTJUREEzQVVnOElDbzJRZU9wc3BXRk0yWlJzWUFXd3M?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQbVBiQWRjNUJPYk5XbkhIdGRTZU1JRWJIelJpRHZaSlQ4NTFoNmJmbm15M2JyQUQ1bl9fRW80ejVaeUFtcmdaZS16VUkxd2dhRUFrWkxFcWIxNmxsNElhd25aSW9fWnlGaElCbDJLTVA2c3pPSk00YVZ1bjhSY0tiLTJUREEzQVVnOElDbzJRZU9wc3BXRk0yWlJzWUFXd3M?oc=5\" target=\"",
-   "source": "DerWesten",
-   "date": "2026-12-22T09:35:18.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "„Wir müssen nicht“: FC-Boss nennt Bedingungen für Stürmer-Transfer",
-   "link": "https://geissblog.koeln/2026/12/wir-muessen-nicht-fc-boss-nennt-bedingungen-fuer-stuermer-transfer/",
-   "summary": "Am 1. Januar öffnet das Winter-Transferfenster. Nach dem erneuten Ausfall von Ragnar Ache benötigt der 1. FC Köln eigentlich dringend eine Sturm-Verstärkung. Laut Vizepräsident Jörg... Der Beitrag „Wir müssen nicht“: FC-Boss nennt Bedingungen für Stürmer-Transfer erschien zuerst ",
-   "source": "GEISSBLOG",
-   "date": "2026-12-22T09:15:00.000Z",
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
-   "title": "(k+) Kölns Transferpläne: Ein neuer Knipser und eine wichtige Hausaufgabe",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWdjQXJOUE0zSXhDUmN4dkZOMjhrRmsyRi00dmU1UllGdkg1RXBPdXFocm1zNmtZdHIwMzBEcDdoMW9VOVRtZXFlVUl2SXpSY29FbVgxOGVvdFBqUXNfOUViUGVlTGlsUnFPU2wteUhkbEVCdmJNVXR1S1hIMWJOMFlVakxCLXB6MEpzUUFRSW12ZDFKNFlJbkxGY2U1UGF6Y2ttYnlnaHV4a3c?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWdjQXJOUE0zSXhDUmN4dkZOMjhrRmsyRi00dmU1UllGdkg1RXBPdXFocm1zNmtZdHIwMzBEcDdoMW9VOVRtZXFlVUl2SXpSY29FbVgxOGVvdFBqUXNfOUViUGVlTGlsUnFPU2wteUhkbEVCdmJNVXR1S1hIMWJOMFlVakxCLXB6MEpzUUFRSW12ZDFKNFlJbkxGY2U1UGF6Y2ttYnlnaHV4a3",
-   "source": "https://www.kicker.ch/",
-   "date": "2026-12-22T06:56:16.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "„Sehr ruhig geschlafen“: Hat sich FC-Profi neuen Vertrag gesichert?",
-   "link": "https://geissblog.koeln/2026/12/sehr-ruhig-geschlafen-hat-sich-fc-profi-neuen-vertrag-gesichert/",
-   "summary": "Ron-Robert Zieler war in Mainz erneut ein überzeugender Rückhalt für den 1. FC Köln. Hat sich die Nummer zwei der Geißböcke mit seinen starken Auftritten... Der Beitrag „Sehr ruhig geschlafen“: Hat sich FC-Profi neuen Vertrag gesichert? erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-21T23:01:00.000Z",
-   "tags": [
-    "Gerücht",
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "1. FC Köln und FC Schalke 04 in Transfer-Duell um Monaco-Stürmer?",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2FtTFhhZ0RVZzF0czlZV1ZMc0dFSmdNZGdLcGl4ekNSNmV4R3Y0ZklXbmJYT0RQV092ZXJxMDRtNG9obXo2VG1nVUpycFBzLW0wWXkxZWZiWTM1SjVhUUxWQXp3dDI5ak5SWlotblZORElyeFN6ZWRwclotOEhzbjhKUE1rRkVnZDR6ancxVjlsbVh4QzRNQ1BNYkZES0Y2MjJHOWRn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2FtTFhhZ0RVZzF0czlZV1ZMc0dFSmdNZGdLcGl4ekNSNmV4R3Y0ZklXbmJYT0RQV092ZXJxMDRtNG9obXo2VG1nVUpycFBzLW0wWXkxZWZiWTM1SjVhUUxWQXp3dDI5ak5SWlotblZORElyeFN6ZWRwclotOEhzbjhKUE1rRkVnZDR6ancxVjlsbVh4QzRNQ1BNYkZES0Y2MjJHOWRn?oc=5\"",
-   "source": "Sport.de",
-   "date": "2026-12-21T19:55:00.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Internationale Konkurrenz: Schielt der FC auf diesen Monaco-Stürmer?",
-   "link": "https://geissblog.koeln/2026/12/internationale-konkurrenz-schielt-der-fc-auf-diesen-monaco-stuermer/",
-   "summary": "Der 1. FC Köln braucht ein gutes Händchen im Januar, um einen Mittelstürmer zu verpflichten. Schaut der FC nun zur AS Monaco und auf Mika... Der Beitrag Internationale Konkurrenz: Schielt der FC auf diesen Monaco-Stürmer? erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-21T19:36:33.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Im TV nicht zu sehen: Cooler FC-Trainer und hässlichster Baum der Saison",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTk1SVVfZUJ0UTFJY3VUdzNRem9Ya2k1LS1oM3A2bnh6NmNVR0lPWkRDYjJvaENSbkpMYkNOcHl5YXN3R3M5clZxa0duOFJDZWFUWFZLa3R5RVFXWDdhd2FiYjhIQWZ3VDd3bVdGa3VxVVIzMWhRYVE0dUx3M1RNbzhpX0hPdlpLZG9OTUJ0TWQyTmxtcjEzdGNCYjU5MWdHZnIweGdUbw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTk1SVVfZUJ0UTFJY3VUdzNRem9Ya2k1LS1oM3A2bnh6NmNVR0lPWkRDYjJvaENSbkpMYkNOcHl5YXN3R3M5clZxa0duOFJDZWFUWFZLa3R5RVFXWDdhd2FiYjhIQWZ3VDd3bVdGa3VxVVIzMWhRYVE0dUx3M1RNbzhpX0hPdlpLZG9OTUJ0TWQyTmxtcjEzdGNCYjU5MWdHZnIweGdUbw?oc=",
-   "source": "Express",
-   "date": "2026-12-21T18:00:20.000Z",
-   "tags": [
-    "Verein"
    ]
   }
  ]
