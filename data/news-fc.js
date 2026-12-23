@@ -1,15 +1,15 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-22T21:29:07.193Z",
+ "updated": "2026-12-23T02:23:38.216Z",
  "items": [
   {
-   "title": "Nach Kader-Aus für Waldschmidt: Kölns Vizepräsident widerspricht Wechselgerüchten",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcXp0aFIyQVpGNUxVQUJ5MmFxZS1Od3Y5clllSVNEbTllNlhDWV9ESkM0Rk1BTjFrb0Vib3Uyd2NJYlJ4SDBFUFJONlRZLWllZ0Z4OVlMenBtaTJCR181cjBjWUtxUV9iTm1Md0dVbjU2eDNWVzktRk9yU1lOVktOcGFNcG5NWFRmM2REVHBrVkRtZVNzbW5qTHE2UHdSQUEtYUJzZ3F4cG1mUi1CS1hhQXJMeU14bmVDMS1FZHFIampHbENqdEJtQ0gxWDUxS1N4a0NzUElyNUJXQks4S0s0V3BoeUhnS1E3YWh4cHR1OA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcXp0aFIyQVpGNUxVQUJ5MmFxZS1Od3Y5clllSVNEbTllNlhDWV9ESkM0Rk1BTjFrb0Vib3Uyd2NJYlJ4SDBFUFJONlRZLWllZ0Z4OVlMenBtaTJCR181cjBjWUtxUV9iTm1Md0dVbjU2eDNWVzktRk9yU1lOVktOcGFNcG5NWFRmM2REVHBrVkRtZVNzbW5qTHE2UHdSQUEtYUJzZ3F4cG1mUi",
-   "source": "n-tv.de",
-   "date": "2026-12-22T21:12:12.000Z",
+   "title": "Millionen-Wette geht auf: Nur Lamine Yamal besser!",
+   "link": "https://geissblog.koeln/2026/12/millionen-wette-geht-auf-nur-lamine-yamal-besser/",
+   "summary": "Der Plan war nicht ohne Risiko, doch er geht auf: Said El Malas Vertragsverlängerung zahlt sich für den 1. FC Köln bislang aus. Der DFB-Star... Der Beitrag Millionen-Wette geht auf: Nur Lamine Yamal besser! erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-22T23:01:00.000Z",
    "tags": [
-    "Gerücht"
+    "Vertrag"
    ]
   },
   {
@@ -31,6 +31,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-22T15:30:00.000Z",
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Nach Kader-Aus für Waldschmidt: Kölns Vizepräsident widerspricht Wechselgerüchten",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcXp0aFIyQVpGNUxVQUJ5MmFxZS1Od3Y5clllSVNEbTllNlhDWV9ESkM0Rk1BTjFrb0Vib3Uyd2NJYlJ4SDBFUFJONlRZLWllZ0Z4OVlMenBtaTJCR181cjBjWUtxUV9iTm1Md0dVbjU2eDNWVzktRk9yU1lOVktOcGFNcG5NWFRmM2REVHBrVkRtZVNzbW5qTHE2UHdSQUEtYUJzZ3F4cG1mUi1CS1hhQXJMeU14bmVDMS1FZHFIampHbENqdEJtQ0gxWDUxS1N4a0NzUElyNUJXQks4S0s0V3BoeUhnS1E3YWh4cHR1OA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcXp0aFIyQVpGNUxVQUJ5MmFxZS1Od3Y5clllSVNEbTllNlhDWV9ESkM0Rk1BTjFrb0Vib3Uyd2NJYlJ4SDBFUFJONlRZLWllZ0Z4OVlMenBtaTJCR181cjBjWUtxUV9iTm1Md0dVbjU2eDNWVzktRk9yU1lOVktOcGFNcG5NWFRmM2REVHBrVkRtZVNzbW5qTHE2UHdSQUEtYUJzZ3F4cG1mUi",
+   "source": "n-tv.de",
+   "date": "2026-12-22T15:30:00.000Z",
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -175,16 +185,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-21T13:35:00.000Z",
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Newsticker 1. FC Köln: Nach 13,5 Jahren! Neuer Job für Ex-FC-Trainer",
-   "link": "https://geissblog.koeln/2026/12/newsticker-1-fc-koeln-alle-nachrichten-zum-effzeh-im-newsticker-4/",
-   "summary": "Hier gibt es alle News zum 1. FC Köln: Bundesliga, Frauen-Bundesliga, die U21 in der Regionalliga West, die U19 und die U17 in den DFB-Nachwuchsligen.... Der Beitrag Newsticker 1. FC Köln: Nach 13,5 Jahren! Neuer Job für Ex-FC-Trainer erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-21T12:00:00.000Z",
-   "tags": [
-    "Verein"
    ]
   },
   {

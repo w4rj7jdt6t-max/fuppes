@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-22T21:29:08.642Z",
+ "updated": "2026-12-23T02:23:39.948Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -346,21 +346,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern trifft drei Transfer-Entscheidungen | FCB",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbjZTSHZ5alcyenBWeWcwWGU4SFRoVE1zZ0t0VjR2RHBuTUI0ekdUbV95ZEZ5QWs0Q0V4SjUxRjNjNkdsV3dfZkVUZjRCZk4wdldmaVhxcWEySmxPOUN0eG80LVZSUERNLTd6Sk52WEJ6MF94VUJhTUtCSzdZQWhpRk1oMENrRU1RT0g4N2lycXhSVm9HX3VEd1I4OU9vajVLZGc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNbjZTSHZ5alcyenBWeWcwWGU4SFRoVE1zZ0t0VjR2RHBuTUI0ekdUbV95ZEZ5QWs0Q0V4SjUxRjNjNkdsV3dfZkVUZjRCZk4wdldmaVhxcWEySmxPOUN0eG80LVZSUERNLTd6Sk52WEJ6MF94VUJhTUtCSzdZQWhpRk1oMENrRU1RT0g4N2lycXhSVm9HX3VEd1I4OU9vajVLZGc?oc=5\" targ",
-   "source": "Fussball Transfers",
-   "date": "2026-12-21T19:42:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "FCB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "BVB-Transfers im Winter: Dortmund beschäftigt sich mit Dest! Was bei Regula, Kobel & Co. läuft",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaTdyYkV0RUtyblVjT0RqSlc4a2dZYmlkSDd2VjZxLUd5OTlyZEJJMnB4S1dZUnVXN01LUTZoQjg2VDJ6UGRoQ3ZGRkpIY3hmVE9pNXJCQU5NR1BuOFNfRmVoQ0xJV09FMHZqUDY0aklOb3NIZW5nS1Z2dUZXVUZmRVJqV2M3bUJfaEhCUTAwd3lTUGIyNmlzMXh4QktiQ1drY0hSVjZTY2dnMlVVSlV6ZE5sbzBlejM5cmtYb0JsZ0t1SEJuV3kxc2lPdm03bm1QOFBTOUZNVQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaTdyYkV0RUtyblVjT0RqSlc4a2dZYmlkSDd2VjZxLUd5OTlyZEJJMnB4S1dZUnVXN01LUTZoQjg2VDJ6UGRoQ3ZGRkpIY3hmVE9pNXJCQU5NR1BuOFNfRmVoQ0xJV09FMHZqUDY0aklOb3NIZW5nS1Z2dUZXVUZmRVJqV2M3bUJfaEhCUTAwd3lTUGIyNmlzMXh4QktiQ1drY0hSVjZTY2dnMl",
@@ -387,6 +372,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Fast täglich Kontakt: Bayern-Transfer von Ngumoha schon im Winter möglich!",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzRxSU0xc3Awd2EwTXdINU9qVzYxMGZMR1htMEhLUGMwaHBzMUo1Rmx4am5ZUVd5N2VtcHVfUTFKeFB2Unp5TkI3dGpJcTFVdnZFcXEwVEQxaHpKQnpvS3NrbVh6cGgyb2QybEU3aXNBZ0FiYmt0SThYaVRhSERYVE9pUFo0ekgyUHFpU0pieGg1WUt4VUo1dTVBNFNhVWt0OGZJbHUtOGo5Q1E?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzRxSU0xc3Awd2EwTXdINU9qVzYxMGZMR1htMEhLUGMwaHBzMUo1Rmx4am5ZUVd5N2VtcHVfUTFKeFB2Unp5TkI3dGpJcTFVdnZFcXEwVEQxaHpKQnpvS3NrbVh6cGgyb2QybEU3aXNBZ0FiYmt0SThYaVRhSERYVE9pUFo0ekgyUHFpU0pieGg1WUt4VUo1dTVBNFNhVWt0OGZJbHUtOGo5Q1",
+   "source": "FCBinside",
+   "date": "2026-12-21T18:00:10.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
    ]
   }
  ]
