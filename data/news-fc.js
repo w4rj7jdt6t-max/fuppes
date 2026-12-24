@@ -1,7 +1,38 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-23T19:00:24.130Z",
+ "updated": "2026-12-24T00:23:48.795Z",
  "items": [
+  {
+   "title": "Kaum ein Stürmer ohne Fragezeichen! FC-Suche als Teil des großen Puzzles",
+   "link": "https://geissblog.koeln/2026/12/kaum-ein-stuermer-ohne-fragezeichen-fc-suche-als-teil-des-grossen-puzzles/",
+   "summary": "Der 1. FC Köln sucht fieberhaft auf dem Transfermarkt nach einer Verstärkung für die Offensive. Diese muss als Teil eines größeren Puzzles gesehen werden. Im... Der Beitrag Kaum ein Stürmer ohne Fragezeichen! FC-Suche als Teil des großen Puzzles erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-23T23:01:00.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "WL 2: 21 Junioren-Länderspiele, einst beim 1. FC Köln – TuS Erndtebrück präsentiert neuen Trainer",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNjlGTndMOGhYaU80WDVOYlZYbEI5Q2xFM0p6RzRBS0dQTnc2Mlp3VGltYTNPaGM1MmZfS09jOHU4TjVENkFNZ3dheWI5dFpSVV84Mjd3T3FGSndGcl9JTG8yUU5RRW9Wc2R4MVNicl9QcVRRbWs3MzA5S2pibVpkbVM0cmhMRk41dzRId3pXekJ4SnlRdmw1UGRfNXZBQkxSZWVST1ZiRFdySzV3RXRhS05fSVNzdndhVzIyT1Jrbmd0a0JYUWkxcDdTbzJPTnIwZm5rLXJtS2puS29VR0MyTExxelZyaWdDYXZVZWQ2ZExjUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNjlGTndMOGhYaU80WDVOYlZYbEI5Q2xFM0p6RzRBS0dQTnc2Mlp3VGltYTNPaGM1MmZfS09jOHU4TjVENkFNZ3dheWI5dFpSVV84Mjd3T3FGSndGcl9JTG8yUU5RRW9Wc2R4MVNicl9QcVRRbWs3MzA5S2pibVpkbVM0cmhMRk41dzRId3pXekJ4SnlRdmw1UGRfNXZBQkxSZWVST1ZiRFdySz",
+   "source": "RevierSport online",
+   "date": "2026-12-23T20:39:33.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "FC-Zukunft trotz schwerer Verletzung? Diese zwei Szenarien gibt es für Thijs Dallinga",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHZSd2NzaTBLc2JCajdBSVg4VzQxLTZXRnN5NktRVE9HTi1TWktRV1ZQNU1TdnQzcHFadU55VDlUT1JTUmxDazk3b0dqT2NiOXFPRGRCSDRTZEhHUmdTN1FaWlpTcXhzbjdiRl9seEtzMnRSMUtqeDVCSHBlOWQ1N21zNkVEbUFFRGx5Y1JfRmZyTXVYM29uTkNJRjhnbFlpREZHX2dCaHZ6dlRDSXQzVWxBOWFVc3NpUzJzbFF4dmFVaUNfUmw5M0lJNXVRTjg4RUsxNkZYRC1Od1NLcDBIYQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHZSd2NzaTBLc2JCajdBSVg4VzQxLTZXRnN5NktRVE9HTi1TWktRV1ZQNU1TdnQzcHFadU55VDlUT1JTUmxDazk3b0dqT2NiOXFPRGRCSDRTZEhHUmdTN1FaWlpTcXhzbjdiRl9seEtzMnRSMUtqeDVCSHBlOWQ1N21zNkVEbUFFRGx5Y1JfRmZyTXVYM29uTkNJRjhnbFlpREZHX2dCaHZ6dl",
+   "source": "TAG24",
+   "date": "2026-12-23T20:13:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Personal"
+   ]
+  },
   {
    "title": "Said El Mala: BVB-Boss äußert sich zu Transferpoker um Kölns Superstar",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQjE3UFFNdy05ZTlkYjVkUXJVRnZsbzl6UDB6UHlyelFvUnJQX1BoVUpBUXYtSXJSdVNZWnJFbElSRzZRWkFpTmE4Yk15QTZGaFVfUzBnNnlRTkpGeXN0Njh0Vm53dFR1Nzl0eDlmUzdvN2l2ZnJwamVGckZEaUZTeVhxTGtGS1ZzSFE2c25FREl3Yno3Vl9nRnZGY1c4cTJwMndrbUdkWGxnSUhiWlgyaEZhSUZFUmwxaVNn?oc=5",
@@ -113,16 +144,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Fußball-Bundesliga - Verfahren im Transferstreit um Kölns Potocnik beendet - Sport - SZ.de",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbUdFNWxPQTJmVndnS2kyQnlVeGxGdHF5ZGhyY0NOcDlyMGdYeUFyejlaZThmbERPMmFjVUJjYUN3LWlLV2UtdFVTTF9TSmRlZTJiQWhnRmNLVk9JMUlxd1hSLWVIRUE3QS1iZzc3MzF5QWdSVkRvVHdHUDZrTDNPSmlNcDd5OWpoZlBveG9zT0Z1RzJYajNRRlUycmZ4RW1JTU1MY0kyblV6X1MxMFczV1BBeHZFQ1NZTl9jRDI1alBaaDVqcjh1Z2xzRzRXS0F3NmZYOW44LUNneWtEaTRwSUV0d0hmc0tONGhhaUNoQQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbUdFNWxPQTJmVndnS2kyQnlVeGxGdHF5ZGhyY0NOcDlyMGdYeUFyejlaZThmbERPMmFjVUJjYUN3LWlLV2UtdFVTTF9TSmRlZTJiQWhnRmNLVk9JMUlxd1hSLWVIRUE3QS1iZzc3MzF5QWdSVkRvVHdHUDZrTDNPSmlNcDd5OWpoZlBveG9zT0Z1RzJYajNRRlUycmZ4RW1JTU1MY0kyblV6X1",
-   "source": "SZ.de",
-   "date": "2026-12-23T12:40:19.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Wegen ihm handelten sich die Kölner eine Transfersperre ein: Verfahren im Streit um Potocnik beendet",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLUNXWWVFd0pXcW51ZXVYV0JydEpXMG5OcEtiY09xZlplZTgtQTlYMDBGMXJac21VX0s4ZFV0YnY0RXFmMG5iUGQ2dUUtY1VORm4yRzkwck0zcXVuTUNXTE1VN1ZPczkyZGZ4M3l2bHB1bGFJS2lwOFZkVXdHM1NsZGF6Y1VtVVIxT04xVjNleVFjaGY2ajVtX3dTWFRoQzFLMTFNcmVRWjM1SkR2dHBZa2NTQ3YtY0REUEFSZW1Fb3M1LTRLTU52SE1mUFlVWkFKOUFvRFl2dkVpcjBvTzdObGQwd1Q3eElUTlpncE5MU1UtVklV?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLUNXWWVFd0pXcW51ZXVYV0JydEpXMG5OcEtiY09xZlplZTgtQTlYMDBGMXJac21VX0s4ZFV0YnY0RXFmMG5iUGQ2dUUtY1VORm4yRzkwck0zcXVuTUNXTE1VN1ZPczkyZGZ4M3l2bHB1bGFJS2lwOFZkVXdHM1NsZGF6Y1VtVVIxT04xVjNleVFjaGY2ajVtX3dTWFRoQzFLMTFNcmVRWjM1Sk",
@@ -180,26 +201,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-23T06:00:00.000Z",
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "FC-Transferskandal: Staatsanwaltschaft stellt Ermittlungen im Fall Potocnik ein",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNejk0R25IQjZLX0ZaRHRIcGJsZ1pzT2VwczNQSTl5MHVINXRYS2pjMUZjTU9kdFhMTXpqNXBkdms3YVhvSDg0WnlCMmV0Wm9tak4xRDNMNWVHLVM4UkU4aEFCbFk1VEpYRjNWN1dtWjZiWXUtVE5haTZMZU44T1JPaTZMa09BNXA4OVlILTIyb1RBeHQybmtSQ2YxWVpzMjhzYUh1V28xVGdHclQ2OXc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNejk0R25IQjZLX0ZaRHRIcGJsZ1pzT2VwczNQSTl5MHVINXRYS2pjMUZjTU9kdFhMTXpqNXBkdms3YVhvSDg0WnlCMmV0Wm9tak4xRDNMNWVHLVM4UkU4aEFCbFk1VEpYRjNWN1dtWjZiWXUtVE5haTZMZU44T1JPaTZMa09BNXA4OVlILTIyb1RBeHQybmtSQ2YxWVpzMjhzYUh1V28xVGdHcl",
-   "source": "Kölnische Rundschau",
-   "date": "2026-12-23T06:00:00.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Millionen-Wette geht auf: Nur Lamine Yamal besser!",
-   "link": "https://geissblog.koeln/2026/12/millionen-wette-geht-auf-nur-lamine-yamal-besser/",
-   "summary": "Der Plan war nicht ohne Risiko, doch er geht auf: Said El Malas Vertragsverlängerung zahlt sich für den 1. FC Köln bislang aus. Der DFB-Star... Der Beitrag Millionen-Wette geht auf: Nur Lamine Yamal besser! erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-22T23:01:00.000Z",
-   "tags": [
-    "Vertrag"
    ]
   }
  ]

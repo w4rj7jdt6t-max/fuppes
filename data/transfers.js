@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-23T19:00:25.190Z",
+ "updated": "2026-12-24T00:23:50.049Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -48,7 +48,7 @@ window.FUPPES_DATA["transfers"] = {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
    "source": "SPORT1",
-   "date": "2026-12-23T18:19:33.000Z",
+   "date": "2026-12-23T21:46:05.000Z",
    "fee": null,
    "clubs": [
     "Bayern",
@@ -163,26 +163,11 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Barcelona verlängert mit Top-Talent Bernal – Balde unter Marktwert weg?",
-   "link": "https://www.transfermarkt.de/barca-verlangert-mit-top-talent-bernal-abgewerteter-balde-unter-marktwert-zu-haben-/view/news/492967",
-   "summary": "Gerade untermauerte das Marktwert-Update in LaLiga das Standing von Marc Bernal als eines der gr&ouml;&szlig;ten Talente des spanischen Fu&szlig;balls. Nun best&auml;tigte der FC Barcelona die...",
-   "source": "Transfermarkt",
-   "date": "2026-12-23T13:05:33.000Z",
-   "fee": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "tags": [
-    "Gerücht",
-    "Vertrag"
-   ]
-  },
-  {
-   "title": "FC Arsenal bestätigt Verlängerung mit Hincapié – Unter wertvollsten Linksverteidigern",
-   "link": "https://www.transfermarkt.de/arsenal-bestatigt-auch-verlangerung-mit-hincapie-unter-wertvollsten-linksverteidigern/view/news/492965",
-   "summary": "Nach zuletzt Declan Rice und Jurri&euml;n Timber hat der FC Arsenal nun auch mit Piero Hincapi&eacute; verl&auml;ngert. Statt bis 2031 soll der fr&uuml;here Leverkusener nun bis 2032 gebunden sein....",
-   "source": "Transfermarkt",
-   "date": "2026-12-23T13:01:22.000Z",
+   "title": "Offiziell: Arsenal stattet Ex-Leverkusener mit längstem Vertrag im Kader aus",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOUtmVmFEb0Q1S1AwVU1NLTJhc1lPWm9rMG9aRTNGRUpqNDBJZ003OUYtT1hLTEVqNk9lem15eVgzQWUxMl9IWHo5ZFVjSGdYNlVpMlEzcnBEd3NDb3R2ZVRMNWpQTFhaVWV3b3Z1SkY4UnF6MnI2aTRMaE9yR0N5a1RsbXM4a29VbE80ckFpanlaRnNFV2VHbUVlLV94RHctbVc1NXppcE5WMFRhV3VrMWhURzhIclR3c29jU0Myb0trOURaRk9lZDF0NHRNWkJhRXpMaGlR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOUtmVmFEb0Q1S1AwVU1NLTJhc1lPWm9rMG9aRTNGRUpqNDBJZ003OUYtT1hLTEVqNk9lem15eVgzQWUxMl9IWHo5ZFVjSGdYNlVpMlEzcnBEd3NDb3R2ZVRMNWpQTFhaVWV3b3Z1SkY4UnF6MnI2aTRMaE9yR0N5a1RsbXM4a29VbE80ckFpanlaRnNFV2VHbUVlLV94RHctbVc1NXppcE5WMF",
+   "source": "n-tv.de",
+   "date": "2026-12-23T11:59:00.000Z",
    "fee": null,
    "clubs": [
     "Arsenal"
@@ -248,6 +233,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Einzigartig beim FC Bayern München: Große Qualität von Neuzugang ist Fluch und Segen zugleich!",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRW9HcTRUWU1SNEFIejU4algwTkFScjFVVDcybTMxNkJPMnJVbzgzZk9uOXpGR25INUhCdG04ZkhhRnhpS0wzSU4wX1FwX3dsZkFWTGREd3NwUE1uMTNyS0p6eEVhTEgtOTJUOV9qaHpXUHRfLURHS3hVWGRhS1dlZnYtUHZ6eEtvREc0T2lyM0dNVDhnNmZxdXVBQTNaYVVmQl92dXM5OUEwLXY4OFFXSnZ6aVdCWnJiejhSbV9zbmd0bldsdlFHUnk4emI2Tm9Rd3NCWGhhTURiQlFaaERCUFJ1SFBXZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRW9HcTRUWU1SNEFIejU4algwTkFScjFVVDcybTMxNkJPMnJVbzgzZk9uOXpGR25INUhCdG04ZkhhRnhpS0wzSU4wX1FwX3dsZkFWTGREd3NwUE1uMTNyS0p6eEVhTEgtOTJUOV9qaHpXUHRfLURHS3hVWGRhS1dlZnYtUHZ6eEtvREc0T2lyM0dNVDhnNmZxdXVBQTNaYVVmQl92dXM5OUEwLX",
+   "source": "SPOX",
+   "date": "2026-12-23T07:04:48.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Fix"
    ]
   },
   {
