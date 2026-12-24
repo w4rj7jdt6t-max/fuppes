@@ -1,7 +1,27 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-24T08:53:22.751Z",
+ "updated": "2026-12-24T17:17:02.088Z",
  "items": [
+  {
+   "title": "Ex-Trainer über Köln: Struber packt aus: Von FC-Vorstand angefleht",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEdHUEk2dUtnQmg4RExuMmhJaUNNY1JnV0dWTWVlSnZZNzR3bGtGUFh6dzBBcHlpclBhMmlJZ3RYMDdNRmNkc2h1elVHaVVTckd0V2MxUXE4MUR3ak5jcU5iOUFZNmhhbXFRSnZhVm16TkYyd1MxY0tYRWFOWjRlX3pYMkV1cS1MSmlNTlZqdUZBNXJIbWJueVJjMzBmdlA3OWlGd0l0OGVNNzJqcWJrZnNwQTM1TXo4RHdN?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEdHUEk2dUtnQmg4RExuMmhJaUNNY1JnV0dWTWVlSnZZNzR3bGtGUFh6dzBBcHlpclBhMmlJZ3RYMDdNRmNkc2h1elVHaVVTckd0V2MxUXE4MUR3ak5jcU5iOUFZNmhhbXFRSnZhVm16TkYyd1MxY0tYRWFOWjRlX3pYMkV1cS1MSmlNTlZqdUZBNXJIbWJueVJjMzBmdlA3OWlGd0l0OGVNNz",
+   "source": "Express",
+   "date": "2026-12-24T17:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
+  {
+   "title": "Verdorbene Weihnachten für Tuchel und Senft: Wenn Trainer vor den Feiertagen gehen müssen",
+   "link": "https://www.kicker.de/verdorbene-weihnachten-fuer-tuchel-und-senft-wenn-trainer-vor-den-feiertagen-gehen-muessen-1078512/artikel#omrss",
+   "summary": "Auch rund um die Weihnachtsfeiertage macht das knallharte Fußball-Business keinen Halt, wie unter anderem Thomas Tuchel oder Heiko Herrlich schon leidvoll erfahren mussten. Und nun auch Maximilian Senft.",
+   "source": "kicker",
+   "date": "2026-12-24T14:00:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Kaum ein Stürmer ohne Fragezeichen! FC-Suche als Teil des großen Puzzles",
    "link": "https://geissblog.koeln/2026/12/kaum-ein-stuermer-ohne-fragezeichen-fc-suche-als-teil-des-grossen-puzzles/",
@@ -81,6 +101,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-23T15:18:46.000Z",
    "tags": [
     "Fix"
+   ]
+  },
+  {
+   "title": "FC-Transfersperre: Ermittlungen im Fall Potocnik eingestellt",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNck8xYXMyb05weTR3Um1tbEpTYmZWX2IzMmxGVmpHZGhFMkNrV2JsUkN3ZnZwS1RDOXVaYWdzYi05R2FNTTZHMzJRRVNsenRDUE95d3p4bGZ1dElxQ0d2ZFBJZjJwVVFLWUtpdWtxTEJOd0gtdnluakEtdU02bm9iOXBYLVhUYWE4T2d3anBwb1A2c3RkYkM4emhKYWpWMkNwWVlV?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNck8xYXMyb05weTR3Um1tbEpTYmZWX2IzMmxGVmpHZGhFMkNrV2JsUkN3ZnZwS1RDOXVaYWdzYi05R2FNTTZHMzJRRVNsenRDUE95d3p4bGZ1dElxQ0d2ZFBJZjJwVVFLWUtpdWtxTEJOd0gtdnluakEtdU02bm9iOXBYLVhUYWE4T2d3anBwb1A2c3RkYkM4emhKYWpWMkNwWVlV?oc=5\" tar",
+   "source": "Radio Köln",
+   "date": "2026-12-23T15:06:00.000Z",
+   "tags": [
+    "Personal"
    ]
   },
   {
@@ -171,36 +201,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-23T08:00:00.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Justiz beendet Transferstreit um Potocnik - Stürmer wartet bei RWE auf Durchbruch",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb0ZYbHhfWWVrWmNSSWl2aUR6STFpWWZuTmZyZXFNaExaMVk4YUVmdXZLYlVHS3l0eEV2Ums5MUk5aFJtS2lGMjJITzJjM0FyN3VVZW5kVEFIa2I1Z3lEUjJ1MHRUX2FDbW5nbzRZN1VXNXRoSjFnWWR0MUZkMVVacjA4MU0weHRTRW1yUFhrMWVBNThJVm41bjM0RnJRRHFtUTdHUURmUXFPcjQ0X2tka1VIS2hFUkpZRUFFNFMtTmdOVmktTC1Ba2c3UGlqZWJyVTQ3VTRGd19mOWNicWRvclRrSW0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb0ZYbHhfWWVrWmNSSWl2aUR6STFpWWZuTmZyZXFNaExaMVk4YUVmdXZLYlVHS3l0eEV2Ums5MUk5aFJtS2lGMjJITzJjM0FyN3VVZW5kVEFIa2I1Z3lEUjJ1MHRUX2FDbW5nbzRZN1VXNXRoSjFnWWR0MUZkMVVacjA4MU0weHRTRW1yUFhrMWVBNThJVm41bjM0RnJRRHFtUTdHUURmUXFPcj",
-   "source": "RevierSport online",
-   "date": "2026-12-23T07:51:48.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Fall Potocnik: Staatsanwaltschaft stellt Verfahren ein",
-   "link": "https://www.kicker.de/fall-potocnik-staatsanwaltschaft-stellt-verfahren-ein-1283757/artikel#omrss",
-   "summary": "Der jahrelange Transferstreit zwischen Bundesligist 1. FC Köln und Olimpija Ljubljana um das slowenische Sturmtalent Jaka Cuber Potocnik ist endgültig beendet.",
-   "source": "kicker",
-   "date": "2026-12-23T06:20:44.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "FC-Transferpläne: Stürmer soll kommen – aber nicht um jeden Preis",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOThXb0l1OUIta0gyOTh0QWhtejY0TUpqc3Q5X0JkU25QVk4wVkxhdnJHMEVOSy0xQmRVNHdNTl80OEFSZkp0Vl93R0d5WUZQR1BpdWVrV2pEWmRtblVCSzZlVnYwZ1RPMlBhSldvQTlmUGI4cGk5Y3Q5UkJhbUltblUyTFpwQllUZXAydEJGUDRyMHY2LWlIZVhVeng2bjhJSDd5Z2FKUFMzNGM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOThXb0l1OUIta0gyOTh0QWhtejY0TUpqc3Q5X0JkU25QVk4wVkxhdnJHMEVOSy0xQmRVNHdNTl80OEFSZkp0Vl93R0d5WUZQR1BpdWVrV2pEWmRtblVCSzZlVnYwZ1RPMlBhSldvQTlmUGI4cGk5Y3Q5UkJhbUltblUyTFpwQllUZXAydEJGUDRyMHY2LWlIZVhVeng2bjhJSDd5Z2FKUFMzNG",
-   "source": "Express",
-   "date": "2026-12-23T06:00:00.000Z",
-   "tags": [
-    "Transfer"
    ]
   }
  ]
