@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:17:03.376Z",
+ "updated": "2026-12-24T22:57:50.267Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -42,6 +42,49 @@
   ]
  },
  "items": [
+  {
+   "title": "Arsenal probt Vinicus-Transfer: Januar-Transfer statt Nusa?",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEZ6OFFkRWx2Q1hWT2NtcmczcHFuRlpLOURtZTdlQnRDTEoyb3U3WGxVTFU1Wmd6dGk3ZlljdkZQV1hGVy10V2RKd2I5am5NbXVTYld6VTA0dFpTZ2plRFhRckQ3ZXZoZTlldW9QQU1LN2ZlSG84eEdnT0I0YVlfRHp4SkFFbzBoRENhdjByWVgwQi1MeXZR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEZ6OFFkRWx2Q1hWT2NtcmczcHFuRlpLOURtZTdlQnRDTEoyb3U3WGxVTFU1Wmd6dGk3ZlljdkZQV1hGVy10V2RKd2I5am5NbXVTYld6VTA0dFpTZ2plRFhRckQ3ZXZoZTlldW9QQU1LN2ZlSG84eEdnT0I0YVlfRHp4SkFFbzBoRENhdjByWVgwQi1MeXZR?oc=5\" target=\"_blank\">Ars",
+   "source": "fussballdaten.de",
+   "date": "2026-12-24T19:50:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB-Target: Serie A- und Russland-Klubs geben Angebote ab",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWV94QXNfakY2OExXREdJQnRqWEgxWWNNZHNkY0M1LUotMm01ZmxsSXc1WDM0NmdyLWlya1Z1ZUxqOUdsVE5MVDVCZWZJV3hPU0hrOWl0U0MzSXQwb1VjeW5DbWtZNEdLVkVJVDIxLWlKRlM2NkxBRVFvaHFOWVF4UzU2ajJxNG5UcVNF?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWV94QXNfakY2OExXREdJQnRqWEgxWWNNZHNkY0M1LUotMm01ZmxsSXc1WDM0NmdyLWlya1Z1ZUxqOUdsVE5MVDVCZWZJV3hPU0hrOWl0U0MzSXQwb1VjeW5DbWtZNEdLVkVJVDIxLWlKRlM2NkxBRVFvaHFOWVF4UzU2ajJxNG5UcVNF?oc=5\" target=\"_blank\">BVB-Target: Serie A",
+   "source": "fussballdaten.de",
+   "date": "2026-12-24T17:36:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Barcelona beobachtet US-Supertalent weiterhin – trotz erwartetem Wechsel zu Man City",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHM3ZkVpYkNMSmxReUxUT0tySjktNGY0Qkk5S282bTJTWndCZzRwLUJybnVNQ1dlTEJLLWg0bElkVW83MHBLTFFYN2x0LWplQk5GT3RiVEszVmRLTUJ4SjN1YW1vTDI0M180TXphWS1WZHRrQTdqck9ON0tLSVpDRXZjeXVGSjBSbzQ3VE5hclkzbmNMb3A1bkpHUi1qSHhRTWVTZHJZSW1yd1VnVEZuX29hYkMweXR3a2NIaVVB0gHDAUFVX3lxTE9XV0d3UHhURE03blhScEktUW9jWHE2NlVreUFDUHQySlV5alhDUWZzNlNPVHRTcFRmNXVjVVQ5MGZqZng2MC1Nempyc1A1eUNIVWttUVZpcTYyc0wxeXFkTVk4SExDaDZRdjJYMC04NlZpRHFUaXZYUWpMbnd0S2ZCMWtCVWFseS00LUU4M2JVU0JoNjM3VGlMRHJuSFpFNTM2Z0l3VWo3QXBvYkhDZU00NmNsSFlTRGphY3BHSF9SZm1GWQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHM3ZkVpYkNMSmxReUxUT0tySjktNGY0Qkk5S282bTJTWndCZzRwLUJybnVNQ1dlTEJLLWg0bElkVW83MHBLTFFYN2x0LWplQk5GT3RiVEszVmRLTUJ4SjN1YW1vTDI0M180TXphWS1WZHRrQTdqck9ON0tLSVpDRXZjeXVGSjBSbzQ3VE5hclkzbmNMb3A1bkpHUi1qSHhRTWVTZHJZSW1yd1",
+   "source": "Tribuna.com",
+   "date": "2026-12-24T16:29:06.000Z",
+   "fee": null,
+   "clubs": [
+    "Barcelona",
+    "Man City"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "Klare Transfer-Empfehlung an den BVB",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUhyN3hQTVZ5alRpV2czcGtWRllGem9tcnRQeU9ibmVtSHQwM0FRbUdPR001VUlYR1VvVDFmbXhobmhWMjVxZEVLSXlweUFCcGhkeXo5LXdIamE4RmE1a2JpZG1jNGpyNlh2SFV2SWNlUW42bDAxWll4UFAxSG9ITDk3QVBjY2JFVkljWmRxdG1NV0lCSWc?oc=5",
@@ -288,7 +331,7 @@
    "title": "Transfer-Ticker: Statt FC Bayern - Neue Lewandowski-Option im Gespräch",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFRMTmZTOUU5LVZwNmRRd2ZhZF9RVDNJZ1NxYlQ3aXo3QmRDN0kybl9KV1M0VkV2a0dLeXV2TEZJcHBaS3Nud3dvUy1wcktGR2QxZkcxNHBZU1dwdmdMZTlral9CWllFeHNvbGFDc29zQkNOT1RpWmVtajhqanZfQ3NiUkRkc09FNGVteERBWWhiZ2pKZHlzMEtmZTl1NnNNanFiZW13cExDVzFt?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFRMTmZTOUU5LVZwNmRRd2ZhZF9RVDNJZ1NxYlQ3aXo3QmRDN0kybl9KV1M0VkV2a0dLeXV2TEZJcHBaS3Nud3dvUy1wcktGR2QxZkcxNHBZU1dwdmdMZTlral9CWllFeHNvbGFDc29zQkNOT1RpWmVtajhqanZfQ3NiUkRkc09FNGVteERBWWhiZ2pKZHlzMEtmZTl1NnNNanFiZW13cExDVz",
-   "source": "Sport.de",
+   "source": "sport.de",
    "date": "2026-12-24T07:07:00.000Z",
    "fee": null,
    "clubs": [
@@ -342,48 +385,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Als Fink für den KSC die Bayern aus dem Pokal schoss",
-   "link": "https://www.kicker.de/als-fink-fuer-den-ksc-die-bayern-aus-dem-pokal-schoss-1283886/video#omrss",
-   "summary": "Thorsten Fink kehrt 29 Jahren nach seinen Wechsel zum FC Bayern nach Karlsruhe zurück. In seiner letzten Saison traf er für die Badener gleich gegen beide Münchner Vereine.",
-   "source": "kicker",
-   "date": "2026-12-23T13:33:15.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Wettbieten um Argentinien-Star: Der FC Bayern mischt mit",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNERDX3IxUEg4MS0zNWFTWTVzRUFlUGVPX25FZy1oNkZfeUQ2R2dWWFBlOGtLeExEVnA2OEZjSlZnSUN3QnJLQXBDLXo5ZHdRNExsVkFxZVRRNkNlX25Ca1Q1a2haRUJHTTJleTNrWW84ZnZUckJuMW0zRWZVU3NVM21yekM3UXNGcVZfU0hSNXNqYjR6cGlKYVVwWWJoZw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNERDX3IxUEg4MS0zNWFTWTVzRUFlUGVPX25FZy1oNkZfeUQ2R2dWWFBlOGtLeExEVnA2OEZjSlZnSUN3QnJLQXBDLXo5ZHdRNExsVkFxZVRRNkNlX25Ca1Q1a2haRUJHTTJleTNrWW84ZnZUckJuMW0zRWZVU3NVM21yekM3UXNGcVZfU0hSNXNqYjR6cGlKYVVwWWJoZw?oc=5\" target=\"_",
-   "source": "FCBinside",
-   "date": "2026-12-23T13:00:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Offiziell: Arsenal stattet Ex-Leverkusener mit längstem Vertrag im Kader aus",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOUtmVmFEb0Q1S1AwVU1NLTJhc1lPWm9rMG9aRTNGRUpqNDBJZ003OUYtT1hLTEVqNk9lem15eVgzQWUxMl9IWHo5ZFVjSGdYNlVpMlEzcnBEd3NDb3R2ZVRMNWpQTFhaVWV3b3Z1SkY4UnF6MnI2aTRMaE9yR0N5a1RsbXM4a29VbE80ckFpanlaRnNFV2VHbUVlLV94RHctbVc1NXppcE5WMFRhV3VrMWhURzhIclR3c29jU0Myb0trOURaRk9lZDF0NHRNWkJhRXpMaGlR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOUtmVmFEb0Q1S1AwVU1NLTJhc1lPWm9rMG9aRTNGRUpqNDBJZ003OUYtT1hLTEVqNk9lem15eVgzQWUxMl9IWHo5ZFVjSGdYNlVpMlEzcnBEd3NDb3R2ZVRMNWpQTFhaVWV3b3Z1SkY4UnF6MnI2aTRMaE9yR0N5a1RsbXM4a29VbE80ckFpanlaRnNFV2VHbUVlLV94RHctbVc1NXppcE5WMF",
-   "source": "n-tv.de",
-   "date": "2026-12-23T11:59:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Vertrag"
    ]
   }
  ]

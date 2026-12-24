@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-24T17:17:02.088Z",
+ "updated": "2026-12-24T22:57:48.848Z",
  "items": [
   {
    "title": "Ex-Trainer über Köln: Struber packt aus: Von FC-Vorstand angefleht",
