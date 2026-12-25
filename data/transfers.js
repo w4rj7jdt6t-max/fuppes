@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-25T13:50:27.174Z",
+ "updated": "2026-12-25T19:50:51.416Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,65 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "BVB: 30-Millionen-Gerücht um neues „Metronom“",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWtJMjNLSk5JX1Rlbmg1Y0l1V2pWRHJldU50NmhtbzdpNURDSURhTVhibVN4Y3k2RmFrOWZZc3d2VWY3b0hBNmVMMTk1TGJVWExla2Q1NG1LQVl5RnhaRG05dkpsT2hJZk1fRm4yTDJvNEtSdkZaem9Tc1VpUkVQSjVvekVTcVVxVEF6QjUzaUFVRzlqdHo4Z1A4dEJYcjg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWtJMjNLSk5JX1Rlbmg1Y0l1V2pWRHJldU50NmhtbzdpNURDSURhTVhibVN4Y3k2RmFrOWZZc3d2VWY3b0hBNmVMMTk1TGJVWExla2Q1NG1LQVl5RnhaRG05dkpsT2hJZk1fRm4yTDJvNEtSdkZaem9Tc1VpUkVQSjVvekVTcVVxVEF6QjUzaUFVRzlqdHo4Z1A4dEJYcjg?oc=5\" target=\"",
+   "source": "Fussball Transfers",
+   "date": "2026-12-25T18:09:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Calhanoglu-Deal: Inter-Boss betont Wunsch – Maßnahmen gegen Verletzungsanfälligkeit",
+   "link": "https://www.transfermarkt.de/calhanoglu-deal-inter-boss-betont-wunsch-massnahmen-gegen-verletzungsanfalligkeit/view/news/493023",
+   "summary": "Seit einer Weile schon bem&uuml;ht sich Inter Mailand, Hakan Calhanoglu von einem Verbleib &uuml;ber die Saison hinaus zu &uuml;berzeugen. Stand jetzt endet die dann sechs Jahre w&auml;hrende Zeit...",
+   "source": "Transfermarkt",
+   "date": "2026-12-25T17:01:26.000Z",
+   "fee": null,
+   "clubs": [
+    "Inter Mailand",
+    "Inter"
+   ],
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Bayern buhlt um Brasilien-Star: Kommt es zum Transfer-Duell mit Leverkusen?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTndXTnYzOVB5X3RNeEpQMFVzUG9xNm1lN1pHUFpUdEFobUdVbWhQNEl2Q25ITVVfOXBMeF9PMmFKYXlPWmRvT3Z4WDFGVDZFN3E2QTB3QkU4UURyNllCZ0FDaVpGVldmbFljeXJPaGZveHpFRzVoRkFhYkNPMTJUSmlDMWtHaFVSa3E4QnR6bXJOTjIyXzMzcnRrTjd1NHpHdnB0U3lCenlNUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTndXTnYzOVB5X3RNeEpQMFVzUG9xNm1lN1pHUFpUdEFobUdVbWhQNEl2Q25ITVVfOXBMeF9PMmFKYXlPWmRvT3Z4WDFGVDZFN3E2QTB3QkU4UURyNllCZ0FDaVpGVldmbFljeXJPaGZveHpFRzVoRkFhYkNPMTJUSmlDMWtHaFVSa3E4QnR6bXJOTjIyXzMzcnRrTjd1NHpHdnB0U3lCenlNUQ",
+   "source": "FCBinside",
+   "date": "2026-12-25T17:00:44.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Leverkusen"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Winter-Transfer? Bayern bietet Profi in Barcelona an",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0tDTEhsTGVsQ2FQSzZBaE5wTkJtV1VOc0Q4aUZwRk1RdjA2WmRrTzhTUmlHU1lsbUdSbjR4Z0hLcVRnSjNTNTV1RUttdnFRbjVwTG1za25BblREZndSRzdXWE1FMFR2bkR4enVwM0ZzakRKWlo1bHdueEQ4N3pVSVg1SVBIc0U?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0tDTEhsTGVsQ2FQSzZBaE5wTkJtV1VOc0Q4aUZwRk1RdjA2WmRrTzhTUmlHU1lsbUdSbjR4Z0hLcVRnSjNTNTV1RUttdnFRbjVwTG1za25BblREZndSRzdXWE1FMFR2bkR4enVwM0ZzakRKWlo1bHdueEQ4N3pVSVg1SVBIc0U?oc=5\" target=\"_blank\">Winter-Transfer? Bayern ",
+   "source": "fussballdaten.de",
+   "date": "2026-12-25T14:30:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Barcelona"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Fußballtransfers: Gerüchte und News im Transferticker - Spektakulärer Vinícius-Deal bei Arsenal?",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
@@ -86,7 +145,22 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Real-Abgang? Arsenal wohl weiter an Vinícius interessiert",
+   "title": "Liverpool-Legende rät Bayern-Wunschspieler von Wechsel ab",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2xEVHg2Z0ZBMlV3VXlrbUN6aFh2bW5sMkxrbGxQSjY0bzhqeFlVNzhSWDNDdkZPaV90dE8ya24xYkZSVU5kMm1WeUFUZWpBZmhCVTh5V0dmMUxJUTB0dTAtR3cxZVVLNHN4UWNiUmlUenhxYTM0eFBEbFpOVm9HejN1NDRub1lrSmlFZ1JEQQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2xEVHg2Z0ZBMlV3VXlrbUN6aFh2bW5sMkxrbGxQSjY0bzhqeFlVNzhSWDNDdkZPaV90dE8ya24xYkZSVU5kMm1WeUFUZWpBZmhCVTh5V0dmMUxJUTB0dTAtR3cxZVVLNHN4UWNiUmlUenhxYTM0eFBEbFpOVm9HejN1NDRub1lrSmlFZ1JEQQ?oc=5\" target=\"_blank\">Liverpool-Leg",
+   "source": "fussballdaten.de",
+   "date": "2026-12-25T11:20:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Vinícius-Deal? Arsenal wohl weiter an Real-Star interessiert",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1Z0RUtxRmRqWVNKaTk3ZzQ4a09DMkRCZl9hSjNkLVJKMWprdTdwZm9GNXRZUzZDYWkzckhpLUNudmVxMlptSF96enpJMlpEZlE1eFhWbFVaNDg0LUNKOXVpd3YteTdjTVF5NXIxT1ZEUzhHbTRvMG10aFZweXJ1TThQaWEtd2FBWGF1RUw0ak5mMzFxQ2VVSkY5Skg0c3JPWXZGY1k1bVM?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1Z0RUtxRmRqWVNKaTk3ZzQ4a09DMkRCZl9hSjNkLVJKMWprdTdwZm9GNXRZUzZDYWkzckhpLUNudmVxMlptSF96enpJMlpEZlE1eFhWbFVaNDg0LUNKOXVpd3YteTdjTVF5NXIxT1ZEUzhHbTRvMG10aFZweXJ1TThQaWEtd2FBWGF1RUw0ak5mMzFxQ2VVSkY5Skg0c3JPWXZGY1k1bVM?oc",
    "source": "SPORT1",
@@ -132,7 +206,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "Transfer-Ticker: Verscherbelt Galatasaray Ex-Bayern-Star Leroy Sane?",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDBxNG44VV9SeUJzWjdxYTNwaGdJU2VyZDRkU3pQdDVaZjlUYUxJYzlmZm9WWEZvOEc5aXRhVGZMeUQzdEVTNFRLbjJJbzRGNkYxelIxa05INzg4TFJ2VEg4VkxCWUs0aUVGVjNQWXc1YjJSMS11QVBEekU4RXprcU9lQ05rMk16Z1ZHcXJ1VG9jYXRRZGlNNzJHcDBVeTBtZGZrbHFXMA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDBxNG44VV9SeUJzWjdxYTNwaGdJU2VyZDRkU3pQdDVaZjlUYUxJYzlmZm9WWEZvOEc5aXRhVGZMeUQzdEVTNFRLbjJJbzRGNkYxelIxa05INzg4TFJ2VEg4VkxCWUs0aUVGVjNQWXc1YjJSMS11QVBEekU4RXprcU9lQ05rMk16Z1ZHcXJ1VG9jYXRRZGlNNzJHcDBVeTBtZGZrbHFXMA?oc=",
-   "source": "Sport.de",
+   "source": "sport.de",
    "date": "2026-12-25T08:04:00.000Z",
    "fee": null,
    "clubs": [
@@ -172,6 +246,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Richarlison Trabzonspor: Wechsel ist offiziell, 8 Millionen Euro Ablöse an Tottenham",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFV5SUZhVUhqWkF4M3RwU21aN0VsRWZCQlh4YUxTV19ZZE9aMS1saHJORE5VbFNGa3FocDJTS0lLT0ZsN09yT1M4TGQwaFJydk53M05VYl9GaENHQ0JmWTFVdmlsbkoxbF9VTHdGUHdka1RvMEtNYks5SnVyYUJiTXQ0Zk9GUklzdGZaQ0tRS3hjUk1aQjRfOWlXQ2dlbVZh?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFV5SUZhVUhqWkF4M3RwU21aN0VsRWZCQlh4YUxTV19ZZE9aMS1saHJORE5VbFNGa3FocDJTS0lLT0ZsN09yT1M4TGQwaFJydk53M05VYl9GaENHQ0JmWTFVdmlsbkoxbF9VTHdGUHdka1RvMEtNYks5SnVyYUJiTXQ0Zk9GUklzdGZaQ0tRS3hjUk1aQjRfOWlXQ2dlbVZh?oc=5\" target=",
+   "source": "News zur deutschen Nationalmannschaft",
+   "date": "2026-12-25T05:37:08.000Z",
+   "fee": 8,
+   "clubs": [
+    "Tottenham"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Arsenal probt Vinicus-Transfer: Januar-Transfer statt Nusa?",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEZ6OFFkRWx2Q1hWT2NtcmczcHFuRlpLOURtZTdlQnRDTEoyb3U3WGxVTFU1Wmd6dGk3ZlljdkZQV1hGVy10V2RKd2I5am5NbXVTYld6VTA0dFpTZ2plRFhRckQ3ZXZoZTlldW9QQU1LN2ZlSG84eEdnT0I0YVlfRHp4SkFFbzBoRENhdjByWVgwQi1MeXZR?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEZ6OFFkRWx2Q1hWT2NtcmczcHFuRlpLOURtZTdlQnRDTEoyb3U3WGxVTFU1Wmd6dGk3ZlljdkZQV1hGVy10V2RKd2I5am5NbXVTYld6VTA0dFpTZ2plRFhRckQ3ZXZoZTlldW9QQU1LN2ZlSG84eEdnT0I0YVlfRHp4SkFFbzBoRENhdjByWVgwQi1MeXZR?oc=5\" target=\"_blank\">Ars",
@@ -201,6 +289,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Klare Transfer-Empfehlung an den BVB",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUhyN3hQTVZ5alRpV2czcGtWRllGem9tcnRQeU9ibmVtSHQwM0FRbUdPR001VUlYR1VvVDFmbXhobmhWMjVxZEVLSXlweUFCcGhkeXo5LXdIamE4RmE1a2JpZG1jNGpyNlh2SFV2SWNlUW42bDAxWll4UFAxSG9ITDk3QVBjY2JFVkljWmRxdG1NV0lCSWc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUhyN3hQTVZ5alRpV2czcGtWRllGem9tcnRQeU9ibmVtSHQwM0FRbUdPR001VUlYR1VvVDFmbXhobmhWMjVxZEVLSXlweUFCcGhkeXo5LXdIamE4RmE1a2JpZG1jNGpyNlh2SFV2SWNlUW42bDAxWll4UFAxSG9ITDk3QVBjY2JFVkljWmRxdG1NV0lCSWc?oc=5\" target=\"_blank\">Klar",
+   "source": "Fussball Transfers",
+   "date": "2026-12-24T16:29:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "„Richtiger Kracher“: Insider erwartet spektakulären Bayern-Transfer",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUdDdlNuSkF3TWhRbGxVMmRRNWgzRTVuTU5hQURmMVZPUTNsSjJ6YmEtZ3ZKcjdtR1ZOal9sYTlzb01GNFljVzhxRDhlZXk4SWtiSXVaZ2stZDVOMDJZWmxXVFlMeXd2R01fWDhsY0ZNdmRMUVFKdF9vMDltcEluOXZNWDZGYi1lYUZvR1o0VWw5aHZ2TTJuaTdyRFoxaXM?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUdDdlNuSkF3TWhRbGxVMmRRNWgzRTVuTU5hQURmMVZPUTNsSjJ6YmEtZ3ZKcjdtR1ZOal9sYTlzb01GNFljVzhxRDhlZXk4SWtiSXVaZ2stZDVOMDJZWmxXVFlMeXd2R01fWDhsY0ZNdmRMUVFKdF9vMDltcEluOXZNWDZGYi1lYUZvR1o0VWw5aHZ2TTJuaTdyRFoxaXM?oc=5\" target=\"",
@@ -209,34 +311,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Arsenal prüft Wintertransfer von Real Madrids Vinicius Junior",
-   "link": "https://www.transfermarkt.de/-times-quot-arsenal-pruft-wintertransfer-von-vini-jr-bald-top-verdiener-und-rekordtransfer-/view/news/493013",
-   "summary": "Ende Juli kamen Ger&uuml;chte auf, dass Arsenal an Real Madrids Vinicius Junior interessiert sei. Laut der &bdquo;Times&ldquo; besch&auml;ftigen sich die Gunners erneut mit dem ehemals wertvollsten...",
-   "source": "Transfermarkt",
-   "date": "2026-12-24T15:25:33.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Richarlison Trabzonspor: Wechsel ist offiziell, 8 Millionen Euro Ablöse an Tottenham",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFV5SUZhVUhqWkF4M3RwU21aN0VsRWZCQlh4YUxTV19ZZE9aMS1saHJORE5VbFNGa3FocDJTS0lLT0ZsN09yT1M4TGQwaFJydk53M05VYl9GaENHQ0JmWTFVdmlsbkoxbF9VTHdGUHdka1RvMEtNYks5SnVyYUJiTXQ0Zk9GUklzdGZaQ0tRS3hjUk1aQjRfOWlXQ2dlbVZh?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFV5SUZhVUhqWkF4M3RwU21aN0VsRWZCQlh4YUxTV19ZZE9aMS1saHJORE5VbFNGa3FocDJTS0lLT0ZsN09yT1M4TGQwaFJydk53M05VYl9GaENHQ0JmWTFVdmlsbkoxbF9VTHdGUHdka1RvMEtNYks5SnVyYUJiTXQ0Zk9GUklzdGZaQ0tRS3hjUk1aQjRfOWlXQ2dlbVZh?oc=5\" target=",
-   "source": "News zur deutschen Nationalmannschaft",
-   "date": "2026-12-24T13:47:46.000Z",
-   "fee": 8,
-   "clubs": [
-    "Tottenham"
    ],
    "tags": [
     "Transfer"
@@ -311,81 +385,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Fix"
-   ]
-  },
-  {
-   "title": "Wechselt Havertz zum FC Bayern? Jetzt reagiert Arsenal",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGtWMlVBQ19oVjFSQnNmVWNKTlpLUVpMeDRneUw0TnBxaWZOOWpoaW5JRWdlMkM4ZGRMc3V5MDI5NW1SQWdQZWd0aXoyQ0RVVWRHSkRrQVM5TTZWYVE5R2xtWjNDamNnbHRIRjdpY3REWUVvNWxKTklHMFpndWdmMGloemRlZG5XalAxbg?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGtWMlVBQ19oVjFSQnNmVWNKTlpLUVpMeDRneUw0TnBxaWZOOWpoaW5JRWdlMkM4ZGRMc3V5MDI5NW1SQWdQZWd0aXoyQ0RVVWRHSkRrQVM5TTZWYVE5R2xtWjNDamNnbHRIRjdpY3REWUVvNWxKTklHMFpndWdmMGloemRlZG5XalAxbg?oc=5\" target=\"_blank\">Wechselt Havertz ",
-   "source": "fussballdaten.de",
-   "date": "2026-12-24T08:50:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Arsenal"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern: 3 Spieler stehen jetzt vor Winter-Transfer",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWFhdjd3N1dJWlIxY3dsWU5DamFwSG9QVGVJU3VWemlSYXdrTTdUdWJFaVo5TU5NMGFUTEZLVUVDUlZRNkpWYjRKeXJmWko4REEtNTFCUEdTeFFERW5qdXEtR1R5MGdpVnNXSUhqVVVlVkxvNmpzcGZ5MzNVUUJrUFN1R3RnOGNIYUk3X2N4UXphMER0NHUtd3hReWV0WWZW?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWFhdjd3N1dJWlIxY3dsWU5DamFwSG9QVGVJU3VWemlSYXdrTTdUdWJFaVo5TU5NMGFUTEZLVUVDUlZRNkpWYjRKeXJmWko4REEtNTFCUEdTeFFERW5qdXEtR1R5MGdpVnNXSUhqVVVlVkxvNmpzcGZ5MzNVUUJrUFN1R3RnOGNIYUk3X2N4UXphMER0NHUtd3hReWV0WWZW?oc=5\" target=",
-   "source": "Fussball Transfers",
-   "date": "2026-12-24T07:39:08.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Bayern und BVB an Ebnoutalib interessiert: Frankfurt öffnet die Tür",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQmlERENfZ2VmTk50dTlyZWxHaXVzYUY0M3d5RWhCUUhsRUhkNTNjRzVBVTV0LW5OenR2LS1mNlc2SnNGUlpjZ3Rxb3JDazNaSmxaalJINlJtTHhRS3lMc1ZoN2F2cFBmb2VNRW54ZFJObzh4WTdBRGlMQkRiU0doMmYwNE1WR1Bza1hHOW5rRmxKRzRPWk00?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNQmlERENfZ2VmTk50dTlyZWxHaXVzYUY0M3d5RWhCUUhsRUhkNTNjRzVBVTV0LW5OenR2LS1mNlc2SnNGUlpjZ3Rxb3JDazNaSmxaalJINlJtTHhRS3lMc1ZoN2F2cFBmb2VNRW54ZFJObzh4WTdBRGlMQkRiU0doMmYwNE1WR1Bza1hHOW5rRmxKRzRPWk00?oc=5\" target=\"_blank\">Bay",
-   "source": "fussballdaten.de",
-   "date": "2026-12-23T17:25:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "BVB",
-    "Frankfurt"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "\"Einer der besten Trainer der Bundesliga\": Wehrle kündigt Vertragsgespräche mit Hoeneß an",
-   "link": "https://www.kicker.de/einer-der-besten-trainer-der-bundesliga-wehrle-kuendigt-vertragsgespraeche-mit-hoeness-an-1283922/artikel#omrss",
-   "summary": "Der VfB Stuttgart überwintert mit nur 17 Punkten aus 14 Spielen auf dem 13. Platz - zu wenig für die Ansprüche der Schwaben. Dennoch stärkt Vorstandsvorsitzender Alexander Wehrle Trainer Sebastian Hoeneß nicht nur den Rücken, er kündigt auch Vertragsgespräche an.",
-   "source": "kicker",
-   "date": "2026-12-23T16:41:50.000Z",
-   "fee": null,
-   "clubs": [
-    "Stuttgart",
-    "VfB"
-   ],
-   "tags": [
-    "Vertrag",
-    "Verein"
-   ]
-  },
-  {
-   "title": "Mega-Transfer: Ibrahim Maza öffnet die Tür | Bayer 04",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMkd6VEpHMXZTR243TDYxSGpBMmdmV1B6V0Z6QnJyVHlteElXR1kzX0l2SHhDUlVsWkNDZ1N3R1RwVnhfaG1hWUFzY1FpemhxeFJPN1o0NmVfMmpBX1FhSGNxYkcwUEYyWGZQeXRHaEU0eWU0R28xOUc3OGlnVWxmbnF6Ulcwbk0ybm8wS2JTQzNnQ0U0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNMkd6VEpHMXZTR243TDYxSGpBMmdmV1B6V0Z6QnJyVHlteElXR1kzX0l2SHhDUlVsWkNDZ1N3R1RwVnhfaG1hWUFzY1FpemhxeFJPN1o0NmVfMmpBX1FhSGNxYkcwUEYyWGZQeXRHaEU0eWU0R28xOUc3OGlnVWxmbnF6Ulcwbk0ybm8wS2JTQzNnQ0U0?oc=5\" target=\"_blank\">Mega-Tr",
-   "source": "Fussball Transfers",
-   "date": "2026-12-23T13:53:29.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayer 04"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]
