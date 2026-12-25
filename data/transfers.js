@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-24T22:57:50.267Z",
+ "updated": "2026-12-25T06:03:15.389Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -171,20 +171,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Fußballtransfers: Gerüchte und News im Transferticker - BVB-Deal schon \"gescheitert\"?",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
-   "source": "SPORT1",
-   "date": "2026-12-24T12:45:54.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
    "title": "Chelsea verlängert mit Penders bis 2033 – Wertvollste Nr. 2 der Welt",
    "link": "https://www.transfermarkt.de/chelsea-verlangert-mit-penders-bis-2033-wertvollste-nummer-zwei-der-welt/view/news/493011",
    "summary": "Mike Penders hat seinen Vertrag beim FC Chelsea um ein Jahr bis 2033 verl&auml;ngert. Damit geh&ouml;rt der 21 Jahre alte belgische Torh&uuml;ter zu sieben Profis, deren Vertr&auml;ge bei den Blues...",
@@ -315,20 +301,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern: 3 Spieler stehen jetzt vor Winter-Transfer",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWFhdjd3N1dJWlIxY3dsWU5DamFwSG9QVGVJU3VWemlSYXdrTTdUdWJFaVo5TU5NMGFUTEZLVUVDUlZRNkpWYjRKeXJmWko4REEtNTFCUEdTeFFERW5qdXEtR1R5MGdpVnNXSUhqVVVlVkxvNmpzcGZ5MzNVUUJrUFN1R3RnOGNIYUk3X2N4UXphMER0NHUtd3hReWV0WWZW?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWFhdjd3N1dJWlIxY3dsWU5DamFwSG9QVGVJU3VWemlSYXdrTTdUdWJFaVo5TU5NMGFUTEZLVUVDUlZRNkpWYjRKeXJmWko4REEtNTFCUEdTeFFERW5qdXEtR1R5MGdpVnNXSUhqVVVlVkxvNmpzcGZ5MzNVUUJrUFN1R3RnOGNIYUk3X2N4UXphMER0NHUtd3hReWV0WWZW?oc=5\" target=",
-   "source": "Fussball Transfers",
-   "date": "2026-12-24T07:39:08.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Transfer-Ticker: Statt FC Bayern - Neue Lewandowski-Option im Gespräch",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFRMTmZTOUU5LVZwNmRRd2ZhZF9RVDNJZ1NxYlQ3aXo3QmRDN0kybl9KV1M0VkV2a0dLeXV2TEZJcHBaS3Nud3dvUy1wcktGR2QxZkcxNHBZU1dwdmdMZTlral9CWllFeHNvbGFDc29zQkNOT1RpWmVtajhqanZfQ3NiUkRkc09FNGVteERBWWhiZ2pKZHlzMEtmZTl1NnNNanFiZW13cExDVzFt?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFRMTmZTOUU5LVZwNmRRd2ZhZF9RVDNJZ1NxYlQ3aXo3QmRDN0kybl9KV1M0VkV2a0dLeXV2TEZJcHBaS3Nud3dvUy1wcktGR2QxZkcxNHBZU1dwdmdMZTlral9CWllFeHNvbGFDc29zQkNOT1RpWmVtajhqanZfQ3NiUkRkc09FNGVteERBWWhiZ2pKZHlzMEtmZTl1NnNNanFiZW13cExDVz",
@@ -383,6 +355,34 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayer 04"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Als Fink für den KSC die Bayern aus dem Pokal schoss",
+   "link": "https://www.kicker.de/als-fink-fuer-den-ksc-die-bayern-aus-dem-pokal-schoss-1283886/video#omrss",
+   "summary": "Thorsten Fink kehrt 29 Jahren nach seinen Wechsel zum FC Bayern nach Karlsruhe zurück. In seiner letzten Saison traf er für die Badener gleich gegen beide Münchner Vereine.",
+   "source": "kicker",
+   "date": "2026-12-23T13:33:15.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Transfer-Wettbieten um Argentinien-Star: Der FC Bayern mischt mit",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNERDX3IxUEg4MS0zNWFTWTVzRUFlUGVPX25FZy1oNkZfeUQ2R2dWWFBlOGtLeExEVnA2OEZjSlZnSUN3QnJLQXBDLXo5ZHdRNExsVkFxZVRRNkNlX25Ca1Q1a2haRUJHTTJleTNrWW84ZnZUckJuMW0zRWZVU3NVM21yekM3UXNGcVZfU0hSNXNqYjR6cGlKYVVwWWJoZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNERDX3IxUEg4MS0zNWFTWTVzRUFlUGVPX25FZy1oNkZfeUQ2R2dWWFBlOGtLeExEVnA2OEZjSlZnSUN3QnJLQXBDLXo5ZHdRNExsVkFxZVRRNkNlX25Ca1Q1a2haRUJHTTJleTNrWW84ZnZUckJuMW0zRWZVU3NVM21yekM3UXNGcVZfU0hSNXNqYjR6cGlKYVVwWWJoZw?oc=5\" target=\"_",
+   "source": "FCBinside",
+   "date": "2026-12-23T13:00:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
    ],
    "tags": [
     "Transfer"
