@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-25T19:50:51.416Z",
+ "updated": "2026-12-26T00:00:16.346Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -103,6 +103,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Real Madrid lässt Franco Mastantuono in Florenz - Transfers, News und Gerüchte",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVmlhbjJjZGtneTVubDhDakR4NVZfNWZNNkMzQkJqQm9mRFFmNHdXUW92dURXZTBYemV6TFpJTjV0Q3VKdzRWNlBSSTRoYVNSVzJQdjJaWTFjQmlwOHFFNzFFVFdDTEM2eEZNODlPRTNaWW1EUHFXS25aT0M5X1JVV1dOMDZHVTliaFVsZkpXNmdNckFodkp5T2pvN3NGSjhPTDByaXVRdDNGUUlUalQzaVpQN1JEVkpISDQxTGVlRjQxODJiWVVEcWg5V2F1MDVLWFVyOGdXU3lBSi11cWRFVUZpbTFBb2FDOHZWZVl6QnFwRTdwNzViSlpxSmgyTTVnd3REanB2WnQ2Zw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxNVmlhbjJjZGtneTVubDhDakR4NVZfNWZNNkMzQkJqQm9mRFFmNHdXUW92dURXZTBYemV6TFpJTjV0Q3VKdzRWNlBSSTRoYVNSVzJQdjJaWTFjQmlwOHFFNzFFVFdDTEM2eEZNODlPRTNaWW1EUHFXS25aT0M5X1JVV1dOMDZHVTliaFVsZkpXNmdNckFodkp5T2pvN3NGSjhPTDByaXVRdDNGUU",
+   "source": "SPOX",
+   "date": "2026-12-25T13:01:11.000Z",
+   "fee": null,
+   "clubs": [
+    "Real Madrid"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Fußballtransfers: Gerüchte und News im Transferticker - Spektakulärer Vinícius-Deal bei Arsenal?",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
@@ -114,6 +128,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Rio Ngumoha: England-Legende rät von Wechsel zum FC Bayern ab",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY2lSVmNnc0JqMl8xUmdaZ0NZR2VzM0RONGhZZGlwM2tvWFliaENBTlVaTXo1Z3BndGphLWZxMEZPQTNQZmNSd0ZXbTdWN2s5MHNqTXRaRWZQYWZrMWdFUmd4b1NnaUhHQlZQbzltUjVBMVRCTnU2VGdxQ3o5YTJnWTg1azIyZGhzMnVFbEpvUWNHclpJRTFWRnJ2alRqRDVmamhRSzVrWXVnTnpmNG4w?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOY2lSVmNnc0JqMl8xUmdaZ0NZR2VzM0RONGhZZGlwM2tvWFliaENBTlVaTXo1Z3BndGphLWZxMEZPQTNQZmNSd0ZXbTdWN2s5MHNqTXRaRWZQYWZrMWdFUmd4b1NnaUhHQlZQbzltUjVBMVRCTnU2VGdxQ3o5YTJnWTg1azIyZGhzMnVFbEpvUWNHclpJRTFWRnJ2alRqRDVmamhRSzVrWXVnTn",
+   "source": "SPORT1",
+   "date": "2026-12-25T12:27:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -289,20 +317,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Klare Transfer-Empfehlung an den BVB",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUhyN3hQTVZ5alRpV2czcGtWRllGem9tcnRQeU9ibmVtSHQwM0FRbUdPR001VUlYR1VvVDFmbXhobmhWMjVxZEVLSXlweUFCcGhkeXo5LXdIamE4RmE1a2JpZG1jNGpyNlh2SFV2SWNlUW42bDAxWll4UFAxSG9ITDk3QVBjY2JFVkljWmRxdG1NV0lCSWc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUhyN3hQTVZ5alRpV2czcGtWRllGem9tcnRQeU9ibmVtSHQwM0FRbUdPR001VUlYR1VvVDFmbXhobmhWMjVxZEVLSXlweUFCcGhkeXo5LXdIamE4RmE1a2JpZG1jNGpyNlh2SFV2SWNlUW42bDAxWll4UFAxSG9ITDk3QVBjY2JFVkljWmRxdG1NV0lCSWc?oc=5\" target=\"_blank\">Klar",
-   "source": "Fussball Transfers",
-   "date": "2026-12-24T16:29:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "„Richtiger Kracher“: Insider erwartet spektakulären Bayern-Transfer",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUdDdlNuSkF3TWhRbGxVMmRRNWgzRTVuTU5hQURmMVZPUTNsSjJ6YmEtZ3ZKcjdtR1ZOal9sYTlzb01GNFljVzhxRDhlZXk4SWtiSXVaZ2stZDVOMDJZWmxXVFlMeXd2R01fWDhsY0ZNdmRMUVFKdF9vMDltcEluOXZNWDZGYi1lYUZvR1o0VWw5aHZ2TTJuaTdyRFoxaXM?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUdDdlNuSkF3TWhRbGxVMmRRNWgzRTVuTU5hQURmMVZPUTNsSjJ6YmEtZ3ZKcjdtR1ZOal9sYTlzb01GNFljVzhxRDhlZXk4SWtiSXVaZ2stZDVOMDJZWmxXVFlMeXd2R01fWDhsY0ZNdmRMUVFKdF9vMDltcEluOXZNWDZGYi1lYUZvR1o0VWw5aHZ2TTJuaTdyRFoxaXM?oc=5\" target=\"",
@@ -371,20 +385,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "\"Absoluter Glücksgriff\" dank geplatztem Transfer! BVB und Neuzugang schon unzertrennlich",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbUcySHJXRDFiWlJhd3oxTTZDY0NGR3I5bXhTYlZxQUI3Y1RRNWRSSUowZjUtQU9yS2oxYlpUd2cyVnVjOXF0c3VoM2QyR3NBbFFSZWdLV21qSnNhb255d2ZBdVNubk45Q1ZHeU1iOU9JdzRIcTFBUkNOa2xLSmFVVnRwVlp0ZFN6VEV1LXNYX1Vmd3I5Z2JYbWdWMktkT2NnNFB0a1R6cGxwYl9iUHhIcVpVbmVjTkZaY1BaemlJYzRGSXFCOTZ3clRUSWNtUVV6MEVlbG5oOA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbUcySHJXRDFiWlJhd3oxTTZDY0NGR3I5bXhTYlZxQUI3Y1RRNWRSSUowZjUtQU9yS2oxYlpUd2cyVnVjOXF0c3VoM2QyR3NBbFFSZWdLV21qSnNhb255d2ZBdVNubk45Q1ZHeU1iOU9JdzRIcTFBUkNOa2xLSmFVVnRwVlp0ZFN6VEV1LXNYX1Vmd3I5Z2JYbWdWMktkT2NnNFB0a1R6cGxwYl",
-   "source": "Goal.com",
-   "date": "2026-12-24T08:51:46.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Fix"
    ]
   }
  ]
