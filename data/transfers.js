@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-26T13:07:30.305Z",
+ "updated": "2026-12-26T18:52:47.950Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,61 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Winter-Leihe? FC Bayern hat bei England-Star Marcus Rashford angefragt",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeG9vdW1iNXVBaTRoMzR2ZmdpWlQzVnFfb0hoYlZpRWs4bGk5bkRvR0FhSHpnaEhfTGRHdmh1T0lSNkNLcUVGTnpBNUNKSE9IV2tlU0xtdnk0Q29DUkNQSWoxZzlFQTdRb1NWcEx3MmhFR0FwdEJMZnNhZWRBdnJLSjlhRXRTMXhGT3F4V2tuUE5QeTVzaUR4ajhKTnJyNTNWTjIxdTdVT3hkOEZ0THFyNW5DVlg1WUttMUUwNGp4cw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNeG9vdW1iNXVBaTRoMzR2ZmdpWlQzVnFfb0hoYlZpRWs4bGk5bkRvR0FhSHpnaEhfTGRHdmh1T0lSNkNLcUVGTnpBNUNKSE9IV2tlU0xtdnk0Q29DUkNQSWoxZzlFQTdRb1NWcEx3MmhFR0FwdEJMZnNhZWRBdnJLSjlhRXRTMXhGT3F4V2tuUE5QeTVzaUR4ajhKTnJyNTNWTjIxdTdVT3hkOE",
+   "source": "Sky.de",
+   "date": "2026-12-26T18:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht",
+    "Leihe"
+   ]
+  },
+  {
+   "title": "Fußball: Geldwäsche-Verdacht um Millionen-Transfer von Liverpool-Star!",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORWt5Vm5VMnhNNFFKd0VTZmU4M0MyNVVGdmxsSmQxaTdBQVBFckUwN05PWko3anIxNC1YV1l6WUtWQkpCZnhiMHg2ZkRVVGNSZWdFUFMzTmM4ZnhLUURveHNHbDF5cXpJaUVDWHNZZkdSaUloLVVJMDhJVGY2VVBjZ0NWeld6VUJ6QmMtYnh6MFl6bEpINEhIOVFtWEgxdTlMa0pya0F4dzZzdWNSWWM5b1FWbXhaY0Rlb2RzRlFtODF5SkQ2M3JZMTdIVDg4SmtUcm90ZTEwczdzZkJPRVB0VWhua3k3MVhDTGR3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxORWt5Vm5VMnhNNFFKd0VTZmU4M0MyNVVGdmxsSmQxaTdBQVBFckUwN05PWko3anIxNC1YV1l6WUtWQkpCZnhiMHg2ZkRVVGNSZWdFUFMzTmM4ZnhLUURveHNHbDF5cXpJaUVDWHNZZkdSaUloLVVJMDhJVGY2VVBjZ0NWeld6VUJ6QmMtYnh6MFl6bEpINEhIOVFtWEgxdTlMa0pya0F4dzZzdW",
+   "source": "Sport Bild",
+   "date": "2026-12-26T18:28:27.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Fußballtransfers: Gerüchte und News im Transferticker - Van Bommel ein Bayern-Kandidat?",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
+   "source": "SPORT1",
+   "date": "2026-12-26T16:27:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Bayerns Transferziel ist plötzlich 50 Millionen Euro mehr wert",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaDhoMnR0eWZwTG80Y1lERVZnU1dmdlkyb2QxSllYbkRQU0RSWTVDYWtRT256amh2b1o2YU9Tem1yOEhOWU5LQm9HdXA4VFktb0NhcTBJUEhqSDhUYkJBOXZFUm9BVUhXc1RlNE9Jdl8tS1dYQlZZeHFhaU1yZUJ1NUhrLXlGSmRsS0hyZDBOcW1FM215VHoybjdR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPaDhoMnR0eWZwTG80Y1lERVZnU1dmdlkyb2QxSllYbkRQU0RSWTVDYWtRT256amh2b1o2YU9Tem1yOEhOWU5LQm9HdXA4VFktb0NhcTBJUEhqSDhUYkJBOXZFUm9BVUhXc1RlNE9Jdl8tS1dYQlZZeHFhaU1yZUJ1NUhrLXlGSmRsS0hyZDBOcW1FM215VHoybjdR?oc=5\" target=\"_blank\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-26T12:50:00.000Z",
+   "fee": 50,
+   "clubs": [],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "\"Hat dieses gewisse Etwas\": Vereinslegende rät Arsenal zu Transfer von Vini Jr.",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWUxpeWdkTGlpWTVBMlNaV0ZrUDNfSmk3aTBFc2JGZldQYlhFcnlIMmhIcTE5Mm9GMzlMUkRrVGEyeWRDRlYwWnBqVC03LWx4SXRqeVJIM3FHd2h1OUpVNjhoM0FUV0pJMGFaRVRYelhFRTJLblhnaTVuQ2FnTXF6RnlPMG43YmxxWkluQlNpdGl5T1dSUHQyaVpOamJRVWtuMmVLNGNtTHo?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWUxpeWdkTGlpWTVBMlNaV0ZrUDNfSmk3aTBFc2JGZldQYlhFcnlIMmhIcTE5Mm9GMzlMUkRrVGEyeWRDRlYwWnBqVC03LWx4SXRqeVJIM3FHd2h1OUpVNjhoM0FUV0pJMGFaRVRYelhFRTJLblhnaTVuQ2FnTXF6RnlPMG43YmxxWkluQlNpdGl5T1dSUHQyaVpOamJRVWtuMmVLNGNtTHo?oc",
@@ -55,20 +110,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Fußballtransfers: Gerüchte und News im Transferticker - Van Bommel ein Bayern-Kandidat?",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
-   "source": "SPORT1",
-   "date": "2026-12-26T12:17:18.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -100,6 +141,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Gerüchte über van Bommel immer heißer: FC Bayern im Transferfight mit diesem Top-Klub?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWkt1Uk1IUnQzU3ZNQ252TmZGSG5LX1l6cHlMckw0cWhoYnBBWi1aS3h4QjNCZ09GMGZIdUJjbmtlMmxhTWVScTVFRHNkU0tMbE5ucnFPYTI5cEdNQ3JETTJvbTV5d1FYd1R6aWRyVlRvTkU0aXlUT1E5bGdTaXl6ZG1VN2QzSW11U3ptM3hqcnlvN093RmRIOGR5WWZCOHRNMk1VbDJDZlVZQQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWkt1Uk1IUnQzU3ZNQ252TmZGSG5LX1l6cHlMckw0cWhoYnBBWi1aS3h4QjNCZ09GMGZIdUJjbmtlMmxhTWVScTVFRHNkU0tMbE5ucnFPYTI5cEdNQ3JETTJvbTV5d1FYd1R6aWRyVlRvTkU0aXlUT1E5bGdTaXl6ZG1VN2QzSW11U3ptM3hqcnlvN093RmRIOGR5WWZCOHRNMk1VbDJDZlVZQQ",
+   "source": "90min.de",
+   "date": "2026-12-26T09:16:07.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Fußball-Transfergerüchte heute: Lieber Haaland oder Olise? Real Madrid hat Präferenz",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KSExmX3d2T1ZtSXhFZ3A5azRjOVNidG1RS0pIYkNwSVpielhFdVZWT3RFOVlybDZycEtHNHlteTNtQ1ZENXQxZHJSUVZTai1MbDVUZkZGcnFwV2FhTXh6elluQ2lSaFQzMzFNdEdSNnM?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1KSExmX3d2T1ZtSXhFZ3A5azRjOVNidG1RS0pIYkNwSVpielhFdVZWT3RFOVlybDZycEtHNHlteTNtQ1ZENXQxZHJSUVZTai1MbDVUZkZGcnFwV2FhTXh6elluQ2lSaFQzMzFNdEdSNnM?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Lieber Haaland oder Olis",
@@ -111,20 +166,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "BVB-Juwel scheitert: Rückblick auf Talente-Kalender 2021 nach 5 Jahren",
-   "link": "https://www.transfermarkt.de/ruckblick-nach-5-jahren-so-entwickelten-sich-die-spieler-aus-dem-talente-kalender-2021/view/news/492454",
-   "summary": "Im Dezember 2021 erschien bei Transfermarkt zum f&uuml;nften Mal ein Talente-Kalender zur Vorweihnachtszeit. An 24 Tagen wurden 24 junge Spieler von Datenscouts, Usern, Paten und Redakteuren...",
-   "source": "Transfermarkt",
-   "date": "2026-12-26T08:30:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -171,21 +212,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Calhanoglu-Deal: Inter-Boss betont Wunsch – Maßnahmen gegen Verletzungsanfälligkeit",
-   "link": "https://www.transfermarkt.de/calhanoglu-deal-inter-boss-betont-wunsch-massnahmen-gegen-verletzungsanfalligkeit/view/news/493023",
-   "summary": "Seit einer Weile schon bem&uuml;ht sich Inter Mailand, Hakan Calhanoglu von einem Verbleib &uuml;ber die Saison hinaus zu &uuml;berzeugen. Stand jetzt endet im Sommer die dann sechs Jahre...",
-   "source": "Transfermarkt",
-   "date": "2026-12-25T17:01:26.000Z",
-   "fee": null,
-   "clubs": [
-    "Inter Mailand",
-    "Inter"
-   ],
-   "tags": [
-    "Personal"
-   ]
-  },
-  {
    "title": "Bayern buhlt um Brasilien-Star: Kommt es zum Transfer-Duell mit Leverkusen?",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTndXTnYzOVB5X3RNeEpQMFVzUG9xNm1lN1pHUFpUdEFobUdVbWhQNEl2Q25ITVVfOXBMeF9PMmFKYXlPWmRvT3Z4WDFGVDZFN3E2QTB3QkU4UURyNllCZ0FDaVpGVldmbFljeXJPaGZveHpFRzVoRkFhYkNPMTJUSmlDMWtHaFVSa3E4QnR6bXJOTjIyXzMzcnRrTjd1NHpHdnB0U3lCenlNUQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTndXTnYzOVB5X3RNeEpQMFVzUG9xNm1lN1pHUFpUdEFobUdVbWhQNEl2Q25ITVVfOXBMeF9PMmFKYXlPWmRvT3Z4WDFGVDZFN3E2QTB3QkU4UURyNllCZ0FDaVpGVldmbFljeXJPaGZveHpFRzVoRkFhYkNPMTJUSmlDMWtHaFVSa3E4QnR6bXJOTjIyXzMzcnRrTjd1NHpHdnB0U3lCenlNUQ",
@@ -195,20 +221,6 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "Bayern",
     "Leverkusen"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "BMW statt Audi beim FC Bayern? Hainer erklärt die Gerüchte",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDd4b3loUGZOcG1tYUh3b3NJQmxIQUZfNDh1cWpvRmk2RE9abVRJUFdZdG05UHZjLVNDUDRPcWJZVm40a2FPRjEwM2hqM0VoQkd2YU9YUVBaNzJselZKV0lZOXJIUUpvX2FCYXdSR1h5TS1BRm1xeTZpR0JNVFlEMmdVUFRfMFlHQWpBQkVudWlwY202ODJn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDd4b3loUGZOcG1tYUh3b3NJQmxIQUZfNDh1cWpvRmk2RE9abVRJUFdZdG05UHZjLVNDUDRPcWJZVm40a2FPRjEwM2hqM0VoQkd2YU9YUVBaNzJselZKV0lZOXJIUUpvX2FCYXdSR1h5TS1BRm1xeTZpR0JNVFlEMmdVUFRfMFlHQWpBQkVudWlwY202ODJn?oc=5\" target=\"_blank\">BMW",
-   "source": "FCBinside",
-   "date": "2026-12-25T15:00:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
    ],
    "tags": [
     "Gerücht"
@@ -267,20 +279,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Als der HSV Ruud van Nistelrooys Real Madrid-Traum platzen ließ",
-   "link": "https://www.transfermarkt.de/als-der-hsv-van-nistelrooy-vor-den-kopf-stiess-veh-verrat-details-uber-hotelflucht/view/news/492072",
-   "summary": "Transferverhandlungen k&ouml;nnen z&auml;h, langwierig und voller Stolpersteine sein. Profis wollen ihren Wechsel zu ihrem Wunschklub mitunter erzwingen und nehmen daf&uuml;r reichlich &Auml;rger...",
-   "source": "Transfermarkt",
-   "date": "2026-12-25T12:24:15.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
    ],
    "tags": [
     "Transfer"
@@ -359,6 +357,21 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Bayern-Wechsel? Liverpool-Legende mit klarer Empfehlung für Ngumoha",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONVYwS2dES3A2WFBTcG0zcG01ZnVxejUxazQ3MW1pVHNkQmJKcmY1SmJpUm9UVWpEUTRBWkk5bzc5S0NjYUN6Tm9aZDNOMUxMYWN3ZWxPak5uM2RsdEgxQTA1dDJKRjJnRzRmSUNVanJHSkd6WTVfVnRGelk0NnlBNE1nLWwzQlRwUEVIeU1UWmQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxONVYwS2dES3A2WFBTcG0zcG01ZnVxejUxazQ3MW1pVHNkQmJKcmY1SmJpUm9UVWpEUTRBWkk5bzc5S0NjYUN6Tm9aZDNOMUxMYWN3ZWxPak5uM2RsdEgxQTA1dDJKRjJnRzRmSUNVanJHSkd6WTVfVnRGelk0NnlBNE1nLWwzQlRwUEVIeU1UWmQ?oc=5\" target=\"_blank\">Bayern-Wechs",
+   "source": "90min.de",
+   "date": "2026-12-25T08:26:14.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Transfer-Ticker: Verscherbelt Galatasaray Ex-Bayern-Star Leroy Sane?",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDBxNG44VV9SeUJzWjdxYTNwaGdJU2VyZDRkU3pQdDVaZjlUYUxJYzlmZm9WWEZvOEc5aXRhVGZMeUQzdEVTNFRLbjJJbzRGNkYxelIxa05INzg4TFJ2VEg4VkxCWUs0aUVGVjNQWXc1YjJSMS11QVBEekU4RXprcU9lQ05rMk16Z1ZHcXJ1VG9jYXRRZGlNNzJHcDBVeTBtZGZrbHFXMA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDBxNG44VV9SeUJzWjdxYTNwaGdJU2VyZDRkU3pQdDVaZjlUYUxJYzlmZm9WWEZvOEc5aXRhVGZMeUQzdEVTNFRLbjJJbzRGNkYxelIxa05INzg4TFJ2VEg4VkxCWUs0aUVGVjNQWXc1YjJSMS11QVBEekU4RXprcU9lQ05rMk16Z1ZHcXJ1VG9jYXRRZGlNNzJHcDBVeTBtZGZrbHFXMA?oc=",
@@ -370,20 +383,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Transfer-Saga geht weiter: Arsenal denkt erneut über Vinicius nach",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMzdoaFVianpnLXJLU2FCWnFFeVlTamNpQTlnanVtZmxOU0k2dWdScmdrWE5Nel9nSlFLSkxBODVaTDAzZWV4WGU4U0pUNkRFRklKU3NIV1RpQjczWTNfZk1yTWNfWElJUElZaFZXajBZSDczdkE2dmF5NnlORThBMWhkdGJCdXBBTS0tTlIzQzdGRDBF?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOMzdoaFVianpnLXJLU2FCWnFFeVlTamNpQTlnanVtZmxOU0k2dWdScmdrWE5Nel9nSlFLSkxBODVaTDAzZWV4WGU4U0pUNkRFRklKU3NIV1RpQjczWTNfZk1yTWNfWElJUElZaFZXajBZSDczdkE2dmF5NnlORThBMWhkdGJCdXBBTS0tTlIzQzdGRDBF?oc=5\" target=\"_blank\">Transfe",
-   "source": "Fussball Europa",
-   "date": "2026-12-25T07:04:01.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]

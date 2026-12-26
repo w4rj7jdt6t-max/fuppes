@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-26T13:07:28.771Z",
+ "updated": "2026-12-26T18:52:46.458Z",
  "items": [
   {
    "title": "El-Mala-Abschied im Sommer? „Da müsste schon einiges zusammenkommen“",
@@ -29,6 +29,16 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjB3OUxObXJIellCNG1rVWRTajlIb19Ud3Q4dHdkeXlnSmpEaF9la1VoWHpYRTBLOXlIQUJzR3ZPNTh6LS1wTjZlT24tQmFCNUhlYTJGTDVnc3Z0U2htcFAwVnhqYXkyanh4NTItdTZDd2ZnamJtVGhKLWdfU2FZOThTNTNBWkpIbFItVE5CVW0xM21OdmZuTzFldTg?oc=5\" target=\"_bla",
    "source": "DerWesten",
    "date": "2026-12-25T16:34:04.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "BVB biss sich an Köln die Zähne aus: Geplatzter El-Mala-Deal hat trotzdem nur Gewinner",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbDVuRDhEYU56Wmc2VjgwSXA4VkdVWjZXQ0k2NV9DVHh1TFlGeTZyNXVMa1BZSFBwZzRDOGlvdHNfVU1tTWhRQ0JiVVl6WWlQaXlwWHhjYXNsY2Ntamt5a2hCYVJoRFdHc2VpZ0ZGWF82eUJPa0R1ak5xZHJyS1ZxOVRsRnFtUHJsazkzSEZ6VHhwM29jQWNvVVFNRVlCZldMOUU1RUNILXY1SURk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQbDVuRDhEYU56Wmc2VjgwSXA4VkdVWjZXQ0k2NV9DVHh1TFlGeTZyNXVMa1BZSFBwZzRDOGlvdHNfVU1tTWhRQ0JiVVl6WWlQaXlwWHhjYXNsY2Ntamt5a2hCYVJoRFdHc2VpZ0ZGWF82eUJPa0R1ak5xZHJyS1ZxOVRsRnFtUHJsazkzSEZ6VHhwM29jQWNvVVFNRVlCZldMOUU1RUNILXY1SU",
+   "source": "DerWesten",
+   "date": "2026-12-25T09:39:03.000Z",
    "tags": [
     "Transfer"
    ]
@@ -115,6 +125,16 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
+   "title": "Ermittlungen gegen vier Beschuldigte eingestellt: 1. FC Köln muss bitteres Transferfiasko abhaken",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVmh4a0pxdWduSW5fQ25NdHdvMmlEVXpkcnFINHhLbjMtTzFnZk1hUjBvUkcyeW03TUVDeHZKT0p3UnF3a0gtei1sdU1XbmhpQV9mNlJWd1Z6STRvY3hiODFjNnJ1R25ucDR1Ymc5akJ6R1pkcURZU0hNeGZJcEF4MEViUUE1UDBWRC00cG9JYzZULU9RVXM0NGF2am81VE5BR05LU05DNklacnE4Yms1WVVXVXUtSWw5eFNzajZKRHotcHI1b1ZuekRsWQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOVmh4a0pxdWduSW5fQ25NdHdvMmlEVXpkcnFINHhLbjMtTzFnZk1hUjBvUkcyeW03TUVDeHZKT0p3UnF3a0gtei1sdU1XbmhpQV9mNlJWd1Z6STRvY3hiODFjNnJ1R25ucDR1Ymc5akJ6R1pkcURZU0hNeGZJcEF4MEViUUE1UDBWRC00cG9JYzZULU9RVXM0NGF2am81VE5BR05LU05DNklacn",
+   "source": "Absolut Fussball",
+   "date": "2026-12-23T15:30:43.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "2. Liga: 1. FC Köln holt Leihspieler zurück, zwei Bochum-Konkurrenten legen nach",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHNPdXJ3OW5Sa3lwdHlScWJINUx5T1p6TExZdDN3bjVDeFdFb09SZkJaSnhkZDNGTEw0V3h6NEo1b3Z3RWJuNVZobEhneWlleHNyVzhDM1EwWW1jZzIyNHAzZzBJLWpLelg4UFdJdmM1c0xGOUxOcEJzRTRvUXExZ3FpMTI4d2lhOUdYUDloNGdyTTJ2dGZJZml2ZUV6UkxtVUhDLU9TQnM3Sjh4eWl2bk1sb2lUV0JaUDBEWFpPcXFfYzBWTHhIeTV1MENoU0xOOHc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHNPdXJ3OW5Sa3lwdHlScWJINUx5T1p6TExZdDN3bjVDeFdFb09SZkJaSnhkZDNGTEw0V3h6NEo1b3Z3RWJuNVZobEhneWlleHNyVzhDM1EwWW1jZzIyNHAzZzBJLWpLelg4UFdJdmM1c0xGOUxOcEJzRTRvUXExZ3FpMTI4d2lhOUdYUDloNGdyTTJ2dGZJZml2ZUV6UkxtVUhDLU9TQnM3Sj",
@@ -182,26 +202,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-23T12:34:00.000Z",
    "tags": [
     "Personal"
-   ]
-  },
-  {
-   "title": "Fußball-Bundesliga: Verfahren im Transferstreit um Kölns Potocnik beendet",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtV1FmM2VHNkNnNDV6V2VxN3dFLUZuUkszcF9DNmFIdHVxQ2hTZUNNVTc1MW9DYUFjRnhieVJQRm5jVElHaUNEQUVjcnl0bHhXUTJrTA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtV1FmM2VHNkNnNDV6V2VxN3dFLUZuUkszcF9DNmFIdHVxQ2hTZUNNVTc1MW9DYUFjRnhieVJQRm5jVElHaUNEQUVjcnl0bHhXUTJrTA?oc=5\" target=\"_blank\">Fußball-Bundesliga: Verfahren im Transferstreit um Kölns Potocnik beendet</a>&nbsp;&nbsp;<fon",
-   "source": "Allgäuer Zeitung",
-   "date": "2026-12-23T11:41:08.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "1. FC Köln: Justiz beendet Transferstreit um Potocnik - Stürmer wartet bei RWE auf Durchbruch",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb0ZYbHhfWWVrWmNSSWl2aUR6STFpWWZuTmZyZXFNaExaMVk4YUVmdXZLYlVHS3l0eEV2Ums5MUk5aFJtS2lGMjJITzJjM0FyN3VVZW5kVEFIa2I1Z3lEUjJ1MHRUX2FDbW5nbzRZN1VXNXRoSjFnWWR0MUZkMVVacjA4MU0weHRTRW1yUFhrMWVBNThJVm41bjM0RnJRRHFtUTdHUURmUXFPcjQ0X2tka1VIS2hFUkpZRUFFNFMtTmdOVmktTC1Ba2c3UGlqZWJyVTQ3VTRGd19mOWNicWRvclRrSW0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb0ZYbHhfWWVrWmNSSWl2aUR6STFpWWZuTmZyZXFNaExaMVk4YUVmdXZLYlVHS3l0eEV2Ums5MUk5aFJtS2lGMjJITzJjM0FyN3VVZW5kVEFIa2I1Z3lEUjJ1MHRUX2FDbW5nbzRZN1VXNXRoSjFnWWR0MUZkMVVacjA4MU0weHRTRW1yUFhrMWVBNThJVm41bjM0RnJRRHFtUTdHUURmUXFPcj",
-   "source": "RevierSport online",
-   "date": "2026-12-23T07:51:48.000Z",
-   "tags": [
-    "Transfer"
    ]
   }
  ]
