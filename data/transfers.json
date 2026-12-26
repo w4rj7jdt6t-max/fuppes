@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:00:16.346Z",
+ "updated": "2026-12-26T05:55:29.753Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -87,6 +87,20 @@
    ]
   },
   {
+   "title": "BMW statt Audi beim FC Bayern? Hainer erklärt die Gerüchte",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDd4b3loUGZOcG1tYUh3b3NJQmxIQUZfNDh1cWpvRmk2RE9abVRJUFdZdG05UHZjLVNDUDRPcWJZVm40a2FPRjEwM2hqM0VoQkd2YU9YUVBaNzJselZKV0lZOXJIUUpvX2FCYXdSR1h5TS1BRm1xeTZpR0JNVFlEMmdVUFRfMFlHQWpBQkVudWlwY202ODJn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDd4b3loUGZOcG1tYUh3b3NJQmxIQUZfNDh1cWpvRmk2RE9abVRJUFdZdG05UHZjLVNDUDRPcWJZVm40a2FPRjEwM2hqM0VoQkd2YU9YUVBaNzJselZKV0lZOXJIUUpvX2FCYXdSR1h5TS1BRm1xeTZpR0JNVFlEMmdVUFRfMFlHQWpBQkVudWlwY202ODJn?oc=5\" target=\"_blank\">BMW",
+   "source": "FCBinside",
+   "date": "2026-12-25T15:00:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Winter-Transfer? Bayern bietet Profi in Barcelona an",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0tDTEhsTGVsQ2FQSzZBaE5wTkJtV1VOc0Q4aUZwRk1RdjA2WmRrTzhTUmlHU1lsbUdSbjR4Z0hLcVRnSjNTNTV1RUttdnFRbjVwTG1za25BblREZndSRzdXWE1FMFR2bkR4enVwM0ZzakRKWlo1bHdueEQ4N3pVSVg1SVBIc0U?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0tDTEhsTGVsQ2FQSzZBaE5wTkJtV1VOc0Q4aUZwRk1RdjA2WmRrTzhTUmlHU1lsbUdSbjR4Z0hLcVRnSjNTNTV1RUttdnFRbjVwTG1za25BblREZndSRzdXWE1FMFR2bkR4enVwM0ZzakRKWlo1bHdueEQ4N3pVSVg1SVBIc0U?oc=5\" target=\"_blank\">Winter-Transfer? Bayern ",
@@ -96,34 +110,6 @@
    "clubs": [
     "Bayern",
     "Barcelona"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Real Madrid lässt Franco Mastantuono in Florenz - Transfers, News und Gerüchte",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVmlhbjJjZGtneTVubDhDakR4NVZfNWZNNkMzQkJqQm9mRFFmNHdXUW92dURXZTBYemV6TFpJTjV0Q3VKdzRWNlBSSTRoYVNSVzJQdjJaWTFjQmlwOHFFNzFFVFdDTEM2eEZNODlPRTNaWW1EUHFXS25aT0M5X1JVV1dOMDZHVTliaFVsZkpXNmdNckFodkp5T2pvN3NGSjhPTDByaXVRdDNGUUlUalQzaVpQN1JEVkpISDQxTGVlRjQxODJiWVVEcWg5V2F1MDVLWFVyOGdXU3lBSi11cWRFVUZpbTFBb2FDOHZWZVl6QnFwRTdwNzViSlpxSmgyTTVnd3REanB2WnQ2Zw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxNVmlhbjJjZGtneTVubDhDakR4NVZfNWZNNkMzQkJqQm9mRFFmNHdXUW92dURXZTBYemV6TFpJTjV0Q3VKdzRWNlBSSTRoYVNSVzJQdjJaWTFjQmlwOHFFNzFFVFdDTEM2eEZNODlPRTNaWW1EUHFXS25aT0M5X1JVV1dOMDZHVTliaFVsZkpXNmdNckFodkp5T2pvN3NGSjhPTDByaXVRdDNGUU",
-   "source": "SPOX",
-   "date": "2026-12-25T13:01:11.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Fußballtransfers: Gerüchte und News im Transferticker - Spektakulärer Vinícius-Deal bei Arsenal?",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
-   "source": "SPORT1",
-   "date": "2026-12-25T12:27:43.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
    ],
    "tags": [
     "Gerücht"
@@ -233,7 +219,7 @@
    "title": "Transfer-Ticker: Verscherbelt Galatasaray Ex-Bayern-Star Leroy Sane?",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDBxNG44VV9SeUJzWjdxYTNwaGdJU2VyZDRkU3pQdDVaZjlUYUxJYzlmZm9WWEZvOEc5aXRhVGZMeUQzdEVTNFRLbjJJbzRGNkYxelIxa05INzg4TFJ2VEg4VkxCWUs0aUVGVjNQWXc1YjJSMS11QVBEekU4RXprcU9lQ05rMk16Z1ZHcXJ1VG9jYXRRZGlNNzJHcDBVeTBtZGZrbHFXMA?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDBxNG44VV9SeUJzWjdxYTNwaGdJU2VyZDRkU3pQdDVaZjlUYUxJYzlmZm9WWEZvOEc5aXRhVGZMeUQzdEVTNFRLbjJJbzRGNkYxelIxa05INzg4TFJ2VEg4VkxCWUs0aUVGVjNQWXc1YjJSMS11QVBEekU4RXprcU9lQ05rMk16Z1ZHcXJ1VG9jYXRRZGlNNzJHcDBVeTBtZGZrbHFXMA?oc=",
-   "source": "sport.de",
+   "source": "Sport.de",
    "date": "2026-12-25T08:04:00.000Z",
    "fee": null,
    "clubs": [
@@ -355,6 +341,20 @@
    ],
    "tags": [
     "Vertrag"
+   ]
+  },
+  {
+   "title": "Fußballtransfers: Gerüchte und News im Transferticker - Spektakulärer Vinícius-Deal bei Arsenal?",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
+   "source": "SPORT1",
+   "date": "2026-12-24T12:45:54.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {

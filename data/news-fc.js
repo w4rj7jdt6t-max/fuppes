@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-26T00:00:14.910Z",
+ "updated": "2026-12-26T05:55:28.291Z",
  "items": [
   {
    "title": "El-Mala-Abschied im Sommer? „Da müsste schon einiges zusammenkommen“",
