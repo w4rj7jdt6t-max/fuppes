@@ -1,7 +1,19 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-27T18:53:33.738Z",
+ "updated": "2026-12-27T23:56:46.524Z",
  "items": [
+  {
+   "title": "Rückkehr nach Frankreich? FC hat kein Interesse an Leihgeschäft",
+   "link": "https://geissblog.koeln/2026/12/rueckkehr-nach-frankreich-fc-hat-kein-interesse-an-leihgeschaeft/",
+   "summary": "Transfergerücht aus Frankreich: Angeblich ist Le Havre AC an einer Leihe von Gideon Mensah interessiert. Doch der 1. FC Köln hat keine Intention den Linksverteidiger... Der Beitrag Rückkehr nach Frankreich? FC hat kein Interesse an Leihgeschäft erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-27T21:32:25.000Z",
+   "tags": [
+    "Gerücht",
+    "Leihe",
+    "Personal"
+   ]
+  },
   {
    "title": "Nationalspieler Said El Mala bleibt in Köln: Zehn Tore, Vertrag bis 2031, kein Wechsel",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkhwNGh3a3UyMnF3cjd3SkhqQWJLelV2cGgyaGJfcVpEVFRMczBQRm1qTmx4Y3BNSWszWDN1U2xpOGpGS21zY05BbEMxRDQ1TVZMV1gwS21OakNkd3g2Q182aExEMlFQT2wwN1ZfYmNPQi12UGlIWHk3VHNCejVramVwbklkM2o4RGE1d2xKeHRMOHVxMXg3M0Q4MW95VUE2VmlHa25ZRjFnUDBUc3lj?oc=5",
@@ -20,6 +32,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-27T18:31:46.000Z",
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Marvin Ducksch ablösefrei zu haben: Köln und Schalke in der Verlosung",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlhtUk9ObUFlTElrYmZhdVpqU1YxYXhlUkJSNDQ4cE4zR09iUmVzalAzNVRJd2xiVmhDekZhX3ZwdS02SGhTNk40ZkFtcDdNemd2SEhiS05lWk9QZmxlNldkaVp4Z094bHpKcGRKQTBUMlVpQnhGenFocTJabEhwMDZDaDFBdi05UkRFYjBsRlR2LXgzUmpnM3o4U20?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlhtUk9ObUFlTElrYmZhdVpqU1YxYXhlUkJSNDQ4cE4zR09iUmVzalAzNVRJd2xiVmhDekZhX3ZwdS02SGhTNk40ZkFtcDdNemd2SEhiS05lWk9QZmxlNldkaVp4Z094bHpKcGRKQTBUMlVpQnhGenFocTJabEhwMDZDaDFBdi05UkRFYjBsRlR2LXgzUmpnM3o4U20?oc=5\" target=\"_bla",
+   "source": "Fussball Europa",
+   "date": "2026-12-27T17:38:12.000Z",
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -182,26 +204,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-23T16:12:00.000Z",
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Ermittlungen gegen vier Beschuldigte eingestellt: 1. FC Köln muss bitteres Transferfiasko abhaken",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVmh4a0pxdWduSW5fQ25NdHdvMmlEVXpkcnFINHhLbjMtTzFnZk1hUjBvUkcyeW03TUVDeHZKT0p3UnF3a0gtei1sdU1XbmhpQV9mNlJWd1Z6STRvY3hiODFjNnJ1R25ucDR1Ymc5akJ6R1pkcURZU0hNeGZJcEF4MEViUUE1UDBWRC00cG9JYzZULU9RVXM0NGF2am81VE5BR05LU05DNklacnE4Yms1WVVXVXUtSWw5eFNzajZKRHotcHI1b1ZuekRsWQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOVmh4a0pxdWduSW5fQ25NdHdvMmlEVXpkcnFINHhLbjMtTzFnZk1hUjBvUkcyeW03TUVDeHZKT0p3UnF3a0gtei1sdU1XbmhpQV9mNlJWd1Z6STRvY3hiODFjNnJ1R25ucDR1Ymc5akJ6R1pkcURZU0hNeGZJcEF4MEViUUE1UDBWRC00cG9JYzZULU9RVXM0NGF2am81VE5BR05LU05DNklacn",
-   "source": "Absolut Fussball",
-   "date": "2026-12-23T15:30:43.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Köln bricht Bakatukanda-Leihe ab",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbjRadGVHX1BEQ1Z5WWNxZ0JLaTNKd0VtWnUwanYta21DR1EtOFUyc2xKUDV0N0NOZmpaNHdBRHloQjFzcllrMm5MMTBaZERKbW11bnZ2TmNTZFRMOVN1Y1hJVE1IcXZsQkxIYmRob1p0ZWpRUUc4cWEzZ2dfX3U5dld4SkdYM1VYTGJ1akZSNUdhZzlPTE5r?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQbjRadGVHX1BEQ1Z5WWNxZ0JLaTNKd0VtWnUwanYta21DR1EtOFUyc2xKUDV0N0NOZmpaNHdBRHloQjFzcllrMm5MMTBaZERKbW11bnZ2TmNTZFRMOVN1Y1hJVE1IcXZsQkxIYmRob1p0ZWpRUUc4cWEzZ2dfX3U5dld4SkdYM1VYTGJ1akZSNUdhZzlPTE5r?oc=5\" target=\"_blank\">Köl",
-   "source": "LigaInsider",
-   "date": "2026-12-23T14:33:40.000Z",
-   "tags": [
-    "Leihe"
    ]
   }
  ]

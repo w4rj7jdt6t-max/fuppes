@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-27T18:53:35.217Z",
+ "updated": "2026-12-27T23:56:48.083Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,10 +44,24 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "BVB-Interesse an Mittelfeld-Star bestätigt: Das ist der Haken",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0h2Z0w5YzFVUEpab2lIRkRKNmhWRUxyeU9ZVUVPQ3ZiSm9IUkZaNGJBY0drZHZRT2tISkdmUnF0bm1mM1FmYkM1M2J2YW5WT2U3bG5CUFVYQ0FMQ09JQkppb1RnbjJ5S3ZEeEhabm5UZ0t4c0x0cko1Tlg4c0FDczkxZV80Vi1K?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0h2Z0w5YzFVUEpab2lIRkRKNmhWRUxyeU9ZVUVPQ3ZiSm9IUkZaNGJBY0drZHZRT2tISkdmUnF0bm1mM1FmYkM1M2J2YW5WT2U3bG5CUFVYQ0FMQ09JQkppb1RnbjJ5S3ZEeEhabm5UZ0t4c0x0cko1Tlg4c0FDczkxZV80Vi1K?oc=5\" target=\"_blank\">BVB-Interesse an Mittel",
+   "source": "fussballdaten.de",
+   "date": "2026-12-27T20:40:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "FC Bayern: Transfer-Flirt Marcus Rashford meldet sich nach 756 Tagen zurück",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSHFMMkpYSm8wd2lVSWhFV0F2TGF1aGh2UE9Sdy1FMHh6S1dwTnpOREpGLURnbUx1LXBXS3lMYkhhMFhESXZqTkV2MTNjbG5XaVdETHlndGRQT3ExT2tZSXFZUjlBTGRzLTVtVkFJTXdpRVRyRjBCdi01dm5MRnNaT3lzQ2FkRTlzNlZQc3pJS19GdFVTVnpOWFFISEJYeFU5LVNGVFVqc1R0a29lOU55dm0yZw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOSHFMMkpYSm8wd2lVSWhFV0F2TGF1aGh2UE9Sdy1FMHh6S1dwTnpOREpGLURnbUx1LXBXS3lMYkhhMFhESXZqTkV2MTNjbG5XaVdETHlndGRQT3ExT2tZSXFZUjlBTGRzLTVtVkFJTXdpRVRyRjBCdi01dm5MRnNaT3lzQ2FkRTlzNlZQc3pJS19GdFVTVnpOWFFISEJYeFU5LVNGVFVqc1R0a2",
-   "source": "Sport.de",
+   "source": "sport.de",
    "date": "2026-12-27T18:41:00.000Z",
    "fee": null,
    "clubs": [
@@ -80,21 +94,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Tottenham"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern: ManUnited-Legende reagiert auf Rashford-Gerüchte",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSU8wUzJRU1dGWjdWa0ZjODBBNll6TGJsLXk1cy1hMzhnQkpvX3ZSR0JONzV3NHJvX0wyY01fU1V0NmlKU0dzc1hfZFc4V3BnS0lZR1dodXFsWHhsc0tiRUF1LXRYd2JtRW83cWh5TTVFQ2NRZ0ppc1lpTFpWeVRINXZSaVo1SXhxNUtrTkdKVzhpb1IzSTI1SjVzTXlULXJPb3FsZXBpaVZvSy1V?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOSU8wUzJRU1dGWjdWa0ZjODBBNll6TGJsLXk1cy1hMzhnQkpvX3ZSR0JONzV3NHJvX0wyY01fU1V0NmlKU0dzc1hfZFc4V3BnS0lZR1dodXFsWHhsc0tiRUF1LXRYd2JtRW83cWh5TTVFQ2NRZ0ppc1lpTFpWeVRINXZSaVo1SXhxNUtrTkdKVzhpb1IzSTI1SjVzTXlULXJPb3FsZXBpaVZvSy",
-   "source": "SPORT1",
-   "date": "2026-12-27T16:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "ManUnited"
    ],
    "tags": [
     "Gerücht"
@@ -144,17 +143,17 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Winter-Transfer für die Offensive? Argentinien-Star wurde Bayern angeboten",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3d5SzV6MWVMQ0t0MXcxWDF1bTZjUFhLTVhadmF6ZjI2b1BoVUNaZm42UVB2RFBoemEwSmJab2FuQXF3SDZiZkZzdFoxSjJ3TlhWdlZwTDFiUDVLek03bkU1eWYycjNWTmNmOHM3OTV6azV4X0NKT25PLUdSSDVNQkhUUWpsYnhLcU5pNzdlcVZ5NllmQXNuX3pFQUNSaWROQzhPSDVQQmw5akE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3d5SzV6MWVMQ0t0MXcxWDF1bTZjUFhLTVhadmF6ZjI2b1BoVUNaZm42UVB2RFBoemEwSmJab2FuQXF3SDZiZkZzdFoxSjJ3TlhWdlZwTDFiUDVLek03bkU1eWYycjNWTmNmOHM3OTV6azV4X0NKT25PLUdSSDVNQkhUUWpsYnhLcU5pNzdlcVZ5NllmQXNuX3pFQUNSaWROQzhPSDVQQmw5ak",
-   "source": "FCBinside",
-   "date": "2026-12-27T16:00:22.000Z",
+   "title": "Diese BVB-Volltreffer zeigen, wie wichtig ein Transfer-Winter werden kann",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObmpxYnczdlJ4SU5IV1VMblNRb25mWlBBTDZMcEJ5TkxKR192UmZ2a3ltYUlTTmtxeDJqNHN6eFVGaUZ6dFo5enM5bTJsUUNnRlZrekdZRHhHSGs4VFdmczdVM1VTYjcxYlhmRU1NRWl3aUxLQm5OdzJEc3BJRUJGOTlFMlhRcW9JR0ZFV1ZLMUFUX3JuX0RpX1p4Q2JDUTFaNS0xd0JZYlExX3VTZlhOSHk1eW00MDFvaFdkbnlTeGNEdV9jRXpIbndzYTZSM0ppT1RSOTRzdEhVTzU0R3A0ZnFzZW5oS0I4b3hn?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxObmpxYnczdlJ4SU5IV1VMblNRb25mWlBBTDZMcEJ5TkxKR192UmZ2a3ltYUlTTmtxeDJqNHN6eFVGaUZ6dFo5enM5bTJsUUNnRlZrekdZRHhHSGs4VFdmczdVM1VTYjcxYlhmRU1NRWl3aUxLQm5OdzJEc3BJRUJGOTlFMlhRcW9JR0ZFV1ZLMUFUX3JuX0RpX1p4Q2JDUTFaNS0xd0JZYlExX3",
+   "source": "WAZ",
+   "date": "2026-12-27T15:45:00.000Z",
    "fee": null,
    "clubs": [
-    "Bayern"
+    "BVB"
    ],
    "tags": [
-    "Gerücht"
+    "Transfer"
    ]
   },
   {
@@ -166,35 +165,6 @@ window.FUPPES_DATA["transfers"] = {
    "fee": null,
    "clubs": [
     "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "FC Bayern: Transfer-Forderung von Joshua Kimmich enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQnpGVGNZMWtWNDVjN3J5Sng5VklHOEZ1RmI3NzJKd0o2VURVTURuVVd3T3p5Q19LOWliR1FsTGE0b3pXZ01XWGxQYkpCSkMtOVF3UjZVZmpvemQ1bnYwVkF4Rk9EQmxoM3VKb1piSGRFd3BzLTc5bWNoXzQtX0tqRF83VG9SYjZrTzU3UllINnBZZkVha0t0bFJHZnZ0aXZmaEtN?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOQnpGVGNZMWtWNDVjN3J5Sng5VklHOEZ1RmI3NzJKd0o2VURVTURuVVd3T3p5Q19LOWliR1FsTGE0b3pXZ01XWGxQYkpCSkMtOVF3UjZVZmpvemQ1bnYwVkF4Rk9EQmxoM3VKb1piSGRFd3BzLTc5bWNoXzQtX0tqRF83VG9SYjZrTzU3UllINnBZZkVha0t0bFJHZnZ0aXZmaEtN?oc=5\" tar",
-   "source": "Fussball Transfers",
-   "date": "2026-12-27T14:36:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Borussia Dortmund - Transfer-News: Top-Talent im Visier des BVB ++ Bundesliga-Star darf wechseln",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcHhCYWpnalk5b0lBQWswUG5uc3BraXNjQnl0aE1GeUxrUE1IWXQwQUNDdFJIOGRGbWkyaGRFaE1qUmZHZUtjMkEtWWxMemp1S0VydEdILV9LbXA0cE8ydXdXdExXbVFjNnR5ZFRfZ0gwQ25oNkkzS2tCMlJDLUc2cXpRemRmNnZRd05YeUFJd2FHaE5YS28zNWdPTGJibzlpQVdjYTNLeDk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcHhCYWpnalk5b0lBQWswUG5uc3BraXNjQnl0aE1GeUxrUE1IWXQwQUNDdFJIOGRGbWkyaGRFaE1qUmZHZUtjMkEtWWxMemp1S0VydEdILV9LbXA0cE8ydXdXdExXbVFjNnR5ZFRfZ0gwQ25oNkkzS2tCMlJDLUc2cXpRemRmNnZRd05YeUFJd2FHaE5YS28zNWdPTGJibzlpQVdjYTNLeDk?oc",
-   "source": "DerWesten",
-   "date": "2026-12-27T13:41:18.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund",
-    "BVB"
    ],
    "tags": [
     "Transfer"
@@ -314,6 +284,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Eklatantes Verlustgeschäft für den FC Bayern? Sacha Boey angeblich vor Winter-Wechsel",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVUQtS3J1TDQwR01FM0dtV0JyVWRmQm9WMEI4QTFKalVjRUF0ai1yNUhuYXhxOEJVcVM0djBDYUMzSnJrcnFORjdleFVCSjJEWFhkZDBvSFB5TUN6aWZQSmRRZU4ta2dZNlZxVDMtVllaZElQbklNb1VZTDdDSUNXNHJzNGQ4MWZGdERnSzBReVRCU0ZhQVQxMHRNV2dUaUtCV09NYVZ5Y3lBbXpRNHA1UGpuLWN2UXFSZndjRmtVVGI0d1JfQV90ZUFMTFFDTENIN0pHcEdabEMzMjZD?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVUQtS3J1TDQwR01FM0dtV0JyVWRmQm9WMEI4QTFKalVjRUF0ai1yNUhuYXhxOEJVcVM0djBDYUMzSnJrcnFORjdleFVCSjJEWFhkZDBvSFB5TUN6aWZQSmRRZU4ta2dZNlZxVDMtVllaZElQbklNb1VZTDdDSUNXNHJzNGQ4MWZGdERnSzBReVRCU0ZhQVQxMHRNV2dUaUtCV09NYVZ5Y3lBbX",
+   "source": "SPOX",
+   "date": "2026-12-27T08:38:51.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Bayern-Abgang bahnt sich an",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HZXFkMUVsVWxwOTNnOTA1SnUzVk9mczJOTzZpb0twYVJhZ21IRGFaMEx1YVoxTm1vb2Z1WjY5WGlBYktvMUFnblh6aXUyc1JXMVhZcnhYbzRDQ0NaeHBoMGRSQ1NtS0xZVF9VLWlHdw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5HZXFkMUVsVWxwOTNnOTA1SnUzVk9mczJOTzZpb0twYVJhZ21IRGFaMEx1YVoxTm1vb2Z1WjY5WGlBYktvMUFnblh6aXUyc1JXMVhZcnhYbzRDQ0NaeHBoMGRSQ1NtS0xZVF9VLWlHdw?oc=5\" target=\"_blank\">Bayern-Abgang bahnt sich an</a>&nbsp;&nbsp;<font color=\"#",
@@ -328,24 +312,10 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern: Angebot für Sacha Boey enthüllt",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWFZY1JDSEVaRDdHRmRZeVo2RFBjcWJHUGRraUlPOXZ3d09yNmhBdldtTENjSXAwbjdFSEI5NzJvREJoWTlkMngtRThpbk9DbGRYUUNuQWFxUFV6QkJxeHpWX0hiMlVSeGcwWUprbGVuZWlJcHdOZmxCZFZwc0tleXBXT0pUU1QxWGpOMGRlVlBSejBj?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWFZY1JDSEVaRDdHRmRZeVo2RFBjcWJHUGRraUlPOXZ3d09yNmhBdldtTENjSXAwbjdFSEI5NzJvREJoWTlkMngtRThpbk9DbGRYUUNuQWFxUFV6QkJxeHpWX0hiMlVSeGcwWUprbGVuZWlJcHdOZmxCZFZwc0tleXBXT0pUU1QxWGpOMGRlVlBSejBj?oc=5\" target=\"_blank\">FC Baye",
-   "source": "Fussball Transfers",
-   "date": "2026-12-27T07:40:18.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Transfer-Ticker: Premier-League-Star zum FC Bayern?",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX2JUSGh5N2hDZXNRRWIzU3VTMWQ4RVhwVFpxZWo4bEtGUjJVMHJrZVpnRjhfdkpWNGRESHRtZkRLbW9FcE9Tanhya0xoLXdNTG92ZVN2ZGRLb2Q1UEdjTnBnRnN4cW1FYk12ejI0RFZJWDBWdVR6bzV0RXBIU2RVOEtlYS1FeHZLMnBFMHI2VTY?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOX2JUSGh5N2hDZXNRRWIzU3VTMWQ4RVhwVFpxZWo4bEtGUjJVMHJrZVpnRjhfdkpWNGRESHRtZkRLbW9FcE9Tanhya0xoLXdNTG92ZVN2ZGRLb2Q1UEdjTnBnRnN4cW1FYk12ejI0RFZJWDBWdVR6bzV0RXBIU2RVOEtlYS1FeHZLMnBFMHI2VTY?oc=5\" target=\"_blank\">Transfer-Tic",
-   "source": "Sport.de",
+   "source": "sport.de",
    "date": "2026-12-27T06:30:00.000Z",
    "fee": null,
    "clubs": [
@@ -382,6 +352,34 @@ window.FUPPES_DATA["transfers"] = {
    "tags": [
     "Gerücht",
     "Vertrag"
+   ]
+  },
+  {
+   "title": "Transfercoup im Winter? Bayern erhält ersten Korb für England-Star",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQW8zUlMzTTJpbWk3cDlFSmtJLTZxT1hCZHJmblJVWnZOaG9qbmRHTENjUlNaNERmN095RlVEZV9nYXh4MUluYXY3ZnRoTFRrWEJIS1FZZnpEQ0EwLTVNTkQ0REl5V3VqaW1oYlozeVV2Z0Y0dF9QeWpySnU1TktnbEQwTW5rVnJMa2J3TWNiWmJjRGxOUGo3eHBR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPQW8zUlMzTTJpbWk3cDlFSmtJLTZxT1hCZHJmblJVWnZOaG9qbmRHTENjUlNaNERmN095RlVEZV9nYXh4MUluYXY3ZnRoTFRrWEJIS1FZZnpEQ0EwLTVNTkQ0REl5V3VqaW1oYlozeVV2Z0Y0dF9QeWpySnU1TktnbEQwTW5rVnJMa2J3TWNiWmJjRGxOUGo3eHBR?oc=5\" target=\"_blank\"",
+   "source": "fussballdaten.de",
+   "date": "2026-12-26T18:55:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Fußball: Geldwäsche-Verdacht um Millionen-Transfer von Liverpool-Star!",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORWt5Vm5VMnhNNFFKd0VTZmU4M0MyNVVGdmxsSmQxaTdBQVBFckUwN05PWko3anIxNC1YV1l6WUtWQkpCZnhiMHg2ZkRVVGNSZWdFUFMzTmM4ZnhLUURveHNHbDF5cXpJaUVDWHNZZkdSaUloLVVJMDhJVGY2VVBjZ0NWeld6VUJ6QmMtYnh6MFl6bEpINEhIOVFtWEgxdTlMa0pya0F4dzZzdWNSWWM5b1FWbXhaY0Rlb2RzRlFtODF5SkQ2M3JZMTdIVDg4SmtUcm90ZTEwczdzZkJPRVB0VWhua3k3MVhDTGR3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxORWt5Vm5VMnhNNFFKd0VTZmU4M0MyNVVGdmxsSmQxaTdBQVBFckUwN05PWko3anIxNC1YV1l6WUtWQkpCZnhiMHg2ZkRVVGNSZWdFUFMzTmM4ZnhLUURveHNHbDF5cXpJaUVDWHNZZkdSaUloLVVJMDhJVGY2VVBjZ0NWeld6VUJ6QmMtYnh6MFl6bEpINEhIOVFtWEgxdTlMa0pya0F4dzZzdW",
+   "source": "Sport Bild",
+   "date": "2026-12-26T18:28:27.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
    ]
   }
  ]
