@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-26T23:41:12.473Z",
+ "updated": "2026-12-27T05:48:07.710Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,10 +44,10 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Transfer im Winter?: Berichte: FC Bayern mit Interesse an Engländer Rashford - Fußball - Nachrichten und Aktuelles",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQUdNZFp0V0IzdnRaelRoSG5SenFUYkczcVZES1AtUV9rMGNMR0czc2hURUd3MV9XNWhPRm45UlVXLV9OR2pJVVo5eXQ2NDRjaVpmWEFNcDRqRDVuWnlmMk14VTJsZG1yWXNaUDI4cnFJREpJR21tT2NjbGgzMjVqSTNDSDY5TkxRZFdtaFNqQTRKSGN0QzRqQTAzSVlJQVRKcU9uU2hKUEdwZG0wY3dHRkx0VmtrRWNETzBDaWpTMnZsQnFSZEJ1U2Y0NHlkSWtHMHc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQUdNZFp0V0IzdnRaelRoSG5SenFUYkczcVZES1AtUV9rMGNMR0czc2hURUd3MV9XNWhPRm45UlVXLV9OR2pJVVo5eXQ2NDRjaVpmWEFNcDRqRDVuWnlmMk14VTJsZG1yWXNaUDI4cnFJREpJR21tT2NjbGgzMjVqSTNDSDY5TkxRZFdtaFNqQTRKSGN0QzRqQTAzSVlJQVRKcU9uU2hKUEdwZG",
-   "source": "Rhein-Neckar-Zeitung",
+   "title": "Berichte: FC Bayern mit Interesse an Engländer Rashford",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcGZqOHRma0pvWHFtWExVdlhQd09MSm5jQ2JTZ0lpTmxfRlBTbDVjTmZ3eVh3bVN1ME5WMkxsa0NjdDBnenBHVU9zRGUxMHFWamVmcGc2YTBkOTRGaVhtTHNkOVVJQmJVWDFzRWotVVNRWHoyZDI2N2t5eWgxdXV2YVMxVWg3Y2dCRzNySkRUazdJSlVNcmVtVUlYWkEwN2xaWWl3NktXVzU?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcGZqOHRma0pvWHFtWExVdlhQd09MSm5jQ2JTZ0lpTmxfRlBTbDVjTmZ3eVh3bVN1ME5WMkxsa0NjdDBnenBHVU9zRGUxMHFWamVmcGc2YTBkOTRGaVhtTHNkOVVJQmJVWDFzRWotVVNRWHoyZDI2N2t5eWgxdXV2YVMxVWg3Y2dCRzNySkRUazdJSlVNcmVtVUlYWkEwN2xaWWl3NktXVzU?oc",
+   "source": "Vodafone live",
    "date": "2026-12-26T21:54:00.000Z",
    "fee": null,
    "clubs": [
@@ -58,11 +58,11 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Marcus Rashford zum FC Bayern? Hohes Gehalt und United-Lage machen Transfer zur Mammutaufgabe",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdU5tV1ozcWctbGNEeW5wck5GM0R6Slpsb09NdnNDT3B2ckUxWnZjRTRxd3k5QUx4NFFwazRYSFY4RVI2ZFdVcW9YbWcwYVB4eldQanRwZUhaTVBjbXphc3pna0Y3dGlRUUE0OWNzM25EdWFYS090QnNVd3VwMU9ZRUJleGZXbFp1dXpQMjdhaVRIVU9zOGNjV2Ffb2p2YVVkeHpIdHJIMUtDb1N1?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdU5tV1ozcWctbGNEeW5wck5GM0R6Slpsb09NdnNDT3B2ckUxWnZjRTRxd3k5QUx4NFFwazRYSFY4RVI2ZFdVcW9YbWcwYVB4eldQanRwZUhaTVBjbXphc3pna0Y3dGlRUUE0OWNzM25EdWFYS090QnNVd3VwMU9ZRUJleGZXbFp1dXpQMjdhaVRIVU9zOGNjV2Ffb2p2YVVkeHpIdHJIMUtDb1",
-   "source": "TZ",
-   "date": "2026-12-26T21:01:23.000Z",
+   "title": "Transfer im Winter?: Berichte: FC Bayern mit Interesse an Engländer Rashford",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY0tuQ1RteGZlejIzYV9vN2xnNnlGQW5ZdUtlWFlEZ3hoMVlqWXFYbDNwX0cyT3BIajFNYkQydWwzcHd0a2FJczN6VWdqNTl3ZWs1Smo0MHBqazItbXViazBMbVJoTGNpRjhtNElydFllUWpHRm1zWWJrMzZXUTA5OTAwSm1RX0J4bTlKbTAzNFZTdE11anNMempyTk9yMmFjY3M3dG41TFB4Y1ZWSzdDUllCVXdndlNHdEFqQjkxbWVMYjg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY0tuQ1RteGZlejIzYV9vN2xnNnlGQW5ZdUtlWFlEZ3hoMVlqWXFYbDNwX0cyT3BIajFNYkQydWwzcHd0a2FJczN6VWdqNTl3ZWs1Smo0MHBqazItbXViazBMbVJoTGNpRjhtNElydFllUWpHRm1zWWJrMzZXUTA5OTAwSm1RX0J4bTlKbTAzNFZTdE11anNMempyTk9yMmFjY3M3dG41TFB4Y1",
+   "source": "Tagesspiegel",
+   "date": "2026-12-26T21:52:46.000Z",
    "fee": null,
    "clubs": [
     "Bayern"
@@ -86,22 +86,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Rashford-Leihe im Winter?: FC Bayern hat Kane-Ersatz von Man United im Visier",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOUYzWklvaFJWOEVwX0pna1JUOHY2SFpuZDNnc1RCN05rZm1ZZThaNTBPdzhoRXRINWFEWlc1d0VJZjNYTFp2Ym95S2NnSndmWUFKNzl2Ujc1Vkg3X2R2UWM4eWx1aWpucnlWSFUxaVpieHBZQkl3SnhtQXhyRFdtdDNkcG9TRU82U29vSWQxMXZaNEl3MklyQ0JkVmMycklhZE5B?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNOUYzWklvaFJWOEVwX0pna1JUOHY2SFpuZDNnc1RCN05rZm1ZZThaNTBPdzhoRXRINWFEWlc1d0VJZjNYTFp2Ym95S2NnSndmWUFKNzl2Ujc1Vkg3X2R2UWM4eWx1aWpucnlWSFUxaVpieHBZQkl3SnhtQXhyRFdtdDNkcG9TRU82U29vSWQxMXZaNEl3MklyQ0JkVmMycklhZE5B?oc=5\" tar",
-   "source": "n-tv.de",
-   "date": "2026-12-26T20:00:49.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Man United"
-   ],
-   "tags": [
-    "Gerücht",
-    "Leihe"
-   ]
-  },
-  {
    "title": "Winter-Leihe? FC Bayern hat bei England-Star Marcus Rashford angefragt",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeG9vdW1iNXVBaTRoMzR2ZmdpWlQzVnFfb0hoYlZpRWs4bGk5bkRvR0FhSHpnaEhfTGRHdmh1T0lSNkNLcUVGTnpBNUNKSE9IV2tlU0xtdnk0Q29DUkNQSWoxZzlFQTdRb1NWcEx3MmhFR0FwdEJMZnNhZWRBdnJLSjlhRXRTMXhGT3F4V2tuUE5QeTVzaUR4ajhKTnJyNTNWTjIxdTdVT3hkOEZ0THFyNW5DVlg1WUttMUUwNGp4cw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNeG9vdW1iNXVBaTRoMzR2ZmdpWlQzVnFfb0hoYlZpRWs4bGk5bkRvR0FhSHpnaEhfTGRHdmh1T0lSNkNLcUVGTnpBNUNKSE9IV2tlU0xtdnk0Q29DUkNQSWoxZzlFQTdRb1NWcEx3MmhFR0FwdEJMZnNhZWRBdnJLSjlhRXRTMXhGT3F4V2tuUE5QeTVzaUR4ajhKTnJyNTNWTjIxdTdVT3hkOE",
@@ -114,20 +98,6 @@ window.FUPPES_DATA["transfers"] = {
    "tags": [
     "Gerücht",
     "Leihe"
-   ]
-  },
-  {
-   "title": "Fußballtransfers: Gerüchte und News im Transferticker - Van Bommel ein Bayern-Kandidat?",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
-   "source": "SPORT1",
-   "date": "2026-12-26T19:25:10.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -242,6 +212,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "BVB mit Interesse an Mittelfeld-Taktgeber",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOenY3ZE92a01TYS03b3R0UnAwMGFybHZXcDVtSmxiUUpZMGVhZ0FoWm9OUHJsVnNrR2NPM3ZLcGlNczA3YTdOZU5JMlpwdWR3RnhwNUJFWHBsazlyT2lhaU4wMXhDRjNpdWpta2E0S3d0YWNlSEp5UXoxWElmY2Z6Yi1n?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOenY3ZE92a01TYS03b3R0UnAwMGFybHZXcDVtSmxiUUpZMGVhZ0FoWm9OUHJsVnNrR2NPM3ZLcGlNczA3YTdOZU5JMlpwdWR3RnhwNUJFWHBsazlyT2lhaU4wMXhDRjNpdWpta2E0S3d0YWNlSEp5UXoxWElmY2Z6Yi1n?oc=5\" target=\"_blank\">BVB mit Interesse an Mittelfeld",
+   "source": "fussballdaten.de",
+   "date": "2026-12-26T09:10:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Fußball-Transfergerüchte heute: Lieber Haaland oder Olise? Real Madrid hat Präferenz",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KSExmX3d2T1ZtSXhFZ3A5azRjOVNidG1RS0pIYkNwSVpielhFdVZWT3RFOVlybDZycEtHNHlteTNtQ1ZENXQxZHJSUVZTai1MbDVUZkZGcnFwV2FhTXh6elluQ2lSaFQzMzFNdEdSNnM?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1KSExmX3d2T1ZtSXhFZ3A5azRjOVNidG1RS0pIYkNwSVpielhFdVZWT3RFOVlybDZycEtHNHlteTNtQ1ZENXQxZHJSUVZTai1MbDVUZkZGcnFwV2FhTXh6elluQ2lSaFQzMzFNdEdSNnM?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: Lieber Haaland oder Olis",
@@ -253,6 +237,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Arsenal und Man Utd könnten im Januar Transferrekorde brechen",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZYmpLQUJXRkJqX2EweUY1YklGZ3YxcE94eVMyR3hheUZ3ZE5uMmhWdXJQUkdIOFZfMm9hanhiWDBVSkl3UmpRSkZsQ2dGaG8?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZYmpLQUJXRkJqX2EweUY1YklGZ3YxcE94eVMyR3hheUZ3ZE5uMmhWdXJQUkdIOFZfMm9hanhiWDBVSkl3UmpRSkZsQ2dGaG8?oc=5\" target=\"_blank\">Arsenal und Man Utd könnten im Januar Transferrekorde brechen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">懂",
+   "source": "懂球帝",
+   "date": "2026-12-26T07:20:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -329,6 +327,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Fußballtransfers: Gerüchte und News im Transferticker - Van Bommel ein Bayern-Kandidat?",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
+   "source": "SPORT1",
+   "date": "2026-12-25T12:27:43.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Rio Ngumoha: England-Legende rät von Wechsel zum FC Bayern ab",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY2lSVmNnc0JqMl8xUmdaZ0NZR2VzM0RONGhZZGlwM2tvWFliaENBTlVaTXo1Z3BndGphLWZxMEZPQTNQZmNSd0ZXbTdWN2s5MHNqTXRaRWZQYWZrMWdFUmd4b1NnaUhHQlZQbzltUjVBMVRCTnU2VGdxQ3o5YTJnWTg1azIyZGhzMnVFbEpvUWNHclpJRTFWRnJ2alRqRDVmamhRSzVrWXVnTnpmNG4w?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOY2lSVmNnc0JqMl8xUmdaZ0NZR2VzM0RONGhZZGlwM2tvWFliaENBTlVaTXo1Z3BndGphLWZxMEZPQTNQZmNSd0ZXbTdWN2s5MHNqTXRaRWZQYWZrMWdFUmd4b1NnaUhHQlZQbzltUjVBMVRCTnU2VGdxQ3o5YTJnWTg1azIyZGhzMnVFbEpvUWNHclpJRTFWRnJ2alRqRDVmamhRSzVrWXVnTn",
@@ -357,32 +369,18 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Vinícius-Deal? Arsenal wohl weiter an Real-Star interessiert",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1Z0RUtxRmRqWVNKaTk3ZzQ4a09DMkRCZl9hSjNkLVJKMWprdTdwZm9GNXRZUzZDYWkzckhpLUNudmVxMlptSF96enpJMlpEZlE1eFhWbFVaNDg0LUNKOXVpd3YteTdjTVF5NXIxT1ZEUzhHbTRvMG10aFZweXJ1TThQaWEtd2FBWGF1RUw0ak5mMzFxQ2VVSkY5Skg0c3JPWXZGY1k1bVM?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1Z0RUtxRmRqWVNKaTk3ZzQ4a09DMkRCZl9hSjNkLVJKMWprdTdwZm9GNXRZUzZDYWkzckhpLUNudmVxMlptSF96enpJMlpEZlE1eFhWbFVaNDg0LUNKOXVpd3YteTdjTVF5NXIxT1ZEUzhHbTRvMG10aFZweXJ1TThQaWEtd2FBWGF1RUw0ak5mMzFxQ2VVSkY5Skg0c3JPWXZGY1k1bVM?oc",
-   "source": "SPORT1",
-   "date": "2026-12-25T10:40:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Arsenal"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Kein Wechsel zum FC Bayern? Barça-Star hat klaren Wunschklub",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ0JHVDhuOE5GZFU5RjFvTlJwV3NQQmxRSmhXb2Fva0Q4aTVkZGhrWGVoM1BRLThTbHBDY2prTzl3d2NBbWxMT2ZiV1ZYQkEzb2RyU1k1M2U1NFRnQUh2ZHlfR1pfX05LelVMQkFMb1NRdVJQN0FkMTlOcVJSYmhpSlNpblpUWEZMWElWUjE1SQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ0JHVDhuOE5GZFU5RjFvTlJwV3NQQmxRSmhXb2Fva0Q4aTVkZGhrWGVoM1BRLThTbHBDY2prTzl3d2NBbWxMT2ZiV1ZYQkEzb2RyU1k1M2U1NFRnQUh2ZHlfR1pfX05LelVMQkFMb1NRdVJQN0FkMTlOcVJSYmhpSlNpblpUWEZMWElWUjE1SQ?oc=5\" target=\"_blank\">Kein Wechsel ",
+   "title": "Liverpool-Legende rät Bayern-Wunschspieler von Wechsel ab",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2xEVHg2Z0ZBMlV3VXlrbUN6aFh2bW5sMkxrbGxQSjY0bzhqeFlVNzhSWDNDdkZPaV90dE8ya24xYkZSVU5kMm1WeUFUZWpBZmhCVTh5V0dmMUxJUTB0dTAtR3cxZVVLNHN4UWNiUmlUenhxYTM0eFBEbFpOVm9HejN1NDRub1lrSmlFZ1JEQQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2xEVHg2Z0ZBMlV3VXlrbUN6aFh2bW5sMkxrbGxQSjY0bzhqeFlVNzhSWDNDdkZPaV90dE8ya24xYkZSVU5kMm1WeUFUZWpBZmhCVTh5V0dmMUxJUTB0dTAtR3cxZVVLNHN4UWNiUmlUenhxYTM0eFBEbFpOVm9HejN1NDRub1lrSmlFZ1JEQQ?oc=5\" target=\"_blank\">Liverpool-Leg",
    "source": "fussballdaten.de",
-   "date": "2026-12-25T09:00:00.000Z",
+   "date": "2026-12-25T11:20:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern",
-    "Barça"
+    "Liverpool"
    ],
    "tags": [
-    "Gerücht"
+    "Transfer"
    ]
   }
  ]
