@@ -1,7 +1,29 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-29T02:58:25.742Z",
+ "updated": "2026-12-29T12:35:33.528Z",
  "items": [
+  {
+   "title": "Nächste Trainer-Einigung: Führt die Spur nach Polen?",
+   "link": "https://geissblog.koeln/2026/12/naechste-trainer-einigung-fuehrt-die-spur-nach-polen/",
+   "summary": "Nach Lukas Kwasniok hat sich auch Frank Kaspari mit dem 1. FC Köln außergerichtlich auf eine Vertragsauflösung geeinigt. Verschlägt es das ehemalige Gespann der Geißböcke... Der Beitrag Nächste Trainer-Einigung: Führt die Spur nach Polen? erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-29T10:00:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Vertrag",
+    "Verein"
+   ]
+  },
+  {
+   "title": "Deutliche Trainer-Worte beim 1. FC Köln",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXZ4SjlkU0o4VzZYUUdFWmp4ei1qZXhDV3RoanhrTl9MTHhuQVpMUTFFd0I1OWhLQTV3Q25Rc1dsWkxoTkNqVXRjUEZ2U2Nwb3lkMWlmVlJJQ25BeWpXNGcyaXRhSW55Y09qTldQcjI0ZGJpWXR5R29ReV9sUjF5RTJQSzRvRUVIeTBCeUxQUXlWbXc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXZ4SjlkU0o4VzZYUUdFWmp4ei1qZXhDV3RoanhrTl9MTHhuQVpMUTFFd0I1OWhLQTV3Q25Rc1dsWkxoTkNqVXRjUEZ2U2Nwb3lkMWlmVlJJQ25BeWpXNGcyaXRhSW55Y09qTldQcjI0ZGJpWXR5R29ReV9sUjF5RTJQSzRvRUVIeTBCeUxQUXlWbXc?oc=5\" target=\"_blank\">Deutlich",
+   "source": "sport.de",
+   "date": "2026-12-29T05:48:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "FC-Missverständnis startet durch – 40-Millionen-Klausel nur Makulatur",
    "link": "https://geissblog.koeln/2026/12/fc-missverstaendnis-startet-durch-40-millionen-klausel-nur-makulatur/",
@@ -38,16 +60,6 @@ window.FUPPES_DATA["news-fc"] = {
    "summary": "Der 1. FC Köln auf Stürmer-Suche. Als einer der Kandidaten, die Sportchef Thomas Kessler abklopft, gilt Monacos Mika Biereth. Die Konkurrenz wird offenbar nicht kleiner.... Der Beitrag FC auf Stürmer-Suche: Diese Rolle könnte Musiala spielen erschien zuerst auf GEISSBLOG .",
    "source": "GEISSBLOG",
    "date": "2026-12-28T14:30:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Trainer-Klartext beim 1. FC Köln",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWtzeS03QXhWN2VIclZBLWhIZWw5VWp3Y0hKdkVDMHpKNHR6RVRTVUpjS0d2SFZHS3FNUXRHbkZxWGNpNnFuNnpqcXp4RlFETVgzN0sxZHBUcmJBb3ZlY1Jnb2RmRHl3NVNRWVhWRXNKU3VlZ1M4cWlXYlE3UlZlU0NRYndIY3l3NnRqYy1pTnZlOGJqMnBPeEI5ZnYzNnhHSUFPSzZjbw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxObWtzeS03QXhWN2VIclZBLWhIZWw5VWp3Y0hKdkVDMHpKNHR6RVRTVUpjS0d2SFZHS3FNUXRHbkZxWGNpNnFuNnpqcXp4RlFETVgzN0sxZHBUcmJBb3ZlY1Jnb2RmRHl3NVNRWVhWRXNKU3VlZ1M4cWlXYlE3UlZlU0NRYndIY3l3NnRqYy1pTnZlOGJqMnBPeEI5ZnYzNnhHSUFPSzZjbw?oc=",
-   "source": "Sport.de",
-   "date": "2026-12-28T12:21:00.000Z",
    "tags": [
     "Verein"
    ]
@@ -103,16 +115,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-27T18:48:00.000Z",
    "tags": [
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Machtwort am Geißbockheim: 1. FC Köln erteilt Interessenten bei Said El Mala eine Absage",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjYtbWlOek9xRktMNU4yN0xjcFR2aTA0U2ZDdW1QYjVkZ3ZlVlBOeG85LThWaXJjTlBpc0t1YUtveUpNd1ZGeHZzbTVIeTdfbGUxRjJFRDFtR25IcE03b0dKaUlyR2kyNGk2cTVpVGpmenZac1NZNEEtcWRTeVR6RGthZ2tYMnllWE9vTDRKZzJzWXdYU3FqTHBhUjVyNi14dHZoak1hSXdFY0dDUG81TVpwaHJpbER0V2FaNGdHTmxCdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjYtbWlOek9xRktMNU4yN0xjcFR2aTA0U2ZDdW1QYjVkZ3ZlVlBOeG85LThWaXJjTlBpc0t1YUtveUpNd1ZGeHZzbTVIeTdfbGUxRjJFRDFtR25IcE03b0dKaUlyR2kyNGk2cTVpVGpmenZac1NZNEEtcWRTeVR6RGthZ2tYMnllWE9vTDRKZzJzWXdYU3FqTHBhUjVyNi14dHZoak1hSXdFY0",
-   "source": "Absolut Fussball",
-   "date": "2026-12-27T18:31:46.000Z",
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -176,16 +178,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Kölner U21 in der Regionalliga: FC-Trainer zieht Bilanz – „spielen im Grunde mit einer U20“",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRTdfaUFMZXB4WERzUHBCczdsSXV0YktoTnlTajU1MGxFTHJCcDhtU0pDX2N5VUtGaUJzTVhhdklEMWx3MG1meDhMT3kxQTJaUU5HR2JBWG51blRvMzZSTXBKblBBdF85NkZGRVlDMDRobHplUGNoeVBwckhoeWo1TDdUNGg4M2JMN2hTWE9pMUd4Ujc0WUpCWEVCWW9JX0c2UEMzRDByV1pmT2czcUVhY3pScUNrZGo5ZmdkYVRB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQRTdfaUFMZXB4WERzUHBCczdsSXV0YktoTnlTajU1MGxFTHJCcDhtU0pDX2N5VUtGaUJzTVhhdklEMWx3MG1meDhMT3kxQTJaUU5HR2JBWG51blRvMzZSTXBKblBBdF85NkZGRVlDMDRobHplUGNoeVBwckhoeWo1TDdUNGg4M2JMN2hTWE9pMUd4Ujc0WUpCWEVCWW9JX0c2UEMzRDByV1pmT2",
-   "source": "Express",
-   "date": "2026-12-26T08:39:59.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "Gerücht um Nationalkeeper: Kölns Torwart-Plan für kommende Saison",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamJfZHZoemN3OUtGZk54Mk55WVo0cXdjaW4wM2FOTllROWZNRl9UTHotOUlheUlSZEJLUFh1ZV9XSW1wWGNyRWthbkYzWlRPcHdLaDRoTjNtS1RtQ1I4VE9tbHl6NFYtbnJRLVl6bmZVZDVxVEZtTTlKcUNaTmVzSDFPTmItWmlyNVNscmJpYXY5NDFIS2V3UExGYXNBbWxjQ3ZPVDhIdVMxOEZnMmc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPamJfZHZoemN3OUtGZk54Mk55WVo0cXdjaW4wM2FOTllROWZNRl9UTHotOUlheUlSZEJLUFh1ZV9XSW1wWGNyRWthbkYzWlRPcHdLaDRoTjNtS1RtQ1I4VE9tbHl6NFYtbnJRLVl6bmZVZDVxVEZtTTlKcUNaTmVzSDFPTmItWmlyNVNscmJpYXY5NDFIS2V3UExGYXNBbWxjQ3ZPVDhIdVMxOE",
@@ -203,6 +195,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-25T09:39:03.000Z",
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "Ex-Trainer über Köln: Struber packt aus: Von FC-Vorstand angefleht",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEdHUEk2dUtnQmg4RExuMmhJaUNNY1JnV0dWTWVlSnZZNzR3bGtGUFh6dzBBcHlpclBhMmlJZ3RYMDdNRmNkc2h1elVHaVVTckd0V2MxUXE4MUR3ak5jcU5iOUFZNmhhbXFRSnZhVm16TkYyd1MxY0tYRWFOWjRlX3pYMkV1cS1MSmlNTlZqdUZBNXJIbWJueVJjMzBmdlA3OWlGd0l0OGVNNzJqcWJrZnNwQTM1TXo4RHdN?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEdHUEk2dUtnQmg4RExuMmhJaUNNY1JnV0dWTWVlSnZZNzR3bGtGUFh6dzBBcHlpclBhMmlJZ3RYMDdNRmNkc2h1elVHaVVTckd0V2MxUXE4MUR3ak5jcU5iOUFZNmhhbXFRSnZhVm16TkYyd1MxY0tYRWFOWjRlX3pYMkV1cS1MSmlNTlZqdUZBNXJIbWJueVJjMzBmdlA3OWlGd0l0OGVNNz",
+   "source": "Express",
+   "date": "2026-12-24T17:00:00.000Z",
+   "tags": [
+    "Verein"
    ]
   }
  ]
