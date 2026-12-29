@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-28T19:03:35.043Z",
+ "updated": "2026-12-29T02:58:26.995Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,6 +43,62 @@ window.FUPPES_DATA["transfers"] = {
   ]
  },
  "items": [
+  {
+   "title": "Verpasster Mega-Deal: Wie Jude Bellingham 2020 beinahe beim FC Bayern München gelandet wäre",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOEs1d0k0YVhGX2NyU3ZkTUJjYm5KTlViZGg0MU9QUkVQNkR1U2JtMzFNTzl3dG1YTDIzTmhRYXFQcmwwaEhMRFhqN3ZiLTlYM0VUVzJCRnN1eGxqT1gwdktFSHdoNVlVVmdMeWF2cW9nSDctU1ZHaGJ4bDlYZVJnVkp5ZVpSY1IwTzlKOG5zNjg1YjlMemxQQmdQMUlPT3ZZWmRjS04tOXg?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOEs1d0k0YVhGX2NyU3ZkTUJjYm5KTlViZGg0MU9QUkVQNkR1U2JtMzFNTzl3dG1YTDIzTmhRYXFQcmwwaEhMRFhqN3ZiLTlYM0VUVzJCRnN1eGxqT1gwdktFSHdoNVlVVmdMeWF2cW9nSDctU1ZHaGJ4bDlYZVJnVkp5ZVpSY1IwTzlKOG5zNjg1YjlMemxQQmdQMUlPT3ZZWmRjS04tOXg?oc",
+   "source": "Merkur.de",
+   "date": "2026-12-28T19:48:13.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Beinahe-Coup beim FC Bayern: Wie die Münchner den Last-Minute-Transfer von Jude Bellingham verpassten",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkdGMnhyUGdqREtuTlZJOW9kOTRHMkZPa1E5em41dU96Q2UwOU9nR2RTQ0V2X0JaME5PZk9jLVZ3djQxUHU3eUpWTDJWUG1KWDRFb3liYXg0VzM1SWZXQnd1S3Z0OTlIbEtMYlJiV0lNMlZKZHdUMHlqa1VDb1pVYmlheVVYQzg5ZWpOdDF2d0Vzam1KT2NLQUZ3eWk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkdGMnhyUGdqREtuTlZJOW9kOTRHMkZPa1E5em41dU96Q2UwOU9nR2RTQ0V2X0JaME5PZk9jLVZ3djQxUHU3eUpWTDJWUG1KWDRFb3liYXg0VzM1SWZXQnd1S3Z0OTlIbEtMYlJiV0lNMlZKZHdUMHlqa1VDb1pVYmlheVVYQzg5ZWpOdDF2d0Vzam1KT2NLQUZ3eWk?oc=5\" target=\"_bla",
+   "source": "TZ",
+   "date": "2026-12-28T19:47:07.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Rashford-Transfer zum FC Bayern? „Sofort unterschreiben“",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzJPMUZFSllTRzFWZS01NERyWWZnX0tWeWkyLXVtTUFRVnQzRmN1dFlzM3pUSE8tVEVtZVpOVXNJWWEtR01Pd1EzQVUtbkFJVXRwSGNXLWtrYi15MnJHdmRIR09JZ3lnVm94QnlrWDRrUHhTWmNTNkNBaXcwVmZZNHRJSGRaallnNFg0Vi16QQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzJPMUZFSllTRzFWZS01NERyWWZnX0tWeWkyLXVtTUFRVnQzRmN1dFlzM3pUSE8tVEVtZVpOVXNJWWEtR01Pd1EzQVUtbkFJVXRwSGNXLWtrYi15MnJHdmRIR09JZ3lnVm94QnlrWDRrUHhTWmNTNkNBaXcwVmZZNHRJSGRaallnNFg0Vi16QQ?oc=5\" target=\"_blank\">Rashford-Tran",
+   "source": "fussballdaten.de",
+   "date": "2026-12-28T19:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Soforthilfe: Frimpong-Gerücht beim BVB",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJpcGctbzc3WkFVWjIydURyaEcyQ3RPaDFXT2NwQ3ZFbVhiTXRtM0htR2h3OTZLQ2ZNcGhmZnctLW9wVzhYdzlleWlGdE1qX3BoRk1FSjRieEt6YlBwUEo4U3BnSjlTd0dfb3JIaDdrVzNEZWR1enNYLTNpdDZMWEVJeE5pZl92MUVodXN5cU1wMHlzZHk2RA?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJpcGctbzc3WkFVWjIydURyaEcyQ3RPaDFXT2NwQ3ZFbVhiTXRtM0htR2h3OTZLQ2ZNcGhmZnctLW9wVzhYdzlleWlGdE1qX3BoRk1FSjRieEt6YlBwUEo4U3BnSjlTd0dfb3JIaDdrVzNEZWR1enNYLTNpdDZMWEVJeE5pZl92MUVodXN5cU1wMHlzZHk2RA?oc=5\" target=\"_blank\">S",
+   "source": "Fussball Transfers",
+   "date": "2026-12-28T18:29:29.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
   {
    "title": "Matthäus empfiehlt Bayern Rashford-Transfer: \"Würde ich sofort unterschreiben\"",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVNTcUtXMGU0ZUo5R1h2YjVsX1Y1Mm9oRkk4Q2JOVjgtSngxWU5DTjRmczNvZk1DNzE4X1VhN0RDSEdzMUpvRGFiYnJQVkVoMl9FbUZEdkVpY1BXZUUzX0RwWTZHLWVseWpvU0RBN0N5bFByeWhUQ1lsaXhYTDhXYnlEaHFSRjV0TllzSDg0Y3BneHNFUmV4dHoteXZzSm5ScnYyZnc5NkJONmJvTGJraGQxNllubjVhMUlyWDJObFhOMUZuaTN3OHNn?oc=5",
@@ -115,21 +171,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Bevorstehender Bayern-Transfer? Trainer reagiert auf Winter-Gerüchte",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLXE4TnpCRkNldVBfdkZfWXlUcDZFLVBZY1JQU1dHU0s0ZXRaRGpDWFRqMXdSR2Z3RHRqdS1acjJfaVNBUnVRRXFOcVBYX0tMY05tM251WEkwY0JDUlpjWGdHa3dLUG5IVkZfVVdWRHJCMzRFNTY2YVE0Wk00YUdZcUpnc3Y1SDFrdDNqNlp6TDcydUdJR0ZzYV9aeXJRYWdBU3pPRGJMNmZZMjQyUkd5bVNFNU1HNzZoQkZySHFOZnRvOVlkbnVjV1lzRERib1E?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQLXE4TnpCRkNldVBfdkZfWXlUcDZFLVBZY1JQU1dHU0s0ZXRaRGpDWFRqMXdSR2Z3RHRqdS1acjJfaVNBUnVRRXFOcVBYX0tMY05tM251WEkwY0JDUlpjWGdHa3dLUG5IVkZfVVdWRHJCMzRFNTY2YVE0Wk00YUdZcUpnc3Y1SDFrdDNqNlp6TDcydUdJR0ZzYV9aeXJRYWdBU3pPRGJMNmZZMj",
-   "source": "Express",
-   "date": "2026-12-28T15:30:36.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht",
-    "Verein"
-   ]
-  },
-  {
    "title": "Bayern-Flop Sacha Boey vor Transfer-Déjà-vu im Winter – Galatasaray plant ein Angebot",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzJOVkFQcmFWSGV5NFJ3ZVdVT29MSHFHd1Jua1FHNVZZUE5uZlNxTDlQUzlEM2FmdW56QkZPTWpOOTZHTndORVZwSlVMOHRaU1RaQkRLOEVZOGM0amFYR25YYy1sZEw2cTQ1RjNOcUxLUlhOYy0zTTFWcTdXNEpTS3N5c3lNU3I0aWlOak5EZzBLNWJjczJLZGtZV1Nob2JRTk1xV0VmUHlNbHdWTktTa25kdw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzJOVkFQcmFWSGV5NFJ3ZVdVT29MSHFHd1Jua1FHNVZZUE5uZlNxTDlQUzlEM2FmdW56QkZPTWpOOTZHTndORVZwSlVMOHRaU1RaQkRLOEVZOGM0amFYR25YYy1sZEw2cTQ1RjNOcUxLUlhOYy0zTTFWcTdXNEpTS3N5c3lNU3I0aWlOak5EZzBLNWJjczJLZGtZV1Nob2JRTk1xV0VmUHlNbH",
@@ -161,7 +202,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "Transfer im Winter?: Bayern-Gerücht um Rashford: Das sagt dessen Trainer",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzlSQ1dwRXk4cTVGRlZLUnJwWkJrcUdCUzJkd25WaE1ENTBoRUtHa3p1djRYMU8yOVpUQk9kenFmSWpPNVl1RnBXb2FxR2k2RXIzd1VIZzM3LWd4S1NDR2poVHlDVzRDMDYybzhVMUEwWkFIejUxdno2YlNDQk4yR3pCaU9zeW9wcTN5ZHhVRkc4VmNZWVZ5dDVfM241ZzY5R2xXYkQ0cFZjS0doX2dpLU8zcHF6WHZoQ2s1Y2d3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzlSQ1dwRXk4cTVGRlZLUnJwWkJrcUdCUzJkd25WaE1ENTBoRUtHa3p1djRYMU8yOVpUQk9kenFmSWpPNVl1RnBXb2FxR2k2RXIzd1VIZzM3LWd4S1NDR2poVHlDVzRDMDYybzhVMUEwWkFIejUxdno2YlNDQk4yR3pCaU9zeW9wcTN5ZHhVRkc4VmNZWVZ5dDVfM241ZzY5R2xXYkQ0cFZjS0",
-   "source": "Der Tagesspiegel",
+   "source": "Tagesspiegel",
    "date": "2026-12-28T14:13:47.000Z",
    "fee": null,
    "clubs": [
@@ -258,6 +299,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "BVB: Ethan Nwaneris klare Transfer-Bedingung",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmRaYmZiWHJQWnZ6Q1NmcWZqY0VielpPU1YzLWJUSE9WY0Z0X2JPSm5EbEtUMFgtRFJoMzhIMEg3TmVuZUZTdEpXc0FMQ2E2U1BRekdoa1JoWDZsaHB5TWVXYkw4cGRQRzIyalhXYk1xbTNaaExnTG9FZWZSY01pZEk2THprb3VtOHZEaV9uMnFmVHk4bW1UdXFZXzdtbUZuVlNxdXNjM195eWRGVzNNUzNQUE8?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmRaYmZiWHJQWnZ6Q1NmcWZqY0VielpPU1YzLWJUSE9WY0Z0X2JPSm5EbEtUMFgtRFJoMzhIMEg3TmVuZUZTdEpXc0FMQ2E2U1BRekdoa1JoWDZsaHB5TWVXYkw4cGRQRzIyalhXYk1xbTNaaExnTG9FZWZSY01pZEk2THprb3VtOHZEaV9uMnFmVHk4bW1UdXFZXzdtbUZuVlNxdXNjM195eW",
+   "source": "Fussball Transfers",
+   "date": "2026-12-28T12:01:13.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Brugts verlängert langfristig in Barcelona",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOEdLcUFIY0J3d1ByWTZRamwxajB5S0JfWlpRbm5UQWJEdUt4X0tfR3JudzRJNV9ScFdQSzVhWTh6NnJkalRERFNHWVNBUkxGMFVhcGlqd3VZdGgwOWk2M1FOeUxZMUROZ0lVZHRvTlRfd0pmcV85Rm9xbS14cTNuYU42S1pYS2ZQWi14aDBxRHRxNXpEZWlWb2RxQQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPOEdLcUFIY0J3d1ByWTZRamwxajB5S0JfWlpRbm5UQWJEdUt4X0tfR3JudzRJNV9ScFdQSzVhWTh6NnJkalRERFNHWVNBUkxGMFVhcGlqd3VZdGgwOWk2M1FOeUxZMUROZ0lVZHRvTlRfd0pmcV85Rm9xbS14cTNuYU42S1pYS2ZQWi14aDBxRHRxNXpEZWlWb2RxQQ?oc=5\" target=\"_blan",
@@ -289,7 +344,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "FC Bayern | Transfer-Überraschung: FCB findet Winter-Abnehmer für Sacha Boey",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVlRSVZTVHVQLVdNNzlqLU15NUxrVDVNLUdqaDRnWGpkN0Q5YS1ZZkUxckJGNHVlRGtqMUU4cno0UEhUN3RySXkxUUw5U1NxQ1FqeFF4RmZQYlJ3amNFc0JSN1ExbG04c2tOZFk3UkNma1Q3U0VOQW5uV3RSdTJBeUJ2cW00bFFfZERjNVVPcmpiaS1IejJIaURaUEZlMzg3UmF4TG5YakhjWURqOVR4TEJabS0?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVlRSVZTVHVQLVdNNzlqLU15NUxrVDVNLUdqaDRnWGpkN0Q5YS1ZZkUxckJGNHVlRGtqMUU4cno0UEhUN3RySXkxUUw5U1NxQ1FqeFF4RmZQYlJ3amNFc0JSN1ExbG04c2tOZFk3UkNma1Q3U0VOQW5uV3RSdTJBeUJ2cW00bFFfZERjNVVPcmpiaS1IejJIaURaUEZlMzg3UmF4TG5YakhjWU",
-   "source": "sport.de",
+   "source": "Sport.de",
    "date": "2026-12-28T11:25:00.000Z",
    "fee": null,
    "clubs": [
@@ -316,69 +371,11 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "FC Bayern: Nur so klappt der Transfer von Rashford",
+   "title": "FC Bayern: Nur so klappt der Rashford-Transfer",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0NrdWZUWUdoU3VpU1FPYnpCbGxDLWdPb2lEZ2JyM2hpU0hqQkQyTkZfaTlsY29LT3pvM0VVcl9mbVV3LW1ZLWpuUm0tbGNwTmJoek1UdGpTS29YRWtlSDU3RnhmRjBTb0J0SHp6VERsT2RZRTI0ZGNvdXQzYmQtcnVNR1RvWTlqc0F2dzdCNXBTRVIxN250NzQ5UFNfT1g3U1E?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0NrdWZUWUdoU3VpU1FPYnpCbGxDLWdPb2lEZ2JyM2hpU0hqQkQyTkZfaTlsY29LT3pvM0VVcl9mbVV3LW1ZLWpuUm0tbGNwTmJoek1UdGpTS29YRWtlSDU3RnhmRjBTb0J0SHp6VERsT2RZRTI0ZGNvdXQzYmQtcnVNR1RvWTlqc0F2dzdCNXBTRVIxN250NzQ5UFNfT1g3U1E?oc=5\" targ",
    "source": "Fussball Transfers",
    "date": "2026-12-28T10:34:25.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Manchester United beschäftigt sich wohl mit Transfer von BVB-Star Nico Schlotterbeck",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVhjOEJrZ1hRaG1ScVFkWDNTeXB0dW1oMm1KYWRVV0k2OEFuLXNxZ3BEYUxaVmRicHpjcno3TlBzWXB0N2o1VTE3V2ZDQ3BybzhpY2VoWFV0OWJyLUVDMXhZaG9nRnFyNlZtNHlqek41WUtNSHEzM2JDdjRvcHhqR0NJSWtzeWdBRXhyTWFkZzRJUWhrTUlHX053WVViVS1yeDk1aHF5STIwYk0taUVxNmZyYlowOXY2VVNFRHppTEF0QWpuNXhJS24xaGhqMjA?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVhjOEJrZ1hRaG1ScVFkWDNTeXB0dW1oMm1KYWRVV0k2OEFuLXNxZ3BEYUxaVmRicHpjcno3TlBzWXB0N2o1VTE3V2ZDQ3BybzhpY2VoWFV0OWJyLUVDMXhZaG9nRnFyNlZtNHlqek41WUtNSHEzM2JDdjRvcHhqR0NJSWtzeWdBRXhyTWFkZzRJUWhrTUlHX053WVViVS1yeDk1aHF5STIwYk",
-   "source": "SPORT1",
-   "date": "2026-12-28T10:27:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Manchester United"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Transfer-Ticker: Neues zum BVB und Schlotterbeck",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNkhzdGRrd1dTTVR3YzZMTkRWV09pdWRPeC12U05BZldiZ2t2ZUFjTkdTQXdCdkxtZzR0WURZTy1kVjJuOEYyeWxEY1NkT2tSTGFoME10V19wUXlXV2ZPSUtpQUx3ajNyUnEwbG9XUnpzcXY1XzlwRWlya29aM3U2YTk1QlJkUGtIZmtUc0Zn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPNkhzdGRrd1dTTVR3YzZMTkRWV09pdWRPeC12U05BZldiZ2t2ZUFjTkdTQXdCdkxtZzR0WURZTy1kVjJuOEYyeWxEY1NkT2tSTGFoME10V19wUXlXV2ZPSUtpQUx3ajNyUnEwbG9XUnpzcXY1XzlwRWlya29aM3U2YTk1QlJkUGtIZmtUc0Zn?oc=5\" target=\"_blank\">Transfer-Ticker",
-   "source": "sport.de",
-   "date": "2026-12-28T09:48:00.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Fußball-Transfergerüchte heute: BVB & Leipzig heiß auf Lazio-Shootingstar – Magpies im Rennen um SGE-Knipser",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wV1oxeXRFdkIyUkdRSmhxTUtPcXozNVA4Q1g2eUZiU18yaWNyWEd0UUVCWWZ6N0tCT3hSZXc2T3BSRm85Sk9LWUVwVEp2d1hXYTZ3MmxJTm5EMC1PendYUjRaQ2ZNRzdha2h2SzMwZk8?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE0wV1oxeXRFdkIyUkdRSmhxTUtPcXozNVA4Q1g2eUZiU18yaWNyWEd0UUVCWWZ6N0tCT3hSZXc2T3BSRm85Sk9LWUVwVEp2d1hXYTZ3MmxJTm5EMC1PendYUjRaQ2ZNRzdha2h2SzMwZk8?oc=5\" target=\"_blank\">Fußball-Transfergerüchte heute: BVB & Leipzig heiß auf L",
-   "source": "90min.de",
-   "date": "2026-12-28T09:47:41.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB",
-    "Leipzig"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "FC Bayern kassiert deutliche Transfer-Absage",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa1NXVlFOdEFOT0dkM3JQYy1Sdm04NFBBLWc5M0hjdVV6Z08xWnZLX2FYdWlBc0JDUDRBa1dibExJd2c4b0lScVN1Z05GUDhyQUtMOUhtajJzeFJCUWJCRk4tdkFWZjd2am9ENURxM29zRWFJcUpMVzdCby16RllrZTVWdkw1SHRuMXc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNa1NXVlFOdEFOT0dkM3JQYy1Sdm04NFBBLWc5M0hjdVV6Z08xWnZLX2FYdWlBc0JDUDRBa1dibExJd2c4b0lScVN1Z05GUDhyQUtMOUhtajJzeFJCUWJCRk4tdkFWZjd2am9ENURxM29zRWFJcUpMVzdCby16RllrZTVWdkw1SHRuMXc?oc=5\" target=\"_blank\">FC Bayern kassiert d",
-   "source": "sport.de",
-   "date": "2026-12-28T08:56:00.000Z",
    "fee": null,
    "clubs": [
     "Bayern"

@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-28T19:03:33.273Z",
+ "updated": "2026-12-29T02:58:25.742Z",
  "items": [
+  {
+   "title": "FC-Missverständnis startet durch – 40-Millionen-Klausel nur Makulatur",
+   "link": "https://geissblog.koeln/2026/12/fc-missverstaendnis-startet-durch-40-millionen-klausel-nur-makulatur/",
+   "summary": "Lässt man die aktuell verliehenen Spieler außen vor, haben elf Profis den 1. FC Köln im vergangenen Sommer verlassen. Wie läuft es für die Ex-Geißböcke?... Der Beitrag FC-Missverständnis startet durch – 40-Millionen-Klausel nur Makulatur erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2026-12-28T23:01:00.000Z",
+   "tags": [
+    "Vertrag"
+   ]
+  },
   {
    "title": "Transfergerüchte: Bayer will Gladbach-Star – Abgang beim 1. FC Köln?",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjFWZ2dBeXhvMy1CMlJpSFBHWVBFeVNXVjU2SWJRQUZ0SXBMNDBkSC1oUUowSFdTU0VMSnNLdjRqTGxMYmxHaGF5VHhIaW8wXzYwTHcwVUVjOE44eDczbGo1VEFGdjllWFBQM241Q01fd3Y0VXZKUGpDTFhTcmU4dElhWl9mZGRQUkwzcDlyYm1rY1BOdnRmRg?oc=5",
@@ -36,7 +46,7 @@ window.FUPPES_DATA["news-fc"] = {
    "title": "Trainer-Klartext beim 1. FC Köln",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWtzeS03QXhWN2VIclZBLWhIZWw5VWp3Y0hKdkVDMHpKNHR6RVRTVUpjS0d2SFZHS3FNUXRHbkZxWGNpNnFuNnpqcXp4RlFETVgzN0sxZHBUcmJBb3ZlY1Jnb2RmRHl3NVNRWVhWRXNKU3VlZ1M4cWlXYlE3UlZlU0NRYndIY3l3NnRqYy1pTnZlOGJqMnBPeEI5ZnYzNnhHSUFPSzZjbw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxObWtzeS03QXhWN2VIclZBLWhIZWw5VWp3Y0hKdkVDMHpKNHR6RVRTVUpjS0d2SFZHS3FNUXRHbkZxWGNpNnFuNnpqcXp4RlFETVgzN0sxZHBUcmJBb3ZlY1Jnb2RmRHl3NVNRWVhWRXNKU3VlZ1M4cWlXYlE3UlZlU0NRYndIY3l3NnRqYy1pTnZlOGJqMnBPeEI5ZnYzNnhHSUFPSzZjbw?oc=",
-   "source": "sport.de",
+   "source": "Sport.de",
    "date": "2026-12-28T12:21:00.000Z",
    "tags": [
     "Verein"
@@ -166,13 +176,12 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "El-Mala-Abschied im Sommer? „Da müsste schon einiges zusammenkommen“",
-   "link": "https://geissblog.koeln/2026/12/el-mala-abschied-im-sommer-da-muesste-schon-einiges-zusammenkommen/",
-   "summary": "Transfers, Said El Mala, die Trainer-Frage und die Frage nach den Investitionen in die Zukunft des 1. FC Köln: Der GEISSBLOG spricht im großen Weihnachts-Interview... Der Beitrag El-Mala-Abschied im Sommer? „Da müsste schon einiges zusammenkommen“ erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-25T23:01:00.000Z",
+   "title": "Kölner U21 in der Regionalliga: FC-Trainer zieht Bilanz – „spielen im Grunde mit einer U20“",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRTdfaUFMZXB4WERzUHBCczdsSXV0YktoTnlTajU1MGxFTHJCcDhtU0pDX2N5VUtGaUJzTVhhdklEMWx3MG1meDhMT3kxQTJaUU5HR2JBWG51blRvMzZSTXBKblBBdF85NkZGRVlDMDRobHplUGNoeVBwckhoeWo1TDdUNGg4M2JMN2hTWE9pMUd4Ujc0WUpCWEVCWW9JX0c2UEMzRDByV1pmT2czcUVhY3pScUNrZGo5ZmdkYVRB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQRTdfaUFMZXB4WERzUHBCczdsSXV0YktoTnlTajU1MGxFTHJCcDhtU0pDX2N5VUtGaUJzTVhhdklEMWx3MG1meDhMT3kxQTJaUU5HR2JBWG51blRvMzZSTXBKblBBdF85NkZGRVlDMDRobHplUGNoeVBwckhoeWo1TDdUNGg4M2JMN2hTWE9pMUd4Ujc0WUpCWEVCWW9JX0c2UEMzRDByV1pmT2",
+   "source": "Express",
+   "date": "2026-12-26T08:39:59.000Z",
    "tags": [
-    "Gerücht",
     "Verein"
    ]
   },
@@ -187,23 +196,13 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Ex-Trainer über Köln: Struber packt aus: Von FC-Vorstand angefleht",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEdHUEk2dUtnQmg4RExuMmhJaUNNY1JnV0dWTWVlSnZZNzR3bGtGUFh6dzBBcHlpclBhMmlJZ3RYMDdNRmNkc2h1elVHaVVTckd0V2MxUXE4MUR3ak5jcU5iOUFZNmhhbXFRSnZhVm16TkYyd1MxY0tYRWFOWjRlX3pYMkV1cS1MSmlNTlZqdUZBNXJIbWJueVJjMzBmdlA3OWlGd0l0OGVNNzJqcWJrZnNwQTM1TXo4RHdN?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEdHUEk2dUtnQmg4RExuMmhJaUNNY1JnV0dWTWVlSnZZNzR3bGtGUFh6dzBBcHlpclBhMmlJZ3RYMDdNRmNkc2h1elVHaVVTckd0V2MxUXE4MUR3ak5jcU5iOUFZNmhhbXFRSnZhVm16TkYyd1MxY0tYRWFOWjRlX3pYMkV1cS1MSmlNTlZqdUZBNXJIbWJueVJjMzBmdlA3OWlGd0l0OGVNNz",
-   "source": "Express",
-   "date": "2026-12-24T17:00:00.000Z",
+   "title": "BVB biss sich an Köln die Zähne aus: Geplatzter El-Mala-Deal hat trotzdem nur Gewinner",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbDVuRDhEYU56Wmc2VjgwSXA4VkdVWjZXQ0k2NV9DVHh1TFlGeTZyNXVMa1BZSFBwZzRDOGlvdHNfVU1tTWhRQ0JiVVl6WWlQaXlwWHhjYXNsY2Ntamt5a2hCYVJoRFdHc2VpZ0ZGWF82eUJPa0R1ak5xZHJyS1ZxOVRsRnFtUHJsazkzSEZ6VHhwM29jQWNvVVFNRVlCZldMOUU1RUNILXY1SURk?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQbDVuRDhEYU56Wmc2VjgwSXA4VkdVWjZXQ0k2NV9DVHh1TFlGeTZyNXVMa1BZSFBwZzRDOGlvdHNfVU1tTWhRQ0JiVVl6WWlQaXlwWHhjYXNsY2Ntamt5a2hCYVJoRFdHc2VpZ0ZGWF82eUJPa0R1ak5xZHJyS1ZxOVRsRnFtUHJsazkzSEZ6VHhwM29jQWNvVVFNRVlCZldMOUU1RUNILXY1SU",
+   "source": "DerWesten",
+   "date": "2026-12-25T09:39:03.000Z",
    "tags": [
-    "Verein"
-   ]
-  },
-  {
-   "title": "Verdorbene Weihnachten für Tuchel und Senft: Wenn Trainer vor den Feiertagen gehen müssen",
-   "link": "https://www.kicker.de/verdorbene-weihnachten-fuer-tuchel-und-senft-wenn-trainer-vor-den-feiertagen-gehen-muessen-1078512/artikel#omrss",
-   "summary": "Auch rund um die Weihnachtsfeiertage macht das knallharte Fußball-Business keinen Halt, wie unter anderem Thomas Tuchel oder Heiko Herrlich schon leidvoll erfahren mussten. Und nun auch Maximilian Senft.",
-   "source": "kicker",
-   "date": "2026-12-24T14:00:00.000Z",
-   "tags": [
-    "Verein"
+    "Transfer"
    ]
   }
  ]
