@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-29T12:35:34.749Z",
+ "updated": "2026-12-29T21:13:58.574Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,161 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Bayer Leverkusen mit Interesse an togolesischen Verteidiger?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmFiUnBIclJzLVhhcm1SenNLaW1RRnVGVUNjNGdQLWQzTkxoOFI2endYRW9aWloyMEhzUzBpRFNxbkFhTy1NTFBIQ0tvbzJpdmh4cFhzZk9hRTR5Rm1XNXZOX1JfLUw4SjhKNlA4VTdqdmU5Ql9KODdoMlNZN2pUOTNPaWFVZDNreENUU3pyUDQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmFiUnBIclJzLVhhcm1SenNLaW1RRnVGVUNjNGdQLWQzTkxoOFI2endYRW9aWloyMEhzUzBpRFNxbkFhTy1NTFBIQ0tvbzJpdmh4cFhzZk9hRTR5Rm1XNXZOX1JfLUw4SjhKNlA4VTdqdmU5Ql9KODdoMlNZN2pUOTNPaWFVZDNreENUU3pyUDQ?oc=5\" target=\"_blank\">Bayer Leverk",
+   "source": "fussballdaten.de",
+   "date": "2026-12-29T20:41:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Leverkusen"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Real Madrid mit Interesse an BVB-Star",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PN09KRkdUaXY2eDNDbUF6QjRNZ195VEMxOU1FcFprM2NVZ0FESXp4cGEyRTRwc0FXRUt4TG9RNl9TdVdwNENBSlpzMi1sUXEwZTlKY1ByUENXbmQtVENsemFqU3hSa2ctNDQwVnJtbEE4YkU3UndIR0ExNFNIMkE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1PN09KRkdUaXY2eDNDbUF6QjRNZ195VEMxOU1FcFprM2NVZ0FESXp4cGEyRTRwc0FXRUt4TG9RNl9TdVdwNENBSlpzMi1sUXEwZTlKY1ByUENXbmQtVENsemFqU3hSa2ctNDQwVnJtbEE4YkU3UndIR0ExNFNIMkE?oc=5\" target=\"_blank\">Real Madrid mit Interesse an BVB-Sta",
+   "source": "fussballdaten.de",
+   "date": "2026-12-29T19:45:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Real Madrid"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB: Irre Ablöse für Bellingham?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV29hQkdGeGtzV3BieXR4MzlwNzYxY25xNUdMR1EwZEFRRTlRdmM1Y2hfOVRSXy1YajY3ejZJa01FT3pqMERVemtSaUNUMDhqVThDYnpYZHlZU2xybnJJd2F2MTJ0Y0FTTkVwUkJHVkRJbVBsR1dOcmY0UEN5X3cwekxBRUd4eFVvQkdiQmRnNHE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQV29hQkdGeGtzV3BieXR4MzlwNzYxY25xNUdMR1EwZEFRRTlRdmM1Y2hfOVRSXy1YajY3ejZJa01FT3pqMERVemtSaUNUMDhqVThDYnpYZHlZU2xybnJJd2F2MTJ0Y0FTTkVwUkJHVkRJbVBsR1dOcmY0UEN5X3cwekxBRUd4eFVvQkdiQmRnNHE?oc=5\" target=\"_blank\">BVB: Irre Ab",
+   "source": "Fussball Transfers",
+   "date": "2026-12-29T19:03:54.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Borussia Dortmund - Transfer-News: Diese Optionen hat der BVB auf dem Transfermarkt ++ Lazio-Star im Visier des BVB",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0dkXzNjRjJnOXFjVTRhV1YyV2ZaNUdEZVVnc0phZzkxRlFTZFh3TUNIdkhNQTByTFZiTmpudW5VUlYzaThtUGNkbVdOSTZMbXNfbVBxczlQXzJlU09XRXdDd0NuREhuTHVPYS1mbGtOdVhqWEgxYVRMMmhiLUFDcnhhWjlJbmZqdFBGZUg1d05FYTVKenlWX1luNTlHWEtGdTdIUnNmSDBnV0k?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0dkXzNjRjJnOXFjVTRhV1YyV2ZaNUdEZVVnc0phZzkxRlFTZFh3TUNIdkhNQTByTFZiTmpudW5VUlYzaThtUGNkbVdOSTZMbXNfbVBxczlQXzJlU09XRXdDd0NuREhuTHVPYS1mbGtOdVhqWEgxYVRMMmhiLUFDcnhhWjlJbmZqdFBGZUg1d05FYTVKenlWX1luNTlHWEtGdTdIUnNmSDBnV0",
+   "source": "DerWesten",
+   "date": "2026-12-29T18:44:37.000Z",
+   "fee": null,
+   "clubs": [
+    "Dortmund",
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Vorgezogener Liverpool-Wechsel für N’Guessan geplant –",
+   "link": "https://www.transfermarkt.de/vorgezogener-liverpool-wechsel-fur-nguessan-geplant-alternative-in-sturm-engpass-der-reds/view/news/493188",
+   "summary": "Djylian N'Guessan (18) soll fr&uuml;her zum FC Liverpool kommen als geplant &ndash; nicht nur wegen der sehr unbefriedigenden Lage bei Leihklub Stade Brest. Ab 1. Januar ist der Franzose...",
+   "source": "Transfermarkt",
+   "date": "2026-12-29T18:37:52.000Z",
+   "fee": null,
+   "clubs": [
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "BVB wird Transfer-Flop los",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0aG5MUVFHeVRoS2YtVHB6M0kySWlzUnp1RVRhMkVNWkZLdVV5OGpGSmR4dHFMQkRTb041UlhMamEwRkZzOHUwME9QQkpZOFhyZ29vNlBhaDlKSlVwNklqZUVWYnh1Z3N0alVLVklB?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFA0aG5MUVFHeVRoS2YtVHB6M0kySWlzUnp1RVRhMkVNWkZLdVV5OGpGSmR4dHFMQkRTb041UlhMamEwRkZzOHUwME9QQkpZOFhyZ29vNlBhaDlKSlVwNklqZUVWYnh1Z3N0alVLVklB?oc=5\" target=\"_blank\">BVB wird Transfer-Flop los</a>&nbsp;&nbsp;<font color=\"#6f6",
+   "source": "fussballdaten.de",
+   "date": "2026-12-29T16:54:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Fußballtransfers: Gerüchte und News im Transferticker - BVB winkt Geldregen",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
+   "source": "SPORT1",
+   "date": "2026-12-29T16:01:54.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "BVB mit Interesse an 12-Scorer-Flügelspieler",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOWp4U2VxOS1YLWVjb21remZwRTUxSldSdDBGalBaeC1SUUcydDA3LUdILXlteG9lazdnOFBTWFpyNnFYV09rWm1BNmZ2T1VsaEVMQm0zdC1YUkJLWHFGSWZEODlvMVk3Tm45NXB3SmJOMkEwUWVlNUQxaVItV0FDaUdad21RYk0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQOWp4U2VxOS1YLWVjb21remZwRTUxSldSdDBGalBaeC1SUUcydDA3LUdILXlteG9lazdnOFBTWFpyNnFYV09rWm1BNmZ2T1VsaEVMQm0zdC1YUkJLWHFGSWZEODlvMVk3Tm45NXB3SmJOMkEwUWVlNUQxaVItV0FDaUdad21RYk0?oc=5\" target=\"_blank\">BVB mit Interesse an 12-",
+   "source": "fussballdaten.de",
+   "date": "2026-12-29T15:22:00.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "80 Millionen für Ex-Rapidler: Transfer-Gedränge in der Premier League",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWEczRGZtcDA4c3hybWVTTlFpOTNsVElZOVhld1FZU0EzZ24tVm1wLU5KbVpSVm5LenFBMVFHYWhXalBxdXRtOFdGV005YnhTS095Yy1Td09jVTZZRVlqS1B5RC1kQjc2VXR5NDRJWEVobWRIUkwyTkkzY0VGcHNtME1BbGdTUy1mcDlrRUgwai1seGlhNnlIcGFYSVZ5eXFYY1d2S1FtYw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOWEczRGZtcDA4c3hybWVTTlFpOTNsVElZOVhld1FZU0EzZ24tVm1wLU5KbVpSVm5LenFBMVFHYWhXalBxdXRtOFdGV005YnhTS095Yy1Td09jVTZZRVlqS1B5RC1kQjc2VXR5NDRJWEVobWRIUkwyTkkzY0VGcHNtME1BbGdTUy1mcDlrRUgwai1seGlhNnlIcGFYSVZ5eXFYY1d2S1FtYw?oc=",
+   "source": "Kurier",
+   "date": "2026-12-29T15:00:00.000Z",
+   "fee": 80,
+   "clubs": [],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Matthäus rät FC Bayern zu Transfer: Experte befürwortet Verpflichtung von diesem Offensiv-Star",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFVKWW1vdzVIR1BzUGNXa2EzaWE1SG5PaUVhZWRpMnJDZDZuTkp5VzVuSGNOQlZrZWUwYkFSajZiYWJpY0tHTFZLSDlTWmtueUVKSzA0MFlDemd0LVpoVTVZTEJoZlhRYzZFek5vOUEwajM5a2hwS3ZSQVF3WFA5RmdmMVNoMmpxRXVVRHZpdkVsb0tVUXpDYUNIRGpCZF9KcXdQLXdxN1BNMnBhdnQw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFVKWW1vdzVIR1BzUGNXa2EzaWE1SG5PaUVhZWRpMnJDZDZuTkp5VzVuSGNOQlZrZWUwYkFSajZiYWJpY0tHTFZLSDlTWmtueUVKSzA0MFlDemd0LVpoVTVZTEJoZlhRYzZFek5vOUEwajM5a2hwS3ZSQVF3WFA5RmdmMVNoMmpxRXVVRHZpdkVsb0tVUXpDYUNIRGpCZF9KcXdQLXdxN1BNMn",
+   "source": "Merkur.de",
+   "date": "2026-12-29T14:23:56.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Transferpoker um Younes Ebnoutalib: FC Bayern und BVB bekommen namhafte Konkurrenz aus England",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX2s4ZFA5SmczUHhadVZacDA1MDRJRmZlWTZRTnFPWTUwbU1kenJmYWZUM3NzMWFiYVVhZl85ZENocno5Y2V4ZjZWY1ZFWVU3UVI0SGp4STVxU3NLYnM4ZGlHVVZGNTJkc1V4RHFCcmo3NE5oeVZydkxkQndWaE1VcXpqYnozUkZ5eHdMaDZJTlY4Y2pwOWwyMGNFalhWR2htaXJjNm9oa0M?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX2s4ZFA5SmczUHhadVZacDA1MDRJRmZlWTZRTnFPWTUwbU1kenJmYWZUM3NzMWFiYVVhZl85ZENocno5Y2V4ZjZWY1ZFWVU3UVI0SGp4STVxU3NLYnM4ZGlHVVZGNTJkc1V4RHFCcmo3NE5oeVZydkxkQndWaE1VcXpqYnozUkZ5eHdMaDZJTlY4Y2pwOWwyMGNFalhWR2htaXJjNm9oa0M?oc",
+   "source": "Frankfurter Rundschau",
+   "date": "2026-12-29T13:38:41.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "BVB"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Die Gerüchte um Marcus Rashford passen ins Bild: Spannende Transfer-Beobachtung beim FC Bayern",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcUUwbVlra2dpOGJZaE5oN3pUWXVmcHNaci1sQkpCU1JzMjU5MnpBYmNGSUdZTTVsNWdZbWpXbVVyOTdtQ2lmbjdSVDFmUlRHdHRSZzdnWVdOTVZmOXJxWXZOUFVrcWg4MENRQXZ5VzhxX01QUnJVeU5PclV5bDFjbnJvMEYwWWVoX1QwY2ZRMTZYS0VmVmYtclJjYkc4ZlBWeUFpMzRubVRhV2RGYnZUOUl5WUo3ZFFYSzFudlV0QmpTWUFOV1NHRV9HTDhzR2d3eFJnWHdqSnVnbS01OWpLbzBpZUhKeUpmSkE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcUUwbVlra2dpOGJZaE5oN3pUWXVmcHNaci1sQkpCU1JzMjU5MnpBYmNGSUdZTTVsNWdZbWpXbVVyOTdtQ2lmbjdSVDFmUlRHdHRSZzdnWVdOTVZmOXJxWXZOUFVrcWg4MENRQXZ5VzhxX01QUnJVeU5PclV5bDFjbnJvMEYwWWVoX1QwY2ZRMTZYS0VmVmYtclJjYkc4ZlBWeUFpMzRubVRhV2",
@@ -73,6 +228,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Arsenal trifft Transfer-Entscheidung bei Vinicius Junior",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWtXb0hHdldZTHZjVVlsaFJuY2xkc29GbndXM01CSVo2SnR3bmY2WU5IOUtuUEdWRVoyMTgyZnM2dkJfZFNyc2NWbmN3RHpQX1JpSTNzN01CM2xhQzhJLW1rNlJ5c1dlNDN1eXh0YmRXUlFNYXppSDBlRll1Y0hRRi11Rkg3UzFfUmhWZzkyQWlQVUM5ZXByUXR6TjFBUVdXTUxj?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWtXb0hHdldZTHZjVVlsaFJuY2xkc29GbndXM01CSVo2SnR3bmY2WU5IOUtuUEdWRVoyMTgyZnM2dkJfZFNyc2NWbmN3RHpQX1JpSTNzN01CM2xhQzhJLW1rNlJ5c1dlNDN1eXh0YmRXUlFNYXppSDBlRll1Y0hRRi11Rkg3UzFfUmhWZzkyQWlQVUM5ZXByUXR6TjFBUVdXTUxj?oc=5\" tar",
+   "source": "Fussball Europa",
+   "date": "2026-12-29T10:55:01.000Z",
+   "fee": null,
+   "clubs": [
+    "Arsenal"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Bericht: BVB vor Transfer-Blockbuster von Liverpool-Star?",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUZaXzYtY1Y5Y3ZUdXJUb3JRQTI5Z29zQ0RQcXgyQUw1eFVxSmNqYlI1NmhaWktYNDRQXzB3dXpZQ05BYkJGY1ZkYTloWHZROGZfVGV4VVA0cHNDd0xSQkQ1YTdGaFRYWWVhd3VFRUxPQVp4TWFqSWtndy1HTHVmRkh3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUZaXzYtY1Y5Y3ZUdXJUb3JRQTI5Z29zQ0RQcXgyQUw1eFVxSmNqYlI1NmhaWktYNDRQXzB3dXpZQ05BYkJGY1ZkYTloWHZROGZfVGV4VVA0cHNDd0xSQkQ1YTdGaFRYWWVhd3VFRUxPQVp4TWFqSWtndy1HTHVmRkh3?oc=5\" target=\"_blank\">Bericht: BVB vor Transfer-Block",
@@ -82,6 +251,20 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "BVB",
     "Liverpool"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Viel früher als gedacht? BVB winken wohl riesige Transfereinnahmen",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYlRjU05OR0ZlWUVOenI0cUVvV3d2dmZKSVNvRVppTU1IemdHQ09CM2pGc0t4di01Q0xXN3NydGh4bm1FV2xzbnVOYUNQbE9EU1RDTk9vaE9pUmhpU2RKc1VveDNJYjJBNkF0eGZmUFprYko3TTYyOWZNLXFJYWo5aVNUZDFfUGM1eVhqWHBXVEZ3ZUZMbDM3NUFnNzF6aHRGVkdPZGcyOWJTWkk2Q3NfTEVmTnpTVkI1bFRXOWV3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPYlRjU05OR0ZlWUVOenI0cUVvV3d2dmZKSVNvRVppTU1IemdHQ09CM2pGc0t4di01Q0xXN3NydGh4bm1FV2xzbnVOYUNQbE9EU1RDTk9vaE9pUmhpU2RKc1VveDNJYjJBNkF0eGZmUFprYko3TTYyOWZNLXFJYWo5aVNUZDFfUGM1eVhqWHBXVEZ3ZUZMbDM3NUFnNzF6aHRGVkdPZGcyOWJTWk",
+   "source": "SPOX",
+   "date": "2026-12-29T10:46:55.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB"
    ],
    "tags": [
     "Gerücht"
@@ -102,51 +285,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Fußballtransfers: Gerüchte und News im Transferticker - BVB winkt Geldregen",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2twN2h0b0Uya0RRUUUxbGVvcF9YSHE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXlYbWE1WTlGcUtMdVBnbTZYZVZwcThVVlBrWDhJZkxaazBXWXJ5MGx6eUVIRXBJUmhXNjgtU2FhTU9GWXZPc0gta1VCM0lTeVp3YXR2N1JNcnc0QkozVm03OEJxeWlTWnQtcmhqczZBOWRMc29vZXZqTGJhcnZxQVp6TFZEWXpDZ1VLRFF3bGI4VEQwRlA2c3VYS0M1OVpqZmQ5ak40WVpRM2",
-   "source": "SPORT1",
-   "date": "2026-12-29T10:29:40.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Tottenham-Trainer De Zerbi übt scharfe Kritik an Omar Marmoush",
-   "link": "https://www.transfermarkt.de/-spielerische-qualitaten-quot-de-zerbi-zahlt-auf-was-marktwert-verlierer-marmoush-derzeit-fehlt/view/news/493139",
-   "summary": "Auf den letzten Metern des Sommer-Transferfensters wechselte Ex-Frankfurt-Starst&uuml;rmer Omar Marmoush noch leihweise von Manchester City zu Tottenham Hotspur. Zu Beginn war der 27-j&auml;hrige...",
-   "source": "Transfermarkt",
-   "date": "2026-12-29T10:28:16.000Z",
-   "fee": null,
-   "clubs": [
-    "Frankfurt",
-    "Manchester City",
-    "Tottenham"
-   ],
-   "tags": [
-    "Fix",
-    "Verein"
-   ]
-  },
-  {
-   "title": "Real Madrid: Talent Pitarch vor Wechsel zu Racing Santander",
-   "link": "https://www.transfermarkt.de/leihe-fix-real-talent-pitarch-findet-abhilfe-in-santander-seit-mourinho-kaum-noch-thema/view/news/493102",
-   "summary": "Dieser Artikel wurde in einer ersten Version am 28. Dezember um 15:53 ver&ouml;ffentlicht und nach der Fixmeldung aktualisiert. Von der anf&auml;nglichen Euphorie um Thiago Pitarch ist bei...",
-   "source": "Transfermarkt",
-   "date": "2026-12-29T10:17:03.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Offiziell – ein Profi von Real Madrid wechselt den Klub",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaW1PdERmLUdPMmNFVFZRM3RWdU43bWlFQUpkMGlKRXdrT0xlbENLMDh4ZGE5VlVOLVZhNTU3WlNpQjZETzZIUktBV2RpNHBNOGYyTzhyaHhCakxqLThxWXk0VW52WHRFaHpWOVBMY2hEOHFQT2xxLXRlV0djT21tSFJn?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOaW1PdERmLUdPMmNFVFZRM3RWdU43bWlFQUpkMGlKRXdrT0xlbENLMDh4ZGE5VlVOLVZhNTU3WlNpQjZETzZIUktBV2RpNHBNOGYyTzhyaHhCakxqLThxWXk0VW52WHRFaHpWOVBMY2hEOHFQT2xxLXRlV0djT21tSFJn?oc=5\" target=\"_blank\">Offiziell – ein Profi von Real ",
@@ -161,42 +299,14 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Nicht nur 1860 immer ausverkauft: Die Zuschauermagneten der Regionalliga",
-   "link": "https://www.kicker.de/nicht-nur-1860-immer-ausverkauft-die-zuschauermagneten-der-regionalliga-1284627/slideshow#omrss",
-   "summary": "Auch in der Saison 2026/27 schlug sich das bundesweite Interesse am Viertliga-Fußball auf den Rängen nieder. Während mit 1860 München ein neues Schwergewicht den Ring betrat und den zuschauerschwachen Ruf der Regionalliga Bayern aufpolierte, lauern im Verfolgerfeld die üblichen V",
-   "source": "kicker",
-   "date": "2026-12-29T09:45:20.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "Pawollek-Transfer nach Leverkusen vor dem Abschluss",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTY5dlQxM0c1cjM1VFdmdUJIeEpkRWREMmlWSzQ4TjhIck52WnBuOWVpejNfemVsQWtvRDhNbmwtNm5KeUNwZ2h0Y002d1dfVWZTZW1HYy1xSGZraGI1ajQxUDhBenJSRVFmY1ZrbHZTSFZrSWNtWF9MU2Rpc2VhaEV1QlZTQURuVk5zcFppUUxDWHJSV2ZHMFJkTTVQbGk5dTRxdGdB?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTY5dlQxM0c1cjM1VFdmdUJIeEpkRWREMmlWSzQ4TjhIck52WnBuOWVpejNfemVsQWtvRDhNbmwtNm5KeUNwZ2h0Y002d1dfVWZTZW1HYy1xSGZraGI1ajQxUDhBenJSRVFmY1ZrbHZTSFZrSWNtWF9MU2Rpc2VhaEV1QlZTQURuVk5zcFppUUxDWHJSV2ZHMFJkTTVQbGk5dTRxdGdB?oc=5\"",
    "source": "Kicker",
-   "date": "2026-12-29T09:32:16.000Z",
+   "date": "2026-12-29T09:28:52.000Z",
    "fee": null,
    "clubs": [
     "Leverkusen"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Plötzlicher Durchbruch in der Serie A: BVB-Flop steht vor festem Wechsel gen Como",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONjI2amRBMkp6TUZBQVZaeHAtZ0xzcU9pdDl2eVkwelBzWDYwLWRQUllLRVg3cEpfYktVdmxzVXlDY3BiWUhUdG0yZWhwZHhTNmJhMnQwbXF0Zm5BTlB0TXppZmNfNFRMLVFJRnB4cURTRE1lRDJVdzlFRDdWVDM5ZFRFR2xSekxEb1RPTFliWmplVHU1ZnhmS2pna3plN2JERFh6SmU0eUdoamlFdUNZUFFqNjhOOHlsYlhkMmdOOEZaNExfSEpB?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxONjI2amRBMkp6TUZBQVZaeHAtZ0xzcU9pdDl2eVkwelBzWDYwLWRQUllLRVg3cEpfYktVdmxzVXlDY3BiWUhUdG0yZWhwZHhTNmJhMnQwbXF0Zm5BTlB0TXppZmNfNFRMLVFJRnB4cURTRE1lRDJVdzlFRDdWVDM5ZFRFR2xSekxEb1RPTFliWmplVHU1ZnhmS2pna3plN2JERFh6SmU0eUdoam",
-   "source": "Absolut Fussball",
-   "date": "2026-12-29T09:18:32.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
    ],
    "tags": [
     "Transfer"
@@ -227,48 +337,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Ex-FC Bayern-Profi Renato Sanches vor Wechsel nach Uruguay",
-   "link": "https://www.transfermarkt.de/fortgeschrittene-gesprache-mit-nacional-ex-bayer-sanches-vor-wechsel-nach-uruguay/view/news/493131",
-   "summary": "Der seit Sommer vereinslose Renato Sanches k&ouml;nnte ab Anfang 2027 erstmals au&szlig;erhalb Europas professionell Fu&szlig;ball spielen. Der 29 Jahre alte Mittelfeldspieler steht laut...",
-   "source": "Transfermarkt",
-   "date": "2026-12-29T08:32:52.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transferpoker um Wael Mohya: Bayern droht Rückschlag",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjA5cnh6cTlYRjlJMDUxLUVDc2pqeDB4aEhLclpDX29URkVBSzlrYWJxZS1OMUlvV1RkZzlteFdoQWIwUDVlb05NUTJkWEJUNTBONDhhNXFWVFpyWkZrdnlzaHV1N2t3LVNSNnlONHY1MVJ1b1VoVmhxMWd5Z3pDWWR2UGM4dXBpdGx6TXZR?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjA5cnh6cTlYRjlJMDUxLUVDc2pqeDB4aEhLclpDX29URkVBSzlrYWJxZS1OMUlvV1RkZzlteFdoQWIwUDVlb05NUTJkWEJUNTBONDhhNXFWVFpyWkZrdnlzaHV1N2t3LVNSNnlONHY1MVJ1b1VoVmhxMWd5Z3pDWWR2UGM4dXBpdGx6TXZR?oc=5\" target=\"_blank\">Transferpoker u",
-   "source": "FCBinside",
-   "date": "2026-12-29T08:00:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Matthäus rät FC Bayern zu Transfer: Experte befürwortet Verpflichtung von diesem Offensiv-Star",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFVKWW1vdzVIR1BzUGNXa2EzaWE1SG5PaUVhZWRpMnJDZDZuTkp5VzVuSGNOQlZrZWUwYkFSajZiYWJpY0tHTFZLSDlTWmtueUVKSzA0MFlDemd0LVpoVTVZTEJoZlhRYzZFek5vOUEwajM5a2hwS3ZSQVF3WFA5RmdmMVNoMmpxRXVVRHZpdkVsb0tVUXpDYUNIRGpCZF9KcXdQLXdxN1BNMnBhdnQw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFVKWW1vdzVIR1BzUGNXa2EzaWE1SG5PaUVhZWRpMnJDZDZuTkp5VzVuSGNOQlZrZWUwYkFSajZiYWJpY0tHTFZLSDlTWmtueUVKSzA0MFlDemd0LVpoVTVZTEJoZlhRYzZFek5vOUEwajM5a2hwS3ZSQVF3WFA5RmdmMVNoMmpxRXVVRHZpdkVsb0tVUXpDYUNIRGpCZF9KcXdQLXdxN1BNMn",
-   "source": "Merkur.de",
-   "date": "2026-12-29T07:55:27.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Fix"
    ]
   },
   {
@@ -311,77 +379,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Rashford-Transfer zum FC Bayern? „Sofort unterschreiben“",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzJPMUZFSllTRzFWZS01NERyWWZnX0tWeWkyLXVtTUFRVnQzRmN1dFlzM3pUSE8tVEVtZVpOVXNJWWEtR01Pd1EzQVUtbkFJVXRwSGNXLWtrYi15MnJHdmRIR09JZ3lnVm94QnlrWDRrUHhTWmNTNkNBaXcwVmZZNHRJSGRaallnNFg0Vi16QQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzJPMUZFSllTRzFWZS01NERyWWZnX0tWeWkyLXVtTUFRVnQzRmN1dFlzM3pUSE8tVEVtZVpOVXNJWWEtR01Pd1EzQVUtbkFJVXRwSGNXLWtrYi15MnJHdmRIR09JZ3lnVm94QnlrWDRrUHhTWmNTNkNBaXcwVmZZNHRJSGRaallnNFg0Vi16QQ?oc=5\" target=\"_blank\">Rashford-Tran",
-   "source": "fussballdaten.de",
-   "date": "2026-12-28T19:45:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Matthäus empfiehlt Bayern Rashford-Transfer: \"Würde ich sofort unterschreiben\"",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVNTcUtXMGU0ZUo5R1h2YjVsX1Y1Mm9oRkk4Q2JOVjgtSngxWU5DTjRmczNvZk1DNzE4X1VhN0RDSEdzMUpvRGFiYnJQVkVoMl9FbUZEdkVpY1BXZUUzX0RwWTZHLWVseWpvU0RBN0N5bFByeWhUQ1lsaXhYTDhXYnlEaHFSRjV0TllzSDg0Y3BneHNFUmV4dHoteXZzSm5ScnYyZnc5NkJONmJvTGJraGQxNllubjVhMUlyWDJObFhOMUZuaTN3OHNn?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVNTcUtXMGU0ZUo5R1h2YjVsX1Y1Mm9oRkk4Q2JOVjgtSngxWU5DTjRmczNvZk1DNzE4X1VhN0RDSEdzMUpvRGFiYnJQVkVoMl9FbUZEdkVpY1BXZUUzX0RwWTZHLWVseWpvU0RBN0N5bFByeWhUQ1lsaXhYTDhXYnlEaHFSRjV0TllzSDg0Y3BneHNFUmV4dHoteXZzSm5ScnYyZnc5NkJONm",
-   "source": "Sky.de",
-   "date": "2026-12-28T17:55:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer-Zeitpunkt: BVB-Spur zu Belahyane wird heißer",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN0JaSWlmZDJDNjY1a1dRV3BwNjNGT3hibHNSbWEyeUd5bFJiOTdrLTFhSzN4ajMyd1Z3dEU3elFGS0JwejZxbFhIRFN3VVJvbG12Z21zdlNnaVFNT3hoUW16dFg1elVOTlNLbjg2d3kyRDdlS25Kb2ZyaXBRSjJIWEpLWFRPN0M0dUtDNVRrS2oyVGtxSXVvazdVaTNmSjlFdkhucE1PS1BpU1Rx?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQN0JaSWlmZDJDNjY1a1dRV3BwNjNGT3hibHNSbWEyeUd5bFJiOTdrLTFhSzN4ajMyd1Z3dEU3elFGS0JwejZxbFhIRFN3VVJvbG12Z21zdlNnaVFNT3hoUW16dFg1elVOTlNLbjg2d3kyRDdlS25Kb2ZyaXBRSjJIWEpLWFRPN0M0dUtDNVRrS2oyVGtxSXVvazdVaTNmSjlFdkhucE1PS1BpU1",
-   "source": "Fussball Transfers",
-   "date": "2026-12-28T16:25:01.000Z",
-   "fee": null,
-   "clubs": [
-    "BVB"
-   ],
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "„Er geht nirgendwo hin“ – Starberater schließt Wechsel von Barça-Profi aus",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPck81aEtrWU5UeExGSC1xS3NwU0VIYmxzNWtfd2Vzc3QxQVBKNmRvR0FkUVRpSUdxQ1k4U2NZdF9YcWswV0xZSXZJaFF4MVMtMGlYalpIX1g5YXhmYWdqcF9yNG53bzNvRmVyWXFsaWN1MUtoMlpGX1YyRmd5NkpxQ29uWjdlc1FsRjlHUThrRktSNGFYQ0h0Y0QzV1c4d2tWZlpsTzhMWUdqNzV2bnZuTV9NanEyU3c2c1NaSHUxTkt1WjZEZ201U21TVzAxU3l4QjZ4bWh1TTBaMGU1bnFYcl9B?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPck81aEtrWU5UeExGSC1xS3NwU0VIYmxzNWtfd2Vzc3QxQVBKNmRvR0FkUVRpSUdxQ1k4U2NZdF9YcWswV0xZSXZJaFF4MVMtMGlYalpIX1g5YXhmYWdqcF9yNG53bzNvRmVyWXFsaWN1MUtoMlpGX1YyRmd5NkpxQ29uWjdlc1FsRjlHUThrRktSNGFYQ0h0Y0QzV1c4d2tWZlpsTzhMWUdqNz",
-   "source": "n-tv.de",
-   "date": "2026-12-28T15:47:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Barça"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Transfer im Winter?: Bayern-Gerücht um Rashford: Das sagt dessen Trainer",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzlSQ1dwRXk4cTVGRlZLUnJwWkJrcUdCUzJkd25WaE1ENTBoRUtHa3p1djRYMU8yOVpUQk9kenFmSWpPNVl1RnBXb2FxR2k2RXIzd1VIZzM3LWd4S1NDR2poVHlDVzRDMDYybzhVMUEwWkFIejUxdno2YlNDQk4yR3pCaU9zeW9wcTN5ZHhVRkc4VmNZWVZ5dDVfM241ZzY5R2xXYkQ0cFZjS0doX2dpLU8zcHF6WHZoQ2s1Y2d3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzlSQ1dwRXk4cTVGRlZLUnJwWkJrcUdCUzJkd25WaE1ENTBoRUtHa3p1djRYMU8yOVpUQk9kenFmSWpPNVl1RnBXb2FxR2k2RXIzd1VIZzM3LWd4S1NDR2poVHlDVzRDMDYybzhVMUEwWkFIejUxdno2YlNDQk4yR3pCaU9zeW9wcTN5ZHhVRkc4VmNZWVZ5dDVfM241ZzY5R2xXYkQ0cFZjS0",
-   "source": "Tagesspiegel",
-   "date": "2026-12-28T14:13:47.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Gerücht",
-    "Verein"
    ]
   }
  ]
