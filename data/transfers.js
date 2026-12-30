@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2026-12-29T21:13:58.574Z",
+ "updated": "2026-12-30T02:42:57.195Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,7 +44,7 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
-   "title": "Bayer Leverkusen mit Interesse an togolesischen Verteidiger?",
+   "title": "Bayer Leverkusen mit Interesse an togolesischem Verteidiger?",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmFiUnBIclJzLVhhcm1SenNLaW1RRnVGVUNjNGdQLWQzTkxoOFI2endYRW9aWloyMEhzUzBpRFNxbkFhTy1NTFBIQ0tvbzJpdmh4cFhzZk9hRTR5Rm1XNXZOX1JfLUw4SjhKNlA4VTdqdmU5Ql9KODdoMlNZN2pUOTNPaWFVZDNreENUU3pyUDQ?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmFiUnBIclJzLVhhcm1SenNLaW1RRnVGVUNjNGdQLWQzTkxoOFI2endYRW9aWloyMEhzUzBpRFNxbkFhTy1NTFBIQ0tvbzJpdmh4cFhzZk9hRTR5Rm1XNXZOX1JfLUw4SjhKNlA4VTdqdmU5Ql9KODdoMlNZN2pUOTNPaWFVZDNreENUU3pyUDQ?oc=5\" target=\"_blank\">Bayer Leverk",
    "source": "fussballdaten.de",
@@ -313,7 +313,7 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "100 Millionen: Yildiz jetzt vor Blitz-Transfer? | Juve",
+   "title": "100 Millionen: Yildiz vor Blitz-Transfer?",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXJTZ1ZCWGJpZWRQQ3hHYW5KbUc4eWNLVUdXd3BkZ082OEVzSGxjNGQyRm8xSVp6ZDdsS1RGbnk4dkxoTGt0eGZLSjQtN05ab1Qta0VWVkYxWTVRVVRaYl92cWFoVWJxeGpkbUIwVDJNVW9HNFBXS3RMSlhvSjQxY0ZsUU8ta00xUEcxUklLLWlsYi16LV9GXzR3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXJTZ1ZCWGJpZWRQQ3hHYW5KbUc4eWNLVUdXd3BkZ082OEVzSGxjNGQyRm8xSVp6ZDdsS1RGbnk4dkxoTGt0eGZLSjQtN05ab1Qta0VWVkYxWTVRVVRaYl92cWFoVWJxeGpkbUIwVDJNVW9HNFBXS3RMSlhvSjQxY0ZsUU8ta00xUEcxUklLLWlsYi16LV9GXzR3?oc=5\" target=\"_blank\"",
    "source": "Fussball Transfers",
@@ -334,6 +334,22 @@ window.FUPPES_DATA["transfers"] = {
    "clubs": [
     "BVB",
     "Barça"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
+   "title": "Von RB Leipzig zum FC Liverpool: Transferknall um DFB-Star Brajan Gruda?",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDJBREJfOGdVSFlOOEVPT2ZnRTBpQ2x0Z1RwUmJhNWFzRjRkcUdMMkdSOWJyUWhPMVZ4em43SDc3bllla2JSRlpTckNRS3RzTUVCVzVFU2NZVDQxN1BDTDlUeENmSWhYalQyaGY1aERkcGtlZ2M4eFhOMmg4Q2NrbjFTUFZlU1ExNVVadGU1bWdOcWlPUTlOejd1SlFEZmplbWxnSndiTkpoR2Fq?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDJBREJfOGdVSFlOOEVPT2ZnRTBpQ2x0Z1RwUmJhNWFzRjRkcUdMMkdSOWJyUWhPMVZ4em43SDc3bllla2JSRlpTckNRS3RzTUVCVzVFU2NZVDQxN1BDTDlUeENmSWhYalQyaGY1aERkcGtlZ2M4eFhOMmg4Q2NrbjFTUFZlU1ExNVVadGU1bWdOcWlPUTlOejd1SlFEZmplbWxnSndiTkpoR2",
+   "source": "Sport.de",
+   "date": "2026-12-29T07:50:00.000Z",
+   "fee": null,
+   "clubs": [
+    "RB Leipzig",
+    "Leipzig",
+    "Liverpool"
    ],
    "tags": [
     "Gerücht"
@@ -365,20 +381,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Beinahe-Coup beim FC Bayern: Wie die Münchner den Last-Minute-Transfer von Jude Bellingham verpassten",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkdGMnhyUGdqREtuTlZJOW9kOTRHMkZPa1E5em41dU96Q2UwOU9nR2RTQ0V2X0JaME5PZk9jLVZ3djQxUHU3eUpWTDJWUG1KWDRFb3liYXg0VzM1SWZXQnd1S3Z0OTlIbEtMYlJiV0lNMlZKZHdUMHlqa1VDb1pVYmlheVVYQzg5ZWpOdDF2d0Vzam1KT2NLQUZ3eWk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkdGMnhyUGdqREtuTlZJOW9kOTRHMkZPa1E5em41dU96Q2UwOU9nR2RTQ0V2X0JaME5PZk9jLVZ3djQxUHU3eUpWTDJWUG1KWDRFb3liYXg0VzM1SWZXQnd1S3Z0OTlIbEtMYlJiV0lNMlZKZHdUMHlqa1VDb1pVYmlheVVYQzg5ZWpOdDF2d0Vzam1KT2NLQUZ3eWk?oc=5\" target=\"_bla",
-   "source": "TZ",
-   "date": "2026-12-28T19:47:07.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Transfer"
    ]
   }
  ]
