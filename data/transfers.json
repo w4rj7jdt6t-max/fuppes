@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:54:58.452Z",
+ "updated": "2026-12-31T23:38:03.612Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,7 +43,21 @@
  },
  "items": [
   {
-   "title": "Friedlicher Manchester-Abschied: Top-Talent Gabriel unterschreibt bei Real Madrid",
+   "title": "Wechsel perfekt! Real Madrid verpflichtet United-Talent JJ Gabriel",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGdmWXB5OVE5cENnTlVKTVRSZ2xjMEhESmdCNlZfUjFiZVI3Qi1xVk40d2RuNEw1RkpYdVo1dktvcFpDY1RqM3djQUc4akVfVW14VzZVSVp1aTdtTWU3c0VJa1dUMHpWUG4wSUd2Mk1jUGI5aWdHdnFpREN0bHN6a0ZfSjJVSnJkd2k3UHk0QVlVZ2FVRjF3cU4tTUxGZzJGeVFiRlltUS1WX1daaExRN0ZRM2hvdw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGdmWXB5OVE5cENnTlVKTVRSZ2xjMEhESmdCNlZfUjFiZVI3Qi1xVk40d2RuNEw1RkpYdVo1dktvcFpDY1RqM3djQUc4akVfVW14VzZVSVp1aTdtTWU3c0VJa1dUMHpWUG4wSUd2Mk1jUGI5aWdHdnFpREN0bHN6a0ZfSjJVSnJkd2k3UHk0QVlVZ2FVRjF3cU4tTUxGZzJGeVFiRlltUS1WX1",
+   "source": "Sky.de",
+   "date": "2026-12-31T17:52:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Real Madrid"
+   ],
+   "tags": [
+    "Fix"
+   ]
+  },
+  {
+   "title": "Friedlicher Abschied von Manchester United: JJ Gabriel unterschreibt bei Real Madrid",
    "link": "https://www.transfermarkt.de/friedlicher-manchester-abschied-top-talent-gabriel-unterschreibt-bei-real-madrid/view/news/493278",
    "summary": "Top-Talent JJ Gabriel wechselt von Manchester United zu Real Madrid. Beide Klubs gaben am Donnerstagabend eine Einigung bekannt, deren Notwendigkeit in den zur&uuml;ckliegenden Wochen lange...",
    "source": "Transfermarkt",
@@ -85,34 +99,6 @@
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Wechsel perfekt! Real Madrid verpflichtet United-Talent JJ Gabriel",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGdmWXB5OVE5cENnTlVKTVRSZ2xjMEhESmdCNlZfUjFiZVI3Qi1xVk40d2RuNEw1RkpYdVo1dktvcFpDY1RqM3djQUc4akVfVW14VzZVSVp1aTdtTWU3c0VJa1dUMHpWUG4wSUd2Mk1jUGI5aWdHdnFpREN0bHN6a0ZfSjJVSnJkd2k3UHk0QVlVZ2FVRjF3cU4tTUxGZzJGeVFiRlltUS1WX1daaExRN0ZRM2hvdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGdmWXB5OVE5cENnTlVKTVRSZ2xjMEhESmdCNlZfUjFiZVI3Qi1xVk40d2RuNEw1RkpYdVo1dktvcFpDY1RqM3djQUc4akVfVW14VzZVSVp1aTdtTWU3c0VJa1dUMHpWUG4wSUd2Mk1jUGI5aWdHdnFpREN0bHN6a0ZfSjJVSnJkd2k3UHk0QVlVZ2FVRjF3cU4tTUxGZzJGeVFiRlltUS1WX1",
-   "source": "Sky.de",
-   "date": "2026-12-31T16:51:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Fix"
-   ]
-  },
-  {
-   "title": "Courtois fehlt Real wochenlang - Deal mit United-Juwel Gabriel vor Vollzug",
-   "link": "https://www.kicker.de/courtois-fehlt-real-wochenlang-deal-mit-united-juwel-gabriel-vor-vollzug-1285236/artikel#omrss",
-   "summary": "Rund um das öffentliche Training von Real Madrid gab es am Silvestertag reichlich Gesprächsstoff: Während sich Thibaut Courtois in der Einheit verletzte und vorerst fehlen wird, steht beim 16-jährigen Top-Talent J. J. Gabriel der Vollzug unmittelbar bevor.",
-   "source": "kicker",
-   "date": "2026-12-31T16:24:41.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid"
-   ],
-   "tags": [
-    "Personal"
    ]
   },
   {
@@ -381,8 +367,22 @@
    "title": "FC Bayern | Winter-Wechsel von Tresoldi zum Rekordmeister geplatzt - Nicht einmal 100 Millionen wären genug",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaEpLdkVLbU1lWWlqWnVyeENHdDhmSk5WOV96Z0dCQVpUWGVwRThSZTFBQjhoUDhQcTdJMnV1OFFocjNUdnZfX0Z3elI5VWJObkNMbHdFbFZLMVZzOFpVZDBjQzBEbk5HVFhOQm9uYVdYbk5ZYmgyUXNaMHYzLV9YRlAtY1dYXzVPYUhQUzhnWUwyOGNQeDk1ZDByMWVyLVJWYUpkdHdtenZfUGZHckVwS3VVZGRKUFh0eEJuSmhTSFFneV91MkMyal94Y1g5NjdfbWplREJHVHo5NlJIdFE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaEpLdkVLbU1lWWlqWnVyeENHdDhmSk5WOV96Z0dCQVpUWGVwRThSZTFBQjhoUDhQcTdJMnV1OFFocjNUdnZfX0Z3elI5VWJObkNMbHdFbFZLMVZzOFpVZDBjQzBEbk5HVFhOQm9uYVdYbk5ZYmgyUXNaMHYzLV9YRlAtY1dYXzVPYUhQUzhnWUwyOGNQeDk1ZDByMWVyLVJWYUpkdHdtenZfUG",
-   "source": "Sport.de",
+   "source": "sport.de",
    "date": "2026-12-31T10:49:00.000Z",
+   "fee": 100,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Selbst für 100 Millionen Euro nicht: FC Bayern kassiert Transfer-Dämpfer",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFFBdnhBSkxoRWYwVHBaVEMtNWN5ZjVBVEFoZF9jVTJBLVlIYTVFLTZJSzNERFJhQXlsSXJWRWZQREY3eFFRSjc3ZlV1YlNOZ08ySmR6OU9vUjZ0QnhJMHVkcEpGUDNQdW5wR0dPX3NQVTZDVmNVY1k1NjFLYjFVS0huWnF0TDR2T0ZOMGNvTU1QWDluS0N5alhjalkxZw?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQWFFBdnhBSkxoRWYwVHBaVEMtNWN5ZjVBVEFoZF9jVTJBLVlIYTVFLTZJSzNERFJhQXlsSXJWRWZQREY3eFFRSjc3ZlV1YlNOZ08ySmR6OU9vUjZ0QnhJMHVkcEpGUDNQdW5wR0dPX3NQVTZDVmNVY1k1NjFLYjFVS0huWnF0TDR2T0ZOMGNvTU1QWDluS0N5alhjalkxZw?oc=5\" target=\"_",
+   "source": "fussballdaten.de",
+   "date": "2026-12-31T10:45:00.000Z",
    "fee": 100,
    "clubs": [
     "Bayern"
