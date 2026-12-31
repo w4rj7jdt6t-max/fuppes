@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2026-12-30T23:42:43.294Z",
+ "updated": "2026-12-31T01:03:39.207Z",
  "items": [
   {
    "title": "Vertrag verlängert! FC bindet Schlüsselfigur bis 2028",

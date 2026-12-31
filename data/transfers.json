@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:42:44.752Z",
+ "updated": "2026-12-31T01:03:40.700Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -43,21 +43,6 @@
  },
  "items": [
   {
-   "title": "Arsenal drängt bei Nusa – Leipzig peilt nächsten Mega-Transfer an",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUk51Q0l1dG85emVQTVZrS3MtWjJEVWRHandweHpzRXpJVUlYeS1OOG9Pc25QZW9PVUhpVFlNa1JEeXlPdGxaWVZ5ZnFGcUNRU280TWpnQTYwOWJTVm5tN21QcEE1ckM0U1RaRGhFTlppakJYa3NwZWlFZDRvQ0pDYUNlTmtsOElHN1BLbkxxMVZJOGVUWXJzNGhncFhDYjdNb2xsQnBrTGp4TmV6VWNsWmQ1YkpteXdOQ2c1aVNuMGNyUHRXVWU5RTA3cnZHa25LZEpKbkpBUVhmY2x5cXlpSWxFZVpycURwTERlRFZWMUhtdWxwbUdMMlFEZkFoUE0?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUk51Q0l1dG85emVQTVZrS3MtWjJEVWRHandweHpzRXpJVUlYeS1OOG9Pc25QZW9PVUhpVFlNa1JEeXlPdGxaWVZ5ZnFGcUNRU280TWpnQTYwOWJTVm5tN21QcEE1ckM0U1RaRGhFTlppakJYa3NwZWlFZDRvQ0pDYUNlTmtsOElHN1BLbkxxMVZJOGVUWXJzNGhncFhDYjdNb2xsQnBrTGp4Tm",
-   "source": "n-tv.de",
-   "date": "2026-12-30T23:32:11.000Z",
-   "fee": null,
-   "clubs": [
-    "Leipzig",
-    "Arsenal"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "„Attraktives Angebot“? FC Bayern hat Woltemade erneut im Visier",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWppZ2EyZ1M4N1JDRlFSRHhTNW1wRUFESzlwRWo1Q3haRUZmRklEam0tSm4xem1uSTFTQ0NLV3VBemF0S0w0Vzc0VlA4UDIwQmJrVXNPMnBvb0RIWlMyR0VfSFc4YXAzNDE1bXZIeUNSNTNxSWJiT0dER091VUREMHZoM0NfMzlvcXNhbDN1VXd0dw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWppZ2EyZ1M4N1JDRlFSRHhTNW1wRUFESzlwRWo1Q3haRUZmRklEam0tSm4xem1uSTFTQ0NLV3VBemF0S0w0Vzc0VlA4UDIwQmJrVXNPMnBvb0RIWlMyR0VfSFc4YXAzNDE1bXZIeUNSNTNxSWJiT0dER091VUREMHZoM0NfMzlvcXNhbDN1VXd0dw?oc=5\" target=\"_blank\">„Attrakti",
@@ -69,6 +54,21 @@
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "Arsenal drängt bei Nusa – Leipzig peilt nächsten Mega-Transfer an",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUk51Q0l1dG85emVQTVZrS3MtWjJEVWRHandweHpzRXpJVUlYeS1OOG9Pc25QZW9PVUhpVFlNa1JEeXlPdGxaWVZ5ZnFGcUNRU280TWpnQTYwOWJTVm5tN21QcEE1ckM0U1RaRGhFTlppakJYa3NwZWlFZDRvQ0pDYUNlTmtsOElHN1BLbkxxMVZJOGVUWXJzNGhncFhDYjdNb2xsQnBrTGp4TmV6VWNsWmQ1YkpteXdOQ2c1aVNuMGNyUHRXVWU5RTA3cnZHa25LZEpKbkpBUVhmY2x5cXlpSWxFZVpycURwTERlRFZWMUhtdWxwbUdMMlFEZkFoUE0?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUk51Q0l1dG85emVQTVZrS3MtWjJEVWRHandweHpzRXpJVUlYeS1OOG9Pc25QZW9PVUhpVFlNa1JEeXlPdGxaWVZ5ZnFGcUNRU280TWpnQTYwOWJTVm5tN21QcEE1ckM0U1RaRGhFTlppakJYa3NwZWlFZDRvQ0pDYUNlTmtsOElHN1BLbkxxMVZJOGVUWXJzNGhncFhDYjdNb2xsQnBrTGp4Tm",
+   "source": "n-tv.de",
+   "date": "2026-12-30T20:15:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Leipzig",
+    "Arsenal"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -188,17 +188,17 @@
    ]
   },
   {
-   "title": "Wechselt der nächste Liverpool-Star in die Türkei?",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGdhbUY3RG4yb25VakhGSmJ0R3dGWDdJQ2djeUNtcXdiYkhjZDFDQi1mMWxuOXBtYlFWOF82UHh0Q0RZWXNlazRXc2sxR0s1RGFqMFJQMlFsYUg0QzI0WmZaT1dCZm84UFZ2MmpmVVVMRmdvXzBDUXRRSUdFR21WSG02SXJkNFV0UTJtRGJxY09FS2REUi00VjZJUHFJc0lobkRzTWwtZEtWbTNUMldKd2VSUldnOF9uaWhPY3dvdXE?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGdhbUY3RG4yb25VakhGSmJ0R3dGWDdJQ2djeUNtcXdiYkhjZDFDQi1mMWxuOXBtYlFWOF82UHh0Q0RZWXNlazRXc2sxR0s1RGFqMFJQMlFsYUg0QzI0WmZaT1dCZm84UFZ2MmpmVVVMRmdvXzBDUXRRSUdFR21WSG02SXJkNFV0UTJtRGJxY09FS2REUi00VjZJUHFJc0lobkRzTWwtZEtWbT",
-   "source": "Blick",
-   "date": "2026-12-30T11:46:11.000Z",
+   "title": "Trainerwechsel, Transfers und Torjäger – Regionalliga Bayern in der Winterpause der vorletzten Saison",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZmMwOWhQVDhwcllra2pOaWlLeG1jT21KeG9KQmg5SXlEbTJXT2o3SWY1bmkyUGU4eTVhZENPaDdhaE1MUFl2WGZZSy1mUXJaU1dDajlLdENsQTJsYzVrcUZxYnYwaHp1QlV6ZDJWdjkwZThnRzZ0cXc5RE43anBYN01GU3R5SXpBN0Zjc3l5bklRT2Q4Q2tXVy1RM0JJUXhrR2tmQzV2QnJ2TEMyOWRocGloWnRTdDNHbEkxbEFBRWFqTzZaYlF6YXJBdEdZVFJ2dzNaQzJpRHpFc2E3SzF1ODRmeGxialkxYmJjS2VvemNGQmdMUThfelZLZUlPTkZWMlk2SzRvMHdqUQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxQZmMwOWhQVDhwcllra2pOaWlLeG1jT21KeG9KQmg5SXlEbTJXT2o3SWY1bmkyUGU4eTVhZENPaDdhaE1MUFl2WGZZSy1mUXJaU1dDajlLdENsQTJsYzVrcUZxYnYwaHp1QlV6ZDJWdjkwZThnRzZ0cXc5RE43anBYN01GU3R5SXpBN0Zjc3l5bklRT2Q4Q2tXVy1RM0JJUXhrR2tmQzV2QnJ2TE",
+   "source": "Heimatsport",
+   "date": "2026-12-30T13:37:54.000Z",
    "fee": null,
    "clubs": [
-    "Liverpool"
+    "Bayern"
    ],
    "tags": [
-    "Gerücht"
+    "Verein"
    ]
   },
   {
@@ -272,6 +272,21 @@
    ],
    "tags": [
     "Gerücht"
+   ]
+  },
+  {
+   "title": "FC Bayern: Angebot für Michael Olise enthüllt | FCB",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjh1bnF2VTRoWjliazJHellDQzhyRUFQbTJWS3hhaW1IN3pyenpGdDJ4ejcwN016bXJ5aC1VQVY5cUF0MXozanp4a2piUW1CVEtjYlVCSm1COHN1SExkVHRxbmw0M2FsYVB4SHN3RWxXU3NmVE5CRE5LVy0yNkR1NTNJVGVZaHFjS1g1aVVGUEtaRlVWN3RZWQ?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjh1bnF2VTRoWjliazJHellDQzhyRUFQbTJWS3hhaW1IN3pyenpGdDJ4ejcwN016bXJ5aC1VQVY5cUF0MXozanp4a2piUW1CVEtjYlVCSm1COHN1SExkVHRxbmw0M2FsYVB4SHN3RWxXU3NmVE5CRE5LVy0yNkR1NTNJVGVZaHFjS1g1aVVGUEtaRlVWN3RZWQ?oc=5\" target=\"_blank\">F",
+   "source": "Fussball Transfers",
+   "date": "2026-12-30T06:51:34.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern",
+    "FCB"
+   ],
+   "tags": [
+    "Transfer"
    ]
   },
   {
@@ -369,20 +384,6 @@
    "clubs": [],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Matthäus rät FC Bayern zu Transfer: Experte befürwortet Verpflichtung von diesem Offensiv-Star",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFVKWW1vdzVIR1BzUGNXa2EzaWE1SG5PaUVhZWRpMnJDZDZuTkp5VzVuSGNOQlZrZWUwYkFSajZiYWJpY0tHTFZLSDlTWmtueUVKSzA0MFlDemd0LVpoVTVZTEJoZlhRYzZFek5vOUEwajM5a2hwS3ZSQVF3WFA5RmdmMVNoMmpxRXVVRHZpdkVsb0tVUXpDYUNIRGpCZF9KcXdQLXdxN1BNMnBhdnQw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFVKWW1vdzVIR1BzUGNXa2EzaWE1SG5PaUVhZWRpMnJDZDZuTkp5VzVuSGNOQlZrZWUwYkFSajZiYWJpY0tHTFZLSDlTWmtueUVKSzA0MFlDemd0LVpoVTVZTEJoZlhRYzZFek5vOUEwajM5a2hwS3ZSQVF3WFA5RmdmMVNoMmpxRXVVRHZpdkVsb0tVUXpDYUNIRGpCZF9KcXdQLXdxN1BNMn",
-   "source": "Merkur.de",
-   "date": "2026-12-29T14:23:56.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Fix"
    ]
   }
  ]
