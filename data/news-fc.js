@@ -1,7 +1,59 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2027-01-01T06:57:29.716Z",
+ "updated": "2027-01-01T16:43:11.076Z",
  "items": [
+  {
+   "title": "FC-Kandidat vor Medizincheck – Selke vor brisanter Rückkehr!",
+   "link": "https://geissblog.koeln/2027/01/fc-kandidat-vor-medizincheck-selke-vor-brisanter-rueckkehr/",
+   "summary": "Der 1. FC Köln sucht seinen neuen Stürmer noch, die beiden Hauptstadt-Clubs sind offenbar schon fündig geworden: Während der auch in Köln gehandelte Max Moerstedt... Der Beitrag FC-Kandidat vor Medizincheck – Selke vor brisanter Rückkehr! erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2027-01-01T16:30:00.000Z",
+   "tags": [
+    "Personal"
+   ]
+  },
+  {
+   "title": "Transfer-Überraschung: Ex-Kölner Selke vor Bundesliga-Wechsel",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONTJKX3psTEYwQmhhblRsUmpUamhkbTdfZFJ2N0VZOXlFSTRYV1BlZlhYeGkwZWlkT0xlRklBanpsMDlPTzdHSmFhMlJuRHRiYWdLbHVhek5xLS1kU2taSWxINVNoa3JhZzU4Wkc0Z1VfNVVsUTNjTUpBSVNhbzBPbXJNcEtSbFIwYjVDaHZnUUNfal9PdHdFdnJxTmdDYmtCOGRVZEtyWFltZ3pD?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONTJKX3psTEYwQmhhblRsUmpUamhkbTdfZFJ2N0VZOXlFSTRYV1BlZlhYeGkwZWlkT0xlRklBanpsMDlPTzdHSmFhMlJuRHRiYWdLbHVhek5xLS1kU2taSWxINVNoa3JhZzU4Wkc0Z1VfNVVsUTNjTUpBSVNhbzBPbXJNcEtSbFIwYjVDaHZnUUNfal9PdHdFdnJxTmdDYmtCOGRVZEtyWFltZ3",
+   "source": "Express",
+   "date": "2027-01-01T15:09:38.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Köln freut sich zum Jahresstart über vier Rückkehrer",
+   "link": "https://www.kicker.de/koeln-freut-sich-zum-jahresstart-ueber-vier-rueckkehrer-1285302/artikel#omrss",
+   "summary": "Am Samstag wird der 1. FC Köln die erste Trainingseinheit des neuen Jahres absolvieren. Dabei darf sich Trainer René Wagner über vier Rückkehrer freuen.",
+   "source": "kicker",
+   "date": "2027-01-01T13:27:15.000Z",
+   "tags": [
+    "Personal",
+    "Verein"
+   ]
+  },
+  {
+   "title": "Schwäbe und Skhiri dabei? Vier Rückkehrer und ein nomineller Neuzugang beim FC-Start",
+   "link": "https://geissblog.koeln/2027/01/schwaebe-und-skhiri-dabei-vier-rueckkehrer-und-ein-nomineller-neuzugang-beim-fc-start/",
+   "summary": "Es geht wieder los: Ab Samstagnachmittag bereitet sich der 1. FC Köln auf die Fortsetzung der Bundesliga vor. Zum Start ins neue Fußballjahr gibt es... Der Beitrag Schwäbe und Skhiri dabei? Vier Rückkehrer und ein nomineller Neuzugang beim FC-Start erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2027-01-01T12:38:15.000Z",
+   "tags": [
+    "Gerücht",
+    "Personal"
+   ]
+  },
+  {
+   "title": "Drei Schlüssel in der Kaderplanung, die Kessler im neuen Jahr lösen muss",
+   "link": "https://geissblog.koeln/2027/01/drei-schluessel-in-der-kaderplanung-die-kessler-im-neuen-jahr-loesen-muss/",
+   "summary": "Das neue Jahr beginnt für den 1. FC Köln am Samstag um 14 Uhr mit dem Trainingsstart der Profis. Doch im Hintergrund bereitet sich Sportchef... Der Beitrag Drei Schlüssel in der Kaderplanung, die Kessler im neuen Jahr lösen muss erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2027-01-01T10:30:00.000Z",
+   "tags": [
+    "Verein"
+   ]
+  },
   {
    "title": "Klares Transferziel im Auge! FC Köln möchte Sommer-Versäumnis nachholen",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOczZYZjFCZDhtODRzU00zNWM4X201Sm5RMllXWFFiYzFTZ0pXXzl0RXNwa1BZNWVXM2NveHJzT1Z4OFhvZ25JTm1XcUxTT3lEZnpVUHNCckdaQnAtRG9rRWZxX1VkQ2tsbk5tcUp2RXNWV2l1b3dwdkphRVpQSXlUaTN2SjN2czJGdU11TEUtZkJOLUVZ?oc=5",
@@ -104,16 +156,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Ex-Profi mit wilden Aussagen über Schalke-Jagd: „Uth war selbst schuld“ – wegen FC-Tüte!",
-   "link": "https://geissblog.koeln/2026/12/ex-profi-mit-wilden-aussagen-ueber-schalke-jagd-uth-war-selbst-schuld-wegen-fc-tuete/",
-   "summary": "Mark Uth will seine Erfahrungen künftig als Trainer weitergeben. Auf ein einschneidendes Erlebnis seiner Profikarriere hätte der ehemalige Publikumsliebling des 1. FC Köln gewiss gerne... Der Beitrag Ex-Profi mit wilden Aussagen über Schalke-Jagd: „Uth war selbst schuld“ – wegen ",
-   "source": "GEISSBLOG",
-   "date": "2026-12-29T14:30:00.000Z",
-   "tags": [
-    "Verein"
-   ]
-  },
-  {
    "title": "Klub verspricht sich 80 Millionen: FC-Kandidat soll Rekord-Transfer werden",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY1lhaGNWcUl1RHNZTDdCdVR6dG55NXdnZm1jVS1GNzlxT05kcDkwQ25NWVZyaXZnd3JQNkFLaXFZa0Y4S0VWWlpIM0RCR3oyajl2LWdsb3VsRHlVVVB0Mm9zWE1uajdxTkZHZGxuV25xclB1dkpfRWRKVDVMVzd4V3MxNkNmM3c4SmJVZno3X05hSzBkZjVuN2YzZWFJV1pDaGVYbXppaFJaRVEzMmYwaHp3Yjc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQY1lhaGNWcUl1RHNZTDdCdVR6dG55NXdnZm1jVS1GNzlxT05kcDkwQ25NWVZyaXZnd3JQNkFLaXFZa0Y4S0VWWlpIM0RCR3oyajl2LWdsb3VsRHlVVVB0Mm9zWE1uajdxTkZHZGxuV25xclB1dkpfRWRKVDVMVzd4V3MxNkNmM3c4SmJVZno3X05hSzBkZjVuN2YzZWFJV1pDaGVYbXppaFJaRV",
@@ -161,46 +203,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-28T10:30:43.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "Machtwort am Geißbockheim: 1. FC Köln erteilt Interessenten bei Said El Mala eine Absage",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjYtbWlOek9xRktMNU4yN0xjcFR2aTA0U2ZDdW1QYjVkZ3ZlVlBOeG85LThWaXJjTlBpc0t1YUtveUpNd1ZGeHZzbTVIeTdfbGUxRjJFRDFtR25IcE03b0dKaUlyR2kyNGk2cTVpVGpmenZac1NZNEEtcWRTeVR6RGthZ2tYMnllWE9vTDRKZzJzWXdYU3FqTHBhUjVyNi14dHZoak1hSXdFY0dDUG81TVpwaHJpbER0V2FaNGdHTmxCdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjYtbWlOek9xRktMNU4yN0xjcFR2aTA0U2ZDdW1QYjVkZ3ZlVlBOeG85LThWaXJjTlBpc0t1YUtveUpNd1ZGeHZzbTVIeTdfbGUxRjJFRDFtR25IcE03b0dKaUlyR2kyNGk2cTVpVGpmenZac1NZNEEtcWRTeVR6RGthZ2tYMnllWE9vTDRKZzJzWXdYU3FqTHBhUjVyNi14dHZoak1hSXdFY0",
-   "source": "Absolut Fussball",
-   "date": "2026-12-27T18:31:46.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "\"Komplett ausgeschlossen\": 1. FC Köln macht für El-Mala-Interessenten die Tür zu",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3R5TXBzRzh3Skg1RUJfTGh4WlpaamlUQVd2WVJURGplcW5FdXVzdkJDakVYSXBxM2FHWXB3Y2lBOXY4Mlp1ZUdObFF4dXVUYk5ZMlRNeFNWOHBzb3Jxel94S1dlSlZES09WbllLWm1pZ1g3aC1sSk55cjd2OG8zSnZtWkNteFdRLVdyV0pBT1JrcmpCRkM2QWpTY09FT1JFekc2ckUxTzY3T2RKalNSci1kUFM4UjF6YWNQSThmY3AwSHpVT1lacm1vdE1kTHc?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3R5TXBzRzh3Skg1RUJfTGh4WlpaamlUQVd2WVJURGplcW5FdXVzdkJDakVYSXBxM2FHWXB3Y2lBOXY4Mlp1ZUdObFF4dXVUYk5ZMlRNeFNWOHBzb3Jxel94S1dlSlZES09WbllLWm1pZ1g3aC1sSk55cjd2OG8zSnZtWkNteFdRLVdyV0pBT1JrcmpCRkM2QWpTY09FT1JFekc2ckUxTzY3T2",
-   "source": "SPOX",
-   "date": "2026-12-27T17:28:54.000Z",
-   "tags": [
-    "Gerücht"
-   ]
-  },
-  {
-   "title": "Ducksch beim 1. FC Köln angeboten: So stehen die Chancen auf einen Winter-Transfer",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlE4QnRVaXJOdlh0dmVFUmZzTE4xY00xV0w5Y3E2Uk5IZmV1ekVYTXd1OHlkRjc1NUpBa2hkUjd5V2M3TlpMLTY5QkMwZEZ4YlVSZzFTN2V1NkR4X19wV3g5SHZndk9HYXFheVRsSjROOUY1RGQzUGZKc3RXNUIxVnVPLVNZa0JveG5aT3hYVkdrRHhzSmtTYkJLcC1ma3JOdTIw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlE4QnRVaXJOdlh0dmVFUmZzTE4xY00xV0w5Y3E2Uk5IZmV1ekVYTXd1OHlkRjc1NUpBa2hkUjd5V2M3TlpMLTY5QkMwZEZ4YlVSZzFTN2V1NkR4X19wV3g5SHZndk9HYXFheVRsSjROOUY1RGQzUGZKc3RXNUIxVnVPLVNZa0JveG5aT3hYVkdrRHhzSmtTYkJLcC1ma3JOdTIw?oc=5\" tar",
-   "source": "90min.de",
-   "date": "2026-12-27T17:21:50.000Z",
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
-   "title": "Gerücht um Winter-Wechsel: Auslands-Interesse an verdrängtem FC-Profi",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWW5Iak5Pc0txNEhtOUlPajh0cFRSZXdKQ2lpTVh2V1U1QWR1Ymd6N3k2QkdhRWQ0TGowS0ZYMnNPQU9sUGhhdW95ZnRnYXZ0Y1d1VFJ6Um9rbkY0cGFzb0NuM0RtZU0tYlJNR0ZHV0VGa3E1YmNRb3B2TzkzWmhmQkdicmFpVVFZVFVtbTByRXZtWjlmc2R3aFM1LWhCVXlKdXJHbG1HeEpLeHNxZ2JlZTZXcklxdw?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNWW5Iak5Pc0txNEhtOUlPajh0cFRSZXdKQ2lpTVh2V1U1QWR1Ymd6N3k2QkdhRWQ0TGowS0ZYMnNPQU9sUGhhdW95ZnRnYXZ0Y1d1VFJ6Um9rbkY0cGFzb0NuM0RtZU0tYlJNR0ZHV0VGa3E1YmNRb3B2TzkzWmhmQkdicmFpVVFZVFVtbTByRXZtWjlmc2R3aFM1LWhCVXlKdXJHbG1HeEpLeH",
-   "source": "Express",
-   "date": "2026-12-27T17:00:00.000Z",
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
