@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2026-12-31T23:38:04.234Z",
+ "updated": "2027-01-01T06:57:31.683Z",
  "fc": [
   {
    "start": "2026-01-10T14:30:00.000Z",
@@ -1853,19 +1853,7 @@ window.FUPPES_DATA["spielinfo"] = {
    "goals": []
   }
  ],
- "press": [
-  {
-   "who": "fc",
-   "id": "Ns1NascmP-E",
-   "title": "„Nach dem Start müssen wir zufrieden sein“ - PK nach Mainz | 1. FSV Mainz 05 - 1. FC Köln | 2:2",
-   "date": "2026-12-19T19:13:16+00:00",
-   "url": "https://www.youtube.com/watch?v=Ns1NascmP-E",
-   "summary": "Nach dem Unenstchieden in Mainz sprechen die beiden Cheftrainer René Wagner und Urs Fischer mit der Presse. #effzeh",
-   "quotes": [
-    "Nach dem Start müssen wir zufrieden sein"
-   ]
-  }
- ],
+ "press": [],
  "referees": [
   {
    "title": "Die Schiedsrichter-Ansetzungen am 14. Spieltag",
