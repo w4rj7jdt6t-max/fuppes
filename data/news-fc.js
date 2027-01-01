@@ -1,23 +1,34 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2027-01-01T16:43:11.076Z",
+ "updated": "2027-01-01T23:40:18.886Z",
  "items": [
   {
-   "title": "FC-Kandidat vor Medizincheck – Selke vor brisanter Rückkehr!",
-   "link": "https://geissblog.koeln/2027/01/fc-kandidat-vor-medizincheck-selke-vor-brisanter-rueckkehr/",
-   "summary": "Der 1. FC Köln sucht seinen neuen Stürmer noch, die beiden Hauptstadt-Clubs sind offenbar schon fündig geworden: Während der auch in Köln gehandelte Max Moerstedt... Der Beitrag FC-Kandidat vor Medizincheck – Selke vor brisanter Rückkehr! erschien zuerst auf GEISSBLOG .",
+   "title": "Wechselkandidaten weiter dabei – Trainer-Vorteil bei Biereth?",
+   "link": "https://geissblog.koeln/2027/01/tage-der-letzten-chancen-transfer-kandidaten-bleiben-an-bord/",
+   "summary": "Am ersten Tag der Winter-Transferperiode hat sich beim 1. FC Köln weder auf der Zugangs- noch auf der Abgangsseite etwas getan. Vor allem drei Profis... Der Beitrag Wechselkandidaten weiter dabei – Trainer-Vorteil bei Biereth? erschien zuerst auf GEISSBLOG .",
    "source": "GEISSBLOG",
-   "date": "2027-01-01T16:30:00.000Z",
+   "date": "2027-01-01T23:01:00.000Z",
+   "tags": [
+    "Gerücht",
+    "Verein"
+   ]
+  },
+  {
+   "title": "FC-Kandidat vor Medizincheck – Selke erklärt brisante Rückkehr",
+   "link": "https://geissblog.koeln/2027/01/fc-kandidat-vor-medizincheck-selke-vor-brisanter-rueckkehr/",
+   "summary": "Der 1. FC Köln sucht seinen neuen Stürmer noch, die beiden Hauptstadt-Clubs sind schon fündig geworden: Während der auch in Köln gehandelte Max Moerstedt bei... Der Beitrag FC-Kandidat vor Medizincheck – Selke erklärt brisante Rückkehr erschien zuerst auf GEISSBLOG .",
+   "source": "GEISSBLOG",
+   "date": "2027-01-01T19:52:24.000Z",
    "tags": [
     "Personal"
    ]
   },
   {
-   "title": "Transfer-Überraschung: Ex-Kölner Selke vor Bundesliga-Wechsel",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONTJKX3psTEYwQmhhblRsUmpUamhkbTdfZFJ2N0VZOXlFSTRYV1BlZlhYeGkwZWlkT0xlRklBanpsMDlPTzdHSmFhMlJuRHRiYWdLbHVhek5xLS1kU2taSWxINVNoa3JhZzU4Wkc0Z1VfNVVsUTNjTUpBSVNhbzBPbXJNcEtSbFIwYjVDaHZnUUNfal9PdHdFdnJxTmdDYmtCOGRVZEtyWFltZ3pD?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONTJKX3psTEYwQmhhblRsUmpUamhkbTdfZFJ2N0VZOXlFSTRYV1BlZlhYeGkwZWlkT0xlRklBanpsMDlPTzdHSmFhMlJuRHRiYWdLbHVhek5xLS1kU2taSWxINVNoa3JhZzU4Wkc0Z1VfNVVsUTNjTUpBSVNhbzBPbXJNcEtSbFIwYjVDaHZnUUNfal9PdHdFdnJxTmdDYmtCOGRVZEtyWFltZ3",
-   "source": "Express",
-   "date": "2027-01-01T15:09:38.000Z",
+   "title": "Transfer geht überhaupt nicht auf: Ex-Spieler des 1. FC Köln im Tal der Tränen",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckQ0UEV5aGowNFBFMUh2NU5HeHA0Sl95OEFjdnR2Vi1KUzdvWmVqYjRIY3hXcC1tejJfZDNjT3ZxcS1zRGEtR1ZhUnRqZWp0dFA5RVd2TFRTTE9fVHB0Y284N2xoUUhhZUhOZ2hkNl81ME15VjR1NnFuM2tpYjhBTlg2T1RzaXJUNUFhem80NmkxOW02eWpRMHlZMXdZYmNu?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOckQ0UEV5aGowNFBFMUh2NU5HeHA0Sl95OEFjdnR2Vi1KUzdvWmVqYjRIY3hXcC1tejJfZDNjT3ZxcS1zRGEtR1ZhUnRqZWp0dFA5RVd2TFRTTE9fVHB0Y284N2xoUUhhZUhOZ2hkNl81ME15VjR1NnFuM2tpYjhBTlg2T1RzaXJUNUFhem80NmkxOW02eWpRMHlZMXdZYmNu?oc=5\" target=",
+   "source": "DerWesten",
+   "date": "2027-01-01T19:11:12.000Z",
    "tags": [
     "Transfer"
    ]
@@ -106,16 +117,6 @@ window.FUPPES_DATA["news-fc"] = {
    ]
   },
   {
-   "title": "Vertrag verlängert! FC bindet Schlüsselfigur bis 2028",
-   "link": "https://geissblog.koeln/2026/12/vertrag-verlaengert-fc-bindet-schluesselfigur-bis-2028/",
-   "summary": "Der 1. FC Köln hat den Vertrag mit Marina Hegering verlängert. Die Kapitänin der Bundesliga-Frauen bleibt bis 2028 und hängt damit noch ein weiteres Jahr... Der Beitrag Vertrag verlängert! FC bindet Schlüsselfigur bis 2028 erschien zuerst auf GEISSBLOG .",
-   "source": "GEISSBLOG",
-   "date": "2026-12-30T14:18:01.000Z",
-   "tags": [
-    "Vertrag"
-   ]
-  },
-  {
    "title": "FC-Kapitänin bleibt: Marina Hegering verlängert bis 2028",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQU5TSzlsWERzV0Z2SVdrRzdxWVVYeUR1WFlrVXFFOHNNOThGS3BaeXAzVDA1Z2FTd2tCUUVlc01YU2g2LTZPQlRpTERKS1hLcEZDeU1maDhfdXpPUTVNWDd1bm5iR0tDYXpFcGZGNThqMFhoNzU0czIteVA4NWQtSzBNMlhZQ0VrclY2UE5ZM0JQd3ZFc184Skx2ci1uMDBfUDNvUE1XbUNWS201OEU1Z1Z3?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPQU5TSzlsWERzV0Z2SVdrRzdxWVVYeUR1WFlrVXFFOHNNOThGS3BaeXAzVDA1Z2FTd2tCUUVlc01YU2g2LTZPQlRpTERKS1hLcEZDeU1maDhfdXpPUTVNWDd1bm5iR0tDYXpFcGZGNThqMFhoNzU0czIteVA4NWQtSzBNMlhZQ0VrclY2UE5ZM0JQd3ZFc184Skx2ci1uMDBfUDNvUE1XbUNWS2",
@@ -133,16 +134,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-30T14:00:00.000Z",
    "tags": [
     "Vertrag"
-   ]
-  },
-  {
-   "title": "Transfer geht überhaupt nicht auf: Ex-Spieler des 1. FC Köln im Tal der Tränen",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHFrZFlTa1dFN3BURzJlVDJaaFNkVVpNZGpvelZOUXBCckpYUVNIdkk5WjJBQkJvV1pRcTJ4cTRsV05PbzMzUDFTRlZ2NXZ1eGNhajQ0WWdkMkdBcHNldjFLLWNLb2d4a2x2LTA0Rms5UXJOYVdLSXA5bXJOdktWcXkyZ0kxTnpoZ3U3TFZHZW1henZueU1TVkU4aDltOVVVNVNlNC1GMUYtRUk?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHFrZFlTa1dFN3BURzJlVDJaaFNkVVpNZGpvelZOUXBCckpYUVNIdkk5WjJBQkJvV1pRcTJ4cTRsV05PbzMzUDFTRlZ2NXZ1eGNhajQ0WWdkMkdBcHNldjFLLWNLb2d4a2x2LTA0Rms5UXJOYVdLSXA5bXJOdktWcXkyZ0kxTnpoZ3U3TFZHZW1henZueU1TVkU4aDltOVVVNVNlNC1GMUYtRU",
-   "source": "DerWesten",
-   "date": "2026-12-30T13:39:10.000Z",
-   "tags": [
-    "Transfer"
    ]
   },
   {
@@ -203,6 +194,16 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-28T10:30:43.000Z",
    "tags": [
     "Verein"
+   ]
+  },
+  {
+   "title": "Nationalspieler Said El Mala bleibt in Köln: Zehn Tore, Vertrag bis 2031, kein Wechsel",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkhwNGh3a3UyMnF3cjd3SkhqQWJLelV2cGgyaGJfcVpEVFRMczBQRm1qTmx4Y3BNSWszWDN1U2xpOGpGS21zY05BbEMxRDQ1TVZMV1gwS21OakNkd3g2Q182aExEMlFQT2wwN1ZfYmNPQi12UGlIWHk3VHNCejVramVwbklkM2o4RGE1d2xKeHRMOHVxMXg3M0Q4MW95VUE2VmlHa25ZRjFnUDBUc3lj?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkhwNGh3a3UyMnF3cjd3SkhqQWJLelV2cGgyaGJfcVpEVFRMczBQRm1qTmx4Y3BNSWszWDN1U2xpOGpGS21zY05BbEMxRDQ1TVZMV1gwS21OakNkd3g2Q182aExEMlFQT2wwN1ZfYmNPQi12UGlIWHk3VHNCejVramVwbklkM2o4RGE1d2xKeHRMOHVxMXg3M0Q4MW95VUE2VmlHa25ZRjFnUD",
+   "source": "News zur deutschen Nationalmannschaft",
+   "date": "2026-12-27T18:48:00.000Z",
+   "tags": [
+    "Vertrag"
    ]
   }
  ]

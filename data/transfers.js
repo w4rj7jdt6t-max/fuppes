@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2027-01-01T16:43:12.493Z",
+ "updated": "2027-01-01T23:40:20.290Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,35 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Liverpool macht die Tür zu: BVB-Transfer vom Tisch",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjhqbk9UOHgyWWl0VWs4d2tvWEdDR0s3UEh2MzhCU2RZQkZQZHk5UzN6OU5nRnZTRzdXXzQtUzhuX2V3OVEtdlhoQ1RKM3pwVlZtU29FMVlsamVOcGNVRHU1LWVNRmFyYmhxdENQWHYwV3NLa1hpWjc2MXVyejdMMEY3ei1FSlJYamdDZU1JWFM0WGk1NUZISElVampNbUVvNXc?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjhqbk9UOHgyWWl0VWs4d2tvWEdDR0s3UEh2MzhCU2RZQkZQZHk5UzN6OU5nRnZTRzdXXzQtUzhuX2V3OVEtdlhoQ1RKM3pwVlZtU29FMVlsamVOcGNVRHU1LWVNRmFyYmhxdENQWHYwV3NLa1hpWjc2MXVyejdMMEY3ei1FSlJYamdDZU1JWFM0WGk1NUZISElVampNbUVvNXc?oc=5\" targ",
+   "source": "DerWesten",
+   "date": "2027-01-01T18:58:37.000Z",
+   "fee": null,
+   "clubs": [
+    "BVB",
+    "Liverpool"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
+   "title": "Borussia Dortmund – Transfer-News: Abgang von Abwehr-Star?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQelN3OUp6VGQ3YUQ1SjB5WTFaQnA2Q3QxN056cUp0UXVvOVp5M1V4Tl9LeEdOQ3J1Y1ltVDY0WUZyN1Q1ZFFBQldkZnNWMm1kRGtwYm05R1ZaTExiWlhZa0tiMjN6S0o4UjhHWFNIdjNaMGtmNEFYYkRBbjRzajhYcXNfX3E0UVF1VUNNMUNnbkZHeUd6MlNVUURTVzhLR2tpaEV6a0Z3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQelN3OUp6VGQ3YUQ1SjB5WTFaQnA2Q3QxN056cUp0UXVvOVp5M1V4Tl9LeEdOQ3J1Y1ltVDY0WUZyN1Q1ZFFBQldkZnNWMm1kRGtwYm05R1ZaTExiWlhZa0tiMjN6S0o4UjhHWFNIdjNaMGtmNEFYYkRBbjRzajhYcXNfX3E0UVF1VUNNMUNnbkZHeUd6MlNVUURTVzhLR2tpaEV6a0Z3?oc=5\"",
+   "source": "DerWesten",
+   "date": "2027-01-01T16:44:39.000Z",
+   "fee": null,
+   "clubs": [
+    "Dortmund"
+   ],
+   "tags": [
+    "Gerücht"
+   ]
+  },
+  {
    "title": "Xabi Alonso: Rogers wird \"mit Sicherheit noch besser werden\"",
    "link": "https://www.kicker.de/xabi-alonso-rogers-wird-mit-sicherheit-noch-besser-werden-1285325/video#omrss",
    "summary": "Für Xabi Alonso war die hohe Ablöse bei den ersten Gesprächen mit Morgan Rogers kein Thema. Der Chelsea-Trainer sieht den 22-Jährigen schon jetzt als absoluten Top-Spieler, der sich weiterentwickeln wird.",
@@ -61,7 +90,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "Bayern-Boss Dreesen sendet klare Transfer-Botschaft",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWVpPSXl4ck9yYUNNUXljOTMzM2JzUWtGZzA4b0JIVFgzUG53ZjRVWUZYeFFPM3E0OFpJZHE4RTh4eWtLMGs2Z2FpUE5zTzFTTXJ1bnZwQWVpeS1rZ2JUMEJsb0RPWVg3dDB5bFQ5bWFDWW1vQS04UEdFT093dDhXRGo4MHZQbUNLaFhLbTNoSUE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNWVpPSXl4ck9yYUNNUXljOTMzM2JzUWtGZzA4b0JIVFgzUG53ZjRVWUZYeFFPM3E0OFpJZHE4RTh4eWtLMGs2Z2FpUE5zTzFTTXJ1bnZwQWVpeS1rZ2JUMEJsb0RPWVg3dDB5bFQ5bWFDWW1vQS04UEdFT093dDhXRGo4MHZQbUNLaFhLbTNoSUE?oc=5\" target=\"_blank\">Bayern-Boss ",
-   "source": "Sport.de",
+   "source": "sport.de",
    "date": "2027-01-01T15:00:00.000Z",
    "fee": null,
    "clubs": [
@@ -72,14 +101,14 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Bayer Leverkusen wehrt Transfer-Angriff ab",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGJLc3VCT0piRzNWdUppMVZaTGpKcC1sVmYxWmx0MTRBYVc5cXBUUGh5RGxWTzZFbVN4OFR3UjNvRks1YjBtNmRiYnhzcnl4bFU3bDMzcUtlbW5RV3hjMTk5NkotUzAyN2szcVNSaDlkYUl1ZDhvWktSTzFyUGFweGZSdWhoSUozTzlwemp4SQ?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGJLc3VCT0piRzNWdUppMVZaTGpKcC1sVmYxWmx0MTRBYVc5cXBUUGh5RGxWTzZFbVN4OFR3UjNvRks1YjBtNmRiYnhzcnl4bFU3bDMzcUtlbW5RV3hjMTk5NkotUzAyN2szcVNSaDlkYUl1ZDhvWktSTzFyUGFweGZSdWhoSUozTzlwemp4SQ?oc=5\" target=\"_blank\">Bayer Leverku",
-   "source": "Fussball Transfers",
-   "date": "2027-01-01T14:20:21.000Z",
-   "fee": null,
+   "title": "20 Millionen: Brighton baggert an Leipzig-Transferziel",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEFudmhUbnNJWHAtVVpYTldLb3ZfaFBZQldxVFQ3WFFvV0FvclJqSi01U2tlenNxOVVoZlVMSjlMMXk0SVFaTTlOV0IwUlBVUU9SeS1rT2dfbmZCNFBhRnFqeFpkQVFxZHhidWJSMmZ2UlpmaTh1US1DVURCVkhSNUMxaHFWZUlKM1ZzZHhZR2ZSRkhpOEJhbHVTTG50SkJWNUFheEdR?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEFudmhUbnNJWHAtVVpYTldLb3ZfaFBZQldxVFQ3WFFvV0FvclJqSi01U2tlenNxOVVoZlVMSjlMMXk0SVFaTTlOV0IwUlBVUU9SeS1rT2dfbmZCNFBhRnFqeFpkQVFxZHhidWJSMmZ2UlpmaTh1US1DVURCVkhSNUMxaHFWZUlKM1ZzZHhZR2ZSRkhpOEJhbHVTTG50SkJWNUFheEdR?oc=5\"",
+   "source": "Fussball Europa",
+   "date": "2027-01-01T14:40:01.000Z",
+   "fee": 20,
    "clubs": [
-    "Leverkusen"
+    "Leipzig"
    ],
    "tags": [
     "Transfer"
@@ -97,21 +126,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "VfB Stuttgart beendet Leihe von Arévalo vorzeitig: Ohne Einsatz für Estrela Amadora",
-   "link": "https://www.transfermarkt.de/stuttgart-beendet-leihe-von-arevalo-vorzeitig-ohne-einsatz-fur-estrela-amadora/view/news/493293",
-   "summary": "Der VfB Stuttgart hat die Leihe von Jeremy Ar&eacute;valo vorzeitig beendet. Wie die Schwaben an Neujahr mitteilten, kehrt der St&uuml;rmer mit sofortiger Wirkung von Estrela Amadora zur&uuml;ck....",
-   "source": "Transfermarkt",
-   "date": "2027-01-01T11:44:07.000Z",
-   "fee": null,
-   "clubs": [
-    "Stuttgart",
-    "VfB"
-   ],
-   "tags": [
-    "Leihe"
    ]
   },
   {
@@ -147,7 +161,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "Transfer-Tiefschlag für den FC Bayern",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ3ZaZ1F5dG9SaVpCOU9PUlg0VjQwNFJWS2UwQ0VwQkNtMV81RGlQbV9JSlZUbGlTSktKc2JKTmRUQndkNXFCM0wwSTl2bGp1Z2JUSzRhb0lIdEdRZnVYZDJJaFVMc0ZsaVZ3MUxwZVptRGhjMlVWNXhkZFI5b094eWVR?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ3ZaZ1F5dG9SaVpCOU9PUlg0VjQwNFJWS2UwQ0VwQkNtMV81RGlQbV9JSlZUbGlTSktKc2JKTmRUQndkNXFCM0wwSTl2bGp1Z2JUSzRhb0lIdEdRZnVYZDJJaFVMc0ZsaVZ3MUxwZVptRGhjMlVWNXhkZFI5b094eWVR?oc=5\" target=\"_blank\">Transfer-Tiefschlag für den FC ",
-   "source": "Sport.de",
+   "source": "sport.de",
    "date": "2027-01-01T08:36:00.000Z",
    "fee": null,
    "clubs": [
@@ -155,6 +169,20 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
+   ]
+  },
+  {
+   "title": "'Mit dem TSV 1860 war ich mir ziemlich einig': Hoeneß offenbart Beinahe-Transfer zum Lokalrivalen des FC Bayern",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVzhNTS16ckQ5WXNCUkVhbHdNRXo1M1d6dGh4OThhRUZ6cTJtNDB0enlrQkFlQUVvQnhSeVNDWWVVbzV1ZU1KSFdrcks3bkwzdnctRTJCc2ZidHk2VVdNbTdLNVQ1XzhUaWw4TUd3STNsMldzZG9wMHBYNWtxVzA5ZThmUlRhRThVd1JtTTh0RlFHQzIweFdEZ0tWSlJ5SW5HN2EzbDdFX1A2WFY3RlZBOTFHaXFyWjR6OS16b2x5WkI1RE9ZWWJIQVh5SWlRQ2daYnhnSFJPSzVCMWRnWUpQYThYb2REUnExQVdSUGNUTWJFT1pxX1JmaWQycGJfSHowQzlF?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxPVzhNTS16ckQ5WXNCUkVhbHdNRXo1M1d6dGh4OThhRUZ6cTJtNDB0enlrQkFlQUVvQnhSeVNDWWVVbzV1ZU1KSFdrcks3bkwzdnctRTJCc2ZidHk2VVdNbTdLNVQ1XzhUaWw4TUd3STNsMldzZG9wMHBYNWtxVzA5ZThmUlRhRThVd1JtTTh0RlFHQzIweFdEZ0tWSlJ5SW5HN2EzbDdFX1A2WF",
+   "source": "Abendzeitung München",
+   "date": "2027-01-01T08:05:00.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Gerücht"
    ]
   },
   {
@@ -190,7 +218,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "Transfer-Ticker: England-Torjäger zum BVB?",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDZHbDRWUHNBM1V4NGQwZ3RFMHB0dlJ2RC1sZ3RxRzYwMTB1Zl9uYzlPY21OQlU0RjR1ZnU0NXY5XzNtQTFFemhGdDFRWHQ2eDluUFRFSVhVYlJONFJHNlVpWXNuZ0w3THJ2SktTcXdZQlJHTk9Gemw2NzVUSVB4eFYyRXlNdw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDZHbDRWUHNBM1V4NGQwZ3RFMHB0dlJ2RC1sZ3RxRzYwMTB1Zl9uYzlPY21OQlU0RjR1ZnU0NXY5XzNtQTFFemhGdDFRWHQ2eDluUFRFSVhVYlJONFJHNlVpWXNuZ0w3THJ2SktTcXdZQlJHTk9Gemw2NzVUSVB4eFYyRXlNdw?oc=5\" target=\"_blank\">Transfer-Ticker: England-",
-   "source": "Sport.de",
+   "source": "sport.de",
    "date": "2027-01-01T07:09:00.000Z",
    "fee": null,
    "clubs": [
@@ -244,21 +272,6 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Traum vom Ballon d'Or: Hochbegabter Gabriel schließt sich Real Madrid an",
-   "link": "https://www.kicker.de/traum-vom-ballon-d-or-hochbegabter-gabriel-schliesst-sich-real-madrid-an-1272588/artikel#omrss",
-   "summary": "Ein Abschiedsvideo ohne Profieinsatz und ein riesiger Hype: Der Wechsel des 16-jährigen Ausnahmetalents J. J. Gabriel von Manchester United zu Real Madrid ist offiziell.",
-   "source": "kicker",
-   "date": "2026-12-31T17:15:30.000Z",
-   "fee": null,
-   "clubs": [
-    "Real Madrid",
-    "Manchester United"
-   ],
-   "tags": [
-    "Transfer"
-   ]
-  },
-  {
    "title": "20 Millionen Ablöse: BVB mischt bei Botafogo-Talent mit",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFU0b25JZ1BEcWNlM1FyMTlJNXhfRDI5ZnRjNE9GcG93MnlHMkhTZm93Yk1nWUZxUzVhVG5jRDk5T0xtX2diWlloVnNJR21CSWtJa25IdFpDUDVzNEp0RHJrNjFNdmprMHdScUc1d3IxTHFucG5DOWJrVUJfWHplYVFZNUJYNG0ySC1qSnppdEhYdEE2d29rV0E5WmJJc3c?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFU0b25JZ1BEcWNlM1FyMTlJNXhfRDI5ZnRjNE9GcG93MnlHMkhTZm93Yk1nWUZxUzVhVG5jRDk5T0xtX2diWlloVnNJR21CSWtJa25IdFpDUDVzNEp0RHJrNjFNdmprMHdScUc1d3IxTHFucG5DOWJrVUJfWHplYVFZNUJYNG0ySC1qSnppdEhYdEE2d29rV0E5WmJJc3c?oc=5\" target=\"",
@@ -301,7 +314,7 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
-   "title": "Selke ein Thema bei Union - VfB bricht Arevalo-Leihe ab",
+   "title": "Wolfsburg verleiht Eigengewächs Hensel - VfB bricht Arevalo-Leihe ab",
    "link": "https://www.kicker.de/transferticker-953155/artikel#omrss",
    "summary": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
    "source": "kicker",
@@ -372,21 +385,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Gerücht"
-   ]
-  },
-  {
-   "title": "Bayern II verliert den Kapitän: Heindl wechselt zur SV Ried",
-   "link": "https://www.kicker.de/bayern-ii-verliert-den-kapitaen-heindl-wechselt-zur-sv-ried-1285231/artikel#omrss",
-   "summary": "Am Silvestertag verabschiedet sich David Heindl vom FC Bayern II und kehrt in seine Heimat zurück: Der bisherige Kapitän des Münchner Regionalliga-Teams schließt sich der SV Ried an und unterschreibt dort bis 2030.",
-   "source": "kicker",
-   "date": "2026-12-31T14:56:41.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern"
-   ],
-   "tags": [
-    "Vertrag",
-    "Fix"
    ]
   }
  ]
