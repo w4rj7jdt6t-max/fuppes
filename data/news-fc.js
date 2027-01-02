@@ -1,7 +1,17 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["news-fc"] = {
- "updated": "2027-01-01T23:40:18.886Z",
+ "updated": "2027-01-02T06:22:01.757Z",
  "items": [
+  {
+   "title": "1. FC Köln: Kessler plant dieses Transfer-Projekt!",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGdWN3FzV0c5RUd4T3d1VFJqZVJwWENIVnVtWGhNbmxtSHFNZGE4NDNJVWdTdVVJcV9TTWxkOGs0cU1NU0ZtQWF5RlVpczVBWG9raUxrcURYNl9jRXVmLTdpazNneU00T2JJOThzVFN6aTNDX0Myd1l5bjlsNGZ6MGwyS0NpaEZGSEMtMEd2bUtrdjVTSkIxSkhlR25kbDBob0tLT09ITTFzd21sUlE?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGdWN3FzV0c5RUd4T3d1VFJqZVJwWENIVnVtWGhNbmxtSHFNZGE4NDNJVWdTdVVJcV9TTWxkOGs0cU1NU0ZtQWF5RlVpczVBWG9raUxrcURYNl9jRXVmLTdpazNneU00T2JJOThzVFN6aTNDX0Myd1l5bjlsNGZ6MGwyS0NpaEZGSEMtMEd2bUtrdjVTSkIxSkhlR25kbDBob0tLT09ITTFzd2",
+   "source": "OneFootball",
+   "date": "2027-01-02T05:59:49.000Z",
+   "tags": [
+    "Transfer"
+   ]
+  },
   {
    "title": "Wechselkandidaten weiter dabei – Trainer-Vorteil bei Biereth?",
    "link": "https://geissblog.koeln/2027/01/tage-der-letzten-chancen-transfer-kandidaten-bleiben-an-bord/",
@@ -160,7 +170,7 @@ window.FUPPES_DATA["news-fc"] = {
    "title": "Deutliche Trainer-Worte beim 1. FC Köln",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXZ4SjlkU0o4VzZYUUdFWmp4ei1qZXhDV3RoanhrTl9MTHhuQVpMUTFFd0I1OWhLQTV3Q25Rc1dsWkxoTkNqVXRjUEZ2U2Nwb3lkMWlmVlJJQ25BeWpXNGcyaXRhSW55Y09qTldQcjI0ZGJpWXR5R29ReV9sUjF5RTJQSzRvRUVIeTBCeUxQUXlWbXc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXZ4SjlkU0o4VzZYUUdFWmp4ei1qZXhDV3RoanhrTl9MTHhuQVpMUTFFd0I1OWhLQTV3Q25Rc1dsWkxoTkNqVXRjUEZ2U2Nwb3lkMWlmVlJJQ25BeWpXNGcyaXRhSW55Y09qTldQcjI0ZGJpWXR5R29ReV9sUjF5RTJQSzRvRUVIeTBCeUxQUXlWbXc?oc=5\" target=\"_blank\">Deutlich",
-   "source": "Sport.de",
+   "source": "sport.de",
    "date": "2026-12-29T05:48:00.000Z",
    "tags": [
     "Verein"
@@ -194,16 +204,6 @@ window.FUPPES_DATA["news-fc"] = {
    "date": "2026-12-28T10:30:43.000Z",
    "tags": [
     "Verein"
-   ]
-  },
-  {
-   "title": "Nationalspieler Said El Mala bleibt in Köln: Zehn Tore, Vertrag bis 2031, kein Wechsel",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkhwNGh3a3UyMnF3cjd3SkhqQWJLelV2cGgyaGJfcVpEVFRMczBQRm1qTmx4Y3BNSWszWDN1U2xpOGpGS21zY05BbEMxRDQ1TVZMV1gwS21OakNkd3g2Q182aExEMlFQT2wwN1ZfYmNPQi12UGlIWHk3VHNCejVramVwbklkM2o4RGE1d2xKeHRMOHVxMXg3M0Q4MW95VUE2VmlHa25ZRjFnUDBUc3lj?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkhwNGh3a3UyMnF3cjd3SkhqQWJLelV2cGgyaGJfcVpEVFRMczBQRm1qTmx4Y3BNSWszWDN1U2xpOGpGS21zY05BbEMxRDQ1TVZMV1gwS21OakNkd3g2Q182aExEMlFQT2wwN1ZfYmNPQi12UGlIWHk3VHNCejVramVwbklkM2o4RGE1d2xKeHRMOHVxMXg3M0Q4MW95VUE2VmlHa25ZRjFnUD",
-   "source": "News zur deutschen Nationalmannschaft",
-   "date": "2026-12-27T18:48:00.000Z",
-   "tags": [
-    "Vertrag"
    ]
   }
  ]

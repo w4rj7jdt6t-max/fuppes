@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["spielinfo"] = {
- "updated": "2027-01-01T23:40:20.974Z",
+ "updated": "2027-01-02T06:22:03.936Z",
  "fc": [
   {
    "start": "2026-01-10T14:30:00.000Z",
@@ -1853,33 +1853,6 @@ window.FUPPES_DATA["spielinfo"] = {
    "goals": []
   }
  ],
- "press": [
-  {
-   "who": "fc",
-   "id": "Ns1NascmP-E",
-   "title": "„Nach dem Start müssen wir zufrieden sein“ - PK nach Mainz | 1. FSV Mainz 05 - 1. FC Köln | 2:2",
-   "date": "2026-12-19T19:13:16+00:00",
-   "url": "https://www.youtube.com/watch?v=Ns1NascmP-E",
-   "summary": "Nach dem Unenstchieden in Mainz sprechen die beiden Cheftrainer René Wagner und Urs Fischer mit der Presse. #effzeh",
-   "quotes": [
-    "Nach dem Start müssen wir zufrieden sein"
-   ]
-  }
- ],
- "referees": [
-  {
-   "title": "Die Schiedsrichter-Ansetzungen am 14. Spieltag",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG1KVnAzSFJwVTdJTHFCbEFsUWZrQmtkZXh3UUJNWm1nNW81dXF1NGFrNWN0bkdMLVkxSHJaaHZDeFRPcG11M2xveGNzS2F3T3Z2UXI5cnBhWjBvU3RNcXlReHNrYjJYWkZXek1FVDVJb2pxRG1hQ2FzVTVMQTFGTktGUXFOdS1CbVRFZ3NoSzVObnNpcVhXRGVCNA?oc=5",
-   "source": "Bundesliga | official website",
-   "date": "2026-12-16T08:00:00.000Z",
-   "matchday": 14
-  },
-  {
-   "title": "Die Schiedsrichter-Ansetzungen am 16. Spieltag",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGh2RkFDSUF6YnNNQkRIOWRLLVVtQzZuTDVoa1VELWNIbVV2V2tZdS1iTUVfcW1tckdwbU1hY18xM01mc3g3TzFRTWFDVkdrXzR1MzgwTm95cGJPWEgzUGRPOXdKeFdwMy1TZHhMV3k4NXd6MkZnZ2duQ2hCSmlWM09vaEpaNzdYTldfcUVlR0hCSmRFOTNuT0huZUtFX0It?oc=5",
-   "source": "Bundesliga | official website",
-   "date": "2026-12-16T08:00:00.000Z",
-   "matchday": 16
-  }
- ]
+ "press": [],
+ "referees": []
 };

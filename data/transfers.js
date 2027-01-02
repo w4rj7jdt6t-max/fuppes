@@ -1,6 +1,6 @@
 window.FUPPES_DATA = window.FUPPES_DATA || {};
 window.FUPPES_DATA["transfers"] = {
- "updated": "2027-01-01T23:40:20.290Z",
+ "updated": "2027-01-02T06:22:03.250Z",
  "rules": {
   "minFeeMio": 20,
   "topClubs": [
@@ -44,6 +44,18 @@ window.FUPPES_DATA["transfers"] = {
  },
  "items": [
   {
+   "title": "Olise, Cherki und Kroupi: 2027 winkt drei Franzosen eine Ablöse von über 100 Mio. Euro",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVm5HVlRtZ3o1Nks0U0g3N3FLUTlfMjVqWFBXMVhMM2RxN2dLXzBTcVZOREJ0dENKT3pIQkxMOVNEV1ctUmkyNExzWGphYWM?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DVm5HVlRtZ3o1Nks0U0g3N3FLUTlfMjVqWFBXMVhMM2RxN2dLXzBTcVZOREJ0dENKT3pIQkxMOVNEV1ctUmkyNExzWGphYWM?oc=5\" target=\"_blank\">Olise, Cherki und Kroupi: 2027 winkt drei Franzosen eine Ablöse von über 100 Mio. Euro</a>&nbsp;&nbs",
+   "source": "懂球帝",
+   "date": "2027-01-01T23:17:00.000Z",
+   "fee": 100,
+   "clubs": [],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Liverpool macht die Tür zu: BVB-Transfer vom Tisch",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjhqbk9UOHgyWWl0VWs4d2tvWEdDR0s3UEh2MzhCU2RZQkZQZHk5UzN6OU5nRnZTRzdXXzQtUzhuX2V3OVEtdlhoQ1RKM3pwVlZtU29FMVlsamVOcGNVRHU1LWVNRmFyYmhxdENQWHYwV3NLa1hpWjc2MXVyejdMMEY3ei1FSlJYamdDZU1JWFM0WGk1NUZISElVampNbUVvNXc?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjhqbk9UOHgyWWl0VWs4d2tvWEdDR0s3UEh2MzhCU2RZQkZQZHk5UzN6OU5nRnZTRzdXXzQtUzhuX2V3OVEtdlhoQ1RKM3pwVlZtU29FMVlsamVOcGNVRHU1LWVNRmFyYmhxdENQWHYwV3NLa1hpWjc2MXVyejdMMEY3ei1FSlJYamdDZU1JWFM0WGk1NUZISElVampNbUVvNXc?oc=5\" targ",
@@ -56,20 +68,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Borussia Dortmund – Transfer-News: Abgang von Abwehr-Star?",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQelN3OUp6VGQ3YUQ1SjB5WTFaQnA2Q3QxN056cUp0UXVvOVp5M1V4Tl9LeEdOQ3J1Y1ltVDY0WUZyN1Q1ZFFBQldkZnNWMm1kRGtwYm05R1ZaTExiWlhZa0tiMjN6S0o4UjhHWFNIdjNaMGtmNEFYYkRBbjRzajhYcXNfX3E0UVF1VUNNMUNnbkZHeUd6MlNVUURTVzhLR2tpaEV6a0Z3?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQelN3OUp6VGQ3YUQ1SjB5WTFaQnA2Q3QxN056cUp0UXVvOVp5M1V4Tl9LeEdOQ3J1Y1ltVDY0WUZyN1Q1ZFFBQldkZnNWMm1kRGtwYm05R1ZaTExiWlhZa0tiMjN6S0o4UjhHWFNIdjNaMGtmNEFYYkRBbjRzajhYcXNfX3E0UVF1VUNNMUNnbkZHeUd6MlNVUURTVzhLR2tpaEV6a0Z3?oc=5\"",
-   "source": "DerWesten",
-   "date": "2027-01-01T16:44:39.000Z",
-   "fee": null,
-   "clubs": [
-    "Dortmund"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   },
   {
@@ -90,7 +88,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "Bayern-Boss Dreesen sendet klare Transfer-Botschaft",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWVpPSXl4ck9yYUNNUXljOTMzM2JzUWtGZzA4b0JIVFgzUG53ZjRVWUZYeFFPM3E0OFpJZHE4RTh4eWtLMGs2Z2FpUE5zTzFTTXJ1bnZwQWVpeS1rZ2JUMEJsb0RPWVg3dDB5bFQ5bWFDWW1vQS04UEdFT093dDhXRGo4MHZQbUNLaFhLbTNoSUE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNWVpPSXl4ck9yYUNNUXljOTMzM2JzUWtGZzA4b0JIVFgzUG53ZjRVWUZYeFFPM3E0OFpJZHE4RTh4eWtLMGs2Z2FpUE5zTzFTTXJ1bnZwQWVpeS1rZ2JUMEJsb0RPWVg3dDB5bFQ5bWFDWW1vQS04UEdFT093dDhXRGo4MHZQbUNLaFhLbTNoSUE?oc=5\" target=\"_blank\">Bayern-Boss ",
-   "source": "sport.de",
+   "source": "Sport.de",
    "date": "2027-01-01T15:00:00.000Z",
    "fee": null,
    "clubs": [
@@ -129,6 +127,20 @@ window.FUPPES_DATA["transfers"] = {
    ]
   },
   {
+   "title": "Mitten im Bayern-Transferpoker: Rio Ngumoha spricht über seine Zukunft",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ29wY2hqcjFCak15bnZVay15R0Z5OVRQUDdtYlIzcUotZVRXZ01xLXB2SnpvZEZGLWl2UUgtZVJkdl96RFJmUGVTRGc3WE1IR0ZUdFRuQ09GYUNkSW00aldFU05CT1lCV2RvbTA2U0g0dzl5Qkl4dTM4WFdWZ2dIcjI2X18zak5GTnA1Wl9ib0VpLVN4cklPZWEtQ0pza0NHT1FoNHJ3?oc=5",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ29wY2hqcjFCak15bnZVay15R0Z5OVRQUDdtYlIzcUotZVRXZ01xLXB2SnpvZEZGLWl2UUgtZVJkdl96RFJmUGVTRGc3WE1IR0ZUdFRuQ09GYUNkSW00aldFU05CT1lCV2RvbTA2U0g0dzl5Qkl4dTM4WFdWZ2dIcjI2X18zak5GTnA1Wl9ib0VpLVN4cklPZWEtQ0pza0NHT1FoNHJ3?oc=5\"",
+   "source": "FCBinside",
+   "date": "2027-01-01T12:00:51.000Z",
+   "fee": null,
+   "clubs": [
+    "Bayern"
+   ],
+   "tags": [
+    "Transfer"
+   ]
+  },
+  {
    "title": "Millionen-Transfer mit 16: Real Madrid schnappt den Bayern dieses Supertalent weg",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMW9VeVZsV0FyMDJydEZtWWZ4eWdtY21rS3d6RG9UVGU0QTdrT204LVFkNmhDMXJmZkVYMFZCS0ltZU1nbU1xM01JaGlxaHA4aTE4c2tTcy14eFp1cHNUd0t5UUI5NW9SN2syVVlfdFhEUTJ4WVFyYXl4dHcwUDZzeXptMDZLbVI3YlZMN2RUMUIzNUVzRGlDdW9fcDlWUmZ6YThnRUE3dXR2Sm5PSE9wRXpKSWs0dmE2WEJSNzVkekE?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMW9VeVZsV0FyMDJydEZtWWZ4eWdtY21rS3d6RG9UVGU0QTdrT204LVFkNmhDMXJmZkVYMFZCS0ltZU1nbU1xM01JaGlxaHA4aTE4c2tTcy14eFp1cHNUd0t5UUI5NW9SN2syVVlfdFhEUTJ4WVFyYXl4dHcwUDZzeXptMDZLbVI3YlZMN2RUMUIzNUVzRGlDdW9fcDlWUmZ6YThnRUE3dXR2Sm",
@@ -161,7 +173,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "Transfer-Tiefschlag für den FC Bayern",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ3ZaZ1F5dG9SaVpCOU9PUlg0VjQwNFJWS2UwQ0VwQkNtMV81RGlQbV9JSlZUbGlTSktKc2JKTmRUQndkNXFCM0wwSTl2bGp1Z2JUSzRhb0lIdEdRZnVYZDJJaFVMc0ZsaVZ3MUxwZVptRGhjMlVWNXhkZFI5b094eWVR?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ3ZaZ1F5dG9SaVpCOU9PUlg0VjQwNFJWS2UwQ0VwQkNtMV81RGlQbV9JSlZUbGlTSktKc2JKTmRUQndkNXFCM0wwSTl2bGp1Z2JUSzRhb0lIdEdRZnVYZDJJaFVMc0ZsaVZ3MUxwZVptRGhjMlVWNXhkZFI5b094eWVR?oc=5\" target=\"_blank\">Transfer-Tiefschlag für den FC ",
-   "source": "sport.de",
+   "source": "Sport.de",
    "date": "2027-01-01T08:36:00.000Z",
    "fee": null,
    "clubs": [
@@ -218,7 +230,7 @@ window.FUPPES_DATA["transfers"] = {
    "title": "Transfer-Ticker: England-Torjäger zum BVB?",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDZHbDRWUHNBM1V4NGQwZ3RFMHB0dlJ2RC1sZ3RxRzYwMTB1Zl9uYzlPY21OQlU0RjR1ZnU0NXY5XzNtQTFFemhGdDFRWHQ2eDluUFRFSVhVYlJONFJHNlVpWXNuZ0w3THJ2SktTcXdZQlJHTk9Gemw2NzVUSVB4eFYyRXlNdw?oc=5",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDZHbDRWUHNBM1V4NGQwZ3RFMHB0dlJ2RC1sZ3RxRzYwMTB1Zl9uYzlPY21OQlU0RjR1ZnU0NXY5XzNtQTFFemhGdDFRWHQ2eDluUFRFSVhVYlJONFJHNlVpWXNuZ0w3THJ2SktTcXdZQlJHTk9Gemw2NzVUSVB4eFYyRXlNdw?oc=5\" target=\"_blank\">Transfer-Ticker: England-",
-   "source": "sport.de",
+   "source": "Sport.de",
    "date": "2027-01-01T07:09:00.000Z",
    "fee": null,
    "clubs": [
@@ -370,21 +382,6 @@ window.FUPPES_DATA["transfers"] = {
    ],
    "tags": [
     "Transfer"
-   ]
-  },
-  {
-   "title": "Exklusiv: Bayern informiert Liverpool über Interesse an Ngumoha",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM1RIY1d1T2J1cE5QVFc1eHd0Z0VFanFsR1dyNGp3bzdGZE0wbHVJZVk1NEZ4YVFSNV96RUtMQ0dYMWtVeFREX2ZPN1QzMVM0ak82dnRGMFVaWVJMR0lvb2JfY2FQUVhva3VnWF9jZlVVVkc0eEo3UTNlRXppUmFnQTBHOERKTkJPUnQ0UzFmNnllS1VMNkdYb05nRks4dE5CRHQxU25PYUt5dkg0LTFmVU5rOTFab1huVUZiSHpVcXdEQWZrWFZmcG8ybWdDWEVrd2FRd0hkUkJtQkRYR2c?oc=5",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM1RIY1d1T2J1cE5QVFc1eHd0Z0VFanFsR1dyNGp3bzdGZE0wbHVJZVk1NEZ4YVFSNV96RUtMQ0dYMWtVeFREX2ZPN1QzMVM0ak82dnRGMFVaWVJMR0lvb2JfY2FQUVhva3VnWF9jZlVVVkc0eEo3UTNlRXppUmFnQTBHOERKTkJPUnQ0UzFmNnllS1VMNkdYb05nRks4dE5CRHQxU25PYUt5dk",
-   "source": "n-tv.de",
-   "date": "2026-12-31T15:33:00.000Z",
-   "fee": null,
-   "clubs": [
-    "Bayern",
-    "Liverpool"
-   ],
-   "tags": [
-    "Gerücht"
    ]
   }
  ]
